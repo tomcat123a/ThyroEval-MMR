@@ -1,0 +1,2706 @@
+{
+  "case_id": "case_id_0003",
+  "pdf_name": "4 Collision tumor of thyroid A case report of synchronous papilary and follicular thyroid carcinoma.pdf",
+  "source_metadata": {
+    "series_number": "4",
+    "pdf_name": "4 Collision tumor of thyroid A case report of synchronous papilary and follicular thyroid carcinoma.pdf",
+    "pdf_stem": "4 Collision tumor of thyroid A case report of synchronous papilary and follicular thyroid carcinoma",
+    "pdf_rel_path": "1-200/4 Collision tumor of thyroid A case report of synchronous papilary and follicular thyroid carcinoma.pdf",
+    "included": "yes",
+    "inclusion_source": "original_screening",
+    "original_status": "manual_review",
+    "title": "Collision tumor of thyroid: A case report of synchronous papillary and follicular thyroid carcinoma",
+    "case_id": "case_id_0003"
+  },
+  "status": "complete",
+  "stages": {
+    "P2": {
+      "article": {
+        "title": {
+          "value": "Collision tumor of thyroid: A case report of synchronous papillary and follicular thyroid carcinoma",
+          "src": {
+            "page": 1,
+            "quote": "Collision tumor of thyroid A case report of synchronous papillary and follicular thyroid carcinoma"
+          }
+        },
+        "journal": {
+          "value": "Medicine",
+          "src": {
+            "page": 1,
+            "quote": "Clinical Case Report Medicine"
+          }
+        },
+        "year": {
+          "value": 2025,
+          "src": {
+            "page": 1,
+            "quote": "Medicine 2025;104:34"
+          }
+        },
+        "doi": {
+          "value": "10.1097/MD.0000000000043982",
+          "src": {
+            "page": 1,
+            "quote": "http://dx.doi.org/10.1097/MD.0000000000043982"
+          }
+        },
+        "care_statement": "not reported",
+        "ethics_approval": "not reported",
+        "informed_consent": {
+          "value": "Written informed consent was obtained from the patient prior to publication.",
+          "src": {
+            "page": 1,
+            "quote": "Written informed consent was obtained from the patient prior to publication."
+          }
+        }
+      },
+      "patient_information": {
+        "age": {
+          "value": "65 years",
+          "src": {
+            "page": 1,
+            "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer during a staging workup for gastric cancer."
+          }
+        },
+        "sex": {
+          "value": "male",
+          "src": {
+            "page": 1,
+            "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer"
+          }
+        },
+        "country_region": {
+          "value": "Korea",
+          "src": {
+            "page": 1,
+            "quote": "Jomaru-ro, Wonmi-gu, Bucheon, Gyeonggi-do 14584, Korea"
+          }
+        },
+        "presenting_concern": {
+          "value": "Incidental detection of thyroid cancer during staging workup for gastric cancer.",
+          "src": {
+            "page": 1,
+            "quote": "The patient was referred to the endocrine surgery department for the incidental detection of TC during a staging workup for gastric cancer."
+          }
+        },
+        "symptoms": {
+          "value": "No abnormal findings were observed on physical examination.",
+          "src": {
+            "page": 1,
+            "quote": "No abnormal findings were observed upon physical examination."
+          }
+        },
+        "medical_history": {
+          "value": "Hypertension and diabetes mellitus type 2.",
+          "src": {
+            "page": 1,
+            "quote": "The patient had a medical history of hypertension and diabetes mellitus type 2"
+          }
+        },
+        "family_history": {
+          "value": "No family history of thyroid cancer.",
+          "src": {
+            "page": 1,
+            "quote": "did not have any family history of TC"
+          }
+        },
+        "radiation_exposure": {
+          "value": "No history of radiation exposure to the neck.",
+          "src": {
+            "page": 1,
+            "quote": "did not have any family history of TC or radiation to the neck area."
+          }
+        },
+        "lifestyle_psychosocial": "not reported",
+        "past_interventions": {
+          "value": "Proximal gastrectomy for concomitant gastric cancer was performed.",
+          "src": {
+            "page": 2,
+            "quote": "the patient underwent total thyroidectomy with central lymph node dissection, followed by proximal gastrectomy for concomitant gastric cancer."
+          }
+        }
+      },
+      "clinical_findings": [
+        {
+          "finding": {
+            "value": "Multiple thyroid nodules were detected during staging workup for gastric cancer.",
+            "src": {
+              "page": 2,
+              "quote": "Multiple thyroid nodules were found in chest CT during staging workup of gastric cancer."
+            }
+          },
+          "phase": "pre-treatment"
+        },
+        {
+          "finding": {
+            "value": "No distant or suspicious lymph node metastases were observed.",
+            "src": {
+              "page": 2,
+              "quote": "No distant or suspicious lymph node metastases were observed."
+            }
+          },
+          "phase": "pre-treatment"
+        },
+        {
+          "finding": {
+            "value": "The thyroid nodules were located in bilateral thyroid lobes.",
+            "src": {
+              "page": 2,
+              "quote": "Because suspicious nodules were located in the bilateral thyroid lobes"
+            }
+          },
+          "phase": "pre-treatment"
+        }
+      ],
+      "timeline": [
+        {
+          "order": 1,
+          "time_point": "Initial presentation",
+          "phase": "pre-treatment",
+          "event": "Thyroid cancer was incidentally detected during staging workup for gastric cancer.",
+          "event_kind": "finding",
+          "src": {
+            "page": 1,
+            "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer during a staging workup for gastric cancer."
+          }
+        },
+        {
+          "order": 2,
+          "time_point": "Preoperative evaluation",
+          "phase": "pre-treatment",
+          "event": "Chest CT identified multiple thyroid nodules, followed by thyroid ultrasonography.",
+          "event_kind": "finding",
+          "src": {
+            "page": 1,
+            "quote": "Multiple thyroid nodules were found on chest computed tomography (Fig. 1), and the patient underwent thyroid ultrasonography."
+          }
+        },
+        {
+          "order": 3,
+          "time_point": "Preoperative evaluation",
+          "phase": "pre-treatment",
+          "event": "Fine-needle aspiration and BRAF mutation testing were performed for nodules categorized as TIRADS 4 and 5.",
+          "event_kind": "decision",
+          "src": {
+            "page": 2,
+            "quote": "Two were categorized as 4 and 5 according to the thyroid imaging reporting and data system categories 4 and 5 were subjected to fine-needle aspiration and BRAF mutation testing."
+          }
+        },
+        {
+          "order": 4,
+          "time_point": "Preoperative evaluation",
+          "phase": "pre-treatment",
+          "event": "Cytology classified nodule A as Bethesda III and nodule B as Bethesda V.",
+          "event_kind": "finding",
+          "src": {
+            "page": 2,
+            "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III), and nodule (B) was suspected to be a papillary carcinoma (Bethesda category V)."
+          }
+        },
+        {
+          "order": 5,
+          "time_point": "Surgery",
+          "phase": "intra-operative",
+          "event": "Total thyroidectomy with central lymph node dissection was performed.",
+          "event_kind": "decision",
+          "src": {
+            "page": 2,
+            "quote": "the patient underwent total thyroidectomy with central lymph node dissection"
+          }
+        },
+        {
+          "order": 6,
+          "time_point": "Postoperative pathology",
+          "phase": "post-treatment",
+          "event": "Final histopathology revealed coincident papillary and follicular carcinomas in the left thyroid lobe.",
+          "event_kind": "finding",
+          "src": {
+            "page": 2,
+            "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid"
+          }
+        },
+        {
+          "order": 7,
+          "time_point": "Postoperative treatment",
+          "phase": "post-treatment",
+          "event": "Thyroid hormone suppression was initiated with levothyroxine 0.15 mg on postoperative day 3.",
+          "event_kind": "decision",
+          "src": {
+            "page": 2,
+            "quote": "Thyroid suppression treatment was initiated with 0.15 mg of levothyroxine on postoperative day 3"
+          }
+        },
+        {
+          "order": 8,
+          "time_point": "Postoperative treatment",
+          "phase": "post-treatment",
+          "event": "High-dose radioactive iodine treatment with I-131 100 mCi was administered.",
+          "event_kind": "decision",
+          "src": {
+            "page": 2,
+            "quote": "Radioactive iodine treatment with high-dose I-131 (100 mCi) was administered"
+          }
+        },
+        {
+          "order": 9,
+          "time_point": "24-month follow-up",
+          "phase": "post-treatment",
+          "event": "No postoperative complications or cancer recurrence were observed.",
+          "event_kind": "outcome",
+          "src": {
+            "page": 2,
+            "quote": "After 24 months of follow-up, the thyroglobulin and antithyroglobulin levels were low. No postoperative complication or cancer recurrence was observed."
+          }
+        }
+      ],
+      "diagnostic_assessment": {
+        "imaging": [
+          {
+            "modality": "Chest computed tomography",
+            "examination_category": "CT",
+            "phase": "pre-treatment",
+            "site": "Thyroid",
+            "findings": "Multiple thyroid nodules were identified.",
+            "from_figure": true,
+            "src": {
+              "page": 2,
+              "quote": "Figure 1. Multiple thyroid nodules were found in chest CT during staging workup of gastric cancer."
+            }
+          },
+          {
+            "modality": "Thyroid ultrasonography",
+            "examination_category": "Ultrasound",
+            "phase": "pre-treatment",
+            "site": "Right lower pole thyroid",
+            "findings": "Approximately 7.6 x 8.4 x 7.6 mm nodule with a spiculated margin and microcalcification; TIRADS category 5.",
+            "from_figure": false,
+            "src": {
+              "page": 2,
+              "quote": "The first nodule (A) of category 5 was located in the right lower pole, 7.6 x 8.4 x 7.6 mm in size, and had a spiculated margin and microcalcification."
+            }
+          },
+          {
+            "modality": "Thyroid ultrasonography",
+            "examination_category": "Ultrasound",
+            "phase": "pre-treatment",
+            "site": "Left lower pole thyroid",
+            "findings": "Category 4 nodule measuring 25 x 15 x 20 mm, hypoechoic, with macrocalcification; TIRADS category 4.",
+            "from_figure": false,
+            "src": {
+              "page": 2,
+              "quote": "The second category 4 nodule (B), located in the left lower pole, was 25 x 15 x 20 mm in size, hypoechoic, and had macrocalcification."
+            }
+          },
+          {
+            "modality": "Thyroid ultrasonography",
+            "examination_category": "Ultrasound",
+            "phase": "pre-treatment",
+            "site": "Right lower pole thyroid nodule, figure 2A",
+            "findings": "Approximately 8 mm nodule in the right lower pole, TIRADS category 5.",
+            "from_figure": true,
+            "src": {
+              "page": 3,
+              "quote": "(A) An approximately 8 mm nodule was found in the right lower pole (TIRADS category 5)."
+            }
+          },
+          {
+            "modality": "Thyroid ultrasonography",
+            "examination_category": "Ultrasound",
+            "phase": "pre-treatment",
+            "site": "Left lower pole thyroid nodule, figure 2B",
+            "findings": "A 25 mm nodule in the left lower pole, TIRADS category 4.",
+            "from_figure": true,
+            "src": {
+              "page": 3,
+              "quote": "(B) A 25 mm nodule of the left lower pole (TIRADS category 4)."
+            }
+          }
+        ],
+        "cytology": [
+          {
+            "specimen": "Nodule A, fine-needle aspiration specimen",
+            "examination_category": "Cytology",
+            "phase": "pre-treatment",
+            "findings": "Follicular lesion of undetermined significance with cytological atypia; Bethesda category III.",
+            "src": {
+              "page": 2,
+              "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III)"
+            }
+          },
+          {
+            "specimen": "Nodule B, fine-needle aspiration specimen",
+            "examination_category": "Cytology",
+            "phase": "pre-treatment",
+            "findings": "Suspected papillary carcinoma; Bethesda category V.",
+            "src": {
+              "page": 2,
+              "quote": "nodule (B) was suspected to be a papillary carcinoma (Bethesda category V)."
+            }
+          }
+        ],
+        "histopathology": [
+          {
+            "specimen": "Left thyroid lobe",
+            "method": "Histopathological examination",
+            "examination_category": "Pathology",
+            "phase": "post-treatment",
+            "findings": "A 1.2 cm papillary carcinoma with extrathyroidal extension and a 2.5 cm follicular carcinoma with capsular and lymphovascular invasion.",
+            "from_figure": false,
+            "src": {
+              "page": 2,
+              "quote": "a 1.2-cm sized papillary carcinoma with extrathyroidal extension (pT1bN1a) and a 2.5-cm sized follicular carcinoma with capsular and lymphovascular invasion"
+            }
+          },
+          {
+            "specimen": "Central lymph nodes",
+            "method": "Histopathological examination",
+            "examination_category": "Pathology",
+            "phase": "post-treatment",
+            "findings": "Ten central lymph nodes were diagnosed with metastatic papillary carcinoma.",
+            "from_figure": false,
+            "src": {
+              "page": 2,
+              "quote": "Two of the 10 central lymph nodes diagnosed with metastatic papillary carcinoma."
+            }
+          },
+          {
+            "specimen": "Papillary carcinoma tissue, figure 3",
+            "method": "Hematoxylin and eosin staining",
+            "examination_category": "Pathology",
+            "phase": "post-treatment",
+            "findings": "Low and high magnification images show multiple papillae composed of fibrovascular stalks and lined by tumor cells; tumor cells show typical nuclear grooves and irregular nuclear membranes.",
+            "from_figure": true,
+            "src": {
+              "page": 4,
+              "quote": "Multiple papillae are noted, composed of fibrovascular stalk (A) lined by tumor cells. The tumor cells show typical nuclear grooves (B) and irregular nuclear membranes."
+            }
+          },
+          {
+            "specimen": "Follicular carcinoma tissue, figure 4",
+            "method": "Hematoxylin and eosin staining",
+            "examination_category": "Pathology",
+            "phase": "post-treatment",
+            "findings": "The tumor is composed of microfollicles and tumor cell nests in the extracapsular area; a tumor cell cluster is attached to the vessel wall and lined by endothelial cells.",
+            "from_figure": true,
+            "src": {
+              "page": 5,
+              "quote": "The tumor composed of microfollicles, and tumor cell nests (A) are found in the extracapsular area. The tumor cell cluster (B) is attached to the vessel wall, lined by endothelial cells."
+            }
+          }
+        ],
+        "immunohistochemistry": [
+          {
+            "marker": "CD-56",
+            "examination_category": "Pathology",
+            "result": "Positive in follicular carcinoma.",
+            "src": {
+              "page": 2,
+              "quote": "Immunohistochemical staining of the FTC was positive for CD-56"
+            }
+          },
+          {
+            "marker": "Galectin-3",
+            "examination_category": "Pathology",
+            "result": "Negative in follicular carcinoma.",
+            "src": {
+              "page": 2,
+              "quote": "negative for galectin-3"
+            }
+          },
+          {
+            "marker": "CK-19",
+            "examination_category": "Pathology",
+            "result": "Negative in follicular carcinoma.",
+            "src": {
+              "page": 2,
+              "quote": "negative for galectin-3, CK-19"
+            }
+          },
+          {
+            "marker": "HMW-CK",
+            "examination_category": "Pathology",
+            "result": "Negative in follicular carcinoma.",
+            "src": {
+              "page": 6,
+              "quote": "negative for (B) galectin-3, (C) CK-19, (D) HMW-CK"
+            }
+          },
+          {
+            "marker": "CEA",
+            "examination_category": "Pathology",
+            "result": "Negative in follicular carcinoma.",
+            "src": {
+              "page": 6,
+              "quote": "negative for ... (E) CEA"
+            }
+          },
+          {
+            "marker": "Calcitonin",
+            "examination_category": "Pathology",
+            "result": "Negative in follicular carcinoma.",
+            "src": {
+              "page": 2,
+              "quote": "negative for galectin-3, CK-19, high-molecular-weight cytokeratin, carcinoembryonic antigen, and calcitonin"
+            }
+          }
+        ],
+        "molecular": [
+          {
+            "test": "BRAF mutation analysis using PAN- premeditated real-time PCR",
+            "examination_category": "Other",
+            "result": "No detectable mutations were identified in either nodule.",
+            "src": {
+              "page": 2,
+              "quote": "BRAF mutation analysis using PAN-mediated real-time PCR of fine-needle aspiration specimens revealed no detectable mutations in either nodule."
+            }
+          }
+        ],
+        "laboratory": [
+          {
+            "test": "Thyroid-stimulating hormone",
+            "examination_category": "Laboratory Testing",
+            "value": "0.1",
+            "unit": "μIU/mL",
+            "interpretation": "Reference range 0.39–5.44",
+            "phase": "pre-treatment",
+            "src": {
+              "page": 2,
+              "quote": "Laboratory tests revealed her thyroid-stimulating hormone levels of 0.1 μIU/mL (reference range: 0.39–5.44)"
+            }
+          },
+          {
+            "test": "Anti-thyroglobulin antibody",
+            "examination_category": "Laboratory Testing",
+            "value": "<10.0",
+            "unit": "U/mL",
+            "interpretation": "Reference range 0–80",
+            "phase": "pre-treatment",
+            "src": {
+              "page": 2,
+              "quote": "anti-thyroglobulin antibody levels of <10.0 U/mL (reference range: 0–80)"
+            }
+          },
+          {
+            "test": "Anti-microsomal antibody",
+            "examination_category": "Laboratory Testing",
+            "value": "<9.0",
+            "unit": "U/mL",
+            "interpretation": "Reference range 0–50",
+            "phase": "pre-treatment",
+            "src": {
+              "page": 2,
+              "quote": "anti-microsomal antibody levels of <9.0 U/mL (reference range: 0–50)"
+            }
+          },
+          {
+            "test": "Thyroid-stimulating hormone",
+            "examination_category": "Laboratory Testing",
+            "value": "<0.1",
+            "unit": "mIU/mL",
+            "interpretation": "Successfully suppressed",
+            "phase": "post-treatment",
+            "src": {
+              "page": 2,
+              "quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 mIU/mL."
+            }
+          },
+          {
+            "test": "Thyroglobulin",
+            "examination_category": "Laboratory Testing",
+            "value": "0.13",
+            "unit": "ng/mL",
+            "interpretation": "Reference range 0–35",
+            "phase": "post-treatment",
+            "src": {
+              "page": 2,
+              "quote": "the thyroglobulin and antithyroglobulin levels were low, 0.13 ng/mL (reference range: 0–35)"
+            }
+          },
+          {
+            "test": "Anti-thyroglobulin antibody",
+            "examination_category": "Laboratory Testing",
+            "value": "12.0",
+            "unit": "U/mL",
+            "interpretation": "Reference range 0–80",
+            "phase": "post-treatment",
+            "src": {
+              "page": 2,
+              "quote": "and 12.0 U/mL (reference range: 0–80), respectively."
+            }
+          }
+        ],
+        "diagnostic_impressions": [
+          {
+            "stage_of_workup": "Preoperative cytology",
+            "impression": "Nodule A was a follicular lesion of undetermined significance with cytological atypia, Bethesda III; nodule B was suspected papillary carcinoma, Bethesda V.",
+            "src": {
+              "page": 2,
+              "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III), and nodule (B) was suspected to be a papillary carcinoma (Bethesda category V)."
+            }
+          },
+          {
+            "stage_of_workup": "Postoperative histopathology",
+            "impression": "The pathology report diagnosed pT1bN1a papillary carcinoma and pT2N0 follicular carcinoma according to the TNM staging system.",
+            "src": {
+              "page": 2,
+              "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system"
+            }
+          }
+        ],
+        "differential_diagnosis": [],
+        "diagnostic_challenges": [
+          {
+            "challenge": "Preoperative diagnosis of collision tumors is difficult; most cases are discovered incidentally on final pathology.",
+            "src": {
+              "page": 5,
+              "quote": "Preoperative diagnosis is difficult; most cases are discovered incidentally on final pathology."
+            }
+          },
+          {
+            "challenge": "Diagnosing the collision tumor would have been challenging because the tumors were located bilaterally and only hemithyroidectomy would have been insufficient.",
+            "src": {
+              "page": 5,
+              "quote": "This diagnosis would have been challenging with only hemithyroidectomy, particularly in patients with collision tumors located bilaterally."
+            }
+          }
+        ],
+        "final_diagnosis": {
+          "subtype": {
+            "value": "FTC,PTC",
+            "src": {
+              "page": 2,
+              "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid, a 1.2-cm sized papillary carcinoma ... and a 2.5-cm sized follicular carcinoma"
+            }
+          },
+          "variant": "not reported",
+          "metastatic_sites": {
+            "value": "Central lymph nodes with metastatic papillary carcinoma.",
+            "src": {
+              "page": 2,
+              "quote": "Two of the 10 central lymph nodes diagnosed with metastatic papillary carcinoma."
+            }
+          },
+          "src": {
+            "page": 2,
+            "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid"
+          }
+        },
+        "staging_and_risk": {
+          "tnm": {
+            "value": "pT1bN1a for papillary carcinoma; pT2N0 for follicular carcinoma.",
+            "src": {
+              "page": 2,
+              "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system"
+            }
+          },
+          "stage": "not reported",
+          "risk_category": "not reported",
+          "src": {
+            "page": 2,
+            "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system"
+          }
+        }
+      },
+      "therapeutic_intervention": [
+        {
+          "type": "Surgery",
+          "detail": "Total thyroidectomy with central lymph node dissection.",
+          "dose_or_extent": "Total thyroidectomy; central lymph node dissection.",
+          "sessions": "not reported",
+          "rationale": "Suspicious nodules were located in bilateral thyroid lobes.",
+          "phase": "intra-operative",
+          "src": {
+            "page": 2,
+            "quote": "Because suspicious nodules were located in the bilateral thyroid lobes, the patient underwent total thyroidectomy with central lymph node dissection"
+          }
+        },
+        {
+          "type": "Thyroid hormone suppression",
+          "detail": "Levothyroxine treatment was initiated.",
+          "dose_or_extent": "0.15 mg",
+          "sessions": "not reported",
+          "rationale": "Thyroid suppression treatment.",
+          "phase": "post-treatment",
+          "src": {
+            "page": 2,
+            "quote": "Thyroid suppression treatment was initiated with 0.15 mg of levothyroxine on postoperative day 3"
+          }
+        },
+        {
+          "type": "Radioactive iodine treatment",
+          "detail": "High-dose radioactive iodine treatment with I-131.",
+          "dose_or_extent": "100 mCi",
+          "sessions": "not reported",
+          "rationale": "Lymph node metastasis and extrathyroidal extension.",
+          "phase": "post-treatment",
+          "src": {
+            "page": 2,
+            "quote": "Radioactive iodine treatment with high-dose I-131 (100 mCi) was administered because of lymph node metastasis and extrathyroidal extension."
+          }
+        }
+      ],
+      "follow_up_and_outcomes": {
+        "outcomes": [
+          {
+            "assessment": "Postoperative complications",
+            "result": "No postoperative complications were observed.",
+            "src": {
+              "page": 1,
+              "quote": "No postoperative complications or cancer recurrence has been observed to date."
+            }
+          },
+          {
+            "assessment": "Cancer recurrence",
+            "result": "No cancer recurrence was observed after 24 months of follow-up.",
+            "src": {
+              "page": 2,
+              "quote": "After 24 months of follow-up, the thyroglobulin and antithyroglobulin levels were low. No postoperative complication or cancer recurrence was observed."
+            }
+          },
+          {
+            "assessment": "Thyroid-stimulating hormone",
+            "result": "Successfully suppressed to less than 0.1 mIU/mL.",
+            "src": {
+              "page": 2,
+              "quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 mIU/mL."
+            }
+          },
+          {
+            "assessment": "Thyroglobulin and antithyroglobulin",
+            "result": "Thyroglobulin was 0.13 ng/mL and antithyroglobulin was 12.0 U/mL.",
+            "src": {
+              "page": 2,
+              "quote": "the thyroglobulin and antithyroglobulin levels were low, 0.13 ng/mL ... and 12.0 U/mL"
+            }
+          }
+        ],
+        "follow_up_duration": {
+          "value": "24 months",
+          "src": {
+            "page": 2,
+            "quote": "After 24 months of follow-up"
+          }
+        },
+        "adverse_events": {
+          "value": "No postoperative complications.",
+          "src": {
+            "page": 2,
+            "quote": "No postoperative complication or cancer recurrence was observed."
+          }
+        },
+        "adherence_tolerability": "not reported"
+      },
+      "patient_perspective": "not reported",
+      "source_inconsistencies": [],
+      "case_id": "case_id_0003"
+    },
+    "P3": {
+      "fields": [
+        {
+          "path": "article.title",
+          "verdict": "supported",
+          "note": "Matches title on page 1."
+        },
+        {
+          "path": "article.journal",
+          "verdict": "supported",
+          "note": "Matches journal name on page 1."
+        },
+        {
+          "path": "article.year",
+          "verdict": "supported",
+          "note": "Matches publication year on page 1."
+        },
+        {
+          "path": "article.doi",
+          "verdict": "supported",
+          "note": "Matches DOI on page 1."
+        },
+        {
+          "path": "article.care_statement",
+          "verdict": "not_reported_ok",
+          "note": "No CARE statement reported."
+        },
+        {
+          "path": "article.ethics_approval",
+          "verdict": "not_reported_ok",
+          "note": "No ethics approval statement reported."
+        },
+        {
+          "path": "article.informed_consent",
+          "verdict": "supported",
+          "note": "Matches informed consent statement on page 1."
+        },
+        {
+          "path": "patient_information.age",
+          "verdict": "supported",
+          "note": "Matches age on page 1."
+        },
+        {
+          "path": "patient_information.sex",
+          "verdict": "supported",
+          "note": "Matches sex on page 1 ('man' / 'male patient')."
+        },
+        {
+          "path": "patient_information.country_region",
+          "verdict": "supported",
+          "note": "Inferred from author affiliation in Korea on page 1."
+        },
+        {
+          "path": "patient_information.presenting_concern",
+          "verdict": "supported",
+          "note": "Matches presenting concern on page 1."
+        },
+        {
+          "path": "patient_information.symptoms",
+          "verdict": "supported",
+          "note": "Matches physical examination statement on page 1."
+        },
+        {
+          "path": "patient_information.medical_history",
+          "verdict": "supported",
+          "note": "Matches medical history on page 1."
+        },
+        {
+          "path": "patient_information.family_history",
+          "verdict": "supported",
+          "note": "Matches family history on page 1."
+        },
+        {
+          "path": "patient_information.radiation_exposure",
+          "verdict": "supported",
+          "note": "Matches radiation exposure history on page 1."
+        },
+        {
+          "path": "patient_information.lifestyle_psychosocial",
+          "verdict": "not_reported_ok",
+          "note": "No lifestyle or psychosocial history reported."
+        },
+        {
+          "path": "patient_information.past_interventions",
+          "verdict": "contradicted",
+          "report_quote": "the patient underwent total thyroidectomy with central lymph node dissection, combined with proximal gastrectomy for concomitant gastric cancer.",
+          "note": "Proximal gastrectomy was performed concurrently with the total thyroidectomy, not as a past intervention."
+        },
+        {
+          "path": "clinical_findings[0].finding",
+          "verdict": "supported",
+          "note": "Supported by page 1 and Figure 1 caption on page 2."
+        },
+        {
+          "path": "clinical_findings[0].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "clinical_findings[1].finding",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "clinical_findings[1].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "clinical_findings[2].finding",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "clinical_findings[2].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "timeline[0].order",
+          "verdict": "supported",
+          "note": "Order 1 is justified."
+        },
+        {
+          "path": "timeline[0].time_point",
+          "verdict": "supported",
+          "note": "Initial presentation is justified."
+        },
+        {
+          "path": "timeline[0].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "timeline[0].event",
+          "verdict": "supported",
+          "note": "Matches page 1."
+        },
+        {
+          "path": "timeline[0].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'finding' is appropriate."
+        },
+        {
+          "path": "timeline[1].order",
+          "verdict": "supported",
+          "note": "Order 2 is justified."
+        },
+        {
+          "path": "timeline[1].time_point",
+          "verdict": "supported",
+          "note": "Preoperative evaluation is justified."
+        },
+        {
+          "path": "timeline[1].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "timeline[1].event",
+          "verdict": "supported",
+          "note": "Matches page 1."
+        },
+        {
+          "path": "timeline[1].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'finding' is acceptable."
+        },
+        {
+          "path": "timeline[2].order",
+          "verdict": "supported",
+          "note": "Order 3 is justified."
+        },
+        {
+          "path": "timeline[2].time_point",
+          "verdict": "supported",
+          "note": "Preoperative evaluation is justified."
+        },
+        {
+          "path": "timeline[2].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "timeline[2].event",
+          "verdict": "supported",
+          "note": "Matches pages 1-2."
+        },
+        {
+          "path": "timeline[2].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'decision' is acceptable."
+        },
+        {
+          "path": "timeline[3].order",
+          "verdict": "supported",
+          "note": "Order 4 is justified."
+        },
+        {
+          "path": "timeline[3].time_point",
+          "verdict": "supported",
+          "note": "Preoperative evaluation is justified."
+        },
+        {
+          "path": "timeline[3].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "timeline[3].event",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "timeline[3].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'finding' is justified."
+        },
+        {
+          "path": "timeline[4].order",
+          "verdict": "supported",
+          "note": "Order 5 is justified."
+        },
+        {
+          "path": "timeline[4].time_point",
+          "verdict": "supported",
+          "note": "Surgery time point is justified."
+        },
+        {
+          "path": "timeline[4].phase",
+          "verdict": "supported",
+          "note": "Intra-operative phase is justified."
+        },
+        {
+          "path": "timeline[4].event",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "timeline[4].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'decision' is acceptable."
+        },
+        {
+          "path": "timeline[5].order",
+          "verdict": "supported",
+          "note": "Order 6 is justified."
+        },
+        {
+          "path": "timeline[5].time_point",
+          "verdict": "supported",
+          "note": "Postoperative pathology time point is justified."
+        },
+        {
+          "path": "timeline[5].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "timeline[5].event",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "timeline[5].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'finding' is justified."
+        },
+        {
+          "path": "timeline[6].order",
+          "verdict": "supported",
+          "note": "Order 7 is justified."
+        },
+        {
+          "path": "timeline[6].time_point",
+          "verdict": "supported",
+          "note": "Postoperative treatment time point is justified."
+        },
+        {
+          "path": "timeline[6].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "timeline[6].event",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "timeline[6].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'decision' is acceptable."
+        },
+        {
+          "path": "timeline[7].order",
+          "verdict": "supported",
+          "note": "Order 8 is justified."
+        },
+        {
+          "path": "timeline[7].time_point",
+          "verdict": "supported",
+          "note": "Postoperative treatment time point is justified."
+        },
+        {
+          "path": "timeline[7].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "timeline[7].event",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "timeline[7].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'decision' is acceptable."
+        },
+        {
+          "path": "timeline[8].order",
+          "verdict": "supported",
+          "note": "Order 9 is justified."
+        },
+        {
+          "path": "timeline[8].time_point",
+          "verdict": "supported",
+          "note": "Matches 24-month follow-up on page 2."
+        },
+        {
+          "path": "timeline[8].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "timeline[8].event",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "timeline[8].event_kind",
+          "verdict": "supported",
+          "note": "Event kind 'outcome' is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[0].modality",
+          "verdict": "supported",
+          "note": "Matches chest CT on pages 1-2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[0].examination_category",
+          "verdict": "supported",
+          "note": "CT category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[0].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[0].site",
+          "verdict": "supported",
+          "note": "Site 'Thyroid' is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[0].findings",
+          "verdict": "supported",
+          "note": "Matches Figure 1 caption on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[0].from_figure",
+          "verdict": "supported",
+          "note": "From Figure 1 caption."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].modality",
+          "verdict": "supported",
+          "note": "Matches thyroid ultrasonography on page 1."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].examination_category",
+          "verdict": "supported",
+          "note": "Ultrasound category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].site",
+          "verdict": "supported",
+          "note": "Matches right lower pole on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].findings",
+          "verdict": "supported",
+          "note": "Matches page 2 (report writes 'speculated margin', clearly a typo for spiculated margin)."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].from_figure",
+          "verdict": "supported",
+          "note": "From body text on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].modality",
+          "verdict": "supported",
+          "note": "Matches thyroid ultrasonography."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].examination_category",
+          "verdict": "supported",
+          "note": "Ultrasound category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].site",
+          "verdict": "supported",
+          "note": "Matches left lower pole on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].findings",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].from_figure",
+          "verdict": "supported",
+          "note": "From body text on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[3].modality",
+          "verdict": "supported",
+          "note": "Matches thyroid ultrasonography (Figure 2A)."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[3].examination_category",
+          "verdict": "supported",
+          "note": "Ultrasound category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[3].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[3].site",
+          "verdict": "supported",
+          "note": "Matches Figure 2A on page 3."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[3].findings",
+          "verdict": "supported",
+          "note": "Matches Figure 2A caption on page 3."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[3].from_figure",
+          "verdict": "supported",
+          "note": "From Figure 2A on page 3."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[4].modality",
+          "verdict": "supported",
+          "note": "Matches thyroid ultrasonography (Figure 2B)."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[4].examination_category",
+          "verdict": "supported",
+          "note": "Ultrasound category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[4].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[4].site",
+          "verdict": "supported",
+          "note": "Matches Figure 2B on page 3."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[4].findings",
+          "verdict": "supported",
+          "note": "Matches Figure 2B caption on page 3."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[4].from_figure",
+          "verdict": "supported",
+          "note": "From Figure 2B on page 3."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[0].specimen",
+          "verdict": "supported",
+          "note": "Matches FNA specimen of nodule A on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[0].examination_category",
+          "verdict": "supported",
+          "note": "Cytology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[0].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[0].findings",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[1].specimen",
+          "verdict": "supported",
+          "note": "Matches FNA specimen of nodule B on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[1].examination_category",
+          "verdict": "supported",
+          "note": "Cytology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[1].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.cytology[1].findings",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].specimen",
+          "verdict": "supported",
+          "note": "Matches left thyroid on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].method",
+          "verdict": "supported",
+          "note": "Matches histopathologic examination on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].findings",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].from_figure",
+          "verdict": "supported",
+          "note": "From body text on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].specimen",
+          "verdict": "supported",
+          "note": "Matches central lymph nodes on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].method",
+          "verdict": "supported",
+          "note": "Matches histopathologic examination on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].findings",
+          "verdict": "contradicted",
+          "report_quote": "Two of the 10 central lymph nodes were diagnosed with metastatic papillary carcinoma.",
+          "note": "The record states 'Ten central lymph nodes were diagnosed with metastatic papillary carcinoma', whereas only 2 of the 10 were positive."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].from_figure",
+          "verdict": "supported",
+          "note": "From body text on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[2].specimen",
+          "verdict": "supported",
+          "note": "Matches Figure 3 on page 4."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[2].method",
+          "verdict": "supported",
+          "note": "Matches H&E in Figure 3 on page 4."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[2].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[2].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[2].findings",
+          "verdict": "supported",
+          "note": "Matches Figure 3 caption on page 4."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[2].from_figure",
+          "verdict": "supported",
+          "note": "From Figure 3 on page 4."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[3].specimen",
+          "verdict": "supported",
+          "note": "Matches Figure 4 on page 5."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[3].method",
+          "verdict": "supported",
+          "note": "Matches H&E in Figure 4 on page 5."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[3].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[3].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[3].findings",
+          "verdict": "supported",
+          "note": "Matches Figure 4 caption on page 5."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[3].from_figure",
+          "verdict": "supported",
+          "note": "From Figure 4 on page 5."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[0].marker",
+          "verdict": "supported",
+          "note": "Matches CD-56 on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[0].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[0].result",
+          "verdict": "supported",
+          "note": "Matches positive for CD-56 in FTC on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[1].marker",
+          "verdict": "supported",
+          "note": "Matches galectin-3 on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[1].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[1].result",
+          "verdict": "supported",
+          "note": "Matches negative for galectin-3 in FTC on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[2].marker",
+          "verdict": "supported",
+          "note": "Matches CK-19 on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[2].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[2].result",
+          "verdict": "supported",
+          "note": "Matches negative for CK-19 in FTC on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[3].marker",
+          "verdict": "supported",
+          "note": "Matches HMW-CK on page 6 (and high-molecular-weight cytokeratin on page 2)."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[3].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[3].result",
+          "verdict": "supported",
+          "note": "Matches negative for HMW-CK in FTC on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[4].marker",
+          "verdict": "supported",
+          "note": "Matches CEA on page 6 (and carcinoembryonic antigen on page 2)."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[4].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[4].result",
+          "verdict": "supported",
+          "note": "Matches negative for CEA in FTC on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[5].marker",
+          "verdict": "supported",
+          "note": "Matches calcitonin on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[5].examination_category",
+          "verdict": "supported",
+          "note": "Pathology category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[5].result",
+          "verdict": "supported",
+          "note": "Matches negative for calcitonin in FTC on pages 2 and 6."
+        },
+        {
+          "path": "diagnostic_assessment.molecular[0].test",
+          "verdict": "contradicted",
+          "report_quote": "BRAF mutation analysis using PNA-mediated real-time PCR of fine-needle aspiration specimens revealed no detectable mutations in either nodule.",
+          "note": "The report states 'PNA-mediated real-time PCR', whereas the record mistranscribes it as 'PAN- premeditated real-time PCR'."
+        },
+        {
+          "path": "diagnostic_assessment.molecular[0].examination_category",
+          "verdict": "supported",
+          "note": "Other category is justified for molecular testing."
+        },
+        {
+          "path": "diagnostic_assessment.molecular[0].result",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].test",
+          "verdict": "supported",
+          "note": "Matches thyroid-stimulating hormone on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].examination_category",
+          "verdict": "supported",
+          "note": "Laboratory Testing category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].value",
+          "verdict": "supported",
+          "note": "Matches 0.1 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].unit",
+          "verdict": "supported",
+          "note": "Matches µIU/mL on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].interpretation",
+          "verdict": "supported",
+          "note": "Matches reference range 0.39–5.44 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].test",
+          "verdict": "supported",
+          "note": "Matches anti-thyroglobulin antibody on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].examination_category",
+          "verdict": "supported",
+          "note": "Laboratory Testing category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].value",
+          "verdict": "contradicted",
+          "report_quote": "anti-thyroglobulin antibody levels of 12.6 U/mL (reference range: 0–80)",
+          "note": "The report states 12.6 U/mL, not <10.0 U/mL."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].unit",
+          "verdict": "supported",
+          "note": "Matches U/mL on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].interpretation",
+          "verdict": "supported",
+          "note": "Matches reference range 0–80 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[2].test",
+          "verdict": "supported",
+          "note": "Matches anti-microsomal antibody on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[2].examination_category",
+          "verdict": "supported",
+          "note": "Laboratory Testing category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[2].value",
+          "verdict": "supported",
+          "note": "Matches <9.0 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[2].unit",
+          "verdict": "supported",
+          "note": "Matches U/mL on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[2].interpretation",
+          "verdict": "supported",
+          "note": "Matches reference range 0–50 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[2].phase",
+          "verdict": "supported",
+          "note": "Pre-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].test",
+          "verdict": "supported",
+          "note": "Matches thyroid-stimulating hormone on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].examination_category",
+          "verdict": "supported",
+          "note": "Laboratory Testing category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].value",
+          "verdict": "supported",
+          "note": "Matches <0.1 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].unit",
+          "verdict": "contradicted",
+          "report_quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 µIU/mL.",
+          "note": "The report states 'µIU/mL', whereas the record states 'mIU/mL'."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].interpretation",
+          "verdict": "supported",
+          "note": "Matches 'successfully suppressed' on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].test",
+          "verdict": "supported",
+          "note": "Matches thyroglobulin on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].examination_category",
+          "verdict": "supported",
+          "note": "Laboratory Testing category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].value",
+          "verdict": "supported",
+          "note": "Matches 0.13 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].unit",
+          "verdict": "supported",
+          "note": "Matches ng/mL on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].interpretation",
+          "verdict": "supported",
+          "note": "Matches reference range 0–35 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[5].test",
+          "verdict": "supported",
+          "note": "Matches anti-thyroglobulin on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[5].examination_category",
+          "verdict": "supported",
+          "note": "Laboratory Testing category is justified."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[5].value",
+          "verdict": "supported",
+          "note": "Matches 12.0 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[5].unit",
+          "verdict": "supported",
+          "note": "Matches U/mL on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[5].interpretation",
+          "verdict": "supported",
+          "note": "Matches reference range 0–80 on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[5].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_impressions[0].stage_of_workup",
+          "verdict": "supported",
+          "note": "Preoperative cytology stage is justified."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_impressions[0].impression",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_impressions[1].stage_of_workup",
+          "verdict": "supported",
+          "note": "Postoperative histopathology stage is justified."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_impressions[1].impression",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.differential_diagnosis",
+          "verdict": "not_reported_ok",
+          "note": "No explicit differential diagnosis list is reported."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_challenges[0].challenge",
+          "verdict": "supported",
+          "note": "Matches page 5."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_challenges[1].challenge",
+          "verdict": "contradicted",
+          "report_quote": "The final histopathologic result revealed 2 coincident cancers of the left thyroid ... Diagnosing a collision tumor would have been challenging with only hemithyroidectomy, particularly in patients with collision tumors located bilaterally.",
+          "note": "In this patient, both cancers were in the left thyroid lobe (though suspicious nodules were bilateral preoperatively). The statement on page 5 is a general comment ('particularly in patients with collision tumors located bilaterally'), not a statement that this patient's collision tumors were located bilaterally."
+        },
+        {
+          "path": "diagnostic_assessment.final_diagnosis.subtype",
+          "verdict": "supported",
+          "note": "Normalized 'FTC,PTC' matches synchronous papillary and follicular thyroid carcinoma."
+        },
+        {
+          "path": "diagnostic_assessment.final_diagnosis.variant",
+          "verdict": "not_reported_ok",
+          "note": "No histological variant reported."
+        },
+        {
+          "path": "diagnostic_assessment.final_diagnosis.metastatic_sites",
+          "verdict": "supported",
+          "note": "Matches central lymph node metastasis on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.staging_and_risk.tnm",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "diagnostic_assessment.staging_and_risk.stage",
+          "verdict": "not_reported_ok",
+          "note": "Overall stage group not explicitly reported."
+        },
+        {
+          "path": "diagnostic_assessment.staging_and_risk.risk_category",
+          "verdict": "not_reported_ok",
+          "note": "Risk category not explicitly reported."
+        },
+        {
+          "path": "therapeutic_intervention[0].type",
+          "verdict": "supported",
+          "note": "Surgery is supported."
+        },
+        {
+          "path": "therapeutic_intervention[0].detail",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "therapeutic_intervention[0].dose_or_extent",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "therapeutic_intervention[0].sessions",
+          "verdict": "not_reported_ok",
+          "note": "Sessions not reported."
+        },
+        {
+          "path": "therapeutic_intervention[0].rationale",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "therapeutic_intervention[0].phase",
+          "verdict": "supported",
+          "note": "Intra-operative phase is justified."
+        },
+        {
+          "path": "therapeutic_intervention[1].type",
+          "verdict": "supported",
+          "note": "Matches thyroid suppression treatment on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[1].detail",
+          "verdict": "supported",
+          "note": "Matches levothyroxine on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[1].dose_or_extent",
+          "verdict": "supported",
+          "note": "Matches 0.15 mg on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[1].sessions",
+          "verdict": "not_reported_ok",
+          "note": "Sessions not reported."
+        },
+        {
+          "path": "therapeutic_intervention[1].rationale",
+          "verdict": "supported",
+          "note": "Matches thyroid suppression treatment on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[1].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "therapeutic_intervention[2].type",
+          "verdict": "supported",
+          "note": "Matches radioactive iodine treatment on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[2].detail",
+          "verdict": "supported",
+          "note": "Matches high-dose I-131 on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[2].dose_or_extent",
+          "verdict": "supported",
+          "note": "Matches 100 mCi on page 2."
+        },
+        {
+          "path": "therapeutic_intervention[2].sessions",
+          "verdict": "not_reported_ok",
+          "note": "Sessions not reported."
+        },
+        {
+          "path": "therapeutic_intervention[2].rationale",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "therapeutic_intervention[2].phase",
+          "verdict": "supported",
+          "note": "Post-treatment phase is justified."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[0].assessment",
+          "verdict": "supported",
+          "note": "Matches postoperative complications on pages 1-2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[0].result",
+          "verdict": "supported",
+          "note": "Matches pages 1-2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[1].assessment",
+          "verdict": "supported",
+          "note": "Matches cancer recurrence on page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[1].result",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[2].assessment",
+          "verdict": "supported",
+          "note": "Matches TSH on page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[2].result",
+          "verdict": "contradicted",
+          "report_quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 µIU/mL.",
+          "note": "The report states '<0.1 µIU/mL', whereas the record states 'less than 0.1 mIU/mL'."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[3].assessment",
+          "verdict": "supported",
+          "note": "Matches thyroglobulin and anti-thyroglobulin on page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[3].result",
+          "verdict": "supported",
+          "note": "Matches 0.13 ng/mL and 12.0 U/mL on page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.follow_up_duration",
+          "verdict": "supported",
+          "note": "Matches 24 months on page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.adverse_events",
+          "verdict": "supported",
+          "note": "Matches page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.adherence_tolerability",
+          "verdict": "not_reported_ok",
+          "note": "Adherence and tolerability not reported."
+        },
+        {
+          "path": "patient_perspective",
+          "verdict": "not_reported_ok",
+          "note": "Patient perspective not reported."
+        },
+        {
+          "path": "source_inconsistencies",
+          "verdict": "not_reported_ok",
+          "note": "No internal source inconsistencies identified."
+        }
+      ],
+      "anchor_problems": [
+        {
+          "path": "patient_information.past_interventions.src",
+          "problem": "Quote says 'followed by proximal gastrectomy', whereas the report on page 2 says 'combined with proximal gastrectomy'."
+        },
+        {
+          "path": "timeline[1].src",
+          "problem": "Quote says 'Multiple thyroid nodules were found on chest computed tomography (Fig. 1)', whereas the report on page 1 says 'Multiple thyroid nodules were detected on chest computed tomography (Fig. 1)'."
+        },
+        {
+          "path": "timeline[2].src",
+          "problem": "Quote merges two sentences non-verbatim: report says '2 were categorized as 4 and 5 according to the thyroid imaging reporting and data system by the American College of Radiology, and the others were categorized as 3. Two nodules classified as thyroid imaging reporting and data system categories 4 and 5 were subjected to fine-needle aspiration and BRAF mutation testing.' Also spans pages 1 and 2."
+        },
+        {
+          "path": "timeline[5].src",
+          "problem": "Quote says 'histopathological', whereas the report on page 2 says 'histopathologic'."
+        },
+        {
+          "path": "timeline[8].src",
+          "problem": "Quote says 'the thyroglobulin and antithyroglobulin levels were low. No postoperative complication...', whereas the report on page 2 says 'the thyroglobulin and anti-thyroglobulin levels were 0.13 ng/mL (reference range: 0–35) and 12.0 U/mL (reference range: 0–80), respectively. No postoperative complication...'."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[1].src",
+          "problem": "Quote says 'spiculated margin', whereas the report on page 2 literally prints 'speculated margin'."
+        },
+        {
+          "path": "diagnostic_assessment.imaging[2].src",
+          "problem": "Quote says 'had macrocalcification', whereas the report on page 2 says 'macrocalcified (Fig. 2)'."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[0].src",
+          "problem": "Quote includes '(pT1bN1a)' instead of '(Fig. 3)', which is not verbatim at that position on page 2."
+        },
+        {
+          "path": "diagnostic_assessment.histopathology[1].src",
+          "problem": "Quote omits 'were' ('Two of the 10 central lymph nodes were diagnosed with metastatic papillary carcinoma.')."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[3].src",
+          "problem": "Quote on page 6 says 'negative for (B) galectin-3, (C) CK-19, (D) HMW-CK', whereas Figure 5 caption on page 6 says 'negativity for (B) galectin-3, (C) CK-19, (D) HMW-CK'."
+        },
+        {
+          "path": "diagnostic_assessment.immunohistochemistry[4].src",
+          "problem": "Quote uses ellipsis and 'negative for' instead of verbatim 'negativity for (B) galectin-3, (C) CK-19, (D) HMW-CK, (E) CEA' on page 6."
+        },
+        {
+          "path": "diagnostic_assessment.molecular[0].src",
+          "problem": "Quote says 'PAN-mediated', whereas the report on page 2 says 'PNA-mediated'."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[0].src",
+          "problem": "Quote says 'revealed her thyroid-stimulating hormone levels', whereas the report on page 2 says 'revealed low thyroid-stimulating hormone levels'."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[1].src",
+          "problem": "Quote fabricates '<10.0 U/mL'; the report on page 2 says 'anti-thyroglobulin antibody levels of 12.6 U/mL (reference range: 0–80)'."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[3].src",
+          "problem": "Quote says '<0.1 mIU/mL', whereas the report on page 2 says '<0.1 µIU/mL'."
+        },
+        {
+          "path": "diagnostic_assessment.laboratory[4].src",
+          "problem": "Quote says 'antithyroglobulin levels were low, 0.13 ng/mL', whereas the report on page 2 says 'anti-thyroglobulin levels were 0.13 ng/mL'."
+        },
+        {
+          "path": "diagnostic_assessment.diagnostic_challenges[1].src",
+          "problem": "Quote says 'This diagnosis would have been challenging...', whereas the report across pages 4-5 says 'Diagnosing a collision tumor would have been challenging...'."
+        },
+        {
+          "path": "diagnostic_assessment.final_diagnosis.subtype.src",
+          "problem": "Quote says 'histopathological' instead of 'histopathologic' and uses an ellipsis."
+        },
+        {
+          "path": "diagnostic_assessment.final_diagnosis.metastatic_sites.src",
+          "problem": "Quote omits 'were' from 'Two of the 10 central lymph nodes were diagnosed with metastatic papillary carcinoma.'"
+        },
+        {
+          "path": "diagnostic_assessment.final_diagnosis.src",
+          "problem": "Quote says 'histopathological', whereas the report on page 2 says 'histopathologic'."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[1].src",
+          "problem": "Quote alters the first sentence to 'the thyroglobulin and antithyroglobulin levels were low.' instead of the verbatim text on page 2."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[2].src",
+          "problem": "Quote says '<0.1 mIU/mL', whereas the report on page 2 says '<0.1 µIU/mL'."
+        },
+        {
+          "path": "follow_up_and_outcomes.outcomes[3].src",
+          "problem": "Quote says 'antithyroglobulin levels were low, 0.13 ng/mL ... and 12.0 U/mL', which is non-verbatim and contains an ellipsis."
+        }
+      ],
+      "additional_source_inconsistencies": [],
+      "summary": {
+        "n_checked": 231,
+        "contradicted": 7,
+        "missed": 0,
+        "not_reported_ok": 13,
+        "supported": 211,
+        "unsupported": 0
+      },
+      "action": "re_extract",
+      "model_summary": {
+        "n_checked": 225,
+        "supported": 207,
+        "unsupported": 0,
+        "contradicted": 7,
+        "missed": 0,
+        "not_reported_ok": 11
+      },
+      "summary_source": "code",
+      "validation_warnings": [
+        {
+          "code": "P3_SUMMARY_RECOMPUTED",
+          "message": "Model summary differs from field verdicts; summary computed by code.",
+          "differences": {
+            "n_checked": {
+              "model": 225,
+              "computed": 231
+            },
+            "not_reported_ok": {
+              "model": 11,
+              "computed": 13
+            },
+            "supported": {
+              "model": 207,
+              "computed": 211
+            }
+          }
+        }
+      ]
+    },
+    "P4": {
+      "pathway_nodes": {
+        "diagnosis": {
+          "value": true,
+          "basis": "Documented via chest CT, thyroid ultrasonography (TIRADS 4 and 5), FNA cytology (Bethesda III and V), BRAF mutation testing, and postoperative histopathology with immunohistochemistry confirming synchronous PTC and FTC."
+        },
+        "risk_assessment": {
+          "value": true,
+          "basis": "Documented pathological staging (pT1bN1a for PTC, pT2N0 for FTC), extrathyroidal extension, capsular and lymphovascular invasion, central lymph node metastasis (2 of 10 nodes), and absence of distant metastases."
+        },
+        "treatment_decision": {
+          "value": true,
+          "basis": "Documented total thyroidectomy with central lymph node dissection, TSH suppression with levothyroxine (0.15 mg), and high-dose radioactive iodine (I-131 100 mCi) therapy with rationales provided."
+        },
+        "response_assessment": {
+          "value": true,
+          "basis": "Documented 24-month follow-up with suppressed TSH (<0.1 mIU/mL), low thyroglobulin (0.13 ng/mL) and anti-thyroglobulin (12.0 U/mL), and no complications or cancer recurrence."
+        }
+      },
+      "modalities": {
+        "imaging": {
+          "value": true,
+          "basis": "Chest computed tomography and thyroid ultrasonography are documented."
+        },
+        "cytology": {
+          "value": true,
+          "basis": "Fine-needle aspiration cytology for nodules A (Bethesda III) and B (Bethesda V) is documented."
+        },
+        "histopathology": {
+          "value": true,
+          "basis": "Postoperative H&E histopathology of the thyroid and central lymph nodes, along with immunohistochemistry (CD-56, Galectin-3, CK-19, HMW-CK, CEA, Calcitonin), are documented."
+        },
+        "laboratory": {
+          "value": true,
+          "basis": "Pre- and post-treatment TSH, anti-thyroglobulin antibody, anti-microsomal antibody, and thyroglobulin levels are documented."
+        },
+        "molecular": {
+          "value": true,
+          "basis": "BRAF mutation analysis using PAN-mediated real-time PCR on FNA specimens is documented."
+        }
+      },
+      "temporal": {
+        "score": 2,
+        "basis": "Events are ordered sequentially from presentation to pre-op workup, surgery, postoperative day 3 levothyroxine initiation, RAI therapy, and explicit 24-month follow-up."
+      },
+      "decision_outcome": {
+        "score": 2,
+        "basis": "Management decisions (surgery, TSH suppression, RAI) and clinical/biochemical outcomes at 24 months (no recurrence, low Tg, suppressed TSH) are both documented."
+      },
+      "limitations": [
+        "Overall AJCC stage group and formal ATA risk stratification category are not explicitly reported.",
+        "Exact timing of radioactive iodine administration post-surgery is not specified.",
+        "Post-therapy whole-body scan or follow-up neck ultrasound findings at 24 months are not reported.",
+        "Anatomical discrepancy in the narrative/record regarding bilateral preoperative nodules (right TIRADS 5, left TIRADS 4) versus final pathology reporting both coincident cancers in the left thyroid lobe without clarifying the right lobe pathology."
+      ]
+    },
+    "P5": {
+      "probes": [
+        {
+          "decision_point": "diagnosis",
+          "sufficient": false,
+          "key_evidence": [
+            "Right lower pole thyroid nodule (8.4 mm, TIRADS 5) with FNA cytology showing Bethesda category III (follicular lesion of undetermined significance).",
+            "Left lower pole thyroid nodule (25 mm, TIRADS 4) with FNA cytology showing Bethesda category V (suspicious for papillary carcinoma)."
+          ],
+          "missing": [
+            "Surgical histopathology of the resected bilateral thyroid nodules",
+            "Immunohistochemistry or molecular testing results if needed for definitive subtyping"
+          ],
+          "reasoning": "Preoperative ultrasound and fine-needle aspiration cytology only yield indeterminate (Bethesda III) and suspicious (Bethesda V) findings, which are sufficient to guide surgical intervention but cannot establish a definitive final diagnosis. Histopathological evaluation of the resected thyroid specimen is required to confirm malignancy and determine the exact histological subtypes of both nodules."
+        },
+        {
+          "decision_point": "treatment_decision",
+          "sufficient": true,
+          "key_evidence": [
+            "Left lower pole thyroid nodule (25 x 15 x 20 mm, TIRADS 4) with FNA cytology suspicious for papillary carcinoma (Bethesda V).",
+            "Right lower pole thyroid nodule (7.6 x 8.4 x 7.6 mm, TIRADS 5) with FNA cytology showing follicular lesion of undetermined significance with cytological atypia (Bethesda III).",
+            "Preoperative staging showed no distant or suspicious lymph node metastases.",
+            "Bilateral distribution of suspicious thyroid nodules."
+          ],
+          "missing": [],
+          "reasoning": "The presence of a 25 mm left thyroid nodule suspicious for papillary thyroid carcinoma (Bethesda V) alongside a contralateral TIRADS 5 nodule with indeterminate cytology (Bethesda III) provides sufficient evidence to recommend surgical intervention, specifically total thyroidectomy. Preoperative imaging has also adequately assessed the neck for lymphadenopathy and distant metastases to guide the extent of surgery."
+        },
+        {
+          "decision_point": "prognosis",
+          "sufficient": true,
+          "key_evidence": [
+            "65-year-old male (age ≥55 years impacts AJCC TNM staging)",
+            "Total thyroidectomy with central lymph node dissection performed",
+            "Histopathology showing synchronous 1.2 cm papillary thyroid carcinoma with extrathyroidal extension and 2/10 metastatic central lymph nodes (pT1bN1a)",
+            "Histopathology showing synchronous 2.5 cm follicular thyroid carcinoma with capsular and lymphovascular invasion"
+          ],
+          "missing": [],
+          "reasoning": "The record provides complete demographic, surgical, and histopathological staging details, including tumor sizes, histologic subtypes, invasion status, and lymph node metastasis. This information is sufficient to establish both AJCC TNM survival staging and ATA recurrence risk stratification to determine the patient's prognosis."
+        }
+      ]
+    },
+    "P6": {
+      "status": "skipped",
+      "items": [],
+      "skipped": [
+        {
+          "decision_point": "diagnosis",
+          "reason": "Gate 2 not passed; inspect rules, RSS components and probes; no automatic repair"
+        },
+        {
+          "decision_point": "treatment_decision",
+          "reason": "Gate 2 not passed; inspect rules, RSS components and probes; no automatic repair"
+        },
+        {
+          "decision_point": "prognosis",
+          "reason": "Gate 2 not passed; inspect rules, RSS components and probes; no automatic repair"
+        }
+      ]
+    },
+    "P7": {
+      "status": "skipped",
+      "results": [],
+      "reason": "No QA candidates"
+    },
+    "P10": {
+      "status": "skipped",
+      "results": [],
+      "reason": "No QA candidates"
+    }
+  },
+  "anchor_checks": [
+    {
+      "path": "$.article.title",
+      "page": "1",
+      "quote": "Collision tumor of thyroid A case report of synchronous papillary and follicular thyroid carcinoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.article.journal",
+      "page": "1",
+      "quote": "Clinical Case Report Medicine",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 4
+    },
+    {
+      "path": "$.article.year",
+      "page": "1",
+      "quote": "Medicine 2025;104:34",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 2
+    },
+    {
+      "path": "$.article.doi",
+      "page": "1",
+      "quote": "http://dx.doi.org/10.1097/MD.0000000000043982",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 1
+    },
+    {
+      "path": "$.article.informed_consent",
+      "page": "1",
+      "quote": "Written informed consent was obtained from the patient prior to publication.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.patient_information.age",
+      "page": "1",
+      "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer during a staging workup for gastric cancer.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.patient_information.sex",
+      "page": "1",
+      "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.patient_information.country_region",
+      "page": "1",
+      "quote": "Jomaru-ro, Wonmi-gu, Bucheon, Gyeonggi-do 14584, Korea",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.patient_information.presenting_concern",
+      "page": "1",
+      "quote": "The patient was referred to the endocrine surgery department for the incidental detection of TC during a staging workup for gastric cancer.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 22
+    },
+    {
+      "path": "$.patient_information.symptoms",
+      "page": "1",
+      "quote": "No abnormal findings were observed upon physical examination.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.patient_information.medical_history",
+      "page": "1",
+      "quote": "The patient had a medical history of hypertension and diabetes mellitus type 2",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 13
+    },
+    {
+      "path": "$.patient_information.family_history",
+      "page": "1",
+      "quote": "did not have any family history of TC",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.patient_information.radiation_exposure",
+      "page": "1",
+      "quote": "did not have any family history of TC or radiation to the neck area.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.patient_information.past_interventions",
+      "page": "2",
+      "quote": "the patient underwent total thyroidectomy with central lymph node dissection, followed by proximal gastrectomy for concomitant gastric cancer.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 18
+    },
+    {
+      "path": "$.clinical_findings[0].finding",
+      "page": "2",
+      "quote": "Multiple thyroid nodules were found in chest CT during staging workup of gastric cancer.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.clinical_findings[1].finding",
+      "page": "2",
+      "quote": "No distant or suspicious lymph node metastases were observed.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.clinical_findings[2].finding",
+      "page": "2",
+      "quote": "Because suspicious nodules were located in the bilateral thyroid lobes",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 10
+    },
+    {
+      "path": "$.timeline[0]",
+      "page": "1",
+      "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer during a staging workup for gastric cancer.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.timeline[1]",
+      "page": "1",
+      "quote": "Multiple thyroid nodules were found on chest computed tomography (Fig. 1), and the patient underwent thyroid ultrasonography.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.timeline[2]",
+      "page": "2",
+      "quote": "Two were categorized as 4 and 5 according to the thyroid imaging reporting and data system categories 4 and 5 were subjected to fine-needle aspiration and BRAF mutation testing.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 29
+    },
+    {
+      "path": "$.timeline[3]",
+      "page": "2",
+      "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III), and nodule (B) was suspected to be a papillary carcinoma (Bethesda category V).",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 30
+    },
+    {
+      "path": "$.timeline[4]",
+      "page": "2",
+      "quote": "the patient underwent total thyroidectomy with central lymph node dissection",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 10
+    },
+    {
+      "path": "$.timeline[5]",
+      "page": "2",
+      "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.timeline[6]",
+      "page": "2",
+      "quote": "Thyroid suppression treatment was initiated with 0.15 mg of levothyroxine on postoperative day 3",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.timeline[7]",
+      "page": "2",
+      "quote": "Radioactive iodine treatment with high-dose I-131 (100 mCi) was administered",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 10
+    },
+    {
+      "path": "$.timeline[8]",
+      "page": "2",
+      "quote": "After 24 months of follow-up, the thyroglobulin and antithyroglobulin levels were low. No postoperative complication or cancer recurrence was observed.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 20
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[0]",
+      "page": "2",
+      "quote": "Figure 1. Multiple thyroid nodules were found in chest CT during staging workup of gastric cancer.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[1]",
+      "page": "2",
+      "quote": "The first nodule (A) of category 5 was located in the right lower pole, 7.6 x 8.4 x 7.6 mm in size, and had a spiculated margin and microcalcification.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 29
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[2]",
+      "page": "2",
+      "quote": "The second category 4 nodule (B), located in the left lower pole, was 25 x 15 x 20 mm in size, hypoechoic, and had macrocalcification.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 25
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[3]",
+      "page": "3",
+      "quote": "(A) An approximately 8 mm nodule was found in the right lower pole (TIRADS category 5).",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[4]",
+      "page": "3",
+      "quote": "(B) A 25 mm nodule of the left lower pole (TIRADS category 4).",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 13
+    },
+    {
+      "path": "$.diagnostic_assessment.cytology[0]",
+      "page": "2",
+      "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.cytology[1]",
+      "page": "2",
+      "quote": "nodule (B) was suspected to be a papillary carcinoma (Bethesda category V).",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[0]",
+      "page": "2",
+      "quote": "a 1.2-cm sized papillary carcinoma with extrathyroidal extension (pT1bN1a) and a 2.5-cm sized follicular carcinoma with capsular and lymphovascular invasion",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 20
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[1]",
+      "page": "2",
+      "quote": "Two of the 10 central lymph nodes diagnosed with metastatic papillary carcinoma.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[2]",
+      "page": "4",
+      "quote": "Multiple papillae are noted, composed of fibrovascular stalk (A) lined by tumor cells. The tumor cells show typical nuclear grooves (B) and irregular nuclear membranes.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 25
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[3]",
+      "page": "5",
+      "quote": "The tumor composed of microfollicles, and tumor cell nests (A) are found in the extracapsular area. The tumor cell cluster (B) is attached to the vessel wall, lined by endothelial cells.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 31
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[0]",
+      "page": "2",
+      "quote": "Immunohistochemical staining of the FTC was positive for CD-56",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[1]",
+      "page": "2",
+      "quote": "negative for galectin-3",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 3
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[2]",
+      "page": "2",
+      "quote": "negative for galectin-3, CK-19",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 4
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[3]",
+      "page": "6",
+      "quote": "negative for (B) galectin-3, (C) CK-19, (D) HMW-CK",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 8
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[4]",
+      "page": "6",
+      "quote": "negative for ... (E) CEA",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 5
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[5]",
+      "page": "2",
+      "quote": "negative for galectin-3, CK-19, high-molecular-weight cytokeratin, carcinoembryonic antigen, and calcitonin",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 10
+    },
+    {
+      "path": "$.diagnostic_assessment.molecular[0]",
+      "page": "2",
+      "quote": "BRAF mutation analysis using PAN-mediated real-time PCR of fine-needle aspiration specimens revealed no detectable mutations in either nodule.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 18
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[0]",
+      "page": "2",
+      "quote": "Laboratory tests revealed her thyroid-stimulating hormone levels of 0.1 μIU/mL (reference range: 0.39–5.44)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 13
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[1]",
+      "page": "2",
+      "quote": "anti-thyroglobulin antibody levels of <10.0 U/mL (reference range: 0–80)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[2]",
+      "page": "2",
+      "quote": "anti-microsomal antibody levels of <9.0 U/mL (reference range: 0–50)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[3]",
+      "page": "2",
+      "quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 mIU/mL.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 10
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[4]",
+      "page": "2",
+      "quote": "the thyroglobulin and antithyroglobulin levels were low, 0.13 ng/mL (reference range: 0–35)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[5]",
+      "page": "2",
+      "quote": "and 12.0 U/mL (reference range: 0–80), respectively.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 7
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[0]",
+      "page": "2",
+      "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III), and nodule (B) was suspected to be a papillary carcinoma (Bethesda category V).",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 30
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[1]",
+      "page": "2",
+      "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[0]",
+      "page": "5",
+      "quote": "Preoperative diagnosis is difficult; most cases are discovered incidentally on final pathology.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[1]",
+      "page": "5",
+      "quote": "This diagnosis would have been challenging with only hemithyroidectomy, particularly in patients with collision tumors located bilaterally.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis",
+      "page": "2",
+      "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis.subtype",
+      "page": "2",
+      "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid, a 1.2-cm sized papillary carcinoma ... and a 2.5-cm sized follicular carcinoma",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 24
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis.metastatic_sites",
+      "page": "2",
+      "quote": "Two of the 10 central lymph nodes diagnosed with metastatic papillary carcinoma.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.staging_and_risk",
+      "page": "2",
+      "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.staging_and_risk.tnm",
+      "page": "2",
+      "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.therapeutic_intervention[0]",
+      "page": "2",
+      "quote": "Because suspicious nodules were located in the bilateral thyroid lobes, the patient underwent total thyroidectomy with central lymph node dissection",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 20
+    },
+    {
+      "path": "$.therapeutic_intervention[1]",
+      "page": "2",
+      "quote": "Thyroid suppression treatment was initiated with 0.15 mg of levothyroxine on postoperative day 3",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.therapeutic_intervention[2]",
+      "page": "2",
+      "quote": "Radioactive iodine treatment with high-dose I-131 (100 mCi) was administered because of lymph node metastasis and extrathyroidal extension.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 18
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[0]",
+      "page": "1",
+      "quote": "No postoperative complications or cancer recurrence has been observed to date.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[1]",
+      "page": "2",
+      "quote": "After 24 months of follow-up, the thyroglobulin and antithyroglobulin levels were low. No postoperative complication or cancer recurrence was observed.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 20
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[2]",
+      "page": "2",
+      "quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 mIU/mL.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 10
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[3]",
+      "page": "2",
+      "quote": "the thyroglobulin and antithyroglobulin levels were low, 0.13 ng/mL ... and 12.0 U/mL",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 13
+    },
+    {
+      "path": "$.follow_up_and_outcomes.follow_up_duration",
+      "page": "2",
+      "quote": "After 24 months of follow-up",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 5
+    },
+    {
+      "path": "$.follow_up_and_outcomes.adverse_events",
+      "page": "2",
+      "quote": "No postoperative complication or cancer recurrence was observed.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    }
+  ],
+  "gate2": {
+    "status": "review",
+    "rss": 8,
+    "rss_components": {
+      "c_pathway": 2,
+      "c_modality": 2,
+      "c_temporal": 2,
+      "c_decision_outcome": 2,
+      "c_fidelity": 0
+    },
+    "threshold": 6,
+    "rules": {
+      "final_diagnosis_present": true,
+      "investigations_present": true,
+      "timeline_present": true,
+      "fidelity_accept": false,
+      "anchor_problems_absent": false,
+      "anchors_verified": false
+    },
+    "passed_decision_points": [
+      "treatment_decision",
+      "prognosis"
+    ],
+    "fidelity_verdict_counts": {
+      "contradicted": 7,
+      "missed": 0,
+      "not_reported_ok": 13,
+      "supported": 211,
+      "unsupported": 0
+    },
+    "reason": "Gate 2 not passed; inspect rules, RSS components and probes; no automatic repair"
+  },
+  "validation": [],
+  "program_checks": [],
+  "qa_final": {
+    "items": [],
+    "rejected": []
+  }
+}

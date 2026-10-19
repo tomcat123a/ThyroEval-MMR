@@ -47,10 +47,12 @@ results/
     QA pair/<case_id>.json, <case_id>.xlsx
     QC/<case_id>.json, <case_id>.xlsx
     validation/<case_id>.json, <case_id>.xlsx
+    cases/<case_id>.json
+    xlsx/<case_id>_three_gate_results.xlsx
     metadata.xlsx
   exported_stat/
-    01_subtype_and_case_summary.xlsx
-    02_examinations.xlsx
+    01_overview.xlsx
+    02_subtype_examinations.xlsx
     03_demographics.xlsx
     04_clinical_course.xlsx
     05_stage_and_QA.xlsx
@@ -66,14 +68,14 @@ The exact output roots can be changed in `pipeline`. Case bundles are UTF-8 JSON
 
 `exported_stat/` contains six workbooks:
 
-- `01_subtype_and_case_summary.xlsx`: case counts and subtype distributions.
-- `02_examinations.xlsx`: examination categories and item-level details.
+- `01_overview.xlsx`: cohort/pipeline overview, definitions, and file errors.
+- `02_subtype_examinations.xlsx`: subtype and examination category/item distributions.
 - `03_demographics.xlsx`: age and demographic distributions.
 - `04_clinical_course.xlsx`: event/timeline and intervention distributions.
 - `05_stage_and_QA.xlsx`: stage completion, Gate 2, P5 probes, and QA metrics/items.
 - `06_merged_dataset.xlsx`: merged cases, CARE fields, examinations, timelines, and QA items.
 
-`data/sample_cases/` is intentionally limited to the first five case IDs sorted lexically/numerically by their zero-padded ID. It is not a replacement for the complete source dataset.
+`data/sample_cases/` includes the first five case bundles, four export groups, five source PDFs, and all corresponding page images. The sample CSV and `config.sample.example.json` run those cases; `config.sample-statistics.example.json` analyzes the included bundles offline. PDFs and page images are teaching assets, remain subject to third-party rights, and are not covered by the MIT code license. This sample is not a replacement for the complete source dataset.
 
 ## 中文
 
@@ -105,4 +107,4 @@ The exact output roots can be changed in `pipeline`. Case bundles are UTF-8 JSON
 
 默认输出目录结构见上方英文树状图。病例 bundle 是 UTF-8 JSON 对象，包含病例编号、来源元数据、状态、阶段结果、Gate 2、程序检查、验证行及最终保留/拒绝的 QA。阶段 JSON 保留嵌套结构；XLSX 在适当场景按 field/value 展开嵌套字段，超长单元格会分片保存。
 
-`exported` 下四组目录为 `Case record`、`QA pair`、`QC` 和 `validation`，每病例导出 JSON 和 XLSX，并同步 metadata。离线统计生成六份英文标签工作簿，分别覆盖病例/亚型、检查、人口统计、病程、阶段与 QA、合并数据。样例目录只收录按补零 case ID 排序的前五例，不替代全量语料。
+`exported` 下四组目录为 `Case record`、`QA pair`、`QC` 和 `validation`，每病例导出 JSON 和 XLSX，并同步 `cases/`、总 XLSX 和 metadata。离线统计生成六份英文标签工作簿，文件名和内容分别见上方清单。样例目录包含前五例病例 bundle、四组导出、五份 PDF 和所有页图；两个样例配置分别运行流水线与离线统计。这些 PDF/页图仅供当前教学工作区，已从 Git 跟踪中排除，且不受 MIT 许可覆盖，不得未经授权公开发布。

@@ -1,0 +1,6 @@
+{
+  "pipeline": {
+    "output_dir": "data/sample_cases",
+    "stats_dir": "results/sample_exported_stat"
+  }
+}

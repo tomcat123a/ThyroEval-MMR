@@ -1,6 +1,7 @@
 """Configuration, atomic artifacts, stable case identifiers and task caching."""
 import hashlib
 import json
+import math
 import os
 import re
 import threading
@@ -38,7 +39,12 @@ def load_settings(start=None):
     if not config_path.is_file():
         config_path = root / "config.json"
     config = read_json(config_path) if config_path.is_file() else {}
+    if not isinstance(config, dict):
+        raise ValueError("config.json must contain a JSON object")
     llm = config.get("llm", {})
+    pipeline = config.get("pipeline", {})
+    if not isinstance(llm, dict) or not isinstance(pipeline, dict):
+        raise ValueError("config.json sections llm and pipeline must be JSON objects")
     options = {
         "workers": 10, "timeout": 360, "retries": 3, "window_size": 10,
         "window_overlap": 0, "rss_threshold": 6,
@@ -56,15 +62,29 @@ def load_settings(start=None):
         "request_options": llm.get("request_options", {}),
         "models": llm.get("models", MODELS),
     }
-    options.update(config.get("pipeline", {}))
+    options.update(pipeline)
     options["workers"] = int(options["workers"])
     if not 1 <= options["workers"] <= 20:
         raise ValueError("workers must be between 1 and 20")
+    options["timeout"] = float(options["timeout"])
+    options["retries"] = int(options["retries"])
+    options["rss_threshold"] = int(options["rss_threshold"])
+    if not math.isfinite(options["timeout"]) or options["timeout"] <= 0:
+        raise ValueError("timeout must be a finite number greater than zero")
+    if options["retries"] < 1:
+        raise ValueError("retries must be at least 1")
+    if options["rss_threshold"] < 0:
+        raise ValueError("rss_threshold must not be negative")
     if not isinstance(options["models"], dict) or not all(
-            options["models"].get(role) for role in ("generator", "assessor")):
-        raise ValueError("llm.models must define generator and assessor")
+            isinstance(options["models"].get(role), str)
+            and bool(options["models"][role].strip())
+            for role in ("generator", "assessor")):
+        raise ValueError("llm.models must define nonempty generator and assessor strings")
     if not isinstance(options["request_options"], dict):
         raise ValueError("llm.request_options must be a JSON object")
+    reserved_options = {"model", "messages"} & options["request_options"].keys()
+    if reserved_options:
+        raise ValueError(f"llm.request_options cannot override {sorted(reserved_options)}")
     width, overlap = int(options["window_size"]), int(options["window_overlap"])
     if not 1 <= width <= 20 or not 0 <= overlap < width:
         raise ValueError("Require 1 <= window_size <= 20 and 0 <= overlap < window_size")

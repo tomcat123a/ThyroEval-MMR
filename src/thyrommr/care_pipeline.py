@@ -108,7 +108,7 @@ def process_case(entry, settings, client, exporter=None):
         p7, p10, validation, checks = [], [], [], []
         reviews = {}
         bundle["validation"], bundle["program_checks"] = validation, checks
-        # No nested model concurrency: at most one FT request per active case.
+        # No nested model concurrency: at most one request per active case.
         for item in candidates["items"]:
             check = qa_program_checks(item, record, masks)
             checks.append(check)
@@ -194,6 +194,9 @@ def main(start=None):
             pending.append(entry)
     say(f"Included {len(entries)}; already complete {len(entries) - len(pending)}; "
         f"pending {len(pending)}")
+    client = TaskClient(settings) if pending else None
+    if client is not None:
+        client.client()
     exporter = ExportService(settings, entries)
     for bundle in finished:
         exporter.submit(bundle)
@@ -202,7 +205,6 @@ def main(start=None):
     interrupted = False
     try:
         if pending:
-            client = TaskClient(settings)
             workers = int(settings["workers"])
             say(f"Included cases: {len(entries)}; case concurrency: {workers}; "
                 "protocol=openai_chat_completions; stream=False")

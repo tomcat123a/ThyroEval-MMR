@@ -79,6 +79,12 @@ python src/thyrommr/run_care_qa_summary_entry.py
 
 There are no CLI arguments. The pipeline writes caches and case bundles to `output_dir`; the summary entry reads those bundles and writes six XLSX files to `stats_dir`. For bulk processing, progress and estimated remaining time are printed from the number of pending cases.
 
+### 6. Run the five local teaching cases
+
+The repository includes `config.sample.example.json`, which points to the five-row `data/sample_cases/included_papers.csv`, corresponding PDFs, and pre-rendered page JPEGs. Copy it to the active config, set your endpoint/key, and run the pipeline command above. This config uses separate `results/sample_*` output directories so it does not overwrite full-corpus results.
+
+To regenerate statistics from the included case bundles without making an LLM request, copy `config.sample-statistics.example.json` to `config.json` and run only the summary entry point. The five PDF/page-image pairs are included as teaching materials, remain subject to third-party rights, and are not covered by the MIT license; do not publish them without permission.
+
 ## 中文
 
 ### 1. 创建活动配置
@@ -106,3 +112,9 @@ CSV 必须有 `pdf_name` 列，`pdf_rel_path` 可选且不得越出 `pdf_dir`。
 ### 5. 运行
 
 在仓库根目录执行上方两条命令即可，无需命令行参数。流水线输出缓存和病例结果；统计入口从已完成结果读取数据并输出六个 XLSX。批量处理期间会显示待处理病例进度和预计剩余时间。
+
+### 6. 运行随附五例教学样例
+
+仓库提供 `config.sample.example.json`，已指向五行样例 CSV、对应 PDF 和页图。复制为活动配置、填写兼容接口与密钥，然后运行流水线入口；样例配置把输出放在单独的 `results/sample_*` 目录，不覆盖全量数据结果。
+
+如需对随附病例 bundle 离线重算统计且不调用模型，将 `config.sample-statistics.example.json` 复制为 `config.json`，只运行汇总入口。五组 PDF/页图作为教学素材纳入仓库，但仍受第三方权利约束且不受 MIT 许可覆盖，未经许可不得公开发布。
