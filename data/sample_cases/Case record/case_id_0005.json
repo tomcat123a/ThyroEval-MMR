@@ -1,0 +1,689 @@
+{
+  "case_id": "case_id_0005",
+  "pdf_name": "7 Medullary thyroid cancer arising from a thyroid rest.pdf",
+  "record": {
+    "article": {
+      "title": {
+        "value": "Medullary thyroid cancer arising from a thyroid rest: a case report",
+        "src": {
+          "page": 1,
+          "quote": "Medullary thyroid cancer arising from a thyroid rest: a case report"
+        }
+      },
+      "journal": {
+        "value": "Journal of Surgical Case Reports",
+        "src": {
+          "page": 1,
+          "quote": "Journal of Surgical Case Reports. 2025. 8, rjaf613"
+        }
+      },
+      "year": {
+        "value": 2025,
+        "src": {
+          "page": 1,
+          "quote": "Journal of Surgical Case Reports. 2025. 8, rjaf613"
+        }
+      },
+      "doi": {
+        "value": "10.1093/jscr/rjaf613",
+        "src": {
+          "page": 1,
+          "quote": "https://doi.org/10.1093/jscr/rjaf613"
+        }
+      },
+      "care_statement": "not reported",
+      "ethics_approval": "not reported",
+      "informed_consent": "not reported"
+    },
+    "patient_information": {
+      "age": {
+        "value": 67,
+        "src": {
+          "page": 1,
+          "quote": "A 67-year-old woman with no significant medical history"
+        }
+      },
+      "sex": {
+        "value": "woman",
+        "src": {
+          "page": 1,
+          "quote": "A 67-year-old woman with no significant medical history"
+        }
+      },
+      "country_region": "not reported",
+      "presenting_concern": {
+        "value": "Growing mass at the left base of the neck",
+        "src": {
+          "page": 1,
+          "quote": "presented to her primary care provider with a growing mass at the left base of the neck"
+        }
+      },
+      "symptoms": {
+        "value": "No symptoms reported",
+        "src": {
+          "page": 1,
+          "quote": "She denied personal or family history of thyroid disease or multiple endocrine neoplasia syndromes"
+        }
+      },
+      "medical_history": {
+        "value": "No significant medical history",
+        "src": {
+          "page": 1,
+          "quote": "A 67-year-old woman with no significant medical history"
+        }
+      },
+      "family_history": {
+        "value": "Denied family history of thyroid or parathyroid disease or MEN syndromes",
+        "src": {
+          "page": 1,
+          "quote": "She denied personal or family history of thyroid or parathyroid disease or MEN syndromes"
+        }
+      },
+      "radiation_exposure": "not reported",
+      "lifestyle_psychosocial": "not reported",
+      "past_interventions": [
+        {
+          "value": "Excisional biopsy of the neck mass",
+          "src": {
+            "page": 1,
+            "quote": "Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma"
+          }
+        }
+      ]
+    },
+    "clinical_findings": [
+      {
+        "finding": "Enlarged left supraclavicular node",
+        "phase": "pre-treatment",
+        "src": {
+          "page": 1,
+          "quote": "Physical exam revealed an enlarged left supraclavicular node"
+        }
+      },
+      {
+        "finding": "Chest and abdominal imaging were negative",
+        "phase": "pre-treatment",
+        "src": {
+          "page": 1,
+          "quote": "Chest and abdominal imaging were negative"
+        }
+      },
+      {
+        "finding": "Thyroid was normal on imaging",
+        "phase": "pre-treatment",
+        "src": {
+          "page": 1,
+          "quote": "other imaging and TSH were unremarkable"
+        }
+      },
+      {
+        "finding": "Thyroid gland without a primary malignancy identified",
+        "phase": "post-treatment",
+        "src": {
+          "page": 4,
+          "quote": "We report a rare case of MTC arising from a thyroid rest, with no carcinoma identified in the thyroid gland"
+        }
+      }
+    ],
+    "timeline": [
+      {
+        "order": 1,
+        "time_point": "Initial presentation",
+        "phase": "pre-treatment",
+        "event": "Presented with a growing left neck mass",
+        "event_kind": "finding",
+        "src": {
+          "page": 1,
+          "quote": "presented to her primary care provider with a growing mass at the left base of the neck"
+        }
+      },
+      {
+        "order": 2,
+        "time_point": "Initial evaluation",
+        "phase": "pre-treatment",
+        "event": "PET-CT showed paratracheal lymphadenopathy; chest and abdominal imaging were negative",
+        "event_kind": "finding",
+        "src": {
+          "page": 1,
+          "quote": "PET-CT showed paratracheal lymphadenopathy (Fig. 1). Chest and abdominal imaging were negative"
+        }
+      },
+      {
+        "order": 3,
+        "time_point": "Initial tissue evaluation",
+        "phase": "pre-treatment",
+        "event": "Fine-needle aspiration was inconclusive; excisional biopsy showed metastatic high-grade neuroendocrine carcinoma",
+        "event_kind": "mixed",
+        "src": {
+          "page": 1,
+          "quote": "FNA was inconclusive. Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma"
+        }
+      },
+      {
+        "order": 4,
+        "time_point": "Pathology review",
+        "phase": "pre-treatment",
+        "event": "Pathology reassessment raised concern for medullary thyroid carcinoma",
+        "event_kind": "decision",
+        "src": {
+          "page": 1,
+          "quote": "Pathology review raised concern for MTC"
+        }
+      },
+      {
+        "order": 5,
+        "time_point": "Endocrinology workup",
+        "phase": "pre-treatment",
+        "event": "Calcitonin and CEA were measured",
+        "event_kind": "finding",
+        "src": {
+          "page": 1,
+          "quote": "Endocrinology workup revealed calcitonin of 25.4 pg/ml and CEA of 20.1 ng/ml"
+        }
+      },
+      {
+        "order": 6,
+        "time_point": "Definitive surgery",
+        "phase": "intra-operative",
+        "event": "Underwent total thyroidectomy with central compartment dissection",
+        "event_kind": "decision",
+        "src": {
+          "page": 1,
+          "quote": "She was referred to head and neck surgery and underwent total thyroidectomy with central compartment dissection"
+        }
+      },
+      {
+        "order": 7,
+        "time_point": "Three-month postoperative follow-up",
+        "phase": "post-treatment",
+        "event": "Calcitonin was undetectable, CEA normalized, and the patient remained stable",
+        "event_kind": "outcome",
+        "src": {
+          "page": 4,
+          "quote": "Calcitonin was undetectable and CEA had normalized and remained stable at the 3-month postoperative follow-up"
+        }
+      }
+    ],
+    "diagnostic_assessment": {
+      "imaging": [
+        {
+          "modality": "PET-CT",
+          "examination_category": "PET",
+          "phase": "pre-treatment",
+          "site": "Paratracheal and cervical lymph nodes",
+          "findings": "Enlarged and hypermetabolic level IV and VI lymph nodes; no primary malignancy identified",
+          "from_figure": true,
+          "src": {
+            "page": 2,
+            "quote": "PET CT with coronal (A) and axial (B) images showing enlarged and hypermetabolic level IV and VI lymph nodes with no primary malignancy identified.",
+            "from_figure": true
+          }
+        },
+        {
+          "modality": "Chest and abdominal imaging",
+          "examination_category": "Other",
+          "phase": "pre-treatment",
+          "site": "Chest and abdomen",
+          "findings": "Negative",
+          "from_figure": false,
+          "src": {
+            "page": 1,
+            "quote": "Chest and abdominal imaging were negative"
+          }
+        },
+        {
+          "modality": "Intraoperative clinical photograph",
+          "examination_category": "Other",
+          "phase": "intra-operative",
+          "site": "Central level 6 neck, medial to the thymus",
+          "findings": "Central level 6 neck mass medial to the thymus following total thyroidectomy",
+          "from_figure": true,
+          "src": {
+            "page": 2,
+            "quote": "Intraoperative image, demonstrating a central level 6 neck mass medial to the thymus, following total thyroidectomy.",
+            "from_figure": true
+          }
+        }
+      ],
+      "cytology": [
+        {
+          "specimen": "Fine-needle aspiration of neck mass",
+          "examination_category": "Cytology",
+          "phase": "pre-treatment",
+          "findings": "Inconclusive",
+          "src": {
+            "page": 1,
+            "quote": "FNA was inconclusive."
+          }
+        }
+      ],
+      "histopathology": [
+        {
+          "specimen": "Excisional biopsy of neck mass",
+          "method": "Excisional biopsy",
+          "examination_category": "Pathology",
+          "phase": "pre-treatment",
+          "findings": "Metastatic high-grade neuroendocrine carcinoma; cells were variably sized with central necrosis, large cells with vesicular nuclei, and prominent nucleoli",
+          "from_figure": false,
+          "src": {
+            "page": 1,
+            "quote": "Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma. Histology showed variably sized cells with central necrosis"
+          }
+        },
+        {
+          "specimen": "Thyroid gland and cervical lymph nodes",
+          "method": "Histologic examination",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "Thyroid gland was unremarkable. Left level IV lymph node showed a tumor with paraganglioma-like and solid nested patterns. Level VI lymph node was replaced by tumor with a more classic appearance of medullary thyroid carcinoma and evident spindle-cell morphology.",
+          "from_figure": true,
+          "src": {
+            "page": 3,
+            "quote": "Left level IV lymph node with low power H+E photomicrograph demonstrating a lateral neck node replaced by tumor."
+          }
+        },
+        {
+          "specimen": "Thyroid gland",
+          "method": "Histologic examination",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "Representative thyroid section was unremarkable; all thyroid sections were stained for calcitonin and were negative, excluding intrathyroidal C cell hyperplasia or primary medullary carcinoma",
+          "from_figure": true,
+          "src": {
+            "page": 3,
+            "quote": "A thyroid gland on low power H+E (4×) photomicrograph showing a representative section of unremarkable thyroid gland."
+          }
+        },
+        {
+          "specimen": "Left level IV lymph node",
+          "method": "Histologic examination",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "Tumor had a paraganglioma-like and solid nested pattern with uniform cells",
+          "from_figure": true,
+          "src": {
+            "page": 3,
+            "quote": "The tumor has a paraganglioma-like appearance with uniform cells in a nested pattern.",
+            "from_figure": true
+          }
+        },
+        {
+          "specimen": "Level VI lymph node",
+          "method": "Histologic examination",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "Central neck node was replaced by tumor with a more classic appearance of medullary thyroid carcinoma and evident spindle-cell morphology",
+          "from_figure": true,
+          "src": {
+            "page": 3,
+            "quote": "The tumor has a more classic appearance of medullary thyroid carcinoma here with evident spindle cell morphology.",
+            "from_figure": true
+          }
+        }
+      ],
+      "immunohistochemistry": [
+        {
+          "marker": "CK7",
+          "examination_category": "Pathology",
+          "result": "Positive",
+          "src": {
+            "page": 1,
+            "quote": "Immunohistochemistry was positive for CK7, chromogranin, synaptophysin, and TTF-1"
+          }
+        },
+        {
+          "marker": "Chromogranin",
+          "examination_category": "Pathology",
+          "result": "Positive",
+          "src": {
+            "page": 1,
+            "quote": "Immunohistochemistry was positive for CK7, chromogranin, synaptophysin, and TTF-1"
+          }
+        },
+        {
+          "marker": "Synaptophysin",
+          "examination_category": "Pathology",
+          "result": "Positive",
+          "src": {
+            "page": 1,
+            "quote": "Immunohistochemistry was positive for CK7, chromogranin, synaptophysin, and TTF-1"
+          }
+        },
+        {
+          "marker": "TTF-1",
+          "examination_category": "Pathology",
+          "result": "Positive; initially suggested a pulmonary origin",
+          "src": {
+            "page": 1,
+            "quote": "TTF-1, initially suggesting a pulmonary origin"
+          }
+        },
+        {
+          "marker": "Calcitonin",
+          "examination_category": "Pathology",
+          "result": "Negative in all thyroid sections; positive in left level IV and level VI nodal tumor cells",
+          "src": {
+            "page": 2,
+            "quote": "Multiple thyroid sections were stained for calcitonin to assess for C cell proliferation. All were negative"
+          }
+        },
+        {
+          "marker": "Calcitonin",
+          "examination_category": "Pathology",
+          "result": "Cytoplasmic expression in central neck node tumor cells",
+          "src": {
+            "page": 3,
+            "quote": "Level 6 lymph node stained for calcitonin on high power (20×) showing that the central neck node tumor cells have cytoplasmic expression of calcitonin.",
+            "from_figure": true
+          }
+        },
+        {
+          "marker": "TTF-1",
+          "examination_category": "Pathology",
+          "result": "Diffuse positivity in lateral neck node tumor cells",
+          "src": {
+            "page": 3,
+            "quote": "Left level 4 lymph node stained for TTF1 on low power (4×) showing that in the lateral neck node tumor cells are diffusely positive for TTF.",
+            "from_figure": true
+          }
+        },
+        {
+          "marker": "CAM 5.2",
+          "examination_category": "Pathology",
+          "result": "Diffuse positivity in lateral and central neck node tumor cells",
+          "src": {
+            "page": 3,
+            "quote": "Left level 4 lymph node stained for cam 5.2 on low power (4×) showing that in the lateral neck node tumor cells are diffusely positive for cam 5.2.",
+            "from_figure": true
+          }
+        },
+        {
+          "marker": "PAX-8",
+          "examination_category": "Pathology",
+          "result": "Positive in lymph node deposits",
+          "src": {
+            "page": 2,
+            "quote": "Several lymph node sections showed patchy but convincing positivity for calcitonin, Cam 5.2, TTF-1, and synaptophysin. SOX10, GATA3, and Pax-8 were negative."
+          }
+        },
+        {
+          "marker": "SOX10",
+          "examination_category": "Pathology",
+          "result": "Negative",
+          "src": {
+            "page": 2,
+            "quote": "SOX10, GATA3, and Pax-8 were negative."
+          }
+        },
+        {
+          "marker": "GATA3",
+          "examination_category": "Pathology",
+          "result": "Negative",
+          "src": {
+            "page": 2,
+            "quote": "SOX10, GATA3, and Pax-8 were negative."
+          }
+        }
+      ],
+      "molecular": [
+        {
+          "test": "Germline genetic testing",
+          "examination_category": "Other",
+          "result": "Recommended but not completed",
+          "src": {
+            "page": 2,
+            "quote": "Germline genetic testing was recommended but has not completed."
+          }
+        }
+      ],
+      "laboratory": [
+        {
+          "test": "Calcitonin",
+          "examination_category": "Laboratory Testing",
+          "value": 25.4,
+          "unit": "pg/ml",
+          "interpretation": "Reference range 0.0–5.1; elevated",
+          "phase": "pre-treatment",
+          "src": {
+            "page": 1,
+            "quote": "calcitonin of 25.4 pg/ml (ref: 0.0–5.1)"
+          }
+        },
+        {
+          "test": "Carcinoembryonic antigen",
+          "examination_category": "Laboratory Testing",
+          "value": 20.1,
+          "unit": "ng/ml",
+          "interpretation": "Reference range 0.0–3.0; elevated",
+          "phase": "pre-treatment",
+          "src": {
+            "page": 1,
+            "quote": "CEA of 20.1 ng/ml (ref: 0.0–3.0)"
+          }
+        },
+        {
+          "test": "Thyroid-stimulating hormone",
+          "examination_category": "Laboratory Testing",
+          "value": "normal",
+          "unit": null,
+          "interpretation": "Unremarkable",
+          "phase": "pre-treatment",
+          "src": {
+            "page": 1,
+            "quote": "other imaging and TSH were unremarkable"
+          }
+        },
+        {
+          "test": "Calcitonin",
+          "examination_category": "Laboratory Testing",
+          "value": "undetectable",
+          "unit": null,
+          "interpretation": "Postoperative biomarker trend",
+          "phase": "post-treatment",
+          "src": {
+            "page": 4,
+            "quote": "Calcitonin was undetectable and CEA had normalized"
+          }
+        },
+        {
+          "test": "Carcinoembryonic antigen",
+          "examination_category": "Laboratory Testing",
+          "value": "normalized",
+          "unit": null,
+          "interpretation": "Remained stable at 3-month postoperative follow-up",
+          "phase": "post-treatment",
+          "src": {
+            "page": 4,
+            "quote": "CEA had normalized and remained stable at the 3-month postoperative follow-up"
+          }
+        }
+      ],
+      "diagnostic_impressions": [
+        {
+          "stage_of_workup": "Initial excisional biopsy",
+          "impression": "Metastatic high-grade neuroendocrine carcinoma",
+          "src": {
+            "page": 1,
+            "quote": "Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma"
+          }
+        },
+        {
+          "stage_of_workup": "Initial immunohistochemical interpretation",
+          "impression": "Pulmonary origin was initially suspected",
+          "src": {
+            "page": 1,
+            "quote": "TTF-1, initially suggesting a pulmonary origin"
+          }
+        },
+        {
+          "stage_of_workup": "Pathology reassessment",
+          "impression": "Concern for medullary thyroid carcinoma",
+          "src": {
+            "page": 1,
+            "quote": "Pathology review raised concern for MTC"
+          }
+        },
+        {
+          "stage_of_workup": "Final interpretation",
+          "impression": "Metastatic medullary thyroid carcinoma arising from ectopic thyroid tissue or a thyroid rest",
+          "src": {
+            "page": 2,
+            "quote": "These findings support the interpretation of metastatic MTC arising from ectopic C cell rests within the neck."
+          }
+        }
+      ],
+      "differential_diagnosis": [
+        {
+          "entity": "Pulmonary primary neuroendocrine carcinoma",
+          "src": {
+            "page": 1,
+            "quote": "TTF-1, initially suggesting a pulmonary origin"
+          }
+        },
+        {
+          "entity": "Metastatic neuroendocrine tumor to the thyroid or cervical lymph nodes",
+          "src": {
+            "page": 2,
+            "quote": "Accurate diagnosis requires distinguishing MTC from other neuroendocrine tumors that metastasize to the thyroid or cervical lymph nodes"
+          }
+        },
+        {
+          "entity": "Medullary thyroid carcinoma arising from a thyroid rest",
+          "src": {
+            "page": 2,
+            "quote": "These findings support the interpretation of metastatic MTC arising from ectopic C cell rests within the neck."
+          }
+        },
+        {
+          "entity": "Insular carcinoma",
+          "src": {
+            "page": 2,
+            "quote": "Insular carcinoma and thyroid paraganglioma, also considered, were excluded due to the lack of calcitonin expression"
+          }
+        },
+        {
+          "entity": "Thyroid paraganglioma",
+          "src": {
+            "page": 2,
+            "quote": "Insular carcinoma and thyroid paraganglioma, also considered, were excluded due to the lack of calcitonin expression"
+          }
+        }
+      ],
+      "diagnostic_challenges": [
+        {
+          "challenge": "Rare ectopic presentation with no intrathyroidal primary malignancy",
+          "src": {
+            "page": 2,
+            "quote": "Although the paratracheal lymph node exhibited PET avidity and histologic features of MTC, it was not considered a primary tumor"
+          }
+        },
+        {
+          "challenge": "Discordant immunohistochemical and biochemical findings",
+          "src": {
+            "page": 4,
+            "quote": "this patient had a discordance between CEA and calcitonin levels"
+          }
+        },
+        {
+          "challenge": "Potential hook effect from high calcitonin levels",
+          "src": {
+            "page": 4,
+            "quote": "A potential hook effect, in which excessively high calcitonin levels yield falsely low immunoassay results, was ruled out"
+          }
+        },
+        {
+          "challenge": "False-negative fine-needle aspiration or misclassification",
+          "src": {
+            "page": 4,
+            "quote": "histologic heterogeneity in MTC can result in false-negative fine-needle aspiration or misclassification"
+          }
+        },
+        {
+          "challenge": "Difficulty distinguishing MTC from metastatic neuroendocrine tumors",
+          "src": {
+            "page": 2,
+            "quote": "Accurate diagnosis requires distinguishing MTC from other neuroendocrine tumors"
+          }
+        }
+      ],
+      "final_diagnosis": {
+        "subtype": "MTC",
+        "variant": "not reported",
+        "metastatic_sites": {
+          "value": "Left level IV and level VI cervical lymph nodes",
+          "src": {
+            "page": 2,
+            "quote": "enlarged and hypermetabolic level IV and VI lymph nodes"
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "We report a rare case of MTC arising from a thyroid rest, with no carcinoma identified in the thyroid gland."
+        }
+      },
+      "staging_and_risk": {
+        "tnm": "not reported",
+        "stage": "not reported",
+        "risk_category": "not reported"
+      }
+    },
+    "therapeutic_intervention": [
+      {
+        "type": "Surgery",
+        "detail": "Total thyroidectomy with central compartment dissection",
+        "dose_or_extent": "Total thyroidectomy and central compartment dissection",
+        "sessions": 1,
+        "rationale": "To exclude occult thyroid disease and provide comprehensive staging",
+        "phase": "intra-operative",
+        "src": {
+          "page": 4,
+          "quote": "central compartment dissection was performed in order to exclude occult disease and ensure comprehensive staging"
+        }
+      },
+      {
+        "type": "Surgery",
+        "detail": "Bilateral lateral neck dissection was not performed",
+        "dose_or_extent": "Not pursued",
+        "sessions": 0,
+        "rationale": "Absence of a thyroid primary and relatively low preoperative calcitonin level",
+        "phase": "intra-operative",
+        "src": {
+          "page": 4,
+          "quote": "Given the absence of a thyroid primary and the relatively low preoperative calcitonin level, bilateral lateral neck dissection was not pursued."
+        }
+      }
+    ],
+    "follow_up_and_outcomes": {
+      "outcomes": [
+        {
+          "assessment": "Calcitonin",
+          "result": "Undetectable at 3-month postoperative follow-up",
+          "src": {
+            "page": 4,
+            "quote": "Calcitonin was undetectable"
+          }
+        },
+        {
+          "assessment": "Carcinoembryonic antigen",
+          "result": "Normalized and remained stable at 3-month postoperative follow-up",
+          "src": {
+            "page": 4,
+            "quote": "CEA had normalized and remained stable at the 3-month postoperative follow-up"
+          }
+        }
+      ],
+      "follow_up_duration": {
+        "value": "3 months postoperatively",
+        "src": {
+          "page": 4,
+          "quote": "at the 3-month postoperative follow-up"
+        }
+      },
+      "adverse_events": "not reported",
+      "adherence_tolerability": "not reported"
+    },
+    "patient_perspective": "not reported",
+    "source_inconsistencies": [],
+    "case_id": "case_id_0005"
+  }
+}

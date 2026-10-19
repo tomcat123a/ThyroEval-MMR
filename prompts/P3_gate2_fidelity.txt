@@ -1,0 +1,29 @@
+# P3  Gate 2a - Field-level fidelity verification (verifier LLM, different from the extraction model)
+
+SYSTEM
+You audit an extracted case record against its source report. Return valid JSON only.
+
+USER
+For every populated value (and every "not reported" value) in the record, judge it against the report:
+  supported        stated in, or a direct transcription of, the report
+  unsupported      not found in the report
+  contradicted     the report states something different
+  not_reported_ok  "not reported" and the report indeed does not contain it
+  missed           "not reported" but the report does contain it (quote it)
+Also check (i) that each "src.quote" is verbatim from the report, (ii) that findings are not mixed with diagnostic impressions, and (iii) that every phase label is justified.
+List any internal inconsistency of the SOURCE that the record does not already capture.
+
+Return:
+{"fields": [{"path": "<JSON path>", "verdict": "...", "report_quote": "<required unless supported/not_reported_ok>", "note": "..."}],
+ "anchor_problems": [{"path", "problem"}],
+ "additional_source_inconsistencies": [{"issue", "statement_1", "statement_2"}],
+ "summary": {"n_checked", "supported", "unsupported", "contradicted", "missed", "not_reported_ok"},
+ "action": "accept | re_extract (if any contradicted value, or an unsupported value in a required field)"}
+
+Record:
+{record}
+
+Report:
+<<<
+{report}
+>>>

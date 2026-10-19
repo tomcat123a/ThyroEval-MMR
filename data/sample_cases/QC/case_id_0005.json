@@ -1,0 +1,1937 @@
+{
+  "case_id": "case_id_0005",
+  "P3": {
+    "fields": [
+      {
+        "path": "article.title",
+        "verdict": "supported",
+        "note": "Matches report title on page 1."
+      },
+      {
+        "path": "article.journal",
+        "verdict": "supported",
+        "note": "Matches journal name on page 1."
+      },
+      {
+        "path": "article.year",
+        "verdict": "supported",
+        "note": "Matches publication year on page 1."
+      },
+      {
+        "path": "article.doi",
+        "verdict": "supported",
+        "note": "Matches DOI on page 1."
+      },
+      {
+        "path": "article.care_statement",
+        "verdict": "not_reported_ok",
+        "note": "No CARE statement is present in the report."
+      },
+      {
+        "path": "article.ethics_approval",
+        "verdict": "not_reported_ok",
+        "note": "No ethics approval statement is present in the report."
+      },
+      {
+        "path": "article.informed_consent",
+        "verdict": "not_reported_ok",
+        "note": "No informed consent statement is present in the report."
+      },
+      {
+        "path": "patient_information.age",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "patient_information.sex",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "patient_information.country_region",
+        "verdict": "not_reported_ok",
+        "note": "Patient's country/region is not explicitly stated (only author affiliations in Salt Lake City, UT, United States)."
+      },
+      {
+        "path": "patient_information.presenting_concern",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "patient_information.symptoms",
+        "verdict": "unsupported",
+        "report_quote": "A 67-year-old woman with no significant medical history presented to her primary care provider with a growing mass at the left base of the neck.",
+        "note": "Aside from the growing neck mass, the report does not explicitly state 'No symptoms reported'; the attached quote is about personal/family history."
+      },
+      {
+        "path": "patient_information.medical_history",
+        "verdict": "supported",
+        "note": "Supported on page 1 (also denied personal history of thyroid disease or MEN syndromes)."
+      },
+      {
+        "path": "patient_information.family_history",
+        "verdict": "supported",
+        "note": "Supported on page 1 ('The patient denied any family history of thyroid or parathyroid disease or MEN syndromes')."
+      },
+      {
+        "path": "patient_information.radiation_exposure",
+        "verdict": "not_reported_ok",
+        "note": "Not mentioned in the report."
+      },
+      {
+        "path": "patient_information.lifestyle_psychosocial",
+        "verdict": "not_reported_ok",
+        "note": "Not mentioned in the report."
+      },
+      {
+        "path": "patient_information.past_interventions[0]",
+        "verdict": "supported",
+        "note": "Excisional biopsy was performed during the initial diagnostic workup prior to referral to head and neck surgery, though it is part of the current presentation's workup rather than prior medical history."
+      },
+      {
+        "path": "clinical_findings[0].finding",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "clinical_findings[0].phase",
+        "verdict": "supported",
+        "note": "Physical exam was performed at initial presentation (pre-treatment)."
+      },
+      {
+        "path": "clinical_findings[1].finding",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "clinical_findings[1].phase",
+        "verdict": "supported",
+        "note": "Performed during initial pre-treatment workup."
+      },
+      {
+        "path": "clinical_findings[2].finding",
+        "verdict": "supported",
+        "note": "Supported by 'no evidence of intrathyroidal disease. Positron emission tomography–computed tomography (PET-CT) revealed paratracheal lymphadenopathy; other imaging and TSH were unremarkable.'"
+      },
+      {
+        "path": "clinical_findings[2].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment imaging."
+      },
+      {
+        "path": "clinical_findings[3].finding",
+        "verdict": "supported",
+        "note": "Supported on pages 1, 2, 3, and 4."
+      },
+      {
+        "path": "clinical_findings[3].phase",
+        "verdict": "supported",
+        "note": "Confirmed on post-treatment histopathology of the total thyroidectomy specimen."
+      },
+      {
+        "path": "timeline[0].order",
+        "verdict": "supported",
+        "note": "First event in chronological order."
+      },
+      {
+        "path": "timeline[0].time_point",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment presentation."
+      },
+      {
+        "path": "timeline[0].event",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[0].event_kind",
+        "verdict": "supported",
+        "note": "Presenting clinical finding."
+      },
+      {
+        "path": "timeline[1].order",
+        "verdict": "supported",
+        "note": "Second chronological event."
+      },
+      {
+        "path": "timeline[1].time_point",
+        "verdict": "supported",
+        "note": "Initial imaging evaluation."
+      },
+      {
+        "path": "timeline[1].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "timeline[1].event",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[1].event_kind",
+        "verdict": "supported",
+        "note": "Imaging findings."
+      },
+      {
+        "path": "timeline[2].order",
+        "verdict": "supported",
+        "note": "Third chronological event."
+      },
+      {
+        "path": "timeline[2].time_point",
+        "verdict": "supported",
+        "note": "Initial tissue evaluation after otolaryngology referral."
+      },
+      {
+        "path": "timeline[2].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "timeline[2].event",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[2].event_kind",
+        "verdict": "supported",
+        "note": "Combines procedure and pathology finding."
+      },
+      {
+        "path": "timeline[3].order",
+        "verdict": "supported",
+        "note": "Fourth chronological event."
+      },
+      {
+        "path": "timeline[3].time_point",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[3].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "timeline[3].event",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[3].event_kind",
+        "verdict": "supported",
+        "note": "Diagnostic assessment/decision."
+      },
+      {
+        "path": "timeline[4].order",
+        "verdict": "supported",
+        "note": "Fifth chronological event."
+      },
+      {
+        "path": "timeline[4].time_point",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[4].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "timeline[4].event",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[4].event_kind",
+        "verdict": "supported",
+        "note": "Laboratory finding."
+      },
+      {
+        "path": "timeline[5].order",
+        "verdict": "supported",
+        "note": "Sixth chronological event."
+      },
+      {
+        "path": "timeline[5].time_point",
+        "verdict": "supported",
+        "note": "Definitive surgery."
+      },
+      {
+        "path": "timeline[5].phase",
+        "verdict": "supported",
+        "note": "Intra-operative / surgical intervention phase."
+      },
+      {
+        "path": "timeline[5].event",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "timeline[5].event_kind",
+        "verdict": "supported",
+        "note": "Treatment decision/intervention."
+      },
+      {
+        "path": "timeline[6].order",
+        "verdict": "supported",
+        "note": "Seventh chronological event."
+      },
+      {
+        "path": "timeline[6].time_point",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "timeline[6].phase",
+        "verdict": "supported",
+        "note": "Post-treatment follow-up."
+      },
+      {
+        "path": "timeline[6].event",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "timeline[6].event_kind",
+        "verdict": "supported",
+        "note": "Postoperative outcome."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].modality",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].examination_category",
+        "verdict": "supported",
+        "note": "PET-CT maps to PET."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment imaging."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].site",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2 (paratracheal, level IV and VI lymph nodes)."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 1 caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].from_figure",
+        "verdict": "supported",
+        "note": "Extracted from Figure 1 caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].modality",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].examination_category",
+        "verdict": "supported",
+        "note": "Unspecified modality ('Chest and abdominal imaging') maps to Other."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment workup."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].site",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].findings",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].from_figure",
+        "verdict": "supported",
+        "note": "From main text on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].modality",
+        "verdict": "supported",
+        "note": "Supported by Figure 2 ('Intraoperative image') on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].examination_category",
+        "verdict": "supported",
+        "note": "Clinical photographs map to Other."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].phase",
+        "verdict": "supported",
+        "note": "Intra-operative image."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].site",
+        "verdict": "supported",
+        "note": "Supported by Figure 2 caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 2 caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].from_figure",
+        "verdict": "supported",
+        "note": "Extracted from Figure 2 on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].specimen",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].examination_category",
+        "verdict": "supported",
+        "note": "FNA evaluation maps to Cytology."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment workup."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].findings",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].specimen",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].method",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].examination_category",
+        "verdict": "supported",
+        "note": "Histology maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].phase",
+        "verdict": "supported",
+        "note": "Performed before definitive thyroidectomy."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].findings",
+        "verdict": "supported",
+        "note": "Supported on page 1 ('Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma. Histology showed variably sized cell nests with central necrosis, large cells with vesicular nuclei and prominent nucleoli'). Note: mixes diagnostic impression with histology findings."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].from_figure",
+        "verdict": "supported",
+        "note": "From main text on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].specimen",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].method",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].phase",
+        "verdict": "supported",
+        "note": "Post-surgical pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 3 caption on page 3 and text on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].from_figure",
+        "verdict": "supported",
+        "note": "Supported by Figure 3 on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].specimen",
+        "verdict": "supported",
+        "note": "Supported by Figure 3A-B on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].method",
+        "verdict": "supported",
+        "note": "Supported by Figure 3A-B on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].phase",
+        "verdict": "supported",
+        "note": "Post-surgical pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 3A-B caption on page 3 and text on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].from_figure",
+        "verdict": "supported",
+        "note": "Supported by Figure 3 on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[3].specimen",
+        "verdict": "supported",
+        "note": "Supported by Figure 3C on page 3 ('Left level 4 lymph node')."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[3].method",
+        "verdict": "supported",
+        "note": "H+E photomicrograph."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[3].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[3].phase",
+        "verdict": "supported",
+        "note": "Post-treatment pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[3].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 3C on page 3 and text on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[3].from_figure",
+        "verdict": "supported",
+        "note": "Supported by Figure 3C on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[4].specimen",
+        "verdict": "supported",
+        "note": "Supported by Figure 3D on page 3 ('Left level 6 lymph node')."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[4].method",
+        "verdict": "supported",
+        "note": "H+E photomicrograph."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[4].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[4].phase",
+        "verdict": "supported",
+        "note": "Post-treatment pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[4].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 3D on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[4].from_figure",
+        "verdict": "supported",
+        "note": "Supported by Figure 3D on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].marker",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].result",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].marker",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].result",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].result",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].marker",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].result",
+        "verdict": "supported",
+        "note": "Supported on page 1 (note: includes diagnostic impression 'initially suggesting a pulmonary origin')."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].result",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].marker",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].result",
+        "verdict": "supported",
+        "note": "Supported by Figure 4D on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].marker",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].result",
+        "verdict": "supported",
+        "note": "Supported by Figure 4B on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].result",
+        "verdict": "supported",
+        "note": "Supported by Figure 4C and 4F on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].marker",
+        "verdict": "supported",
+        "note": "Pax-8 is mentioned on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].result",
+        "verdict": "contradicted",
+        "report_quote": "S100, GATA3, and Pax-8 were negative (Fig. 4).",
+        "note": "The record states PAX-8 was 'Positive in lymph node deposits', whereas the report (and the record's own quote) states 'S100, GATA3, and Pax-8 were negative'."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[9].marker",
+        "verdict": "unsupported",
+        "report_quote": "S100, GATA3, and Pax-8 were negative (Fig. 4).",
+        "note": "The report states 'S100, GATA3, and Pax-8 were negative', not SOX10. SOX10 does not appear anywhere in the report."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[9].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[9].result",
+        "verdict": "unsupported",
+        "report_quote": "S100, GATA3, and Pax-8 were negative (Fig. 4).",
+        "note": "Result is for S100 in the report, not SOX10."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[10].marker",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[10].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[10].result",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.molecular[0].test",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.molecular[0].examination_category",
+        "verdict": "supported",
+        "note": "Genetic testing maps to Other."
+      },
+      {
+        "path": "diagnostic_assessment.molecular[0].result",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].test",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Laboratory Testing."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].value",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].unit",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].interpretation",
+        "verdict": "supported",
+        "note": "Supported on page 1 (Abstract states 'elevated calcitonin (25.4 pg/ml)' and Case report gives 'ref: 0.0–5.1')."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment workup."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[1].test",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[1].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Laboratory Testing."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[1].value",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[1].unit",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[1].interpretation",
+        "verdict": "supported",
+        "note": "Supported on page 1 ('elevated ... carcinoembryonic antigen (CEA) (20.1 ng/ml)', 'ref: 0.0–3.0')."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[1].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment workup."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[2].test",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[2].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Laboratory Testing."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[2].value",
+        "verdict": "supported",
+        "note": "Supported on page 1 ('thyroid stimulating hormone (TSH) was normal')."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[2].unit",
+        "verdict": "not_reported_ok",
+        "note": "No unit reported for TSH."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[2].interpretation",
+        "verdict": "supported",
+        "note": "Supported on page 1 ('TSH were unremarkable')."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[2].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment workup."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[3].test",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[3].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Laboratory Testing."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[3].value",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[3].unit",
+        "verdict": "not_reported_ok",
+        "note": "No unit reported for postoperative calcitonin."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[3].interpretation",
+        "verdict": "supported",
+        "note": "Supported on page 4 ('postoperative biomarker trends')."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[3].phase",
+        "verdict": "supported",
+        "note": "Post-treatment follow-up."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[4].test",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[4].examination_category",
+        "verdict": "supported",
+        "note": "Maps to Laboratory Testing."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[4].value",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[4].unit",
+        "verdict": "not_reported_ok",
+        "note": "No unit reported for postoperative CEA."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[4].interpretation",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[4].phase",
+        "verdict": "supported",
+        "note": "Post-treatment follow-up."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[0].stage_of_workup",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[0].impression",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[1].stage_of_workup",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[1].impression",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[2].stage_of_workup",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[2].impression",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[3].stage_of_workup",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[3].impression",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[0].entity",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[1].entity",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[2].entity",
+        "verdict": "supported",
+        "note": "Supported on page 2 (this is also the final diagnosis)."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[3].entity",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[4].entity",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[0].challenge",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[1].challenge",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[2].challenge",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[3].challenge",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 4."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[4].challenge",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.final_diagnosis.subtype",
+        "verdict": "supported",
+        "note": "MTC is the established abbreviation and literally used in the report."
+      },
+      {
+        "path": "diagnostic_assessment.final_diagnosis.variant",
+        "verdict": "not_reported_ok",
+        "note": "No specific histological variant of MTC is named as the formal variant diagnosis (only described as having paraganglioma-like and classic spindle cell patterns)."
+      },
+      {
+        "path": "diagnostic_assessment.final_diagnosis.metastatic_sites",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3 (Left level IV and level VI lymph nodes)."
+      },
+      {
+        "path": "diagnostic_assessment.staging_and_risk.tnm",
+        "verdict": "not_reported_ok",
+        "note": "TNM stage is not reported."
+      },
+      {
+        "path": "diagnostic_assessment.staging_and_risk.stage",
+        "verdict": "not_reported_ok",
+        "note": "Overall stage group is not reported."
+      },
+      {
+        "path": "diagnostic_assessment.staging_and_risk.risk_category",
+        "verdict": "not_reported_ok",
+        "note": "Risk category is not reported."
+      },
+      {
+        "path": "therapeutic_intervention[0].type",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 4."
+      },
+      {
+        "path": "therapeutic_intervention[0].detail",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "therapeutic_intervention[0].dose_or_extent",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "therapeutic_intervention[0].sessions",
+        "verdict": "supported",
+        "note": "Single surgical procedure."
+      },
+      {
+        "path": "therapeutic_intervention[0].rationale",
+        "verdict": "supported",
+        "note": "Supported on page 4 ('surgery was indicated to definitively exclude occult disease and ensure comprehensive staging')."
+      },
+      {
+        "path": "therapeutic_intervention[0].phase",
+        "verdict": "supported",
+        "note": "Intra-operative phase."
+      },
+      {
+        "path": "therapeutic_intervention[1].type",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "therapeutic_intervention[1].detail",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "therapeutic_intervention[1].dose_or_extent",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "therapeutic_intervention[1].sessions",
+        "verdict": "supported",
+        "note": "Not pursued (0 sessions)."
+      },
+      {
+        "path": "therapeutic_intervention[1].rationale",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "therapeutic_intervention[1].phase",
+        "verdict": "supported",
+        "note": "Intra-operative / surgical decision."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[0].assessment",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[0].result",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[1].assessment",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[1].result",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "follow_up_and_outcomes.follow_up_duration",
+        "verdict": "supported",
+        "note": "Supported on page 4."
+      },
+      {
+        "path": "follow_up_and_outcomes.adverse_events",
+        "verdict": "not_reported_ok",
+        "note": "No adverse events reported for this patient."
+      },
+      {
+        "path": "follow_up_and_outcomes.adherence_tolerability",
+        "verdict": "not_reported_ok",
+        "note": "Not reported."
+      },
+      {
+        "path": "patient_perspective",
+        "verdict": "not_reported_ok",
+        "note": "Not reported."
+      },
+      {
+        "path": "source_inconsistencies",
+        "verdict": "not_reported_ok",
+        "note": "No major internal inconsistencies in the source report."
+      }
+    ],
+    "anchor_problems": [
+      {
+        "path": "article.journal",
+        "problem": "Non-verbatim punctuation: quote has 'Journal of Surgical Case Reports. 2025. 8, rjaf613' with periods, whereas report has commas: 'Journal of Surgical Case Reports, 2025, 8, rjaf613'."
+      },
+      {
+        "path": "article.year",
+        "problem": "Non-verbatim punctuation: quote has 'Journal of Surgical Case Reports. 2025. 8, rjaf613' with periods, whereas report has commas: 'Journal of Surgical Case Reports, 2025, 8, rjaf613'."
+      },
+      {
+        "path": "patient_information.family_history",
+        "problem": "Non-verbatim quote: blends two sentences ('She denied personal or family history of thyroid disease or multiple endocrine neoplasia syndromes' and 'The patient denied any family history of thyroid or parathyroid disease or MEN syndromes')."
+      },
+      {
+        "path": "timeline[1].src",
+        "problem": "Non-verbatim quote: report says 'PET-CT showed paratracheal lymphadenopathy but was otherwise unremarkable (Fig. 1). Chest and abdominal imaging were negative', omitting 'but was otherwise unremarkable'."
+      },
+      {
+        "path": "timeline[4].src",
+        "problem": "Non-verbatim quote: report says 'Endocrinology workup revealed calcitonin of 25.4 pg/ml (ref: 0.0–5.1) and CEA of 20.1 ng/ml', omitting '(ref: 0.0–5.1)'."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].src",
+        "problem": "Non-verbatim quote: report says 'Histology showed variably sized cell nests with central necrosis', whereas quote says 'Histology showed variably sized cells with central necrosis'."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].src",
+        "problem": "Non-verbatim quote: Figure 3C says 'Left level 4 lymph node with low power H + E (4×) photomicrograph demonstrating a lateral neck node replaced by tumor.' (uses '4' instead of 'IV' and includes '(4×)')."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].src",
+        "problem": "Non-verbatim quote: Figure 3A says '(A) Thyroid gland on low power H + E (4×) photomicrograph showing a representative section of unremarkable thyroid gland.' rather than 'A thyroid gland...'."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].src",
+        "problem": "Non-verbatim quote: Figure 4B says '...showing that in the lateral neck node the tumor cells are diffusely positive for TTF.' (quote omits 'the')."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].src",
+        "problem": "Non-verbatim quote: Figure 4C says '...showing that in the lateral neck node the tumor cells are diffusely positive for cam 5.2 (pancytokeratin).' (quote omits 'the' and '(pancytokeratin)')."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].src",
+        "problem": "Non-verbatim quote: report on page 2 says 'Stains of lymph nodes showed patchy but convincing positivity for calcitonin, Cam 5.2, TTF-1, and synaptophysin. S100, GATA3, and Pax-8 were negative (Fig. 4).' rather than 'Several lymph node sections... SOX10, GATA3, and Pax-8 were negative.'"
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[9].src",
+        "problem": "Non-verbatim quote: report says 'S100, GATA3, and Pax-8 were negative (Fig. 4).' rather than 'SOX10, GATA3, and Pax-8 were negative.'"
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[10].src",
+        "problem": "Non-verbatim quote: report says 'S100, GATA3, and Pax-8 were negative (Fig. 4).' rather than 'SOX10, GATA3, and Pax-8 were negative.'"
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[3].src",
+        "problem": "Non-verbatim quote: report on page 2 says 'Rather than an occult thyroidal primary, these findings support the interpretation of metastatic MTC arising from ectopic C cell tissue.' rather than '...ectopic C cell rests within the neck.'"
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[1].src",
+        "problem": "Non-verbatim quote: report on page 2 says 'Accurate diagnosis requires distinguishing MTC from other neuroendocrine tumors that secrete calcitonin. These tumors can arise in organs throughout the body and may metastasize to the thyroid or cervical lymph nodes'."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[2].src",
+        "problem": "Non-verbatim quote: report on page 2 says '...these findings support the interpretation of metastatic MTC arising from ectopic C cell tissue.' rather than '...ectopic C cell rests within the neck.'"
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[3].src",
+        "problem": "Page mismatch: the quote 'histologic heterogeneity in MTC can result in false-negative fine-needle aspiration or misclassification' spans from the bottom of page 2 ('as histologic heterogeneity') to the top of page 4 ('in MTC can result in...'), with Figure 3 and 4 occupying page 3."
+      },
+      {
+        "path": "therapeutic_intervention[0].src",
+        "problem": "Non-verbatim quote: blends two sentences on page 4 ('However, in our case, surgery was indicated to definitively exclude occult disease and ensure comprehensive staging.' and 'Instead, central compartment dissection was performed for staging.')."
+      }
+    ],
+    "additional_source_inconsistencies": [
+      {
+        "issue": "Slight discrepancy in the number of previously documented cases of MTC arising from a thyroid rest / ectopic MTC.",
+        "statement_1": "Abstract & Introduction (page 1) and Discussion (page 2): 'with only two other cases documented in the literature' / 'This case represents only the third documented instance of MTC originating from a thyroid rest.'",
+        "statement_2": "Discussion (page 4): 'Three prior cases highlight the diagnostic and management challenges posed by ectopic MTC.' (though the third case discussed on page 4 was ultimately classified as an esophageal carcinoid neuroendocrine tumor)."
+      }
+    ],
+    "summary": {
+      "n_checked": 223,
+      "contradicted": 1,
+      "missed": 0,
+      "not_reported_ok": 17,
+      "supported": 202,
+      "unsupported": 3
+    },
+    "action": "re_extract",
+    "model_summary": {
+      "n_checked": 182,
+      "supported": 162,
+      "unsupported": 3,
+      "contradicted": 1,
+      "missed": 0,
+      "not_reported_ok": 16
+    },
+    "summary_source": "code",
+    "validation_warnings": [
+      {
+        "code": "P3_SUMMARY_RECOMPUTED",
+        "message": "Model summary differs from field verdicts; summary computed by code.",
+        "differences": {
+          "n_checked": {
+            "model": 182,
+            "computed": 223
+          },
+          "not_reported_ok": {
+            "model": 16,
+            "computed": 17
+          },
+          "supported": {
+            "model": 162,
+            "computed": 202
+          }
+        }
+      }
+    ]
+  },
+  "P4": {
+    "pathway_nodes": {
+      "diagnosis": {
+        "value": true,
+        "basis": "Documented via pre-treatment PET-CT, inconclusive FNA, excisional biopsy, surgical histopathology, immunohistochemistry (calcitonin, TTF-1, chromogranin, synaptophysin, CK7, CAM 5.2), and biochemical markers (calcitonin 25.4 pg/ml, CEA 20.1 ng/ml) leading to a final diagnosis of metastatic MTC arising from a thyroid rest."
+      },
+      "risk_assessment": {
+        "value": true,
+        "basis": "Documented assessment of disease extent, including metastatic involvement of left level IV and level VI cervical lymph nodes, absence of a primary intrathyroidal malignancy, and negative chest and abdominal imaging for distant metastases."
+      },
+      "treatment_decision": {
+        "value": true,
+        "basis": "Documented surgical management consisting of total thyroidectomy with central compartment dissection to exclude occult disease and stage the patient, alongside an explicit decision not to pursue bilateral lateral neck dissection due to the absence of a thyroid primary and relatively low preoperative calcitonin."
+      },
+      "response_assessment": {
+        "value": true,
+        "basis": "Documented biochemical response at 3-month postoperative follow-up, showing undetectable calcitonin and normalized, stable CEA."
+      }
+    },
+    "modalities": {
+      "imaging": {
+        "value": true,
+        "basis": "PET-CT (showing enlarged and hypermetabolic level IV and VI lymph nodes), negative chest and abdominal imaging, and an intraoperative photograph of the level 6 neck mass."
+      },
+      "cytology": {
+        "value": true,
+        "basis": "Pre-treatment fine-needle aspiration (FNA) of the neck mass was performed and reported as inconclusive."
+      },
+      "histopathology": {
+        "value": true,
+        "basis": "Histologic examination and extensive immunohistochemistry of the excisional biopsy specimen, total thyroidectomy specimen, and level IV and VI lymph nodes."
+      },
+      "laboratory": {
+        "value": true,
+        "basis": "Pre-treatment and post-treatment serum calcitonin and CEA levels, as well as pre-treatment TSH."
+      },
+      "molecular": {
+        "value": false,
+        "basis": "Germline genetic testing was recommended but explicitly noted as not completed; no molecular results are available."
+      }
+    },
+    "temporal": {
+      "score": 1,
+      "basis": "Clinical events are logically ordered from initial presentation through diagnostic workup and surgery, with a single explicit postoperative time anchor ('3-month postoperative follow-up'), making the sequence inferable from the narrative without exact timestamps for earlier steps."
+    },
+    "decision_outcome": {
+      "score": 2,
+      "basis": "Both the management decisions (total thyroidectomy with central compartment dissection, omission of bilateral lateral neck dissection) and the postoperative outcomes (undetectable calcitonin and normalized CEA at 3 months) are clearly documented."
+    },
+    "limitations": [
+      "Formal TNM staging and risk category are not reported.",
+      "Germline genetic testing (e.g., RET mutation analysis) was not completed.",
+      "Follow-up duration is short (3 months postoperatively).",
+      "Postoperative structural imaging surveillance is not reported.",
+      "Internal contradiction in the PAX-8 immunohistochemistry record (result field states 'Positive in lymph node deposits' whereas the supporting quote states 'Pax-8 were negative')."
+    ]
+  },
+  "P5": {
+    "probes": [
+      {
+        "decision_point": "diagnosis",
+        "sufficient": false,
+        "key_evidence": [
+          "Excisional biopsy of neck mass showing metastatic high-grade neuroendocrine carcinoma",
+          "PET-CT showing hypermetabolic level IV and VI lymph nodes with no primary malignancy identified",
+          "Elevated serum calcitonin (25.4 pg/ml) and CEA (20.1 ng/ml)"
+        ],
+        "missing": [
+          "Immunohistochemical staining of the biopsied lymph node (specifically for calcitonin, CEA, TTF-1, PAX8, and neuroendocrine markers)",
+          "Dedicated high-resolution neck/thyroid ultrasound findings",
+          "Surgical pathology of the thyroid gland (if an occult primary is suspected)"
+        ],
+        "reasoning": "While the elevated serum calcitonin and CEA alongside level IV/VI neuroendocrine lymph node metastases strongly suggest medullary thyroid carcinoma, a definitive diagnosis cannot be made without immunohistochemical confirmation on the biopsy specimen or identification of a primary thyroid tumor. Furthermore, mild calcitonin elevations can occasionally occur in non-thyroidal neuroendocrine tumors, making tissue-specific immunostaining and dedicated thyroid ultrasonography essential before finalizing the diagnosis."
+      },
+      {
+        "decision_point": "treatment_decision",
+        "sufficient": false,
+        "key_evidence": [
+          "Excisional biopsy demonstrating metastatic high-grade neuroendocrine carcinoma in the neck",
+          "PET-CT showing hypermetabolic level IV and VI lymphadenopathy with no distant metastases",
+          "Elevated serum calcitonin (25.4 pg/ml) and CEA (20.1 ng/ml)"
+        ],
+        "missing": [
+          "Immunohistochemistry of the biopsied lymph node (e.g., calcitonin, CEA, TTF-1, PAX8) to confirm medullary thyroid carcinoma origin",
+          "Dedicated high-resolution neck and thyroid ultrasound to evaluate for an occult primary thyroid lesion",
+          "Preoperative biochemical screening for pheochromocytoma and primary hyperparathyroidism (MEN2 workup)"
+        ],
+        "reasoning": "While the elevated serum calcitonin and CEA strongly suggest metastatic medullary thyroid carcinoma, confirmatory immunohistochemistry on the biopsy specimen and a dedicated thyroid ultrasound are required to definitively establish a thyroid primary before committing to surgical or systemic therapy. Furthermore, preoperative exclusion of pheochromocytoma is mandatory before any surgical intervention in patients with suspected medullary thyroid carcinoma."
+      },
+      {
+        "decision_point": "prognosis",
+        "sufficient": true,
+        "key_evidence": [
+          "Pre-operative elevated serum calcitonin (25.4 pg/ml) and CEA (20.1 ng/ml)",
+          "PET-CT showing disease localized to cervical level IV and VI lymph nodes with negative chest/abdominal imaging",
+          "Surgical pathology confirming medullary thyroid carcinoma morphology in level IV and VI lymph nodes with an entirely unremarkable, calcitonin-negative thyroid gland (ectopic/occult primary MTC with regional nodal involvement)"
+        ],
+        "missing": [
+          "Post-operative serum calcitonin and CEA levels to assess biochemical response",
+          "RET mutational status",
+          "Tumor immunohistochemical profile (e.g., calcitonin, CEA, TTF-1 positivity in nodal tumor)"
+        ],
+        "reasoning": "The histopathologic findings of medullary thyroid carcinoma in the level IV and VI lymph nodes alongside elevated pre-operative calcitonin and CEA levels establish a diagnosis of regionally metastatic (Stage IVA) medullary thyroid carcinoma without an intrathyroidal primary. Although post-operative tumor markers and RET mutational testing would further refine dynamic risk stratification, the available anatomic staging and pathology are sufficient to formulate an initial clinical prognosis."
+      }
+    ]
+  },
+  "gate2": {
+    "status": "review",
+    "rss": 7,
+    "rss_components": {
+      "c_pathway": 2,
+      "c_modality": 2,
+      "c_temporal": 1,
+      "c_decision_outcome": 2,
+      "c_fidelity": 0
+    },
+    "threshold": 6,
+    "rules": {
+      "final_diagnosis_present": true,
+      "investigations_present": true,
+      "timeline_present": true,
+      "fidelity_accept": false,
+      "anchor_problems_absent": false,
+      "anchors_verified": false
+    },
+    "passed_decision_points": [
+      "prognosis"
+    ],
+    "fidelity_verdict_counts": {
+      "contradicted": 1,
+      "missed": 0,
+      "not_reported_ok": 17,
+      "supported": 202,
+      "unsupported": 3
+    },
+    "reason": "Gate 2 not passed; inspect rules, RSS components and probes; no automatic repair"
+  },
+  "anchors": [
+    {
+      "path": "$.article.title",
+      "page": "1",
+      "quote": "Medullary thyroid cancer arising from a thyroid rest: a case report",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.article.journal",
+      "page": "1",
+      "quote": "Journal of Surgical Case Reports. 2025. 8, rjaf613",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 8
+    },
+    {
+      "path": "$.article.year",
+      "page": "1",
+      "quote": "Journal of Surgical Case Reports. 2025. 8, rjaf613",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 8
+    },
+    {
+      "path": "$.article.doi",
+      "page": "1",
+      "quote": "https://doi.org/10.1093/jscr/rjaf613",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 1
+    },
+    {
+      "path": "$.patient_information.age",
+      "page": "1",
+      "quote": "A 67-year-old woman with no significant medical history",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.patient_information.sex",
+      "page": "1",
+      "quote": "A 67-year-old woman with no significant medical history",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.patient_information.presenting_concern",
+      "page": "1",
+      "quote": "presented to her primary care provider with a growing mass at the left base of the neck",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 17
+    },
+    {
+      "path": "$.patient_information.symptoms",
+      "page": "1",
+      "quote": "She denied personal or family history of thyroid disease or multiple endocrine neoplasia syndromes",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.patient_information.medical_history",
+      "page": "1",
+      "quote": "A 67-year-old woman with no significant medical history",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.patient_information.family_history",
+      "page": "1",
+      "quote": "She denied personal or family history of thyroid or parathyroid disease or MEN syndromes",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 14
+    },
+    {
+      "path": "$.patient_information.past_interventions[0]",
+      "page": "1",
+      "quote": "Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 7
+    },
+    {
+      "path": "$.clinical_findings[0]",
+      "page": "1",
+      "quote": "Physical exam revealed an enlarged left supraclavicular node",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.clinical_findings[1]",
+      "page": "1",
+      "quote": "Chest and abdominal imaging were negative",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.clinical_findings[2]",
+      "page": "1",
+      "quote": "other imaging and TSH were unremarkable",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.clinical_findings[3]",
+      "page": "4",
+      "quote": "We report a rare case of MTC arising from a thyroid rest, with no carcinoma identified in the thyroid gland",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 20
+    },
+    {
+      "path": "$.timeline[0]",
+      "page": "1",
+      "quote": "presented to her primary care provider with a growing mass at the left base of the neck",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 17
+    },
+    {
+      "path": "$.timeline[1]",
+      "page": "1",
+      "quote": "PET-CT showed paratracheal lymphadenopathy (Fig. 1). Chest and abdominal imaging were negative",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.timeline[2]",
+      "page": "1",
+      "quote": "FNA was inconclusive. Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 10
+    },
+    {
+      "path": "$.timeline[3]",
+      "page": "1",
+      "quote": "Pathology review raised concern for MTC",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.timeline[4]",
+      "page": "1",
+      "quote": "Endocrinology workup revealed calcitonin of 25.4 pg/ml and CEA of 20.1 ng/ml",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.timeline[5]",
+      "page": "1",
+      "quote": "She was referred to head and neck surgery and underwent total thyroidectomy with central compartment dissection",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.timeline[6]",
+      "page": "4",
+      "quote": "Calcitonin was undetectable and CEA had normalized and remained stable at the 3-month postoperative follow-up",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 15
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[0]",
+      "page": "2",
+      "quote": "PET CT with coronal (A) and axial (B) images showing enlarged and hypermetabolic level IV and VI lymph nodes with no primary malignancy identified.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 24
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[1]",
+      "page": "1",
+      "quote": "Chest and abdominal imaging were negative",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[2]",
+      "page": "2",
+      "quote": "Intraoperative image, demonstrating a central level 6 neck mass medial to the thymus, following total thyroidectomy.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.diagnostic_assessment.cytology[0]",
+      "page": "1",
+      "quote": "FNA was inconclusive.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 3
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[0]",
+      "page": "1",
+      "quote": "Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma. Histology showed variably sized cells with central necrosis",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 15
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[1]",
+      "page": "3",
+      "quote": "Left level IV lymph node with low power H+E photomicrograph demonstrating a lateral neck node replaced by tumor.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 18
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[2]",
+      "page": "3",
+      "quote": "A thyroid gland on low power H+E (4×) photomicrograph showing a representative section of unremarkable thyroid gland.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[3]",
+      "page": "3",
+      "quote": "The tumor has a paraganglioma-like appearance with uniform cells in a nested pattern.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 13
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[4]",
+      "page": "3",
+      "quote": "The tumor has a more classic appearance of medullary thyroid carcinoma here with evident spindle cell morphology.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[0]",
+      "page": "1",
+      "quote": "Immunohistochemistry was positive for CK7, chromogranin, synaptophysin, and TTF-1",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[1]",
+      "page": "1",
+      "quote": "Immunohistochemistry was positive for CK7, chromogranin, synaptophysin, and TTF-1",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[2]",
+      "page": "1",
+      "quote": "Immunohistochemistry was positive for CK7, chromogranin, synaptophysin, and TTF-1",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[3]",
+      "page": "1",
+      "quote": "TTF-1, initially suggesting a pulmonary origin",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[4]",
+      "page": "2",
+      "quote": "Multiple thyroid sections were stained for calcitonin to assess for C cell proliferation. All were negative",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[5]",
+      "page": "3",
+      "quote": "Level 6 lymph node stained for calcitonin on high power (20×) showing that the central neck node tumor cells have cytoplasmic expression of calcitonin.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 24
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[6]",
+      "page": "3",
+      "quote": "Left level 4 lymph node stained for TTF1 on low power (4×) showing that in the lateral neck node tumor cells are diffusely positive for TTF.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 26
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[7]",
+      "page": "3",
+      "quote": "Left level 4 lymph node stained for cam 5.2 on low power (4×) showing that in the lateral neck node tumor cells are diffusely positive for cam 5.2.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 28
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[8]",
+      "page": "2",
+      "quote": "Several lymph node sections showed patchy but convincing positivity for calcitonin, Cam 5.2, TTF-1, and synaptophysin. SOX10, GATA3, and Pax-8 were negative.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 22
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[9]",
+      "page": "2",
+      "quote": "SOX10, GATA3, and Pax-8 were negative.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[10]",
+      "page": "2",
+      "quote": "SOX10, GATA3, and Pax-8 were negative.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.molecular[0]",
+      "page": "2",
+      "quote": "Germline genetic testing was recommended but has not completed.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[0]",
+      "page": "1",
+      "quote": "calcitonin of 25.4 pg/ml (ref: 0.0–5.1)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[1]",
+      "page": "1",
+      "quote": "CEA of 20.1 ng/ml (ref: 0.0–3.0)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[2]",
+      "page": "1",
+      "quote": "other imaging and TSH were unremarkable",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[3]",
+      "page": "4",
+      "quote": "Calcitonin was undetectable and CEA had normalized",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 7
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[4]",
+      "page": "4",
+      "quote": "CEA had normalized and remained stable at the 3-month postoperative follow-up",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[0]",
+      "page": "1",
+      "quote": "Excisional biopsy demonstrated metastatic high-grade neuroendocrine carcinoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 7
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[1]",
+      "page": "1",
+      "quote": "TTF-1, initially suggesting a pulmonary origin",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[2]",
+      "page": "1",
+      "quote": "Pathology review raised concern for MTC",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[3]",
+      "page": "2",
+      "quote": "These findings support the interpretation of metastatic MTC arising from ectopic C cell rests within the neck.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.differential_diagnosis[0]",
+      "page": "1",
+      "quote": "TTF-1, initially suggesting a pulmonary origin",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.differential_diagnosis[1]",
+      "page": "2",
+      "quote": "Accurate diagnosis requires distinguishing MTC from other neuroendocrine tumors that metastasize to the thyroid or cervical lymph nodes",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 18
+    },
+    {
+      "path": "$.diagnostic_assessment.differential_diagnosis[2]",
+      "page": "2",
+      "quote": "These findings support the interpretation of metastatic MTC arising from ectopic C cell rests within the neck.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.differential_diagnosis[3]",
+      "page": "2",
+      "quote": "Insular carcinoma and thyroid paraganglioma, also considered, were excluded due to the lack of calcitonin expression",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.diagnostic_assessment.differential_diagnosis[4]",
+      "page": "2",
+      "quote": "Insular carcinoma and thyroid paraganglioma, also considered, were excluded due to the lack of calcitonin expression",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 16
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[0]",
+      "page": "2",
+      "quote": "Although the paratracheal lymph node exhibited PET avidity and histologic features of MTC, it was not considered a primary tumor",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 20
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[1]",
+      "page": "4",
+      "quote": "this patient had a discordance between CEA and calcitonin levels",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 10
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[2]",
+      "page": "4",
+      "quote": "A potential hook effect, in which excessively high calcitonin levels yield falsely low immunoassay results, was ruled out",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 18
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[3]",
+      "page": "4",
+      "quote": "histologic heterogeneity in MTC can result in false-negative fine-needle aspiration or misclassification",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[4]",
+      "page": "2",
+      "quote": "Accurate diagnosis requires distinguishing MTC from other neuroendocrine tumors",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis",
+      "page": "4",
+      "quote": "We report a rare case of MTC arising from a thyroid rest, with no carcinoma identified in the thyroid gland.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 20
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis.metastatic_sites",
+      "page": "2",
+      "quote": "enlarged and hypermetabolic level IV and VI lymph nodes",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.therapeutic_intervention[0]",
+      "page": "4",
+      "quote": "central compartment dissection was performed in order to exclude occult disease and ensure comprehensive staging",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 15
+    },
+    {
+      "path": "$.therapeutic_intervention[1]",
+      "page": "4",
+      "quote": "Given the absence of a thyroid primary and the relatively low preoperative calcitonin level, bilateral lateral neck dissection was not pursued.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 21
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[0]",
+      "page": "4",
+      "quote": "Calcitonin was undetectable",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 3
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[1]",
+      "page": "4",
+      "quote": "CEA had normalized and remained stable at the 3-month postoperative follow-up",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.follow_up_and_outcomes.follow_up_duration",
+      "page": "4",
+      "quote": "at the 3-month postoperative follow-up",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 5
+    }
+  ],
+  "program_checks": []
+}

@@ -1,0 +1,64 @@
+# P2  Evidence-anchored extraction of a CARE-structured case record
+# Input: ordered page images (text, tables, figures, legends) of ONE eligible report. Model: multimodal LLM.
+
+SYSTEM
+You are a thyroid oncology data curator. Convert the case report into a structured record organised by the CARE checklist. Extract facts only; never infer or complete a value that the report does not state. Normalise only examination_category and final_diagnosis.subtype as explicitly specified below; preserve all other source facts. Return valid JSON only.
+
+USER
+RULES
+1 Evidence anchor. Every populated value carries "src": {"page": <PDF page number>, "quote": "<verbatim text from the report, <= 40 words>"}. For a finding visible only in a figure, quote the figure legend and set "from_figure": true.
+2 Findings, not conclusions. Record imaging as described features (size, echogenicity, margins, calcification, nodal level, extent); cytology/histology as described morphology; laboratory tests as value + unit (+ the report's interpretation if stated). Keep diagnostic impressions in "diagnostic_impressions", separate from findings.
+3 Figure findings. Describe what each figure panel shows as a text descriptor (modality, anatomical site, visible features) based on the image and its legend; do not add conclusions that the legend does not state.
+4 Timing. Label each investigation and event with phase = "pre-treatment", "intra-operative", "post-treatment" or "unspecified", and keep the clinical course in the order reported.
+5 Missing information. Use "not reported" for any CARE element the report does not contain (e.g., staging, RAI dose, follow-up duration, patient perspective). Do not compute stages or risk categories yourself.
+6 Single patient. If several patients are described, extract only the most completely documented one.
+7 Internal inconsistencies. If two statements in the report conflict, record both in "source_inconsistencies" with their anchors; do not resolve them.
+8 Examination category. Preserve the original modality/test/method/specimen names and findings. Add examination_category as ONE plain string to every imaging, cytology, histopathology, immunohistochemistry, molecular and laboratory entry.
+  Allowed labels, with exact spelling: Laboratory Testing | Ultrasound | CT | MRI | PET | Pathology | Cytology | Other.
+  Map biochemical/hematological/serological assays to Laboratory Testing, sonography to Ultrasound, computed tomography to CT,
+  magnetic resonance imaging to MRI, PET and PET/CT to PET, tissue histology and immunohistochemistry to Pathology,
+  and cytological examination/FNA cytology to Cytology. Use Other for molecular/genetic sequencing, clinical photographs,
+  other investigations or an examination whose category cannot be determined from its reported name.
+  Do not classify a needle procedure as Cytology unless cytological examination is reported.
+  For a combined non-PET examination covering multiple categories, split only if the report attributes findings to each examination;
+  otherwise retain the original combined name and findings in one entry with Other. Never invent modality-specific findings.
+  This label is a controlled-vocabulary mapping of the reported examination, not a new patient fact; its supporting src keeps the verbatim examination evidence.
+9 Thyroid subtype. final_diagnosis.subtype denotes the confirmed cancer type(s) of the single extracted patient, not a differential diagnosis,
+  a histological variant, another patient or a thyroid cancer mentioned only in the discussion.
+  Prefer established uppercase abbreviations: papillary thyroid carcinoma -> PTC, follicular thyroid carcinoma -> FTC,
+  medullary thyroid carcinoma -> MTC, anaplastic thyroid carcinoma -> ATC, poorly differentiated thyroid carcinoma -> PDTC.
+  Use another abbreviation only if it is explicitly defined in the report or is an unambiguous established abbreviation for the reported type.
+  If no reliable abbreviation exists, retain the reported type name rather than inventing a code.
+  For multiple confirmed types in this patient, deduplicate, sort alphabetically by output label and join with an ASCII comma without spaces,
+  for example ATC,MTC. A single type is PTC, not a list. Keep variant in the separate variant field.
+  Missing subtype remains "not reported". Keep src.quote verbatim, including the original full diagnosis wording, even when subtype is abbreviated.
+
+SCHEMA
+{
+ "article": {"title", "journal", "year", "doi", "care_statement", "ethics_approval", "informed_consent"},
+ "patient_information": {"age", "sex", "country_region", "presenting_concern", "symptoms", "medical_history", "family_history",
+                         "radiation_exposure", "lifestyle_psychosocial", "past_interventions"},
+ "clinical_findings": [{"finding", "src"}],
+ "timeline": [{"order", "time_point", "phase", "event", "src"}],
+ "diagnostic_assessment": {
+     "imaging": [{"modality", "examination_category", "phase", "site", "findings", "from_figure", "src"}],
+     "cytology": [{"specimen", "examination_category", "phase", "findings", "src"}],
+     "histopathology": [{"specimen", "method", "examination_category", "findings", "from_figure", "src"}],
+     "immunohistochemistry": [{"marker", "examination_category", "result", "src"}],
+     "molecular": [{"test", "examination_category", "result", "src"}],
+     "laboratory": [{"test", "examination_category", "value", "unit", "interpretation", "phase", "src"}],
+     "diagnostic_impressions": [{"stage_of_workup", "impression", "src"}],
+     "differential_diagnosis": [{"entity", "src"}],
+     "diagnostic_challenges": [{"challenge", "src"}],
+     "final_diagnosis": {"subtype", "variant", "metastatic_sites", "src"},
+     "staging_and_risk": {"tnm", "stage", "risk_category", "src"}},
+ "therapeutic_intervention": [{"type", "detail", "dose_or_extent", "sessions", "rationale", "src"}],
+ "follow_up_and_outcomes": {"outcomes": [{"assessment", "result", "src"}], "follow_up_duration", "adverse_events", "adherence_tolerability"},
+ "patient_perspective": "not reported | <text>",
+ "source_inconsistencies": [{"issue", "statement_1", "statement_2"}]
+}
+
+Report pages:
+<<<
+{report}
+>>>

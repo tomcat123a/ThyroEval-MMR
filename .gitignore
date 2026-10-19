@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+config.json
+OPENAI_API_KEY
+logs/
+results/
+data/pdfs/
+data/pdf_pages/
+!data/sample_cases/
+*.tmp

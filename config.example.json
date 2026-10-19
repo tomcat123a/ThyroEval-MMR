@@ -1,0 +1,32 @@
+{
+  "llm": {
+    "base_url": "https://YOUR-OPENAI-COMPATIBLE-ENDPOINT/v1",
+    "api_key": "",
+    "models": {
+      "generator": "gpt-5.5",
+      "assessor": "gemini-3.1-pro"
+    },
+    "http_proxy": "",
+    "https_proxy": "",
+    "request_options": {
+      "temperature": 0
+    }
+  },
+  "pipeline": {
+    "workers": 10,
+    "timeout": 360,
+    "retries": 3,
+    "window_size": 10,
+    "window_overlap": 0,
+    "rss_threshold": 6,
+    "rerun_completed": false,
+    "included_csv": "data/included_papers.csv",
+    "pdf_dir": "data/pdfs",
+    "pages_dir": "data/pdf_pages",
+    "prompt_dir": "prompts",
+    "output_dir": "results/care_pipeline",
+    "export_dir": "results/exported",
+    "stats_dir": "results/exported_stat",
+    "log_dir": "logs/agent_data"
+  }
+}

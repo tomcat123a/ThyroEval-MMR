@@ -1,0 +1,14 @@
+
+PIPELINE DECISION CONTRACT
+Decision points are category-level conservative boundaries: diagnosis and treatment_decision use only explicitly pre-treatment findings;
+prognosis is posed after reported treatment and surgical pathology but before response/outcome disclosure.
+The code-generated masked records below define the only patient premises available at each decision point.
+Copy known_information from the matching masked record, verbatim or minimally trimmed from a single value.
+The full record may be used to establish the reference answer, but never to add a premise not present in the masked record.
+Do not include decision-specific hidden facts in the question to circumvent masking.
+If the remaining evidence cannot support a justified answer, skip the point, even if P5 passed.
+Do not ask merely to reproduce a reported choice or outcome; use justified clinical reasoning.
+Use the case_id supplied in the main prompt to construct every qa_id.
+
+Allowed masked records by decision point:
+{masked_records}

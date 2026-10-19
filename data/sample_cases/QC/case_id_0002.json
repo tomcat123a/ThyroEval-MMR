@@ -1,0 +1,1999 @@
+{
+  "case_id": "case_id_0002",
+  "P3": {
+    "fields": [
+      {
+        "path": "article.title",
+        "verdict": "supported",
+        "note": "Matches report title on page 1."
+      },
+      {
+        "path": "article.journal",
+        "verdict": "supported",
+        "note": "Matches journal name on page 1."
+      },
+      {
+        "path": "article.year",
+        "verdict": "supported",
+        "note": "Matches publication year on page 1."
+      },
+      {
+        "path": "article.doi",
+        "verdict": "supported",
+        "note": "Matches DOI on page 1."
+      },
+      {
+        "path": "article.care_statement",
+        "verdict": "not_reported_ok",
+        "note": "CARE guidelines are not mentioned."
+      },
+      {
+        "path": "article.ethics_approval",
+        "verdict": "supported",
+        "note": "Supported by Ethics Statement on page 4 (note: 'Thailand' is inferred from the hospital's location on page 1, though not in the Ethics Statement sentence itself)."
+      },
+      {
+        "path": "article.informed_consent",
+        "verdict": "supported",
+        "note": "Matches Consent section on page 4."
+      },
+      {
+        "path": "patient_information.age",
+        "verdict": "supported",
+        "note": "Stated as 87-year-old on pages 1 and 2."
+      },
+      {
+        "path": "patient_information.sex",
+        "verdict": "supported",
+        "note": "Stated as female/woman on pages 1 and 2."
+      },
+      {
+        "path": "patient_information.country_region",
+        "verdict": "not_reported_ok",
+        "note": "Patient's country/region is not explicitly stated (only author affiliations in Bangkok, Thailand)."
+      },
+      {
+        "path": "patient_information.presenting_concern",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "patient_information.symptoms",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "patient_information.medical_history",
+        "verdict": "supported",
+        "note": "Matches medical history on page 2."
+      },
+      {
+        "path": "patient_information.family_history",
+        "verdict": "not_reported_ok",
+        "note": "Family history is not reported."
+      },
+      {
+        "path": "patient_information.radiation_exposure",
+        "verdict": "not_reported_ok",
+        "note": "Prior radiation exposure is not reported."
+      },
+      {
+        "path": "patient_information.lifestyle_psychosocial",
+        "verdict": "not_reported_ok",
+        "note": "Lifestyle/psychosocial history is not reported."
+      },
+      {
+        "path": "patient_information.past_interventions",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "clinical_findings[0].finding",
+        "verdict": "supported",
+        "note": "Supported on page 2 ('Examination revealed a firm, fixed 1.5 cm nodule in the right thyroid lobe without cervical lymphadenopathy.')."
+      },
+      {
+        "path": "clinical_findings[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment physical examination."
+      },
+      {
+        "path": "clinical_findings[1].finding",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "clinical_findings[1].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment workup."
+      },
+      {
+        "path": "timeline[0].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[0].time_point",
+        "verdict": "supported",
+        "note": "Supported by 'over 30 years ago' on page 2."
+      },
+      {
+        "path": "timeline[0].phase",
+        "verdict": "supported",
+        "note": "Prior to index presentation/treatment."
+      },
+      {
+        "path": "timeline[0].event_kind",
+        "verdict": "supported",
+        "note": "Appropriate event kind."
+      },
+      {
+        "path": "timeline[0].event",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "timeline[1].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[1].time_point",
+        "verdict": "supported",
+        "note": "Supported by 'following the lobectomy' on page 2."
+      },
+      {
+        "path": "timeline[1].phase",
+        "verdict": "supported",
+        "note": "Prior to index treatment."
+      },
+      {
+        "path": "timeline[1].event_kind",
+        "verdict": "supported",
+        "note": "Appropriate event kind."
+      },
+      {
+        "path": "timeline[1].event",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "timeline[2].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[2].time_point",
+        "verdict": "supported",
+        "note": "At presentation."
+      },
+      {
+        "path": "timeline[2].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "timeline[2].event_kind",
+        "verdict": "supported",
+        "note": "Finding."
+      },
+      {
+        "path": "timeline[2].event",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "timeline[3].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[3].time_point",
+        "verdict": "supported",
+        "note": "Preoperative workup."
+      },
+      {
+        "path": "timeline[3].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "timeline[3].event_kind",
+        "verdict": "supported",
+        "note": "Mixed findings/impressions."
+      },
+      {
+        "path": "timeline[3].event",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "timeline[4].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[4].time_point",
+        "verdict": "supported",
+        "note": "Intraoperative."
+      },
+      {
+        "path": "timeline[4].phase",
+        "verdict": "supported",
+        "note": "Intra-operative phase."
+      },
+      {
+        "path": "timeline[4].event_kind",
+        "verdict": "supported",
+        "note": "Finding."
+      },
+      {
+        "path": "timeline[4].event",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "timeline[5].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[5].time_point",
+        "verdict": "supported",
+        "note": "Intraoperative."
+      },
+      {
+        "path": "timeline[5].phase",
+        "verdict": "supported",
+        "note": "Intra-operative phase."
+      },
+      {
+        "path": "timeline[5].event_kind",
+        "verdict": "supported",
+        "note": "Surgical intervention/decision."
+      },
+      {
+        "path": "timeline[5].event",
+        "verdict": "supported",
+        "note": "Supported on page 2 (also included tracheostomy)."
+      },
+      {
+        "path": "timeline[6].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[6].time_point",
+        "verdict": "supported",
+        "note": "Postoperative."
+      },
+      {
+        "path": "timeline[6].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "timeline[6].event_kind",
+        "verdict": "supported",
+        "note": "Postoperative complication/outcome."
+      },
+      {
+        "path": "timeline[6].event",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "timeline[7].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[7].time_point",
+        "verdict": "supported",
+        "note": "Postoperative."
+      },
+      {
+        "path": "timeline[7].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "timeline[7].event_kind",
+        "verdict": "supported",
+        "note": "Therapeutic decision."
+      },
+      {
+        "path": "timeline[7].event",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "timeline[8].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[8].time_point",
+        "verdict": "supported",
+        "note": "9 months postdiagnosis."
+      },
+      {
+        "path": "timeline[8].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "timeline[8].event_kind",
+        "verdict": "supported",
+        "note": "Imaging finding."
+      },
+      {
+        "path": "timeline[8].event",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "timeline[9].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[9].time_point",
+        "verdict": "supported",
+        "note": "After pulmonary progression."
+      },
+      {
+        "path": "timeline[9].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "timeline[9].event_kind",
+        "verdict": "supported",
+        "note": "Therapeutic decision."
+      },
+      {
+        "path": "timeline[9].event",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "timeline[10].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[10].time_point",
+        "verdict": "supported",
+        "note": "2 months after pazopanib."
+      },
+      {
+        "path": "timeline[10].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "timeline[10].event_kind",
+        "verdict": "supported",
+        "note": "Outcome."
+      },
+      {
+        "path": "timeline[10].event",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "timeline[11].order",
+        "verdict": "supported",
+        "note": "Valid chronological order."
+      },
+      {
+        "path": "timeline[11].time_point",
+        "verdict": "supported",
+        "note": "9 months after starting pazopanib."
+      },
+      {
+        "path": "timeline[11].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "timeline[11].event_kind",
+        "verdict": "supported",
+        "note": "Mixed finding and outcome."
+      },
+      {
+        "path": "timeline[11].event",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].modality",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Ultrasound."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].site",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].findings",
+        "verdict": "supported",
+        "note": "Supported on page 2 ('Ultrasound of the thyroid gland showed a 3.1 cm × 3.67 cm × 3.69 cm hypoechoic, irregular mass with microcalcifications on the right side and no residual thyroid tissue in the left thyroid bed.')."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].from_figure",
+        "verdict": "supported",
+        "note": "From main text on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].modality",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].examination_category",
+        "verdict": "supported",
+        "note": "X-ray maps to Other."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].site",
+        "verdict": "supported",
+        "note": "Chest and lungs."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 2A caption on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[1].from_figure",
+        "verdict": "supported",
+        "note": "From Figure 2A caption."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].modality",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to CT."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].site",
+        "verdict": "supported",
+        "note": "Chest and lungs."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 2B caption on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[2].from_figure",
+        "verdict": "supported",
+        "note": "From Figure 2B caption."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].modality",
+        "verdict": "supported",
+        "note": "Supported by Figure 2C caption on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].examination_category",
+        "verdict": "supported",
+        "note": "X-ray maps to Other."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].site",
+        "verdict": "supported",
+        "note": "Chest and lungs."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 2C caption and text on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].from_figure",
+        "verdict": "supported",
+        "note": "From Figure 2C caption."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[4].modality",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[4].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to CT."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[4].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[4].site",
+        "verdict": "supported",
+        "note": "Chest and lungs."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[4].findings",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[4].from_figure",
+        "verdict": "supported",
+        "note": "From text on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].specimen",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Cytology."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[0].findings",
+        "verdict": "supported",
+        "note": "Supported on page 2; purely descriptive findings separated from diagnostic impression."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[1].specimen",
+        "verdict": "supported",
+        "note": "Supported by Figure 1A caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[1].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Cytology."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[1].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[1].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 1A caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[2].specimen",
+        "verdict": "supported",
+        "note": "Supported by Figure 1B caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[2].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Cytology."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[2].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[2].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 1B caption and text on page 2 (caption says 'single neoplastic cells with spindle shape contain hyperchromatic nuclei', text says 'scant granular to dense cytoplasm')."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].specimen",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].method",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].findings",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[0].from_figure",
+        "verdict": "supported",
+        "note": "From main text on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].specimen",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].method",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].findings",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[1].from_figure",
+        "verdict": "supported",
+        "note": "From main text on pages 2 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].specimen",
+        "verdict": "supported",
+        "note": "Supported by Figure 1C caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].method",
+        "verdict": "supported",
+        "note": "Supported by Figure 1C caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].findings",
+        "verdict": "supported",
+        "note": "Supported by Figure 1C caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].from_figure",
+        "verdict": "supported",
+        "note": "From Figure 1C caption."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 1, 2, and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].result",
+        "verdict": "supported",
+        "note": "Supported on pages 1, 2, and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[0].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].marker",
+        "verdict": "supported",
+        "note": "Supported by Figure 1D caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].result",
+        "verdict": "supported",
+        "note": "Supported by Figure 1D caption on page 2."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[1].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].result",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[2].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].result",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[3].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].result",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[4].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].marker",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].result",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[5].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].marker",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].marker",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].marker",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Pathology."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].phase",
+        "verdict": "supported",
+        "note": "Post-treatment surgical specimen."
+      },
+      {
+        "path": "diagnostic_assessment.molecular",
+        "verdict": "not_reported_ok",
+        "note": "No molecular or genetic testing reported."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].test",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].examination_category",
+        "verdict": "supported",
+        "note": "Correctly mapped to Laboratory Testing."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].value",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].unit",
+        "verdict": "not_reported_ok",
+        "note": "No numeric unit reported."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].interpretation",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.laboratory[0].phase",
+        "verdict": "supported",
+        "note": "Pre-treatment phase."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[0].stage_of_workup",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[0].impression",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 2."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[1].stage_of_workup",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[1].impression",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[0].entity",
+        "verdict": "supported",
+        "note": "Supported throughout the report."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[0].challenge",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_challenges[1].challenge",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "diagnostic_assessment.final_diagnosis.subtype",
+        "verdict": "supported",
+        "note": "Supported on page 3 ('primary thyroid fibrosarcoma')."
+      },
+      {
+        "path": "diagnostic_assessment.final_diagnosis.variant",
+        "verdict": "not_reported_ok",
+        "note": "No specific histological variant beyond high-grade / primary thyroid fibrosarcoma is reported."
+      },
+      {
+        "path": "diagnostic_assessment.final_diagnosis.metastatic_sites",
+        "verdict": "supported",
+        "note": "Supported on pages 1, 2, and 3 (lung metastasis / multiple pulmonary nodules)."
+      },
+      {
+        "path": "diagnostic_assessment.staging_and_risk.tnm",
+        "verdict": "not_reported_ok",
+        "note": "TNM staging is not reported."
+      },
+      {
+        "path": "diagnostic_assessment.staging_and_risk.stage",
+        "verdict": "not_reported_ok",
+        "note": "Stage is not reported."
+      },
+      {
+        "path": "diagnostic_assessment.staging_and_risk.risk_category",
+        "verdict": "not_reported_ok",
+        "note": "Risk category is not reported."
+      },
+      {
+        "path": "therapeutic_intervention[0].type",
+        "verdict": "supported",
+        "note": "Surgery."
+      },
+      {
+        "path": "therapeutic_intervention[0].detail",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "therapeutic_intervention[0].dose_or_extent",
+        "verdict": "supported",
+        "note": "Supported on page 2."
+      },
+      {
+        "path": "therapeutic_intervention[0].sessions",
+        "verdict": "not_reported_ok",
+        "note": "Not applicable/reported."
+      },
+      {
+        "path": "therapeutic_intervention[0].rationale",
+        "verdict": "missed",
+        "report_quote": "Intraoperative findings revealed extensive invasion of the right thyroid mass involving the trachea and the recurrent laryngeal nerve, necessitating tracheal resection and repair with tracheostomy.",
+        "note": "The report explicitly states the rationale for tracheal resection and repair with tracheostomy was extensive invasion involving the trachea and recurrent laryngeal nerve."
+      },
+      {
+        "path": "therapeutic_intervention[0].phase",
+        "verdict": "supported",
+        "note": "Intra-operative phase."
+      },
+      {
+        "path": "therapeutic_intervention[1].type",
+        "verdict": "supported",
+        "note": "Radiotherapy."
+      },
+      {
+        "path": "therapeutic_intervention[1].detail",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "therapeutic_intervention[1].dose_or_extent",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "therapeutic_intervention[1].sessions",
+        "verdict": "not_reported_ok",
+        "note": "Number of radiotherapy fractions/sessions is not reported."
+      },
+      {
+        "path": "therapeutic_intervention[1].rationale",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "therapeutic_intervention[1].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "therapeutic_intervention[2].type",
+        "verdict": "supported",
+        "note": "Chemotherapy."
+      },
+      {
+        "path": "therapeutic_intervention[2].detail",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "therapeutic_intervention[2].dose_or_extent",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "therapeutic_intervention[2].sessions",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "therapeutic_intervention[2].rationale",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "therapeutic_intervention[2].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "therapeutic_intervention[3].type",
+        "verdict": "supported",
+        "note": "Targeted therapy (tyrosine kinase inhibitor)."
+      },
+      {
+        "path": "therapeutic_intervention[3].detail",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "therapeutic_intervention[3].dose_or_extent",
+        "verdict": "not_reported_ok",
+        "note": "Dose of pazopanib is not reported."
+      },
+      {
+        "path": "therapeutic_intervention[3].sessions",
+        "verdict": "not_reported_ok",
+        "note": "Sessions are not reported."
+      },
+      {
+        "path": "therapeutic_intervention[3].rationale",
+        "verdict": "supported",
+        "note": "Supported on pages 1 and 3."
+      },
+      {
+        "path": "therapeutic_intervention[3].phase",
+        "verdict": "supported",
+        "note": "Post-treatment phase."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[0].assessment",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[0].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[1].assessment",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[1].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[2].assessment",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[2].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[3].assessment",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.outcomes[3].result",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.follow_up_duration",
+        "verdict": "supported",
+        "note": "Supported by page 1 ('within 2 years after treatment initiation') and page 3 ('At 9 months postdiagnosis... disease progression occurred 9 months after starting [pazopanib]... passed away 3 months after the recurrence', totaling ~21 months)."
+      },
+      {
+        "path": "follow_up_and_outcomes.adverse_events",
+        "verdict": "supported",
+        "note": "Supported on pages 2 and 3."
+      },
+      {
+        "path": "follow_up_and_outcomes.adherence_tolerability",
+        "verdict": "not_reported_ok",
+        "note": "Adherence and tolerability are not reported."
+      },
+      {
+        "path": "patient_perspective",
+        "verdict": "not_reported_ok",
+        "note": "Patient perspective is not reported."
+      },
+      {
+        "path": "source_inconsistencies[0].issue",
+        "verdict": "supported",
+        "note": "Describes the timing statements in the abstract and case presentation (though 9 months postdiagnosis + 9 months after starting pazopanib + 3 months after recurrence = 21 months, which is consistent with 'within 2 years', the two statements themselves are accurately represented from the text)."
+      },
+      {
+        "path": "source_inconsistencies[0].statement_1",
+        "verdict": "supported",
+        "note": "Supported on page 1."
+      },
+      {
+        "path": "source_inconsistencies[0].statement_2",
+        "verdict": "supported",
+        "note": "Supported on page 3."
+      }
+    ],
+    "anchor_problems": [
+      {
+        "path": "article.year.src",
+        "problem": "Quote has minor spelling differences from the report: 'Copyright © 2025 Pichaya Chamnanjev et al.' vs report 'Copyright © 2025 Phichaya Chamnanvej et al.'."
+      },
+      {
+        "path": "article.ethics_approval.src",
+        "problem": "Quote includes ', Thailand' which is not in the verbatim Ethics Statement sentence on page 4 ('...Mahidol University (Ethical Approval Number MURA2024/217).')."
+      },
+      {
+        "path": "patient_information.age.src",
+        "problem": "Quote starts with 'The patient was an 87-year-old female...', whereas page 1 verbatim states 'We report the case of an 87-year-old female...'."
+      },
+      {
+        "path": "patient_information.sex.src",
+        "problem": "Quote states 'The patient was an 87-year-old female', whereas page 1 verbatim states 'We report the case of an 87-year-old female'."
+      },
+      {
+        "path": "patient_information.past_interventions.src",
+        "problem": "Non-contiguous quote omitting 'presented with a rapidly enlarging mass in the right thyroid.' between the two quoted segments."
+      },
+      {
+        "path": "clinical_findings[0].src",
+        "problem": "Quote starts with 'Physical examination revealed...', whereas page 2 verbatim states 'Examination revealed...'."
+      },
+      {
+        "path": "timeline[2].src",
+        "problem": "Quote starts with 'Physical examination revealed...', whereas page 2 verbatim states 'Examination revealed...'."
+      },
+      {
+        "path": "timeline[3].src",
+        "problem": "Page is given as 2, but the verbatim quote 'Fine-needle aspiration biopsy (FNAB) was performed, and cytology indicated Bethesda VI for anaplastic thyroid carcinoma.' is on page 1 (Abstract)."
+      },
+      {
+        "path": "timeline[9].src",
+        "problem": "Quote omits 'administration of ' ('The treatment was changed to administration of pazopanib, resulting in dramatic improvement of lung metastasis.')."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[0].src",
+        "problem": "The quote is from page 1 ('Ultrasound revealed an ill-defined hypoechoic mass measuring 4 cm on the right thyroid.'), not page 2, and does not anchor the extracted page 2 findings ('Ultrasound of the thyroid gland showed a 3.1 cm × 3.67 cm × 3.69 cm hypoechoic, irregular mass with microcalcifications on the right side and no residual thyroid tissue in the left thyroid bed.')."
+      },
+      {
+        "path": "diagnostic_assessment.imaging[3].src",
+        "problem": "Capitalization difference in quote: 'Chest X-ray after treatment...' vs verbatim 'chest X-ray after treatment...' in Figure 2C caption."
+      },
+      {
+        "path": "diagnostic_assessment.cytology[2].src",
+        "problem": "Quote 'Papanicolaou stain, 200×: single neoplastic cells with scant cytoplasm and hyperchromatic nuclei.' is not verbatim from page 2 Figure 1B caption ('Papanicolaou stain, 200×: single neoplastic cells with spindle shape contain hyperchromatic nuclei.')."
+      },
+      {
+        "path": "diagnostic_assessment.histopathology[2].src",
+        "problem": "Quote starts with 'Pathologic: (C)...' whereas verbatim Figure 1 caption on page 2 says 'Pathology: (C)...'."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[6].src",
+        "problem": "Quote uses ellipsis 'the absence of ... muscle markers (desmin, smooth muscle heavy chain, caldesmon)'."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[7].src",
+        "problem": "Quote uses ellipsis 'the absence of ... muscle markers (desmin, smooth muscle heavy chain, caldesmon)'."
+      },
+      {
+        "path": "diagnostic_assessment.immunohistochemistry[8].src",
+        "problem": "Quote uses ellipsis 'the absence of ... muscle markers (desmin, smooth muscle heavy chain, caldesmon)'."
+      },
+      {
+        "path": "diagnostic_assessment.diagnostic_impressions[0].src",
+        "problem": "Page is given as 2, but the verbatim quote 'cytology indicated Bethesda VI for anaplastic thyroid carcinoma.' is on page 1 (Abstract)."
+      },
+      {
+        "path": "diagnostic_assessment.differential_diagnosis[0].src",
+        "problem": "Quote says 'with only very few cases having been reported', whereas page 1 verbatim says 'with only very few cases have been reported'."
+      }
+    ],
+    "additional_source_inconsistencies": [
+      {
+        "issue": "Reported size of the right thyroid mass differs across physical examination, abstract ultrasound, case presentation ultrasound, and gross pathology.",
+        "statement_1": "Page 1 Abstract: 'Ultrasound revealed an ill-defined hypoechoic mass measuring 4 cm on the right thyroid.'",
+        "statement_2": "Page 2 Case Presentation: 'Examination revealed a firm, fixed 1.5 cm nodule in the right thyroid lobe...' and 'Ultrasound of the thyroid gland showed a 3.1 cm × 3.67 cm × 3.69 cm hypoechoic, irregular mass...' and 'Gross examination revealed a 4.7 cm ill-defined mass...'."
+      },
+      {
+        "issue": "Reported size of the pulmonary nodules on chest CT differs between the Case Presentation text and Figure 2B caption.",
+        "statement_1": "Page 2 Case Presentation: 'A chest X-ray (Figure 2A) and computed tomography (CT) scan of the chest (Figure 2B) demonstrated multiple pulmonary nodules, with the largest measuring 0.5 cm.'",
+        "statement_2": "Page 3 Figure 2B caption: '(B) CT chest: multiple pulmonary nodules and subpleural masses/nodules in both lungs, ranging from 0.3 to 3 cm in size'"
+      }
+    ],
+    "summary": {
+      "n_checked": 236,
+      "contradicted": 0,
+      "missed": 1,
+      "not_reported_ok": 17,
+      "supported": 218,
+      "unsupported": 0
+    },
+    "action": "accept",
+    "model_summary": {
+      "n_checked": 225,
+      "supported": 208,
+      "unsupported": 0,
+      "contradicted": 0,
+      "missed": 1,
+      "not_reported_ok": 16
+    },
+    "summary_source": "code",
+    "validation_warnings": [
+      {
+        "code": "P3_SUMMARY_RECOMPUTED",
+        "message": "Model summary differs from field verdicts; summary computed by code.",
+        "differences": {
+          "n_checked": {
+            "model": 225,
+            "computed": 236
+          },
+          "not_reported_ok": {
+            "model": 16,
+            "computed": 17
+          },
+          "supported": {
+            "model": 208,
+            "computed": 218
+          }
+        }
+      }
+    ]
+  },
+  "P4": {
+    "pathway_nodes": {
+      "diagnosis": {
+        "value": true,
+        "basis": "Documented via thyroid ultrasound, preoperative FNAB cytology (Bethesda VI, initially suggesting anaplastic thyroid carcinoma), and postoperative histopathology and immunohistochemistry (positive for SMA; negative for TTF-1, PAX8, thyroglobulin, AE1/AE3, desmin, smooth muscle heavy chain, caldesmon) establishing primary thyroid fibrosarcoma."
+      },
+      "risk_assessment": {
+        "value": true,
+        "basis": "Documented via local extent and invasion (4.7 cm mass with invasion of capsule, strap muscles, trachea, and recurrent laryngeal nerve; lymphatic, vascular, and perineural invasion; high mitotic activity 8/10 HPF), absence of cervical lymphadenopathy on exam, and distant metastases (multiple pulmonary nodules on chest X-ray and CT)."
+      },
+      "treatment_decision": {
+        "value": true,
+        "basis": "Documented surgical management (total thyroidectomy with tracheal resection and repair), postoperative radiotherapy (3000 CGy), adjuvant chemotherapy (3 cycles of ifosfamide), and subsequent systemic targeted therapy (pazopanib) upon pulmonary progression."
+      },
+      "response_assessment": {
+        "value": true,
+        "basis": "Documented serial imaging and clinical outcomes: progression of pulmonary nodules on CT at 9 months postdiagnosis, marked reduction in pulmonary nodule size on chest X-ray 2 months after starting pazopanib, subsequent recurrence/progression with a new 3 cm right neck mass and enlarging pulmonary nodules at 9 months on pazopanib, and death due to respiratory failure 3 months later."
+      }
+    },
+    "modalities": {
+      "imaging": {
+        "value": true,
+        "basis": "Ultrasound of the thyroid gland, pre- and post-treatment chest X-rays, and pre-treatment and follow-up chest CT scans are documented."
+      },
+      "cytology": {
+        "value": true,
+        "basis": "Preoperative fine-needle aspiration biopsy (FNAB) with Papanicolaou stain findings and Bethesda VI classification is documented."
+      },
+      "histopathology": {
+        "value": true,
+        "basis": "Gross and microscopic examination of the surgical thyroid specimen (H&E stain) and an extensive immunohistochemistry panel are documented."
+      },
+      "laboratory": {
+        "value": true,
+        "basis": "Pre-treatment thyroid function tests are documented as normal."
+      },
+      "molecular": {
+        "value": false,
+        "basis": "No molecular or genetic testing is reported in the record."
+      }
+    },
+    "temporal": {
+      "score": 2,
+      "basis": "Events are ordered with explicit time markers across the clinical course, including left lobectomy (~30 years prior), presentation/preoperative workup, surgery, 9 months postdiagnosis (CT progression), 2 months after pazopanib initiation (response), 9 months after pazopanib initiation (progression/recurrence), and death 3 months after recurrence."
+    },
+    "decision_outcome": {
+      "score": 2,
+      "basis": "Multiple management decisions (total thyroidectomy with tracheal resection, adjuvant radiotherapy and ifosfamide, switch to pazopanib) and their specific clinical and radiological outcomes (postoperative complications, progression at 9 months, response at 2 months on pazopanib, progression at 9 months on pazopanib, and death) are clearly documented."
+    },
+    "limitations": [
+      "Formal TNM staging and ATA risk category are not reported.",
+      "Specific quantitative laboratory values (e.g., TSH, free T4, thyroglobulin levels) are not provided.",
+      "Dosing and administration schedule for ifosfamide and pazopanib are not reported.",
+      "Molecular profiling was not performed.",
+      "Minor inconsistency in the source text regarding overall survival timeframe (abstract states within 2 years; text details intervals totaling ~21 months)."
+    ]
+  },
+  "P5": {
+    "probes": [
+      {
+        "decision_point": "diagnosis",
+        "sufficient": false,
+        "key_evidence": [
+          "87-year-old female with a rapidly enlarging, firm, fixed right thyroid mass",
+          "Thyroid ultrasound showing an irregular hypoechoic mass with microcalcifications",
+          "Chest CT demonstrating multiple bilateral pulmonary nodules and subpleural masses",
+          "Fine-needle aspiration cytology showing neoplastic cells with oval to irregular hyperchromatic spindle-to-pleomorphic nuclei and scant granular cytoplasm"
+        ],
+        "missing": [
+          "Histopathological evaluation (core needle biopsy or surgical specimen)",
+          "Immunohistochemical staining (e.g., PAX8, TTF-1, thyroglobulin, calcitonin, cytokeratins)",
+          "Serum tumor markers (e.g., calcitonin, CEA, thyroglobulin)"
+        ],
+        "reasoning": "While the clinical presentation and cytology confirm a high-grade or poorly differentiated neoplasm with distant metastases, spindle-to-pleomorphic cells on FNA are non-specific and can represent anaplastic thyroid carcinoma, medullary thyroid carcinoma, sarcoma, or metastasis to the thyroid. Definitive diagnosis requires tissue histology and immunohistochemistry to establish the exact tumor lineage and guide appropriate management."
+      },
+      {
+        "decision_point": "treatment_decision",
+        "sufficient": true,
+        "key_evidence": [
+          "87-year-old female with significant comorbidities (coronary artery disease, hypertension, type 2 diabetes) and prior left lobectomy",
+          "Rapidly enlarging, firm, fixed right thyroid mass measuring ~3.7-4 cm on ultrasound with irregular borders and microcalcifications",
+          "Fine-needle aspiration cytology showing malignant spindle-to-pleomorphic neoplastic cells",
+          "Chest CT demonstrating multiple bilateral pulmonary nodules up to 3 cm consistent with distant metastases"
+        ],
+        "missing": [
+          "Core needle biopsy or immunocytochemistry to definitively distinguish anaplastic thyroid carcinoma from medullary carcinoma, sarcoma, or metastasis",
+          "Neck CT to evaluate local invasion into the trachea, esophagus, or great vessels",
+          "Molecular profiling (e.g., BRAF V600E status) and formal performance status assessment"
+        ],
+        "reasoning": "The combination of a rapidly growing fixed thyroid mass, malignant spindle-to-pleomorphic cytology, and multiple bilateral pulmonary metastases in an 87-year-old patient with significant comorbidities provides sufficient clinical evidence of stage IV aggressive thyroid malignancy to justify an initial treatment decision (such as palliative care, biopsy/completion thyroidectomy for definitive tissue diagnosis, or airway management). While tissue immunophenotyping and cross-sectional neck imaging would help refine targeted or surgical options, the existing workup is adequate to determine the overarching therapeutic direction."
+      },
+      {
+        "decision_point": "prognosis",
+        "sufficient": true,
+        "key_evidence": [
+          "Advanced patient age (87 years old) with comorbidities (type 2 diabetes, hypertension, coronary artery disease)",
+          "Rapidly enlarging 4.7 cm thyroid mass with local invasion into the strap muscles and trachea requiring tracheal resection",
+          "Histopathology demonstrating an aggressive spindle cell neoplasm with necrosis, high mitotic activity (8/10 HPF), and lymphatic, vascular, and perineural invasion",
+          "Chest CT showing multiple bilateral pulmonary nodules and subpleural masses (up to 3 cm) consistent with distant metastasis"
+        ],
+        "missing": [
+          "Immunohistochemistry results to distinguish anaplastic thyroid carcinoma from primary thyroid sarcoma",
+          "Molecular profiling (e.g., BRAF V600E status) to assess eligibility for targeted systemic therapies"
+        ],
+        "reasoning": "Despite the absence of immunohistochemical confirmation of the exact tumor lineage (e.g., sarcomatoid anaplastic thyroid carcinoma versus primary sarcoma), the clinical and pathological features unequivocally indicate a high-grade, stage IV malignancy with distant pulmonary metastases. In an 87-year-old patient with significant comorbidities, local tracheal invasion, and widespread metastatic disease, there is sufficient evidence to establish a dismal prognosis."
+      }
+    ]
+  },
+  "gate2": {
+    "status": "review",
+    "rss": 8,
+    "rss_components": {
+      "c_pathway": 2,
+      "c_modality": 2,
+      "c_temporal": 2,
+      "c_decision_outcome": 2,
+      "c_fidelity": 0
+    },
+    "threshold": 6,
+    "rules": {
+      "final_diagnosis_present": true,
+      "investigations_present": true,
+      "timeline_present": true,
+      "fidelity_accept": false,
+      "anchor_problems_absent": false,
+      "anchors_verified": false
+    },
+    "passed_decision_points": [
+      "treatment_decision",
+      "prognosis"
+    ],
+    "fidelity_verdict_counts": {
+      "contradicted": 0,
+      "missed": 1,
+      "not_reported_ok": 17,
+      "supported": 218,
+      "unsupported": 0
+    },
+    "reason": "Gate 2 not passed; inspect rules, RSS components and probes; no automatic repair"
+  },
+  "anchors": [
+    {
+      "path": "$.article.title",
+      "page": "1",
+      "quote": "Thyroid Fibrosarcoma as a Rare Differential Diagnosis of Anaplastic Thyroid Cancer: A Case Report",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.article.journal",
+      "page": "1",
+      "quote": "Wiley Case Reports in Endocrinology",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 5
+    },
+    {
+      "path": "$.article.year",
+      "page": "1",
+      "quote": "Copyright © 2025 Pichaya Chamnanjev et al.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 7
+    },
+    {
+      "path": "$.article.doi",
+      "page": "1",
+      "quote": "https://doi.org/10.1155/crie/6675175",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 1
+    },
+    {
+      "path": "$.article.ethics_approval",
+      "page": "4",
+      "quote": "This study was approved by the Human Research Ethics Committee of the Faculty of Medicine Ramathibodi Hospital, Mahidol University, Thailand (Ethical Approval Number MURA2024/217).",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 24
+    },
+    {
+      "path": "$.article.informed_consent",
+      "page": "4",
+      "quote": "Written informed consent for publication has been obtained from the next of kin.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 13
+    },
+    {
+      "path": "$.patient_information.age",
+      "page": "1",
+      "quote": "The patient was an 87-year-old female with a history of left thyroid nodule who underwent a left lobectomy",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 18
+    },
+    {
+      "path": "$.patient_information.sex",
+      "page": "1",
+      "quote": "The patient was an 87-year-old female",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 6
+    },
+    {
+      "path": "$.patient_information.presenting_concern",
+      "page": "1",
+      "quote": "She presented with a rapidly growing mass on the right thyroid gland.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 12
+    },
+    {
+      "path": "$.patient_information.symptoms",
+      "page": "1",
+      "quote": "She presented with a rapidly growing mass on the right thyroid gland.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 12
+    },
+    {
+      "path": "$.patient_information.medical_history",
+      "page": "2",
+      "quote": "An 87-year-old woman with a history of type 2 diabetes mellitus, hypertension, coronary artery disease",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 15
+    },
+    {
+      "path": "$.patient_information.past_interventions",
+      "page": "2",
+      "quote": "a left lobectomy for a benign thyroid nodule over 30 years ago. She had been on levothyroxine replacement therapy following the lobectomy.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 22
+    },
+    {
+      "path": "$.clinical_findings[0]",
+      "page": "2",
+      "quote": "Physical examination revealed a firm, fixed 1.5 cm nodule in the right thyroid lobe without cervical lymphadenopathy.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.clinical_findings[1]",
+      "page": "2",
+      "quote": "Laboratory investigations showed normal thyroid function.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.timeline[0]",
+      "page": "2",
+      "quote": "a left lobectomy for a benign thyroid nodule over 30 years ago.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.timeline[1]",
+      "page": "2",
+      "quote": "She had been on levothyroxine replacement therapy following the lobectomy.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 10
+    },
+    {
+      "path": "$.timeline[2]",
+      "page": "2",
+      "quote": "Physical examination revealed a firm, fixed 1.5 cm nodule in the right thyroid lobe without cervical lymphadenopathy.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 17
+    },
+    {
+      "path": "$.timeline[3]",
+      "page": "2",
+      "quote": "Fine-needle aspiration biopsy (FNAB) was performed, and cytology indicated Bethesda VI for anaplastic thyroid carcinoma.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 15
+    },
+    {
+      "path": "$.timeline[4]",
+      "page": "2",
+      "quote": "Intraoperative findings revealed extensive invasion of the right thyroid mass involving the trachea and the recurrent laryngeal nerve",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 18
+    },
+    {
+      "path": "$.timeline[5]",
+      "page": "2",
+      "quote": "A total thyroidectomy was performed. Intraoperative findings revealed extensive invasion of the right thyroid mass involving the trachea",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 18
+    },
+    {
+      "path": "$.timeline[6]",
+      "page": "2",
+      "quote": "Post-operative complications included subcutaneous emphysema and dyspnea.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 7
+    },
+    {
+      "path": "$.timeline[7]",
+      "page": "3",
+      "quote": "The patient underwent postoperative radiotherapy with a total dose of 3000 CGy and received three cycles of chemotherapy with Ifosfamide",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 20
+    },
+    {
+      "path": "$.timeline[8]",
+      "page": "3",
+      "quote": "At 9 months postdiagnosis, follow-up CT imaging demonstrated progression, with an increase in both the size and number of pulmonary nodules.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 21
+    },
+    {
+      "path": "$.timeline[9]",
+      "page": "1",
+      "quote": "The treatment was changed to pazopanib, resulting in dramatic improvement of lung metastasis.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 13
+    },
+    {
+      "path": "$.timeline[10]",
+      "page": "3",
+      "quote": "pazopanib, a tyrosine kinase inhibitor, was administered, resulting in a marked reduction in the size of the pulmonary nodules after 2 months",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 22
+    },
+    {
+      "path": "$.timeline[11]",
+      "page": "3",
+      "quote": "disease progression occurred 9 months after starting, marked by the development of a new right neck mass (3 cm) and further enlargement of the pulmonary nodules.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 26
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[0]",
+      "page": "2",
+      "quote": "Ultrasound revealed an ill-defined hypoechoic mass measuring 4 cm on the right thyroid.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 13
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[1]",
+      "page": "3",
+      "quote": "Chest X-ray: multiple pulmonary nodules of varying sizes in both lungs",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[2]",
+      "page": "3",
+      "quote": "CT chest: multiple pulmonary nodules and subpleural masses/nodules in both lungs, ranging from 0.3 to 3 cm in size",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 19
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[3]",
+      "page": "3",
+      "quote": "Chest X-ray after treatment with pazopanib: decreasing in size of all multiple pulmonary nodules",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.diagnostic_assessment.imaging[4]",
+      "page": "3",
+      "quote": "follow-up CT imaging demonstrated progression, with an increase in both the size and number of pulmonary nodules.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.cytology[0]",
+      "page": "2",
+      "quote": "scattered single and loose groups of neoplastic cells with oval to irregular hyperchromatic spindle to pleomorphic nuclei, and scant granular to dense cytoplasm",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 23
+    },
+    {
+      "path": "$.diagnostic_assessment.cytology[1]",
+      "page": "2",
+      "quote": "Cytology: (A) Papanicolaou stain, 100×: loosely cohesive group of neoplastic cells with spindle shape",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.diagnostic_assessment.cytology[2]",
+      "page": "2",
+      "quote": "Papanicolaou stain, 200×: single neoplastic cells with scant cytoplasm and hyperchromatic nuclei.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[0]",
+      "page": "2",
+      "quote": "The surgical specimen consisted of a 5 cm × 5 cm × 3.4 cm thyroid gland, weighing 54.6 g.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 19
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[1]",
+      "page": "2",
+      "quote": "Microscopic examination presented infiltrative atypical spindle cells with moderate pleomorphism arranged in the fascicle with foci of tumor necrosis.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 19
+    },
+    {
+      "path": "$.diagnostic_assessment.histopathology[2]",
+      "page": "2",
+      "quote": "Pathologic: (C) H&E stain, 200×: atypical spindle cells are arranged in a short fascicle",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 14
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[0]",
+      "page": "1",
+      "quote": "Immunohistochemical staining showed positivity for smooth muscle actin (SMA)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[1]",
+      "page": "2",
+      "quote": "immunohistochemistry, 200×: positive staining for smooth muscle actin (SMA) in tumor cells.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[2]",
+      "page": "3",
+      "quote": "The tumor cells were negative for thyroid-specific markers, such as transcription factor 1 (TTF-1)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[3]",
+      "page": "3",
+      "quote": "The tumor cells were negative for thyroid-specific markers, such as transcription factor 1 (TTF-1), paired-box gene 8 (PAX8)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 18
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[4]",
+      "page": "3",
+      "quote": "The tumor cells were negative for thyroid-specific markers, such as transcription factor 1 (TTF-1), paired-box gene 8 (PAX8), and thyroglobulin",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 20
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[5]",
+      "page": "3",
+      "quote": "the absence of epithelium markers (AE1/AE3)",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[6]",
+      "page": "3",
+      "quote": "the absence of ... muscle markers (desmin, smooth muscle heavy chain, caldesmon)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[7]",
+      "page": "3",
+      "quote": "the absence of ... muscle markers (desmin, smooth muscle heavy chain, caldesmon)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.immunohistochemistry[8]",
+      "page": "3",
+      "quote": "the absence of ... muscle markers (desmin, smooth muscle heavy chain, caldesmon)",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 12
+    },
+    {
+      "path": "$.diagnostic_assessment.laboratory[0]",
+      "page": "2",
+      "quote": "Laboratory investigations showed normal thyroid function.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 6
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[0]",
+      "page": "2",
+      "quote": "cytology indicated Bethesda VI for anaplastic thyroid carcinoma.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 8
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_impressions[1]",
+      "page": "3",
+      "quote": "These findings are consistent with the diagnosis of primary thyroid fibrosarcoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.diagnostic_assessment.differential_diagnosis[0]",
+      "page": "1",
+      "quote": "Thyroid gland fibrosarcomas are very rare tumors, with only very few cases having been reported in the literature. Their similarity to anaplastic thyroid cancer poses a diagnostic challenge",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 28
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[0]",
+      "page": "1",
+      "quote": "Their similarity to anaplastic thyroid cancer poses a diagnostic challenge, often leading to misdiagnosis.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 14
+    },
+    {
+      "path": "$.diagnostic_assessment.diagnostic_challenges[1]",
+      "page": "3",
+      "quote": "IHC is essential for accurate differential diagnosis, especially when routine histologic examination cannot distinguish between these malignancies.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 17
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis",
+      "page": "3",
+      "quote": "These findings are consistent with the diagnosis of primary thyroid fibrosarcoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis.subtype",
+      "page": "3",
+      "quote": "These findings are consistent with the diagnosis of primary thyroid fibrosarcoma",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 11
+    },
+    {
+      "path": "$.diagnostic_assessment.final_diagnosis.metastatic_sites",
+      "page": "1",
+      "quote": "However, the disease progressed with lung metastasis.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 7
+    },
+    {
+      "path": "$.diagnostic_assessment.staging_and_risk",
+      "page": "3",
+      "quote": "At 9 months postdiagnosis, follow-up CT imaging demonstrated progression",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.therapeutic_intervention[0]",
+      "page": "2",
+      "quote": "A total thyroidectomy was performed. Intraoperative findings revealed extensive invasion of the right thyroid mass involving the trachea",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 18
+    },
+    {
+      "path": "$.therapeutic_intervention[1]",
+      "page": "3",
+      "quote": "The patient underwent postoperative radiotherapy with a total dose of 3000 CGy",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 12
+    },
+    {
+      "path": "$.therapeutic_intervention[2]",
+      "page": "3",
+      "quote": "received three cycles of chemotherapy with Ifosfamide, which was administered as adjuvant therapy for advanced, unresectable, or metastatic disease.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 19
+    },
+    {
+      "path": "$.therapeutic_intervention[3]",
+      "page": "3",
+      "quote": "Consequently, pazopanib, a tyrosine kinase inhibitor, was administered",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 8
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[0]",
+      "page": "3",
+      "quote": "follow-up CT imaging demonstrated progression, with an increase in both the size and number of pulmonary nodules.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 17
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[1]",
+      "page": "3",
+      "quote": "resulting in a marked reduction in the size of the pulmonary nodules after 2 months",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 15
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[2]",
+      "page": "3",
+      "quote": "marked by the development of a new right neck mass (3 cm) and further enlargement of the pulmonary nodules.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 19
+    },
+    {
+      "path": "$.follow_up_and_outcomes.outcomes[3]",
+      "page": "3",
+      "quote": "The patient passed away 3 months after the recurrence due to respiratory failure.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 13
+    },
+    {
+      "path": "$.follow_up_and_outcomes.follow_up_duration",
+      "page": "1",
+      "quote": "patient passed away within 2 years after treatment initiation.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 9
+    },
+    {
+      "path": "$.follow_up_and_outcomes.adverse_events",
+      "page": "2",
+      "quote": "Post-operative complications included subcutaneous emphysema and dyspnea.",
+      "page_text_available": true,
+      "verified": false,
+      "quote_words": 7
+    },
+    {
+      "path": "$.source_inconsistencies[0].statement_1",
+      "page": "1",
+      "quote": "the disease continued to progress, and patient passed away within 2 years after treatment initiation.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 15
+    },
+    {
+      "path": "$.source_inconsistencies[0].statement_2",
+      "page": "3",
+      "quote": "The patient passed away 3 months after the recurrence due to respiratory failure.",
+      "page_text_available": true,
+      "verified": true,
+      "quote_words": 13
+    }
+  ],
+  "program_checks": []
+}

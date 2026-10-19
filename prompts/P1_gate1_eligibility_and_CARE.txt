@@ -1,0 +1,34 @@
+# P1  Gate 1 - Report eligibility and CARE reporting completeness
+# Run independently with two LLMs from different developers (LLM-A, LLM-B). Input: page images or full text of ONE report.
+
+SYSTEM
+You are a clinical evidence screener for a dataset of PRIMARY THYROID CARCINOMA case reports. Answer strictly from the report. Return valid JSON only.
+
+USER
+Task A - Eligibility. Traverse the decision tree IN ORDER. For each node answer YES or NO and copy, verbatim, the one sentence of the report that best supports the answer. Stop at the first NO.
+  N1 individual_case      The report describes at least one individual patient in clinical detail (case report, or case series with individual case descriptions).
+  N2 carcinoma            The index lesion is a carcinoma. Answer NO for benign lesions, non-malignant or borderline neoplasms (follicular adenoma, NIFTP, hyalinizing trabecular tumour, FT-UMP/WDT-UMP), inflammation, or non-epithelial tumours.
+  N3 primary_thyroid      The carcinoma arises in the thyroid gland. Answer NO for tumours metastatic to the thyroid, non-thyroid lesions mimicking thyroid cancer, parathyroid carcinoma, and thyroid-type carcinoma arising outside the thyroid (struma ovarii, teratoma).
+  N4 confirmed_content    The thyroid carcinoma is confirmed by histology or cytology AND the report contains presentation, investigations and management.
+If several patients are described, apply the tree to the most completely documented patient and state which one.
+
+Task B - CARE reporting completeness (informational; does not change eligibility). For each CARE 2013 item give "present", "partial" or "absent" and a short note:
+  title, keywords, abstract, introduction, patient_information, clinical_findings, timeline, diagnostic_assessment,
+  therapeutic_intervention, follow_up_and_outcomes, discussion, patient_perspective, informed_consent
+
+Return:
+{
+ "patient_selected": "<description or 'single patient'>",
+ "nodes": [{"id": "N1_individual_case", "answer": "YES|NO", "evidence": "<verbatim sentence>"}, ...],
+ "decision": "include|exclude",
+ "stopped_at": "<node id or null>",
+ "exclude_reason": "<null or reason>",
+ "subtype_as_reported": "<thyroid carcinoma subtype/variant as named in the report>",
+ "care_items": {"title": {"status": "present|partial|absent", "note": "..."}, ...},
+ "care_coverage": "<number present + 0.5 x partial>/13"
+}
+
+Report:
+<<<
+{report}
+>>>

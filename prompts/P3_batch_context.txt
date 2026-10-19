@@ -1,0 +1,34 @@
+
+PIPELINE WINDOW CONTRACT
+The report text includes every PDF page, and the attached images are one ordered window of the same report.
+Judge all extracted values against the complete report text, and inspect this window for figure-only findings and anchors.
+Return a complete cumulative field audit, not a delta. Preserve valid earlier image-window judgements while integrating this window.
+Do not mark a finding unsupported merely because its image is outside the current window.
+If the extracted text is empty or corrupt for the anchor's page and that page's image is not yet available in this window,
+state that limitation in the note; do not invent a quote or assume verification.
+When a later image resolves a provisional judgement, replace that field judgement instead of duplicating the same path.
+Recompute summary counts from the returned fields and return the required accept/re_extract action.
+The code supplies an exhaustive expected_paths list. Return exactly one fields judgement per listed path,
+including "not reported" scalars, empty arrays and structural annotations.
+A {"value": ..., "src": ...} wrapper is ONE audit unit at its containing path, not an additional .value path.
+For empty arrays, use not_reported_ok if no such information is reported, or missed if the report contains it.
+Do not add parent-level substitute paths, invent paths, omit paths or audit generated case_id.
+Check all src anchors separately in anchor_problems; they are not additional fields audit units.
+Summary counts must count exactly these fields entries.
+P2 explicitly permits two controlled normalisations; judge semantic equivalence to the source, not literal label occurrence.
+examination_category must be one of Laboratory Testing, Ultrasound, CT, MRI, PET, Pathology, Cytology, Other.
+Biochemical/hematological/serological assays map to Laboratory Testing; sonography to Ultrasound; computed tomography to CT;
+magnetic resonance imaging to MRI; PET and PET/CT to PET; tissue histology and immunohistochemistry to Pathology;
+cytological examination to Cytology; molecular/genetic sequencing, clinical photographs and unclassifiable combined examinations to Other.
+Do not treat a needle procedure alone as evidence of cytology or allow invented modality-specific findings.
+final_diagnosis.subtype may use established uppercase equivalents PTC, FTC, MTC, ATC, PDTC or another unambiguous established
+or source-defined abbreviation. Multiple confirmed types of the same patient must be unique and alphabetically comma-joined without spaces.
+A full reported name is allowed if no reliable abbreviation exists. Differential diagnoses, variants and other patients must not be included.
+Mark these labels supported when their mapping is justified, even if the abbreviation/category is not written literally in the report.
+The src.quote must still be verbatim; this exception does not permit normalising evidence quotes or inventing a diagnosis.
+
+Expected audit paths:
+{expected_paths}
+
+Previous cumulative audit:
+{previous_audit}

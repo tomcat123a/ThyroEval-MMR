@@ -1,0 +1,684 @@
+{
+  "case_id": "case_id_0003",
+  "pdf_name": "4 Collision tumor of thyroid A case report of synchronous papilary and follicular thyroid carcinoma.pdf",
+  "record": {
+    "article": {
+      "title": {
+        "value": "Collision tumor of thyroid: A case report of synchronous papillary and follicular thyroid carcinoma",
+        "src": {
+          "page": 1,
+          "quote": "Collision tumor of thyroid A case report of synchronous papillary and follicular thyroid carcinoma"
+        }
+      },
+      "journal": {
+        "value": "Medicine",
+        "src": {
+          "page": 1,
+          "quote": "Clinical Case Report Medicine"
+        }
+      },
+      "year": {
+        "value": 2025,
+        "src": {
+          "page": 1,
+          "quote": "Medicine 2025;104:34"
+        }
+      },
+      "doi": {
+        "value": "10.1097/MD.0000000000043982",
+        "src": {
+          "page": 1,
+          "quote": "http://dx.doi.org/10.1097/MD.0000000000043982"
+        }
+      },
+      "care_statement": "not reported",
+      "ethics_approval": "not reported",
+      "informed_consent": {
+        "value": "Written informed consent was obtained from the patient prior to publication.",
+        "src": {
+          "page": 1,
+          "quote": "Written informed consent was obtained from the patient prior to publication."
+        }
+      }
+    },
+    "patient_information": {
+      "age": {
+        "value": "65 years",
+        "src": {
+          "page": 1,
+          "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer during a staging workup for gastric cancer."
+        }
+      },
+      "sex": {
+        "value": "male",
+        "src": {
+          "page": 1,
+          "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer"
+        }
+      },
+      "country_region": {
+        "value": "Korea",
+        "src": {
+          "page": 1,
+          "quote": "Jomaru-ro, Wonmi-gu, Bucheon, Gyeonggi-do 14584, Korea"
+        }
+      },
+      "presenting_concern": {
+        "value": "Incidental detection of thyroid cancer during staging workup for gastric cancer.",
+        "src": {
+          "page": 1,
+          "quote": "The patient was referred to the endocrine surgery department for the incidental detection of TC during a staging workup for gastric cancer."
+        }
+      },
+      "symptoms": {
+        "value": "No abnormal findings were observed on physical examination.",
+        "src": {
+          "page": 1,
+          "quote": "No abnormal findings were observed upon physical examination."
+        }
+      },
+      "medical_history": {
+        "value": "Hypertension and diabetes mellitus type 2.",
+        "src": {
+          "page": 1,
+          "quote": "The patient had a medical history of hypertension and diabetes mellitus type 2"
+        }
+      },
+      "family_history": {
+        "value": "No family history of thyroid cancer.",
+        "src": {
+          "page": 1,
+          "quote": "did not have any family history of TC"
+        }
+      },
+      "radiation_exposure": {
+        "value": "No history of radiation exposure to the neck.",
+        "src": {
+          "page": 1,
+          "quote": "did not have any family history of TC or radiation to the neck area."
+        }
+      },
+      "lifestyle_psychosocial": "not reported",
+      "past_interventions": {
+        "value": "Proximal gastrectomy for concomitant gastric cancer was performed.",
+        "src": {
+          "page": 2,
+          "quote": "the patient underwent total thyroidectomy with central lymph node dissection, followed by proximal gastrectomy for concomitant gastric cancer."
+        }
+      }
+    },
+    "clinical_findings": [
+      {
+        "finding": {
+          "value": "Multiple thyroid nodules were detected during staging workup for gastric cancer.",
+          "src": {
+            "page": 2,
+            "quote": "Multiple thyroid nodules were found in chest CT during staging workup of gastric cancer."
+          }
+        },
+        "phase": "pre-treatment"
+      },
+      {
+        "finding": {
+          "value": "No distant or suspicious lymph node metastases were observed.",
+          "src": {
+            "page": 2,
+            "quote": "No distant or suspicious lymph node metastases were observed."
+          }
+        },
+        "phase": "pre-treatment"
+      },
+      {
+        "finding": {
+          "value": "The thyroid nodules were located in bilateral thyroid lobes.",
+          "src": {
+            "page": 2,
+            "quote": "Because suspicious nodules were located in the bilateral thyroid lobes"
+          }
+        },
+        "phase": "pre-treatment"
+      }
+    ],
+    "timeline": [
+      {
+        "order": 1,
+        "time_point": "Initial presentation",
+        "phase": "pre-treatment",
+        "event": "Thyroid cancer was incidentally detected during staging workup for gastric cancer.",
+        "event_kind": "finding",
+        "src": {
+          "page": 1,
+          "quote": "A 65-year-old man was incidentally diagnosed with thyroid cancer during a staging workup for gastric cancer."
+        }
+      },
+      {
+        "order": 2,
+        "time_point": "Preoperative evaluation",
+        "phase": "pre-treatment",
+        "event": "Chest CT identified multiple thyroid nodules, followed by thyroid ultrasonography.",
+        "event_kind": "finding",
+        "src": {
+          "page": 1,
+          "quote": "Multiple thyroid nodules were found on chest computed tomography (Fig. 1), and the patient underwent thyroid ultrasonography."
+        }
+      },
+      {
+        "order": 3,
+        "time_point": "Preoperative evaluation",
+        "phase": "pre-treatment",
+        "event": "Fine-needle aspiration and BRAF mutation testing were performed for nodules categorized as TIRADS 4 and 5.",
+        "event_kind": "decision",
+        "src": {
+          "page": 2,
+          "quote": "Two were categorized as 4 and 5 according to the thyroid imaging reporting and data system categories 4 and 5 were subjected to fine-needle aspiration and BRAF mutation testing."
+        }
+      },
+      {
+        "order": 4,
+        "time_point": "Preoperative evaluation",
+        "phase": "pre-treatment",
+        "event": "Cytology classified nodule A as Bethesda III and nodule B as Bethesda V.",
+        "event_kind": "finding",
+        "src": {
+          "page": 2,
+          "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III), and nodule (B) was suspected to be a papillary carcinoma (Bethesda category V)."
+        }
+      },
+      {
+        "order": 5,
+        "time_point": "Surgery",
+        "phase": "intra-operative",
+        "event": "Total thyroidectomy with central lymph node dissection was performed.",
+        "event_kind": "decision",
+        "src": {
+          "page": 2,
+          "quote": "the patient underwent total thyroidectomy with central lymph node dissection"
+        }
+      },
+      {
+        "order": 6,
+        "time_point": "Postoperative pathology",
+        "phase": "post-treatment",
+        "event": "Final histopathology revealed coincident papillary and follicular carcinomas in the left thyroid lobe.",
+        "event_kind": "finding",
+        "src": {
+          "page": 2,
+          "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid"
+        }
+      },
+      {
+        "order": 7,
+        "time_point": "Postoperative treatment",
+        "phase": "post-treatment",
+        "event": "Thyroid hormone suppression was initiated with levothyroxine 0.15 mg on postoperative day 3.",
+        "event_kind": "decision",
+        "src": {
+          "page": 2,
+          "quote": "Thyroid suppression treatment was initiated with 0.15 mg of levothyroxine on postoperative day 3"
+        }
+      },
+      {
+        "order": 8,
+        "time_point": "Postoperative treatment",
+        "phase": "post-treatment",
+        "event": "High-dose radioactive iodine treatment with I-131 100 mCi was administered.",
+        "event_kind": "decision",
+        "src": {
+          "page": 2,
+          "quote": "Radioactive iodine treatment with high-dose I-131 (100 mCi) was administered"
+        }
+      },
+      {
+        "order": 9,
+        "time_point": "24-month follow-up",
+        "phase": "post-treatment",
+        "event": "No postoperative complications or cancer recurrence were observed.",
+        "event_kind": "outcome",
+        "src": {
+          "page": 2,
+          "quote": "After 24 months of follow-up, the thyroglobulin and antithyroglobulin levels were low. No postoperative complication or cancer recurrence was observed."
+        }
+      }
+    ],
+    "diagnostic_assessment": {
+      "imaging": [
+        {
+          "modality": "Chest computed tomography",
+          "examination_category": "CT",
+          "phase": "pre-treatment",
+          "site": "Thyroid",
+          "findings": "Multiple thyroid nodules were identified.",
+          "from_figure": true,
+          "src": {
+            "page": 2,
+            "quote": "Figure 1. Multiple thyroid nodules were found in chest CT during staging workup of gastric cancer."
+          }
+        },
+        {
+          "modality": "Thyroid ultrasonography",
+          "examination_category": "Ultrasound",
+          "phase": "pre-treatment",
+          "site": "Right lower pole thyroid",
+          "findings": "Approximately 7.6 x 8.4 x 7.6 mm nodule with a spiculated margin and microcalcification; TIRADS category 5.",
+          "from_figure": false,
+          "src": {
+            "page": 2,
+            "quote": "The first nodule (A) of category 5 was located in the right lower pole, 7.6 x 8.4 x 7.6 mm in size, and had a spiculated margin and microcalcification."
+          }
+        },
+        {
+          "modality": "Thyroid ultrasonography",
+          "examination_category": "Ultrasound",
+          "phase": "pre-treatment",
+          "site": "Left lower pole thyroid",
+          "findings": "Category 4 nodule measuring 25 x 15 x 20 mm, hypoechoic, with macrocalcification; TIRADS category 4.",
+          "from_figure": false,
+          "src": {
+            "page": 2,
+            "quote": "The second category 4 nodule (B), located in the left lower pole, was 25 x 15 x 20 mm in size, hypoechoic, and had macrocalcification."
+          }
+        },
+        {
+          "modality": "Thyroid ultrasonography",
+          "examination_category": "Ultrasound",
+          "phase": "pre-treatment",
+          "site": "Right lower pole thyroid nodule, figure 2A",
+          "findings": "Approximately 8 mm nodule in the right lower pole, TIRADS category 5.",
+          "from_figure": true,
+          "src": {
+            "page": 3,
+            "quote": "(A) An approximately 8 mm nodule was found in the right lower pole (TIRADS category 5)."
+          }
+        },
+        {
+          "modality": "Thyroid ultrasonography",
+          "examination_category": "Ultrasound",
+          "phase": "pre-treatment",
+          "site": "Left lower pole thyroid nodule, figure 2B",
+          "findings": "A 25 mm nodule in the left lower pole, TIRADS category 4.",
+          "from_figure": true,
+          "src": {
+            "page": 3,
+            "quote": "(B) A 25 mm nodule of the left lower pole (TIRADS category 4)."
+          }
+        }
+      ],
+      "cytology": [
+        {
+          "specimen": "Nodule A, fine-needle aspiration specimen",
+          "examination_category": "Cytology",
+          "phase": "pre-treatment",
+          "findings": "Follicular lesion of undetermined significance with cytological atypia; Bethesda category III.",
+          "src": {
+            "page": 2,
+            "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III)"
+          }
+        },
+        {
+          "specimen": "Nodule B, fine-needle aspiration specimen",
+          "examination_category": "Cytology",
+          "phase": "pre-treatment",
+          "findings": "Suspected papillary carcinoma; Bethesda category V.",
+          "src": {
+            "page": 2,
+            "quote": "nodule (B) was suspected to be a papillary carcinoma (Bethesda category V)."
+          }
+        }
+      ],
+      "histopathology": [
+        {
+          "specimen": "Left thyroid lobe",
+          "method": "Histopathological examination",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "A 1.2 cm papillary carcinoma with extrathyroidal extension and a 2.5 cm follicular carcinoma with capsular and lymphovascular invasion.",
+          "from_figure": false,
+          "src": {
+            "page": 2,
+            "quote": "a 1.2-cm sized papillary carcinoma with extrathyroidal extension (pT1bN1a) and a 2.5-cm sized follicular carcinoma with capsular and lymphovascular invasion"
+          }
+        },
+        {
+          "specimen": "Central lymph nodes",
+          "method": "Histopathological examination",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "Ten central lymph nodes were diagnosed with metastatic papillary carcinoma.",
+          "from_figure": false,
+          "src": {
+            "page": 2,
+            "quote": "Two of the 10 central lymph nodes diagnosed with metastatic papillary carcinoma."
+          }
+        },
+        {
+          "specimen": "Papillary carcinoma tissue, figure 3",
+          "method": "Hematoxylin and eosin staining",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "Low and high magnification images show multiple papillae composed of fibrovascular stalks and lined by tumor cells; tumor cells show typical nuclear grooves and irregular nuclear membranes.",
+          "from_figure": true,
+          "src": {
+            "page": 4,
+            "quote": "Multiple papillae are noted, composed of fibrovascular stalk (A) lined by tumor cells. The tumor cells show typical nuclear grooves (B) and irregular nuclear membranes."
+          }
+        },
+        {
+          "specimen": "Follicular carcinoma tissue, figure 4",
+          "method": "Hematoxylin and eosin staining",
+          "examination_category": "Pathology",
+          "phase": "post-treatment",
+          "findings": "The tumor is composed of microfollicles and tumor cell nests in the extracapsular area; a tumor cell cluster is attached to the vessel wall and lined by endothelial cells.",
+          "from_figure": true,
+          "src": {
+            "page": 5,
+            "quote": "The tumor composed of microfollicles, and tumor cell nests (A) are found in the extracapsular area. The tumor cell cluster (B) is attached to the vessel wall, lined by endothelial cells."
+          }
+        }
+      ],
+      "immunohistochemistry": [
+        {
+          "marker": "CD-56",
+          "examination_category": "Pathology",
+          "result": "Positive in follicular carcinoma.",
+          "src": {
+            "page": 2,
+            "quote": "Immunohistochemical staining of the FTC was positive for CD-56"
+          }
+        },
+        {
+          "marker": "Galectin-3",
+          "examination_category": "Pathology",
+          "result": "Negative in follicular carcinoma.",
+          "src": {
+            "page": 2,
+            "quote": "negative for galectin-3"
+          }
+        },
+        {
+          "marker": "CK-19",
+          "examination_category": "Pathology",
+          "result": "Negative in follicular carcinoma.",
+          "src": {
+            "page": 2,
+            "quote": "negative for galectin-3, CK-19"
+          }
+        },
+        {
+          "marker": "HMW-CK",
+          "examination_category": "Pathology",
+          "result": "Negative in follicular carcinoma.",
+          "src": {
+            "page": 6,
+            "quote": "negative for (B) galectin-3, (C) CK-19, (D) HMW-CK"
+          }
+        },
+        {
+          "marker": "CEA",
+          "examination_category": "Pathology",
+          "result": "Negative in follicular carcinoma.",
+          "src": {
+            "page": 6,
+            "quote": "negative for ... (E) CEA"
+          }
+        },
+        {
+          "marker": "Calcitonin",
+          "examination_category": "Pathology",
+          "result": "Negative in follicular carcinoma.",
+          "src": {
+            "page": 2,
+            "quote": "negative for galectin-3, CK-19, high-molecular-weight cytokeratin, carcinoembryonic antigen, and calcitonin"
+          }
+        }
+      ],
+      "molecular": [
+        {
+          "test": "BRAF mutation analysis using PAN- premeditated real-time PCR",
+          "examination_category": "Other",
+          "result": "No detectable mutations were identified in either nodule.",
+          "src": {
+            "page": 2,
+            "quote": "BRAF mutation analysis using PAN-mediated real-time PCR of fine-needle aspiration specimens revealed no detectable mutations in either nodule."
+          }
+        }
+      ],
+      "laboratory": [
+        {
+          "test": "Thyroid-stimulating hormone",
+          "examination_category": "Laboratory Testing",
+          "value": "0.1",
+          "unit": "μIU/mL",
+          "interpretation": "Reference range 0.39–5.44",
+          "phase": "pre-treatment",
+          "src": {
+            "page": 2,
+            "quote": "Laboratory tests revealed her thyroid-stimulating hormone levels of 0.1 μIU/mL (reference range: 0.39–5.44)"
+          }
+        },
+        {
+          "test": "Anti-thyroglobulin antibody",
+          "examination_category": "Laboratory Testing",
+          "value": "<10.0",
+          "unit": "U/mL",
+          "interpretation": "Reference range 0–80",
+          "phase": "pre-treatment",
+          "src": {
+            "page": 2,
+            "quote": "anti-thyroglobulin antibody levels of <10.0 U/mL (reference range: 0–80)"
+          }
+        },
+        {
+          "test": "Anti-microsomal antibody",
+          "examination_category": "Laboratory Testing",
+          "value": "<9.0",
+          "unit": "U/mL",
+          "interpretation": "Reference range 0–50",
+          "phase": "pre-treatment",
+          "src": {
+            "page": 2,
+            "quote": "anti-microsomal antibody levels of <9.0 U/mL (reference range: 0–50)"
+          }
+        },
+        {
+          "test": "Thyroid-stimulating hormone",
+          "examination_category": "Laboratory Testing",
+          "value": "<0.1",
+          "unit": "mIU/mL",
+          "interpretation": "Successfully suppressed",
+          "phase": "post-treatment",
+          "src": {
+            "page": 2,
+            "quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 mIU/mL."
+          }
+        },
+        {
+          "test": "Thyroglobulin",
+          "examination_category": "Laboratory Testing",
+          "value": "0.13",
+          "unit": "ng/mL",
+          "interpretation": "Reference range 0–35",
+          "phase": "post-treatment",
+          "src": {
+            "page": 2,
+            "quote": "the thyroglobulin and antithyroglobulin levels were low, 0.13 ng/mL (reference range: 0–35)"
+          }
+        },
+        {
+          "test": "Anti-thyroglobulin antibody",
+          "examination_category": "Laboratory Testing",
+          "value": "12.0",
+          "unit": "U/mL",
+          "interpretation": "Reference range 0–80",
+          "phase": "post-treatment",
+          "src": {
+            "page": 2,
+            "quote": "and 12.0 U/mL (reference range: 0–80), respectively."
+          }
+        }
+      ],
+      "diagnostic_impressions": [
+        {
+          "stage_of_workup": "Preoperative cytology",
+          "impression": "Nodule A was a follicular lesion of undetermined significance with cytological atypia, Bethesda III; nodule B was suspected papillary carcinoma, Bethesda V.",
+          "src": {
+            "page": 2,
+            "quote": "Nodule (A) was revealed as a follicular lesion of undetermined significance with cytological atypia (Bethesda category III), and nodule (B) was suspected to be a papillary carcinoma (Bethesda category V)."
+          }
+        },
+        {
+          "stage_of_workup": "Postoperative histopathology",
+          "impression": "The pathology report diagnosed pT1bN1a papillary carcinoma and pT2N0 follicular carcinoma according to the TNM staging system.",
+          "src": {
+            "page": 2,
+            "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system"
+          }
+        }
+      ],
+      "differential_diagnosis": [],
+      "diagnostic_challenges": [
+        {
+          "challenge": "Preoperative diagnosis of collision tumors is difficult; most cases are discovered incidentally on final pathology.",
+          "src": {
+            "page": 5,
+            "quote": "Preoperative diagnosis is difficult; most cases are discovered incidentally on final pathology."
+          }
+        },
+        {
+          "challenge": "Diagnosing the collision tumor would have been challenging because the tumors were located bilaterally and only hemithyroidectomy would have been insufficient.",
+          "src": {
+            "page": 5,
+            "quote": "This diagnosis would have been challenging with only hemithyroidectomy, particularly in patients with collision tumors located bilaterally."
+          }
+        }
+      ],
+      "final_diagnosis": {
+        "subtype": {
+          "value": "FTC,PTC",
+          "src": {
+            "page": 2,
+            "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid, a 1.2-cm sized papillary carcinoma ... and a 2.5-cm sized follicular carcinoma"
+          }
+        },
+        "variant": "not reported",
+        "metastatic_sites": {
+          "value": "Central lymph nodes with metastatic papillary carcinoma.",
+          "src": {
+            "page": 2,
+            "quote": "Two of the 10 central lymph nodes diagnosed with metastatic papillary carcinoma."
+          }
+        },
+        "src": {
+          "page": 2,
+          "quote": "The final histopathological result revealed 2 coincident cancers of the left thyroid"
+        }
+      },
+      "staging_and_risk": {
+        "tnm": {
+          "value": "pT1bN1a for papillary carcinoma; pT2N0 for follicular carcinoma.",
+          "src": {
+            "page": 2,
+            "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system"
+          }
+        },
+        "stage": "not reported",
+        "risk_category": "not reported",
+        "src": {
+          "page": 2,
+          "quote": "The pathological stage was pT1bN1a for PTC, and pT2N0 for FTC according to the TNM staging system"
+        }
+      }
+    },
+    "therapeutic_intervention": [
+      {
+        "type": "Surgery",
+        "detail": "Total thyroidectomy with central lymph node dissection.",
+        "dose_or_extent": "Total thyroidectomy; central lymph node dissection.",
+        "sessions": "not reported",
+        "rationale": "Suspicious nodules were located in bilateral thyroid lobes.",
+        "phase": "intra-operative",
+        "src": {
+          "page": 2,
+          "quote": "Because suspicious nodules were located in the bilateral thyroid lobes, the patient underwent total thyroidectomy with central lymph node dissection"
+        }
+      },
+      {
+        "type": "Thyroid hormone suppression",
+        "detail": "Levothyroxine treatment was initiated.",
+        "dose_or_extent": "0.15 mg",
+        "sessions": "not reported",
+        "rationale": "Thyroid suppression treatment.",
+        "phase": "post-treatment",
+        "src": {
+          "page": 2,
+          "quote": "Thyroid suppression treatment was initiated with 0.15 mg of levothyroxine on postoperative day 3"
+        }
+      },
+      {
+        "type": "Radioactive iodine treatment",
+        "detail": "High-dose radioactive iodine treatment with I-131.",
+        "dose_or_extent": "100 mCi",
+        "sessions": "not reported",
+        "rationale": "Lymph node metastasis and extrathyroidal extension.",
+        "phase": "post-treatment",
+        "src": {
+          "page": 2,
+          "quote": "Radioactive iodine treatment with high-dose I-131 (100 mCi) was administered because of lymph node metastasis and extrathyroidal extension."
+        }
+      }
+    ],
+    "follow_up_and_outcomes": {
+      "outcomes": [
+        {
+          "assessment": "Postoperative complications",
+          "result": "No postoperative complications were observed.",
+          "src": {
+            "page": 1,
+            "quote": "No postoperative complications or cancer recurrence has been observed to date."
+          }
+        },
+        {
+          "assessment": "Cancer recurrence",
+          "result": "No cancer recurrence was observed after 24 months of follow-up.",
+          "src": {
+            "page": 2,
+            "quote": "After 24 months of follow-up, the thyroglobulin and antithyroglobulin levels were low. No postoperative complication or cancer recurrence was observed."
+          }
+        },
+        {
+          "assessment": "Thyroid-stimulating hormone",
+          "result": "Successfully suppressed to less than 0.1 mIU/mL.",
+          "src": {
+            "page": 2,
+            "quote": "the thyroid-stimulating hormone level was successfully suppressed to <0.1 mIU/mL."
+          }
+        },
+        {
+          "assessment": "Thyroglobulin and antithyroglobulin",
+          "result": "Thyroglobulin was 0.13 ng/mL and antithyroglobulin was 12.0 U/mL.",
+          "src": {
+            "page": 2,
+            "quote": "the thyroglobulin and antithyroglobulin levels were low, 0.13 ng/mL ... and 12.0 U/mL"
+          }
+        }
+      ],
+      "follow_up_duration": {
+        "value": "24 months",
+        "src": {
+          "page": 2,
+          "quote": "After 24 months of follow-up"
+        }
+      },
+      "adverse_events": {
+        "value": "No postoperative complications.",
+        "src": {
+          "page": 2,
+          "quote": "No postoperative complication or cancer recurrence was observed."
+        }
+      },
+      "adherence_tolerability": "not reported"
+    },
+    "patient_perspective": "not reported",
+    "source_inconsistencies": [],
+    "case_id": "case_id_0003"
+  }
+}

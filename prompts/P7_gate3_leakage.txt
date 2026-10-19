@@ -1,0 +1,13 @@
+# P7  Gate 3 T1 - Leakage test
+
+SYSTEM
+You check question-answer items for answer leakage. Return valid JSON only.
+
+USER
+Leakage means that the known information or the question states, or trivially paraphrases, the principal conclusion of the reference answer:
+the final subtype/variant for a diagnosis item, the treatment actually chosen for a treatment item, or the reported outcome for a prognosis item.
+Partial cues (e.g., "malignant cells on FNA" when the answer is a specific variant) are not leakage but should be noted.
+Return: {"qa_id": "...", "leakage": true|false, "leaked_text": "...", "partial_cues": ["..."], "reason": "..."}
+
+Item:
+{item}
