@@ -2,7 +2,6 @@
 
 This is the code repository for the paper *ThyroEval-MMR: A multimodal benchmark dataset for clinical reasoning and decision-making in thyroid cancer*.
 
-**Co-authors:** Yuqun Zeng<sup>1,2,3,4,#</sup>, Tian Lv<sup>1,2,5,#</sup>, Lunjun Zhu<sup>1,2,6</sup>, Chenyue Li<sup>1,2,3</sup>, Xiaodi Li<sup>7</sup>, Chuanming Zheng<sup>1,2,5</sup>, Jinglan Tang<sup>8</sup>, Chunjie Hou<sup>8</sup>, Dong Jin<sup>4</sup>, and Minghua Ge.
 
 **Contact:** Yuqun Zeng at [zengyuqun@hmc.edu.cn](mailto:zengyuqun@hmc.edu.cn).
 

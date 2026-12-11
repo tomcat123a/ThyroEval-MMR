@@ -2,7 +2,6 @@
 
 本仓库是论文《ThyroEval-MMR: A multimodal benchmark dataset for clinical reasoning and decision-making in thyroid cancer》的配套代码库。
 
-**共同作者：** Yuqun Zeng<sup>1,2,3,4,#</sup>、Tian Lv<sup>1,2,5,#</sup>、Lunjun Zhu<sup>1,2,6</sup>、Chenyue Li<sup>1,2,3</sup>、Xiaodi Li<sup>7</sup>、Chuanming Zheng<sup>1,2,5</sup>、Jinglan Tang<sup>8</sup>、Chunjie Hou<sup>8</sup>、Dong Jin<sup>4</sup>、Minghua Ge。
 
 **联系方式：** Yuqun Zeng，[zengyuqun@hmc.edu.cn](mailto:zengyuqun@hmc.edu.cn)。
 
