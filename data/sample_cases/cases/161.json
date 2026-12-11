@@ -1,0 +1,476 @@
+{
+  "case_id": "161",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2021",
+    "country": "Japan",
+    "age": "77 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "9 years before the reported presentation",
+      "phase": "pre-treatment",
+      "event": "Right thyroid lobectomy was performed for a follicular thyroid tumor.",
+      "src": {
+        "page": 1,
+        "quote": "9 years after right thyroid lobectomy"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After right thyroid lobectomy",
+      "phase": "post-treatment",
+      "event": "Pathological examination of the thyroid showed no malignant findings such as vascular invasion or capsular invasion; thyroglobulin decreased to 14 ng/ml postoperatively, and follow-up was discontinued.",
+      "src": {
+        "page": 2,
+        "quote": "The pathological examination showed no malignant findings such as vascular invasion or capsular invasion. The thyroglobulin level decreased to 14 ng/ml postoperatively. Follow-up at our hospital was discontinued."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Nine years after the operation",
+      "phase": "pre-treatment",
+      "event": "The patient returned with numbness of the right leg and difficulty walking; CT showed a 90-mm tumor from the lumbar spine to the sacrum causing spinal cord compression.",
+      "src": {
+        "page": 2,
+        "quote": "Nine years after the operation, he presented to our hospital again with numbness of the right leg and difficulty of walk. ... CT showed a tumor 90 mm in size from the lumbar spine to the sacrum, causing spinal cord compression"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At recurrence evaluation",
+      "phase": "pre-treatment",
+      "event": "Blood testing showed thyroglobulin of 11,600 ng/ml, and thyroid ultrasonography showed a 14-mm isoechoic mass in the residual left lobe suggesting follicular tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed that the thyroglobulin level increased to 11,600 ng/ml. Ultrasonography of thyroid showed a 14 mm iso-echoic mass in the residual left lobe suggesting follicular tumor."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After recurrence evaluation",
+      "phase": "pre-treatment",
+      "event": "External beam radiotherapy was performed on the bone metastases, followed by total thyroidectomy and radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "External beam radiotherapy (39 Gy/13 Fr) was performed on the bone metastases, followed by total thyroidectomy and radioactive iodine therapy (RAI; 131-I 100 mCi)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Four months after radioactive iodine therapy",
+      "phase": "pre-treatment",
+      "event": "Numbness and weakness of the lower extremities recurred; pelvic bone metastasis size was re-increased and thyroglobulin increased to 5270 ng/ml.",
+      "src": {
+        "page": 2,
+        "quote": "However, 4 months after RAI therapy, the symptoms of numbness and weakness in the lower extremities recurred. The tumor size of pelvic bone metastasis was re-increased, and the thyroglobulin level increased to 5270 ng/ml."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After recurrence following radioactive iodine therapy",
+      "phase": "pre-treatment",
+      "event": "The patient was diagnosed with radioactive iodine-resistant thyroid follicular cancer and lenvatinib was introduced.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was diagnosed with RAI-resistant thyroid follicular cancer, and lenvatinib was introduced."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Two weeks after starting lenvatinib",
+      "phase": "post-treatment",
+      "event": "Grade 3 paronychia of the right foot developed; it improved with partial nail avulsion, intravenous administration of ceftriaxone, and discontinuation of lenvatinib for 3 weeks.",
+      "src": {
+        "page": 2,
+        "quote": "Two weeks later, he developed National Cancer Institute (NCI) Common Terminology Criteria for Adverse Event (CTCAE) grade 3 paronychia of the right foot, which was improved by partial nail avulsion, intravenous administration of ceftriaxone, and discontinuation of lenvatinib for 3 weeks."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "14 weeks after introduction of lenvatinib",
+      "phase": "post-treatment",
+      "event": "Scheduled CT showed pneumatosis intestinalis of the ascending colon; lenvatinib was discontinued.",
+      "src": {
+        "page": 3,
+        "quote": "emphysema was found in the intestinal wall of the ascending colon on a scheduled CT image taken 14 weeks after the introduction of lenvatinib"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Nine days after the scheduled CT at 14 weeks after introduction of lenvatinib",
+      "phase": "post-treatment",
+      "event": "The patient visited the hospital as planned; re-examination CT showed reduced air in the intestinal wall. Because there were no findings suggestive of intestinal ischemia or perforation, he was diagnosed with pneumatosis intestinalis and lenvatinib was discontinued.",
+      "src": {
+        "page": 3,
+        "quote": "The patient visited our hospital 9 days after the CT examination as planned. ... Re-examination of CT was performed, and it showed the air in the intestinal wall was reduced. Because there were no findings suggestive of intestinal ischemia or perforation, he was diagnosed with pneumatosis intestinalis and lenvatinib was discontinued."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After withdrawal of lenvatinib",
+      "phase": "post-treatment",
+      "event": "Because right-leg numbness worsened, lenvatinib was restarted at 10 mg after one week of withdrawal; after 3 weeks the dose was increased to 14 mg, then reduced to 10 mg because of anorexia.",
+      "src": {
+        "page": 3,
+        "quote": "The numbness of the right leg worsened after withdrawal of lenvatinib, so the patient was required to restart lenvatinib at a dose of 10 mg after a week of withdrawal. Three weeks later, we tried increasing the dose of lenvatinib to 14 mg. However, we needed to reduce back to 10 mg because of anorexia."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Two months after diagnosis of pneumatosis intestinalis",
+      "phase": "post-treatment",
+      "event": "CT showed complete disappearance of emphysema in the intestinal tract.",
+      "src": {
+        "page": 3,
+        "quote": "Two months after the diagnosis of pneumatosis intestinalis, CT showed that the emphysema of the intestinal tract had completely disappeared."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "3 years and 5 months after introduction of lenvatinib",
+      "phase": "post-treatment",
+      "event": "Lenvatinib treatment continued; therapeutic effect remained partial response and pneumatosis intestinalis did not recur.",
+      "src": {
+        "page": 3,
+        "quote": "Three years and 5 months passed since the introduction of lenvatinib; we continued lenvatinib treatment, and the therapeutic effect remains partial response. There was no recurrence of PI."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lumbar spine to sacrum and pelvis",
+      "findings": "A 90-mm bone metastasis from the lumbar spine to the sacrum causing spinal cord compression.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "CT image showing 90-mm bone metastasis (indicated by arrows) causing spinal cord compression"
+      }
+    },
+    {
+      "modality": "Ultrasonography of the thyroid",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Residual left thyroid lobe",
+      "findings": "A 14-mm isoechoic mass suggesting follicular tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography of thyroid showed a 14 mm iso-echoic mass in the residual left lobe suggesting follicular tumor."
+      }
+    },
+    {
+      "modality": "Scintigraphy of radioactive iodine therapy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Right pelvis and thyroid bed",
+      "findings": "High accumulation on the right pelvis and the thyroid bed.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Scintigraphy of RAI therapy showed high accumulation on the right pelvis and the thyroid bed"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Ascending colon",
+      "findings": "Pneumatosis intestinalis with air in the intestinal wall of the ascending colon; no findings suggestive of intestinal ischemia or perforation.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "CT image taken 14 weeks after the introduction of lenvatinib showing pneumatosis intestinalis of the ascending colon. The arrows are pointing to emphysema in the intestinal wall of the ascending colon."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Intestinal tract",
+      "findings": "The emphysema of the intestinal tract had completely disappeared two months after diagnosis of pneumatosis intestinalis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Two months after the diagnosis of pneumatosis intestinalis, CT showed that the emphysema of the intestinal tract had completely disappeared."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe and residual thyroid gland",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "The initial postoperative specimen showed no malignant findings such as vascular invasion or capsular invasion. The pathology of the residual thyroid gland was follicular tumor; examination of the whole thyroid, including the previous right-lobe specimen, did not find vascular invasion or capsular invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathology of the residual thyroid gland was follicular tumor. Although we examined the whole thyroid, including the previous specimen of right lobe, we could not find any malignant features such as vascular invasion or capsular invasion."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1800",
+      "unit": "ng/ml",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the blood thyroglobulin level was 1800 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "14",
+      "unit": "ng/ml",
+      "interpretation": "Decreased postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The thyroglobulin level decreased to 14 ng/ml postoperatively."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "11600",
+      "unit": "ng/ml",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed that the thyroglobulin level increased to 11,600 ng/ml."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "3940",
+      "unit": "ng/ml",
+      "interpretation": "Decreased after radioactive iodine therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the thyroglobulin level decreased to 3940 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "5270",
+      "unit": "ng/ml",
+      "interpretation": "Increased with recurrent symptoms and enlarged pelvic bone metastasis",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the thyroglobulin level increased to 5270 ng/ml"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "4400",
+      "unit": "/μL",
+      "interpretation": "Within the reference range of 3900–9800/μL",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Laboratory testing revealed a white cell count of 4400/μL (reference range 3900–9800/μL)"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "11.4",
+      "unit": "g/dL",
+      "interpretation": "Below the stated reference range of 13.5–17.6 g/dL",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "hemoglobin level of 11.4 g/dL (reference range 13.5–17.6 g/dL)"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": "279000",
+      "unit": "/μL",
+      "interpretation": "Within the reference range of 131000–362000/μL",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "platelet count of 279,000/μL (reference range 131,000–362,000/μL)"
+      }
+    },
+    {
+      "test": "Electrolytes and C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Blood levels of electrolytes and C-reactive protein were normal"
+      }
+    },
+    {
+      "test": "Renal and liver function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "results of tests for renal function and liver function was normal"
+      }
+    },
+    {
+      "test": "Urinalysis",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal, including urine protein",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Urinalysis was normal, including urine protein."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy",
+      "dose_or_extent": "Right thyroid lobe",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "9 years after right thyroid lobectomy"
+      }
+    },
+    {
+      "type": "External beam radiotherapy",
+      "detail": "Radiotherapy to bone metastases",
+      "dose_or_extent": "39 Gy/13 Fr",
+      "sessions": "13 fractions",
+      "rationale": "Treatment of bone metastases",
+      "src": {
+        "page": 2,
+        "quote": "External beam radiotherapy (39 Gy/13 Fr) was performed on the bone metastases"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "followed by total thyroidectomy"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 therapy",
+      "dose_or_extent": "131-I 100 mCi",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "radioactive iodine therapy (RAI; 131-I 100 mCi)"
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "24 mg orally once daily, subsequently reduced to 14 mg and later 10 mg",
+      "sessions": "Continuous treatment with temporary discontinuation",
+      "rationale": "Introduced for radioactive iodine-resistant thyroid follicular cancer; restarted because right-leg numbness worsened after withdrawal.",
+      "src": {
+        "page": 2,
+        "quote": "Lenvatinib was introduced at dose of 24 mg per oral once daily"
+      }
+    },
+    {
+      "type": "Supportive treatment",
+      "detail": "Partial nail avulsion and intravenous ceftriaxone",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of grade 3 paronychia of the right foot",
+      "src": {
+        "page": 2,
+        "quote": "which was improved by partial nail avulsion, intravenous administration of ceftriaxone"
+      }
+    },
+    {
+      "type": "Treatment modification",
+      "detail": "Lenvatinib discontinuation for pneumatosis intestinalis",
+      "dose_or_extent": "Temporary withdrawal for 1 week initially",
+      "sessions": "1 week",
+      "rationale": "Pneumatosis intestinalis without findings suggestive of intestinal ischemia or perforation was managed conservatively.",
+      "src": {
+        "page": 1,
+        "quote": "We discontinued lenvatinib for a week"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Pneumatosis intestinalis",
+        "result": "Improved after one-week withdrawal of lenvatinib; no recurrence was reported.",
+        "src": {
+          "page": 1,
+          "quote": "Pneumatosis intestinalis of the ascending colon 14 weeks after the introduction of lenvatinib. No abdominal or digestive symptoms were observed; therefore, we selected conservative treatment. We discontinued lenvatinib for a week"
+        }
+      },
+      {
+        "assessment": "Follow-up CT",
+        "result": "Emphysema of the intestinal tract had completely disappeared two months after diagnosis.",
+        "src": {
+          "page": 3,
+          "quote": "Two months after the diagnosis of pneumatosis intestinalis, CT showed that the emphysema of the intestinal tract had completely disappeared."
+        }
+      },
+      {
+        "assessment": "Thyroid cancer treatment response",
+        "result": "Therapeutic effect remained partial response after 3 years and 5 months of lenvatinib treatment.",
+        "src": {
+          "page": 3,
+          "quote": "Three years and 5 months passed since the introduction of lenvatinib; we continued lenvatinib treatment, and the therapeutic effect remains partial response."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 years and 5 months after introduction of lenvatinib",
+      "src": {
+        "page": 3,
+        "quote": "Three years and 5 months passed since the introduction of lenvatinib"
+      }
+    },
+    "adverse_events": {
+      "value": "Grade 3 paronychia of the right foot and pneumatosis intestinalis; anorexia occurred during dose escalation.",
+      "src": {
+        "page": 2,
+        "quote": "he developed ... CTCAE grade 3 paronychia of the right foot"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Lenvatinib was temporarily discontinued, then restarted and continued at 10 mg; the therapeutic effect remained partial response.",
+      "src": {
+        "page": 3,
+        "quote": "we continued lenvatinib treatment, and the therapeutic effect remains partial response."
+      }
+    }
+  }
+}

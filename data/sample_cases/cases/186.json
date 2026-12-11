@@ -1,0 +1,150 @@
+{
+  "case_id": "186",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 36,
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1996",
+      "phase": "pre-treatment",
+      "event": "Splenectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "underwent splenectomy in 1996"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "January 2013",
+      "phase": "pre-treatment",
+      "event": "Celiac disease was diagnosed and confirmed by biopsy and serological testing.",
+      "src": {
+        "page": 2,
+        "quote": "She was diagnosed with celiac disease in January 2013, confirmed with biopsy and serological testing"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "July 2013",
+      "phase": "pre-treatment",
+      "event": "Euthyroid multinodular goiter was identified; progressive enlargement and compressive symptoms led to referral for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "In July 2013, she was found to have euthyroid multinodular goiter, followed in primary health center, but due to progressive enlargement and compressive symptoms she was referred for surgery."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "March 2019",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent total thyroidectomy in March 2019"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Multifocal papillary thyroid carcinoma was identified; postoperative radioactive iodine was not recommended. The course was complicated by postoperative hypoparathyroidism and refractory hypocalcemia.",
+      "src": {
+        "page": 2,
+        "quote": "which revealed multifocal papillary thyroid carcinoma (stage mpT1b). Postoperative radioactive iodine was not recommended due to low-risk thyroid cancer; this was backed up with second opinion from a specialized center in the USA. Her course was complicated with postoperative hypoparathyroidism and refractory hypocalcemia."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Current follow-up",
+      "phase": "post-treatment",
+      "event": "The patient is followed in endocrine clinic with thyroid cancer surveillance, neck ultrasound, and thyroglobulin level monitoring.",
+      "src": {
+        "page": 2,
+        "quote": "She is currently on suppressive dose of levothyroxine, calcium, and vitamin D with an annual thyroid cancer surveillance with neck ultrasound and thyroglobulin level monitoring."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Surgical histopathology",
+      "examination_category": "Pathology",
+      "findings": "Multifocal papillary thyroid carcinoma",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "She underwent total thyroidectomy in March 2019, which revealed multifocal papillary thyroid carcinoma (stage mpT1b)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Progressive enlargement and compressive symptoms of the multinodular goiter",
+      "src": {
+        "page": 2,
+        "quote": "due to progressive enlargement and compressive symptoms she was referred for surgery. She underwent total thyroidectomy in March 2019"
+      }
+    },
+    {
+      "type": "Radioactive iodine",
+      "detail": "Postoperative radioactive iodine was not recommended",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Low-risk thyroid cancer; the recommendation was backed up with a second opinion from a specialized center in the USA",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative radioactive iodine was not recommended due to low-risk thyroid cancer; this was backed up with second opinion from a specialized center in the USA."
+      }
+    },
+    {
+      "type": "Medication and supplementation",
+      "detail": "Suppressive-dose levothyroxine, calcium, and vitamin D",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of postoperative thyroid cancer surveillance and postoperative hypoparathyroidism/refractory hypocalcemia",
+      "src": {
+        "page": 2,
+        "quote": "She is currently on suppressive dose of levothyroxine, calcium, and vitamin D"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Endocrine follow-up",
+        "result": "Currently followed in endocrine clinic for postoperative refractory hypocalcemia and thyroid cancer surveillance",
+        "src": {
+          "page": 2,
+          "quote": "She is currently followed in endocrine clinic for postoperative refractory hypocalcemia and thyroid cancer surveillance."
+        }
+      },
+      {
+        "assessment": "Surveillance monitoring",
+        "result": "Annual neck ultrasound and thyroglobulin level monitoring",
+        "src": {
+          "page": 2,
+          "quote": "with an annual thyroid cancer surveillance with neck ultrasound and thyroglobulin level monitoring"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Postoperative hypoparathyroidism and refractory hypocalcemia",
+      "src": {
+        "page": 2,
+        "quote": "Her course was complicated with postoperative hypoparathyroidism and refractory hypocalcemia."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

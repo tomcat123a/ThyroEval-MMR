@@ -1,0 +1,438 @@
+{
+  "case_id": "146",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "69 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At age 53",
+      "phase": "pre-treatment",
+      "event": "Underwent total thyroidectomy with resection of the tracheal cartilage and bilateral recurrent laryngeal nerves, bilateral cervical lymph node dissection, and tracheotomy for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A 69-year-old man with PTC underwent total thyroidectomy, resection of the tracheal cartilage and bilateral recurrent laryngeal nerves, bilateral cervical lymph node dissection and tracheotomy at age 53 years."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Received TSH suppression therapy only; radioactive iodine treatment was not performed because of a permanent tracheocutaneous fistula.",
+      "src": {
+        "page": 2,
+        "quote": "He was treated with thyroid-stimulating hormone (TSH) suppression therapy only... Radioactive iodine treatment (RAI) was not performed because of a permanent tracheocutaneous fistula."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "6 years after surgery",
+      "phase": "post-treatment",
+      "event": "Three cervical lymph node metastases were suspected by ultrasonography and managed with close observation and TSH suppression therapy at the patient's request.",
+      "src": {
+        "page": 2,
+        "quote": "6 years after surgery, three cervical lymph node metastases were suspected by ultrasonography. They were followed with close observation and TSH suppression therapy at the patient’s request."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During follow-up",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin levels increased progressively while serum thyroglobulin antibody remained negative.",
+      "src": {
+        "page": 2,
+        "quote": "Serum levels of thyroglobulin antibody (TgAb) were negative. His serum Tg levels increased progressively over time during the follow-up period"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "16 years after surgery",
+      "phase": "post-treatment",
+      "event": "PET was performed and showed FDG accumulation in the liver, lung, neck, and mediastinum; the lung, cervical spine, and mediastinal lesions were considered metastases of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography (PET) was performed 16 years after the surgery. It revealed 18F-fluorodeoxyglucose (FDG) accumulation in the liver (Fig. 1), lung, neck, and mediastinum. We considered the lung, cervical spine and mediastinal lesions as metastases of PTC"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Before liver surgery",
+      "phase": "pre-treatment",
+      "event": "The patient was referred to another hospital for investigation of the solitary 4.0-cm liver tumor; serum CA19-9 was 326 U/mL and serum Tg was 543 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, we referred the patient to another hospital for investigation of the solitary liver tumor measuring 4.0 cm in its greatest dimension. At this time, serum levels of CA19-9 and Tg were 326 U/mL (reference value <37) and 543 ng/mL (reference value <46), respectively"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Before liver surgery",
+      "phase": "pre-treatment",
+      "event": "After gastrointestinal endoscopic imaging and CT, laparoscopic partial liver resection of segment 4 was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Because an intrahepatic cholangiocarcinoma was suspected from the results of various examinations including gastrointestinal endoscopic imaging and CT, a laparoscopic partial liver resection for segment 4 was performed at the other hospital."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After liver resection",
+      "phase": "post-treatment",
+      "event": "Histopathological examination diagnosed the liver tumor as a metastasis from papillary thyroid carcinoma; immunohistochemistry showed the liver tumor was positive for CA19-9, thyroid transcription factor-1, and paired box 8, slightly positive for thyroglobulin, and negative for CEA. The recovered primary papillary thyroid carcinoma tissue was positive for CA19-9.",
+      "src": {
+        "page": 2,
+        "quote": "The histopathological examination revealed atypical cell proliferation with a papillary structure and nuclear findings of PTC including psammoma bodies in the tumor cells (Fig. 2a, b), with a diagnosis of liver metastasis of PTC. Additional immunohistochemical examinations using the resected specimen of the liver tumor were performed at our hospital. The results showed that the tumor was positive for CA19-9 (Fig. 2c), thyroid transcription factor-1 and paired box 8 and slightly positive for Tg (Fig. 2d), while there was no staining for CEA. The final diagnosis was metastatic liver tumor originating from PTC. In addition, the primary PTC tissue resected 16 years ago, recovered from paraffin-embedded specimen, was immunohistochemically stained and found to be positive for CA19-9"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Two months after hepatectomy",
+      "phase": "post-treatment",
+      "event": "Serum CA19-9 decreased to 165 U/mL and serum thyroglobulin decreased to 167 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Two months following hepatectomy, CA19-9 and Tg levels decreased to 165 U/mL and 167 ng/mL, respectively."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Three cervical lymph node metastases were suspected.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "6 years after surgery, three cervical lymph node metastases were suspected by ultrasonography."
+      }
+    },
+    {
+      "modality": "18F-fluorodeoxyglucose positron emission tomography (FDG-PET)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Liver, lung, neck, and mediastinum",
+      "findings": "FDG accumulation was present in the liver, lung, neck, and mediastinum.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "It revealed 18F-fluorodeoxyglucose (FDG) accumulation in the liver (Fig. 1), lung, neck, and mediastinum."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Lung, cervical spine, mediastinum, and liver",
+      "findings": "CT revealed metastases in the lung, cervical spine, mediastinum, and liver.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Positron emission tomography (PET) and computed tomography (CT) revealed metastases of the lung, cervical spine, mediastinum and liver."
+      }
+    },
+    {
+      "modality": "Abdominal computed tomography scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Liver, segment 4",
+      "findings": "A 40-mm solitary tumor was shown in segment 4 of the liver.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 a Abdominal computed tomography scan showed a 40-mm solitary tumor in segment 4 of the liver."
+      }
+    },
+    {
+      "modality": "Fluorodeoxyglucose positron emission tomography (FDG-PET)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Liver",
+      "findings": "The liver tumor showed FDG uptake.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 b Fluorodeoxyglucose positron emission tomography (FDG-PET) showed FDG uptake by the liver tumor"
+      }
+    },
+    {
+      "modality": "Gastrointestinal endoscopic imaging and CT",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Liver and gastrointestinal tract",
+      "findings": "The examinations contributed to suspicion of intrahepatic cholangiocarcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Because an intrahepatic cholangiocarcinoma was suspected from the results of various examinations including gastrointestinal endoscopic imaging and CT"
+      }
+    },
+    {
+      "specimen": "Liver tumor resected by laparoscopic partial liver resection",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Atypical cell proliferation with a papillary structure and nuclear findings of papillary thyroid carcinoma, including psammoma bodies, was present in the tumor cells.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathological examination revealed atypical cell proliferation with a papillary structure and nuclear findings of PTC including psammoma bodies in the tumor cells"
+      }
+    },
+    {
+      "specimen": "Primary papillary thyroid carcinoma tissue resected 16 years earlier",
+      "method": "Histopathological examination of a paraffin-embedded specimen",
+      "examination_category": "Pathology",
+      "findings": "The primary PTC tissue was immunohistochemically stained and found to be positive for CA19-9.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the primary PTC tissue resected 16 years ago, recovered from paraffin-embedded specimen, was immunohistochemically stained and found to be positive for CA19-9"
+      }
+    },
+    {
+      "marker": "CA19-9",
+      "examination_category": "Pathology",
+      "result": "Positive in the liver tumor and primary papillary thyroid carcinoma tissue.",
+      "src": {
+        "page": 2,
+        "quote": "The results showed that the tumor was positive for CA19-9... the primary PTC tissue resected 16 years ago... was immunohistochemically stained and found to be positive for CA19-9"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive in the liver tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Additional immunohistochemical examinations using the resected specimen of the liver tumor were performed at our hospital. The results showed that the tumor was positive for CA19-9, thyroid transcription factor-1 and paired box 8"
+      }
+    },
+    {
+      "marker": "Paired box 8",
+      "examination_category": "Pathology",
+      "result": "Positive in the liver tumor.",
+      "src": {
+        "page": 2,
+        "quote": "the tumor was positive for CA19-9, thyroid transcription factor-1 and paired box 8 and slightly positive for Tg"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Slightly positive in the liver tumor.",
+      "src": {
+        "page": 2,
+        "quote": "the tumor was positive for CA19-9, thyroid transcription factor-1 and paired box 8 and slightly positive for Tg. In addition, the primary PTC tissue resected 16 years ago, recovered from paraffin-embedded specimen, was immunohistochemically stained and found to be positive for CA19-9"
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen",
+      "examination_category": "Pathology",
+      "result": "Negative in the liver tumor.",
+      "src": {
+        "page": 2,
+        "quote": "while there was no staining for CEA."
+      }
+    },
+    {
+      "marker": "CA19-9",
+      "examination_category": "Pathology",
+      "result": "Positive along apical membranes of the liver tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry for the liver tumor revealed that the carcinoma cells showed intense apical membrane positivity for (c) CA19-9"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive along apical membranes of the liver tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "and along apical membranes for (d) thyroglobulin."
+      }
+    },
+    {
+      "marker": "CA19-9",
+      "examination_category": "Pathology",
+      "result": "Membranous and cytoplasmic positivity in the primary papillary thyroid carcinoma cells.",
+      "src": {
+        "page": 3,
+        "quote": "Primary PTC cells resected 16 years ago show cell membranous and cytoplasmic positivity for CA19-9"
+      }
+    },
+    {
+      "test": "Carbohydrate antigen 19-9 (CA19-9)",
+      "examination_category": "Laboratory Testing",
+      "value": 326,
+      "unit": "U/mL",
+      "interpretation": "Very high; reference value <37 U/mL.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At this time, serum levels of CA19-9 and Tg were 326 U/mL (reference value <37) and 543 ng/mL (reference value <46), respectively"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 543,
+      "unit": "ng/mL",
+      "interpretation": "Elevated; reference value <46 ng/mL.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At this time, serum levels of CA19-9 and Tg were 326 U/mL (reference value <37) and 543 ng/mL (reference value <46), respectively"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal range",
+      "unit": "not reported",
+      "interpretation": "Within normal range.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "his serum carcinoembryonic antigen (CEA) and α-fetoprotein (AFP) were within normal ranges."
+      }
+    },
+    {
+      "test": "α-fetoprotein (AFP)",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal range",
+      "unit": "not reported",
+      "interpretation": "Within normal range.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "his serum carcinoembryonic antigen (CEA) and α-fetoprotein (AFP) were within normal ranges."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum levels of thyroglobulin antibody (TgAb) were negative."
+      }
+    },
+    {
+      "test": "Carbohydrate antigen 19-9 (CA19-9)",
+      "examination_category": "Laboratory Testing",
+      "value": 165,
+      "unit": "U/mL",
+      "interpretation": "Decreased after hepatectomy.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Two months following hepatectomy, CA19-9 and Tg levels decreased to 165 U/mL and 167 ng/mL, respectively."
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 167,
+      "unit": "ng/mL",
+      "interpretation": "Decreased after hepatectomy.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Two months following hepatectomy, CA19-9 and Tg levels decreased to 165 U/mL and 167 ng/mL, respectively."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with resection of the tracheal cartilage and bilateral recurrent laryngeal nerves, bilateral cervical lymph node dissection, and tracheotomy.",
+      "dose_or_extent": "Total thyroidectomy and associated procedures",
+      "sessions": "1",
+      "rationale": "Treatment of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A 69-year-old man with PTC underwent total thyroidectomy, resection of the tracheal cartilage and bilateral recurrent laryngeal nerves, bilateral cervical lymph node dissection and tracheotomy at age 53 years."
+      }
+    },
+    {
+      "type": "TSH suppression therapy",
+      "detail": "Thyroid-stimulating hormone suppression therapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "ongoing follow-up",
+      "rationale": "The patient was treated with TSH suppression therapy after thyroidectomy and for suspected cervical lymph node metastases.",
+      "src": {
+        "page": 2,
+        "quote": "He was treated with thyroid-stimulating hormone (TSH) suppression therapy only... They were followed with close observation and TSH suppression therapy at the patient’s request."
+      }
+    },
+    {
+      "type": "Radioactive iodine treatment",
+      "detail": "Not performed.",
+      "dose_or_extent": "not applicable",
+      "sessions": "0",
+      "rationale": "A permanent tracheocutaneous fistula.",
+      "src": {
+        "page": 2,
+        "quote": "Radioactive iodine treatment (RAI) was not performed because of a permanent tracheocutaneous fistula."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Laparoscopic partial liver resection of segment 4 (hepatectomy).",
+      "dose_or_extent": "Partial resection of liver segment 4",
+      "sessions": "1",
+      "rationale": "The lesion was investigated and resected because intrahepatic cholangiocarcinoma was suspected.",
+      "src": {
+        "page": 2,
+        "quote": "Because an intrahepatic cholangiocarcinoma was suspected from the results of various examinations including gastrointestinal endoscopic imaging and CT, a laparoscopic partial liver resection for segment 4 was performed at the other hospital."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Serum CA19-9 after hepatectomy",
+        "result": "Decreased from 326 U/mL to 165 U/mL two months after hepatectomy.",
+        "src": {
+          "page": 2,
+          "quote": "Two months following hepatectomy, CA19-9 and Tg levels decreased to 165 U/mL and 167 ng/mL, respectively."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin after hepatectomy",
+        "result": "Decreased from 543 ng/mL to 167 ng/mL two months after hepatectomy.",
+        "src": {
+          "page": 2,
+          "quote": "Two months following hepatectomy, CA19-9 and Tg levels decreased to 165 U/mL and 167 ng/mL, respectively."
+        }
+      },
+      {
+        "assessment": "Serum CA19-9 and thyroglobulin after hepatectomy",
+        "result": "Both serum CA19-9 and serum thyroglobulin decreased after hepatectomy.",
+        "src": {
+          "page": 4,
+          "quote": "Fig. 3 Changes in the serum levels of CA19-9 and thyroglobulin. The serum levels of CA19-9 and thyroglobulin decreased after hepatectomy."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 months after hepatectomy",
+      "src": {
+        "page": 2,
+        "quote": "Two months following hepatectomy, CA19-9 and Tg levels decreased to 165 U/mL and 167 ng/mL, respectively."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

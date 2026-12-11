@@ -1,0 +1,270 @@
+{
+  "case_id": "207",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 76,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "8 years before the current hospital visit",
+      "phase": "pre-treatment",
+      "event": "History of papillary thyroid carcinoma began; total thyroidectomy, neck dissection twice, stereotactic radiation therapy, and radioactive iodine therapy were subsequently performed.",
+      "src": {
+        "page": 1,
+        "quote": "She had a medical history of PTC for 8 years and underwent total thyroidectomy, neck dissection twice, stereotactic radiation therapy for metastases to the cervical vertebrae and parapharyngeal space, and radioactive iodine therapy."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2 years before the current hospital visit",
+      "phase": "pre-treatment",
+      "event": "Right intermittent epistaxis began.",
+      "src": {
+        "page": 1,
+        "quote": "right intermittent epistaxis that started 2 years ago"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "1 year before the current hospital visit",
+      "phase": "pre-treatment",
+      "event": "Another cervical lymph node metastasis was noted.",
+      "src": {
+        "page": 1,
+        "quote": "A year ago, another cervical lymph node metastasis was noted."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Several weeks before hospital presentation",
+      "phase": "pre-treatment",
+      "event": "Epistaxis gradually worsened.",
+      "src": {
+        "page": 1,
+        "quote": "The epistaxis gradually worsened several weeks before her visit to our hospital."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "At hospital presentation",
+      "phase": "unspecified",
+      "event": "Sinonasal endoscopy, contrast-enhanced CT, and MRI were performed to evaluate the right maxillary sinus lesion.",
+      "src": {
+        "page": 1,
+        "quote": "Sinonasal endoscopy showed bleeding from the accessory ostium of the right maxillary sinus. Contrast-enhanced computed tomography showed a mass, filling the right maxillary sinus without any angiogenesis, bone destruction, or calcification. Magnetic resonance imaging showed a well-circumscribed and smoothly marginated tumor..."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "At hospital presentation",
+      "phase": "intra-operative",
+      "event": "Endoscopic sinus surgery with endoscopic-modified medial maxillectomy was performed; the feeding artery was cauterized and the tumor was resected en bloc with a 1 cm mucosal margin around the stem.",
+      "src": {
+        "page": 1,
+        "quote": "To stop the bleeding, endoscopic sinonasal surgery (ESS) was performed to examine the tumor and excise it. We approached the right maxillary sinus with endoscopic-modified medial maxillectomy. The feeding artery was cauterized and resected the tumor en bloc with a mucosa margin of 1 cm around the stem."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperatively",
+      "phase": "post-treatment",
+      "event": "Histopathological examination identified a metastatic papillary thyroid carcinoma tumor in the maxillary sinus.",
+      "src": {
+        "page": 1,
+        "quote": "Histopathological diagnosis revealed a metastatic PTC tumor to the maxillary sinus."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One month after ESS",
+      "phase": "post-treatment",
+      "event": "Prescheduled metastatic lymph node resection was performed at another hospital.",
+      "src": {
+        "page": 2,
+        "quote": "One month after ESS, prescheduled metastatic lymph node resection was performed at another hospital."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "2 years postoperatively",
+      "phase": "post-treatment",
+      "event": "No recurrence or epistaxis was observed.",
+      "src": {
+        "page": 2,
+        "quote": "At 2 years postoperatively, there was no recurrence nor epistaxis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right maxillary sinus",
+      "findings": "A mass filling the right maxillary sinus without angiogenesis, bone destruction, or calcification.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Contrast-enhanced computed tomography showed a mass, filling the right maxillary sinus without any angiogenesis, bone destruction, or calcification."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right maxillary sinus",
+      "findings": "A well-circumscribed and smoothly marginated tumor with a peripheral low area and a central inhomogeneous area on T1- and T2-weighted images.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Magnetic resonance imaging showed a well-circumscribed and smoothly marginated tumor with a peripheral low area and central inhomogeneous area on T1- and T2-weighted images"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right maxillary sinus",
+      "findings": "Resected tumor in the right maxillary sinus.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: Post-ESS images. CT: Resected tumor in the right maxillary sinus."
+      }
+    },
+    {
+      "specimen": "Right maxillary sinus tumor",
+      "method": "Histopathological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary structure; cell nuclei were slightly larger with coarsely granular chromatin.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 4: (a) Papillary structure. Cell nuclei are slightly larger with coarsely granular chromatin (hematoxylin and eosin, 100×)."
+      }
+    },
+    {
+      "specimen": "Right maxillary sinus tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastatic papillary thyroid carcinoma tumor in the maxillary sinus.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Histopathological diagnosis revealed a metastatic PTC tumor to the maxillary sinus."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive in tumor cells",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining revealed tumor cells positive for thyroid transcription factor 1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive in tumor cells",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining revealed tumor cells positive for thyroid transcription factor 1 (TTF-1) and thyroglobulin."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Endoscopic sinonasal surgery with endoscopic-modified medial maxillectomy; the feeding artery was cauterized and the tumor was resected en bloc.",
+      "dose_or_extent": "Tumor approximately 3 × 2 cm; resection included a 1 cm mucosal margin around the stem.",
+      "sessions": "1",
+      "rationale": "To stop the bleeding and excise the tumor.",
+      "src": {
+        "page": 1,
+        "quote": "To stop the bleeding, endoscopic sinonasal surgery (ESS) was performed to examine the tumor and excise it. We approached the right maxillary sinus with endoscopic-modified medial maxillectomy. The tumor was approximately 3 × 2 cm with a stem including a feeding artery based on the anterior wall of the right maxillary sinus. We cauterized the feeding artery and resected the tumor en bloc with a mucosa margin of 1 cm around the stem."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "She had a medical history of PTC for 8 years and underwent total thyroidectomy"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Neck dissection",
+      "dose_or_extent": "Twice",
+      "sessions": "2",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "underwent total thyroidectomy, neck dissection twice"
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Stereotactic radiation therapy for metastases to the cervical vertebrae and parapharyngeal space",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "stereotactic radiation therapy for metastases to the cervical vertebrae and parapharyngeal space"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine therapy for papillary thyroid carcinoma",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "and radioactive iodine therapy"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Prescheduled metastatic lymph node resection at another hospital",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Planned lymph node resection with no additional examination and therapy because of advanced age and history of total thyroidectomy and radiation therapy.",
+      "src": {
+        "page": 2,
+        "quote": "The decided treatment policy was to undergo planned lymph node resection and no additional examination and therapy because of her advanced age and history of total thyroidectomy and radiation therapy. One month after ESS, prescheduled metastatic lymph node resection was performed at another hospital."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Epistaxis and local recurrence",
+        "result": "At 2 years postoperatively, there was no recurrence or epistaxis.",
+        "src": {
+          "page": 2,
+          "quote": "At 2 years postoperatively, there was no recurrence nor epistaxis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 years postoperatively",
+      "src": {
+        "page": 2,
+        "quote": "At 2 years postoperatively, there was no recurrence nor epistaxis."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

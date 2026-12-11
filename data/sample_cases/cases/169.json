@@ -1,0 +1,680 @@
+{
+  "case_id": "169",
+  "metadata": {
+    "subtype": "HCTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "63 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "January 2007",
+      "phase": "pre-treatment",
+      "event": "Left hemithyroidectomy with subtotal resection of the contralateral side was performed for a nodular goiter; Hürthle cell thyroid carcinoma was incidentally diagnosed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent left hemithyroidectomy with subtotal resection of the contralateral side for a nodular goiter in January of 2007."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "February 2007",
+      "phase": "pre-treatment",
+      "event": "Completion right thyroidectomy and central cervical lymphadenectomy were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroidectomy of the right side was completed and lymphadenectomy of the central cervical lymphatic compartment was performed in February 2007."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "March 2007",
+      "phase": "post-treatment",
+      "event": "First radioactive iodine therapy was administered.",
+      "src": {
+        "page": 2,
+        "quote": "The patient received radioactive iodine (RAI) therapy (March 2007: 4.8 GBq)"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "July 2007",
+      "phase": "post-treatment",
+      "event": "Second radioactive iodine therapy was administered.",
+      "src": {
+        "page": 2,
+        "quote": "July 2007: 7.4 GBq"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "June 2011",
+      "phase": "unspecified",
+      "event": "An increase in thyroglobulin concentration was observed.",
+      "src": {
+        "page": 3,
+        "quote": "In June 2011, we observed an increase in TG concentration of 13.0 μg/L"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2011",
+      "phase": "unspecified",
+      "event": "PET-CT detected a mediastinal mass and MRI confirmed enlarged thoracic lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "PET-CT detected a mediastinal mass with increased tracer uptake, which was further confirmed by magnetic resonance imaging (MRI) revealing enlarged thoracic lymph nodes."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "August 2011",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was repeated.",
+      "src": {
+        "page": 3,
+        "quote": "Accordingly, RAI therapy was repeated in August 2011 (7.0 GBq)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "January 2012",
+      "phase": "intra-operative",
+      "event": "Regional lymphadenectomy and pericardiectomy were performed by lateral thoracotomy; none of eight removed lymph nodes was positive for known Hürthle cell thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Hence, regional lymphadenectomy and pericardiectomy were performed in January 2012 via a lateral thoracotomy. Of the eight lymph nodes removed, none was positive for the known HCTC"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "August 2012",
+      "phase": "unspecified",
+      "event": "Unstimulated thyroglobulin concentration was 170.0 μg/L; MRI revealed a pediculated mass in the right atrial septum.",
+      "src": {
+        "page": 3,
+        "quote": "In August 2012, unstimulated TG was 170.0 μg/L... MRI, revealing a pediculated mass located within the right atrial septum"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "November 2012",
+      "phase": "intra-operative",
+      "event": "The right atrial septum mass was surgically removed; postoperative histology confirmed Hürthle cell thyroid carcinoma metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "In November 2012, a postoperatively confirmed HCTC metastasis was surgically removed from the right atrial septum via a pericardial patch plasty."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "June 2013",
+      "phase": "intra-operative",
+      "event": "Distal pancreatectomy was performed for pancreatic metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "Thus, we performed a distal pancreatectomy in June 2013."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "August 2017",
+      "phase": "unspecified",
+      "event": "PET-MRI revealed metastases in the right lung and right deltoid muscle.",
+      "src": {
+        "page": 3,
+        "quote": "In August 2017, PET-MRI was performed because of a newly rising unstimulated serum TG concentration, revealing metastases within the right lung and right deltoid muscle."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "October 2017",
+      "phase": "intra-operative",
+      "event": "Pulmonary metastases were removed by open surgical wedge resection; the deltoid muscle metastasis was left untreated because of its small size.",
+      "src": {
+        "page": 3,
+        "quote": "In October 2017, the pulmonary metastases were removed via an open surgical wedge resection. Because of its small size, the muscular metastasis was initially left untreated."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "2018",
+      "phase": "unspecified",
+      "event": "The deltoid muscle metastasis remained stable in size; unstimulated thyroglobulin concentrations were elevated but stable.",
+      "src": {
+        "page": 3,
+        "quote": "In 2018, follow-up was unremarkable except for the known metastasis of the deltoid muscle, which remained stable in size. Unstimulated TG concentrations were elevated but stable."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "May 2019",
+      "phase": "unspecified",
+      "event": "PET-CT showed a new right upper pulmonary lobe metastasis and a rapidly progressive right kidney metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "A year later, in May 2019, another PET-CT was carried out because of an increasing unstimulated TG concentration (112.0 μg/L). The scan revealed a new metastasis of the right upper lobe... In addition, we detected a rapidly progressive metastasis located in the upper pole of the right kidney"
+      }
+    },
+    {
+      "order": 16,
+      "time_point": "2019",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was administered; the pulmonary metastasis showed a good response, while the renal metastasis was not visualized on posttherapy scintigraphy but remained observable on CT and PET-CT.",
+      "src": {
+        "page": 3,
+        "quote": "RAI therapy (7.4 GBq) was performed. The pulmonary metastasis showed a good response, and the renal metastasis could not be visualized on postinterventional scintigraphy, but still observable on CT and PET-CT."
+      }
+    },
+    {
+      "order": 17,
+      "time_point": "January 2020",
+      "phase": "intra-operative",
+      "event": "Surgical removal of the upper-pole right kidney lesion and the deltoid muscle lesion was performed; both lesions were pathologically confirmed as metastases of known Hürthle cell thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "After an interdisciplinary discussion, surgical removal of the upper pole of the right kidney and the no longer iodine-avid lesion of the deltoid muscle was performed in January 2020. In both locations, the pathological findings confirmed metastases of the known HCTC."
+      }
+    },
+    {
+      "order": 18,
+      "time_point": "Approximately 1 year after the last surgery",
+      "phase": "unspecified",
+      "event": "PET-CT revealed two new small pulmonary metastases; a wait-and-see strategy was chosen with follow-up planned in 3 months.",
+      "src": {
+        "page": 3,
+        "quote": "A PET-CT scan revealed two new small pulmonary metastases in the right upper and left lower lobe. Together we decided on a 'wait-and-see' strategy. Follow-up imaging is planned in 3 months."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Positron emission tomography–computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": "Mediastinum",
+      "findings": "Mediastinal mass with increased tracer uptake.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Positron emission tomography–computed tomography (PET-CT) detected a mediastinal mass with increased tracer uptake"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Thorax",
+      "findings": "Enlarged thoracic lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "MRI revealing enlarged thoracic lymph nodes"
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": "Between the esophagus and thoracic aorta",
+      "findings": "Focal tracer uptake interpreted by the authors as lymphatic metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Further PET-CT showed focal tracer uptake between esophagus and thoracic aorta, which was interpreted as lymphatic metastases."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Right atrial septum",
+      "findings": "Pediculated mass within the right atrial septum.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "MRI, revealing a pediculated mass located within the right atrial septum"
+      }
+    },
+    {
+      "modality": "PET-MRI",
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": "Pancreatic body",
+      "findings": "Further metastasis in the pancreatic body.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "PET-MRI showed a further metastasis in the pancreatic body"
+      }
+    },
+    {
+      "modality": "PET-MRI",
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": "Right lung and right deltoid muscle",
+      "findings": "Metastases within the right lung and right deltoid muscle.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "PET-MRI was performed because of a newly rising unstimulated serum TG concentration, revealing metastases within the right lung and right deltoid muscle."
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": "Right upper pulmonary lobe and upper pole of right kidney",
+      "findings": "New right upper-lobe metastasis and rapidly progressive metastasis at the upper pole of the right kidney.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The scan revealed a new metastasis of the right upper lobe... a rapidly progressive metastasis located in the upper pole of the right kidney"
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": "Right upper and left lower pulmonary lobes",
+      "findings": "Two new small pulmonary metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A PET-CT scan revealed two new small pulmonary metastases in the right upper and left lower lobe."
+      }
+    },
+    {
+      "modality": "Axial computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Left lower pulmonary lobe",
+      "findings": "Lung metastasis indicated by a white circle.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "A Axial computed tomography (CT) image of the thorax with the lung metastasis in the left lower lobe (white circle)."
+      }
+    },
+    {
+      "modality": "Axial magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Right atrium",
+      "findings": "Heart metastasis indicated by a white arrow.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "B Axial magnetic resonance imaging (MRI) image of the heart. The arrow marks heart metastasis in the right atrium."
+      }
+    },
+    {
+      "modality": "Axial MRI",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Pancreas",
+      "findings": "Pancreatic tail metastasis indicated by an arrow.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "C Axial MRI image of the upper abdomen depicting the pancreatic tail metastasis (arrow)."
+      }
+    },
+    {
+      "modality": "Axial CT",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Right kidney",
+      "findings": "Metastasis in the right superior renal pole indicated by an arrow.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "D Axial CT image of the abdomen with metastasis in the right superior renal pole (arrow)."
+      }
+    },
+    {
+      "modality": "Axial CT",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Right upper pulmonary lobe",
+      "findings": "Metastasis in the right upper lobe indicated by a white circle.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "E axial CT image of the chest. The white circle marks the metastasis in the right upper lobe."
+      }
+    },
+    {
+      "modality": "Axial MRI",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Right shoulder/deltoid muscle",
+      "findings": "Contrast-enhancing metastasis in the deltoid muscle indicated by an arrow.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "F axial MRI image of the right shoulder, depicting a contrast enhancing metastasis in the deltoid muscle (arrow)"
+      }
+    },
+    {
+      "specimen": "Initial thyroid tumor",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Minimally invasive follicular thyroid carcinoma with an oxyphilic phenotype, described as Hürthle cell thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The initial tumor formula was pT2, pN0 (0/6), cM0 with an oxyphilic phenotype."
+      }
+    },
+    {
+      "specimen": "Eight lymph nodes removed during regional lymphadenectomy",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "None was positive for the known Hürthle cell thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Of the eight lymph nodes removed, none was positive for the known HCTC"
+      }
+    },
+    {
+      "specimen": "Right atrial septum mass",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Hürthle cell thyroid carcinoma metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "a postoperatively confirmed HCTC metastasis was surgically removed from the right atrial septum"
+      }
+    },
+    {
+      "specimen": "Right kidney upper-pole lesion and deltoid muscle lesion",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastases of the known Hürthle cell thyroid carcinoma in both locations.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In both locations, the pathological findings confirmed metastases of the known HCTC."
+      }
+    },
+    {
+      "test": "Unstimulated serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "2.2",
+      "unit": "μg/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Unstimulated serum-thyroglobulin (TG) concentration before the second course of RAI therapy was 2.2 μg/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "13.0",
+      "unit": "μg/L",
+      "interpretation": "Increased concentration",
+      "phase": "unspecified",
+      "src": {
+        "page": 3,
+        "quote": "an increase in TG concentration of 13.0 μg/L"
+      }
+    },
+    {
+      "test": "Stimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "43.9",
+      "unit": "μg/L",
+      "interpretation": "Increased again after repeated radioactive iodine therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Shortly afterwards, stimulated TG concentrations increased again to 43.9 μg/L"
+      }
+    },
+    {
+      "test": "Unstimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "170.0",
+      "unit": "μg/L",
+      "interpretation": "Elevated",
+      "phase": "unspecified",
+      "src": {
+        "page": 3,
+        "quote": "In August 2012, unstimulated TG was 170.0 μg/L"
+      }
+    },
+    {
+      "test": "Unstimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "48.3",
+      "unit": "μg/L",
+      "interpretation": "Still increased 6 months after right atrial metastasis resection",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Only 6 months after the procedure, the unstimulated TG concentration was still increased to 48.3 μg/L"
+      }
+    },
+    {
+      "test": "Unstimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "112.0",
+      "unit": "μg/L",
+      "interpretation": "Increasing concentration prompting PET-CT",
+      "phase": "unspecified",
+      "src": {
+        "page": 3,
+        "quote": "another PET-CT was carried out because of an increasing unstimulated TG concentration (112.0 μg/L)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left hemithyroidectomy with subtotal resection of the contralateral side for nodular goiter",
+      "dose_or_extent": "Left hemithyroidectomy with subtotal contralateral resection",
+      "sessions": "1",
+      "rationale": "Treatment of nodular goiter; carcinoma was diagnosed incidentally.",
+      "src": {
+        "page": 2,
+        "quote": "undergoing left hemithyroidectomy with subtotal resection of the contralateral side for a nodular goiter in January of 2007"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Completion thyroidectomy and central cervical lymphadenectomy",
+      "dose_or_extent": "Right thyroidectomy with lymphadenectomy of the central cervical lymphatic compartment",
+      "sessions": "1",
+      "rationale": "In line with current guidelines.",
+      "src": {
+        "page": 2,
+        "quote": "In line with current guidelines, thyroidectomy of the right side was completed and lymphadenectomy of the central cervical lymphatic compartment was performed"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Initial radioactive iodine treatment",
+      "dose_or_extent": "4.8 GBq",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "March 2007: 4.8 GBq"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Second radioactive iodine treatment",
+      "dose_or_extent": "7.4 GBq",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "July 2007: 7.4 GBq"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Repeated radioactive iodine treatment",
+      "dose_or_extent": "7.0 GBq",
+      "sessions": "1",
+      "rationale": "Performed after detection of mediastinal/thoracic disease.",
+      "src": {
+        "page": 3,
+        "quote": "Accordingly, RAI therapy was repeated in August 2011 (7.0 GBq)."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Regional lymphadenectomy and pericardiectomy via lateral thoracotomy",
+      "dose_or_extent": "Eight lymph nodes removed",
+      "sessions": "1",
+      "rationale": "Treatment of suspected lymphatic metastases between the esophagus and thoracic aorta.",
+      "src": {
+        "page": 3,
+        "quote": "Hence, regional lymphadenectomy and pericardiectomy were performed in January 2012 via a lateral thoracotomy."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Resection of right atrial septum metastasis with pericardial patch plasty",
+      "dose_or_extent": "Mass surgically removed from the right atrial septum",
+      "sessions": "1",
+      "rationale": "Treatment of the right atrial septum metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "a postoperatively confirmed HCTC metastasis was surgically removed from the right atrial septum via a pericardial patch plasty."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Distal pancreatectomy",
+      "dose_or_extent": "Distal pancreas resection",
+      "sessions": "1",
+      "rationale": "Treatment of pancreatic body metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "Thus, we performed a distal pancreatectomy in June 2013."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Open surgical wedge resection of pulmonary metastases",
+      "dose_or_extent": "Pulmonary wedge resection",
+      "sessions": "1",
+      "rationale": "Treatment of pulmonary metastases.",
+      "src": {
+        "page": 3,
+        "quote": "the pulmonary metastases were removed via an open surgical wedge resection."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine treatment for recurrent pulmonary and renal disease",
+      "dose_or_extent": "7.4 GBq",
+      "sessions": "1",
+      "rationale": "Treatment of recurrent metastases; the pulmonary metastasis showed a good response.",
+      "src": {
+        "page": 3,
+        "quote": "RAI therapy (7.4 GBq) was performed. The pulmonary metastasis showed a good response"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Removal of the upper pole of the right kidney lesion and the deltoid muscle lesion",
+      "dose_or_extent": "Surgical removal of both lesions",
+      "sessions": "1",
+      "rationale": "Interdisciplinary decision for treatment of the renal lesion and the no longer iodine-avid deltoid lesion.",
+      "src": {
+        "page": 3,
+        "quote": "After an interdisciplinary discussion, surgical removal of the upper pole of the right kidney and the no longer iodine-avid lesion of the deltoid muscle was performed in January 2020."
+      }
+    },
+    {
+      "type": "Active surveillance",
+      "detail": "Wait-and-see strategy for two new small pulmonary metastases",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The authors report that a wait-and-see strategy was chosen.",
+      "src": {
+        "page": 3,
+        "quote": "Together we decided on a 'wait-and-see' strategy. Follow-up imaging is planned in 3 months."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Initial 4-year follow-up",
+        "result": "No clinical symptoms or other signs of tumor relapse.",
+        "src": {
+          "page": 2,
+          "quote": "The follow-up period of 4 years did not reveal clinical symptoms or other signs of tumor relapse."
+        }
+      },
+      {
+        "assessment": "Postoperative lymphadenectomy and pericardiectomy pathology",
+        "result": "None of eight lymph nodes was positive for Hürthle cell thyroid carcinoma.",
+        "src": {
+          "page": 3,
+          "quote": "Of the eight lymph nodes removed, none was positive for the known HCTC"
+        }
+      },
+      {
+        "assessment": "After radioactive iodine therapy in 2019",
+        "result": "Pulmonary metastasis showed a good response; renal metastasis was not visualized on postinterventional scintigraphy but remained observable on CT and PET-CT.",
+        "src": {
+          "page": 3,
+          "quote": "The pulmonary metastasis showed a good response, and the renal metastasis could not be visualized on postinterventional scintigraphy, but still observable on CT and PET-CT."
+        }
+      },
+      {
+        "assessment": "Pathology after January 2020 surgery",
+        "result": "Both the right kidney and deltoid muscle lesions were confirmed as metastases of known Hürthle cell thyroid carcinoma.",
+        "src": {
+          "page": 3,
+          "quote": "In both locations, the pathological findings confirmed metastases of the known HCTC."
+        }
+      },
+      {
+        "assessment": "Latest reported clinical status",
+        "result": "The patient was in good general condition and her quality of life was excellent.",
+        "src": {
+          "page": 3,
+          "quote": "the patient is in good general condition and her quality of life is excellent."
+        }
+      },
+      {
+        "assessment": "Latest PET-CT",
+        "result": "Two new small pulmonary metastases were found in the right upper and left lower lobes.",
+        "src": {
+          "page": 3,
+          "quote": "A PET-CT scan revealed two new small pulmonary metastases in the right upper and left lower lobe."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "More than 14 years",
+      "src": {
+        "page": 5,
+        "quote": "The strength of this case report lies in the long follow-up of over 14 years"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "The patient showed a high level of compliance and adhered to the prescribed aftercare and treatment suggestions.",
+      "src": {
+        "page": 5,
+        "quote": "the patient showed a high level of compliance and adhered to the prescribed aftercare as well as the treatment suggestions."
+      }
+    }
+  }
+}

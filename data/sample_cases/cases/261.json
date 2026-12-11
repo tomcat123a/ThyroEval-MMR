@@ -1,0 +1,291 @@
+{
+  "case_id": "261",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": "44 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before diagnosis",
+      "phase": "pre-treatment",
+      "event": "Presented with a central neck mass, bilateral lymphadenopathy, progressive dyspnea, and noisy breathing for several months.",
+      "src": {
+        "page": 1,
+        "quote": "The patient presented with a central neck mass and bilateral lymphadenopathy. A 44-year-old female with a history of nodular goiter presented with progressive dyspnea and noisy breathing for several months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "CT demonstrated a 4.0 × 3.0 × 1.7 cm hypodense mass with ill-defined margins in the left thyroid gland, accompanied by three enlarged neck lymph nodes in the left level II and level III regions.",
+      "src": {
+        "page": 2,
+        "quote": "a 4.0 × 3.0 × 1.7 cm hypodense mass with ill-defined margins in the left thyroid gland (Fig. 1). The thyroid tumor was accompanied by three enlarged neck lymph nodes in the left level II and level III regions."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Serial CT scans indicated neither a nasopharyngeal lesion nor a lung mass; FNAC was performed on the left neck lymph node and thyroid tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Neither a nasopharyngeal lesion nor a lung mass was indicated through serial CT scans. The patient underwent FNAC for evaluation of the left neck lymph node and thyroid tumor."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Underwent debulking surgery including total thyroidectomy and bilateral neck lymph node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "Under the impression that a malignant thyroid tumor was present, the patient received debulking surgery, including a total thyroidectomy and bilateral neck lymph node dissection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "Postoperative radiotherapy was provided for gross residual local disease because the tumor could not be completely removed due to laryngeal invasion.",
+      "src": {
+        "page": 2,
+        "quote": "The tumor could not be completely removed because of laryngeal invasion. Therefore, the surgeon performed a total thyroidectomy with preservation of the hypopharynx and larynx. Postoperative radiotherapy was provided for the gross residual local disease."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After completion of adjuvant radiotherapy",
+      "phase": "post-treatment",
+      "event": "Follow-up CT indicated a prominent regressive change in the tumor.",
+      "src": {
+        "page": 2,
+        "quote": "After completion of adjuvant radiotherapy, a follow-up CT indicated a prominent regressive change in the tumor."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid gland and neck lymph nodes",
+      "findings": "A 4.0 × 3.0 × 1.7 cm hypodense mass with ill-defined margins in the left thyroid gland, accompanied by three enlarged neck lymph nodes in the left level II and level III regions; the figure legend describes a 4 cm hypodense mass in the posterior-lower part of the left thyroid gland with multiple enlarged neck lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A 4.0 × 3.0 × 1.7 cm hypodense mass with ill-defined margins in the left thyroid gland (Fig. 1). The thyroid tumor was accompanied by three enlarged neck lymph nodes in the left level II and level III regions."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Nasopharynx and lungs",
+      "findings": "Neither a nasopharyngeal lesion nor a lung mass was indicated through serial CT scans.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Neither a nasopharyngeal lesion nor a lung mass was indicated through serial CT scans."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid tumor",
+      "findings": "Prominent regressive change in the tumor after completion of adjuvant radiotherapy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After completion of adjuvant radiotherapy, a follow-up CT indicated a prominent regressive change in the tumor."
+      }
+    },
+    {
+      "modality": "Endoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Subglottic region",
+      "findings": "Subglottic stenosis was discovered.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "In ENT outpatient department, subglottic stenosis was discovered through endoscopy."
+      }
+    },
+    {
+      "specimen": "Left neck lymph node aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cohesive epithelial fragments with syncytial appearance and lymphocytic infiltrates, resembling metastatic nasopharyngeal carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "FNAC of the lymph node indicated cohesive epithelial fragments with syncytial appearance and lymphocytic infiltrates, resembling metastatic nasopharyngeal carcinoma."
+      }
+    },
+    {
+      "specimen": "Left thyroid aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Loosely cohesive clusters of follicular epithelial cells with abundant dense extracellular matrix; only a few atypical epithelioid cells were recognized.",
+      "src": {
+        "page": 2,
+        "quote": "The FNAC sample of the left thyroid disclosed loosely cohesive clusters of follicular epithelial cells, as well as an abundant dense extracellular matrix. Only a few atypical epithelioid cells were recognized through the thyroid FNAC."
+      }
+    },
+    {
+      "specimen": "Left thyroid tumor",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Undifferentiated carcinoma with lymphoepithelioma-like features, consisting of sheets or nests of epithelial cells infiltrated by lymphoplasmacytic cells; focal hyaline matrix was observed.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The histologic slides of the left thyroid tumor revealed undifferentiated carcinoma with lymphoepithelioma-like features, and a hyaline matrix was observed focally."
+      }
+    },
+    {
+      "specimen": "Left and right thyroid tissue",
+      "method": "Extensive histologic sampling",
+      "examination_category": "Pathology",
+      "findings": "Extensively sampled for characteristic components of well-differentiated carcinoma; intrathyroid papillary thyroid carcinoma was not discovered.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The left and right thyroid were extensively sampled for characteristic components of well-differentiated carcinoma. In this case, intrathyroid PTC was not discovered."
+      }
+    },
+    {
+      "specimen": "Left and right neck lymph nodes",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "The left metastatic lymph node contained metastatic carcinoma with lymphoepithelioma-like features, whereas metastatic papillary carcinoma was recognized in all right neck lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The left metastatic lymph node indicated metastatic carcinoma with lymphoepithelioma-like features, whereas metastatic papillary carcinoma was recognized in all right neck lymph nodes."
+      }
+    },
+    {
+      "marker": "Cytokeratin (AE1/AE3)",
+      "examination_category": "Pathology",
+      "result": "Positive in tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemically, the tumor cells were positive for cytokeratin (AE1/AE3)"
+      }
+    },
+    {
+      "marker": "p40",
+      "examination_category": "Pathology",
+      "result": "Positive in tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemically, the tumor cells were positive for cytokeratin (AE1/AE3) and p40"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "but negative for TTF-1, Pax-8, and CD5."
+      }
+    },
+    {
+      "marker": "Pax-8",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "but negative for TTF-1, Pax-8, and CD5."
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "but negative for TTF-1, Pax-8, and CD5."
+      }
+    },
+    {
+      "test": "In situ hybridization for EBV-encoded RNA (EBER-ISH)",
+      "examination_category": "Other",
+      "result": "Diffuse positivity in tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "In situ hybridization for EBV-encoded RNA (EBER-ISH) was diffusely positive in the tumor cells."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Debulking surgery with total thyroidectomy and bilateral neck lymph node dissection; the hypopharynx and larynx were preserved.",
+      "dose_or_extent": "Total thyroidectomy and bilateral neck lymph node dissection; incomplete tumor removal because of laryngeal invasion",
+      "sessions": "1",
+      "rationale": "The patient was considered to have a malignant thyroid tumor; postoperative radiotherapy was planned for gross residual local disease.",
+      "src": {
+        "page": 2,
+        "quote": "Under the impression that a malignant thyroid tumor was present, the patient received debulking surgery, including a total thyroidectomy and bilateral neck lymph node dissection... The tumor could not be completely removed because of laryngeal invasion. Therefore, the surgeon performed a total thyroidectomy with preservation of the hypopharynx and larynx."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Postoperative adjuvant radiotherapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of gross residual local disease after incomplete tumor removal.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative radiotherapy was provided for the gross residual local disease."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Follow-up CT after completion of adjuvant radiotherapy",
+        "result": "Prominent regressive change in the tumor",
+        "src": {
+          "page": 2,
+          "quote": "After completion of adjuvant radiotherapy, a follow-up CT indicated a prominent regressive change in the tumor."
+        }
+      },
+      {
+        "assessment": "Clinical follow-up",
+        "result": "No evidence of recurrence",
+        "src": {
+          "page": 1,
+          "quote": "The patient is currently undergoing regular follow-up and is 1 year and 10 months postresection with no evidence of recurrence."
+        }
+      },
+      {
+        "assessment": "Disease status at study time",
+        "result": "Living with the disease for 1 year and 10 months",
+        "src": {
+          "page": 2,
+          "quote": "At the time of study, the patient had been living with the disease for 1 year and 10 months."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year and 10 months postresection",
+      "src": {
+        "page": 1,
+        "quote": "The patient is currently undergoing regular follow-up and is 1 year and 10 months postresection with no evidence of recurrence."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

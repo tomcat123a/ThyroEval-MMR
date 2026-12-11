@@ -1,0 +1,325 @@
+{
+  "case_id": "364",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2013",
+    "country": "not reported",
+    "age": "39 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "Before admission",
+        "src": {
+          "page": 1,
+          "quote": "A 39 years old woman was admitted to the hospital because of left hemi thorax pain for two months."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Hospital admission for left hemi thorax pain.",
+        "src": {
+          "page": 1,
+          "quote": "A 39 years old woman was admitted to the hospital because of left hemi thorax pain for two months."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Initial evaluation",
+        "src": {
+          "page": 1,
+          "quote": "Physical examination was normal and a mediastinal mass was noted on a chest X Ray (CXR)."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Chest X-ray showed a mediastinal mass, followed by HRCT evaluation.",
+        "src": {
+          "page": 1,
+          "quote": "Physical examination was normal and a mediastinal mass was noted on a chest X Ray (CXR). Thoracic High Resolution CT (HRCT) revealed an 8cm lobulated mass"
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Pre-treatment",
+        "src": {
+          "page": 2,
+          "quote": "Bronchoscopic evaluation showed an extrinsic compression due to the mediastinal tumor at the orifice of the right upper lobe with no endobronchial lesion, and cytology of bronchial fluid was negative for malignancy."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Bronchoscopy showed extrinsic compression without an endobronchial lesion; bronchial fluid cytology was negative for malignancy.",
+        "src": {
+          "page": 2,
+          "quote": "Bronchoscopic evaluation showed an extrinsic compression due to the mediastinal tumor at the orifice of the right upper lobe with no endobronchial lesion, and cytology of bronchial fluid was negative for malignancy."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Intra-operative",
+        "src": {
+          "page": 2,
+          "quote": "Intraoperative evaluation of mediastinal mass showed no glandular continuity between the thyroid gland and the mass"
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Intraoperative evaluation found no glandular continuity between the thyroid gland and the mediastinal mass.",
+        "src": {
+          "page": 2,
+          "quote": "Intraoperative evaluation of mediastinal mass showed no glandular continuity between the thyroid gland and the mass"
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "Post-treatment",
+        "src": {
+          "page": 3,
+          "quote": "Total thyroidectomy was performed and histopathologic evaluation showed a normal thyroid tissue without tumoral involvement"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Total thyroidectomy was performed; histopathologic evaluation showed normal thyroid tissue without tumoral involvement.",
+        "src": {
+          "page": 3,
+          "quote": "Total thyroidectomy was performed and histopathologic evaluation showed a normal thyroid tissue without tumoral involvement (figure 3)."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest X-ray (CXR)",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Mediastinum",
+      "findings": {
+        "value": "Mediastinal mass",
+        "src": {
+          "page": 1,
+          "quote": "a mediastinal mass was noted on a chest X Ray (CXR)"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "a mediastinal mass was noted on a chest X Ray (CXR)"
+      }
+    },
+    {
+      "modality": "Thoracic High Resolution CT (HRCT)",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Mediastinum and right lung hilum",
+      "findings": {
+        "value": "An 8 cm lobulated mass with central hypodensity extending from the right side of the aortic pouch, adjacent to the superior vena cava, to the middle lobe of the right lung; the findings suggested a malignant mass of thymic origin.",
+        "src": {
+          "page": 2,
+          "quote": "HRCT revealed an 8cm lobulated mass with central hypo density extending from right side of the aortic pouch (adjacent to SVC) to the middle lobe of the right lung suggesting a malignant mass of thymic origin"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "HRCT revealed an 8cm lobulated mass with central hypo density extending from right side of the aortic pouch (adjacent to SVC) to the middle lobe of the right lung suggesting a malignant mass of thymic origin"
+      }
+    },
+    {
+      "modality": "Thoracic CT",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Mediastinum",
+      "findings": {
+        "value": "Mediastinal mass extending from the suprasternal notch to above the liver.",
+        "src": {
+          "page": 2,
+          "quote": "Figure 1. Multislices thoracic CT in axial slices shows mediastinal mass extending from suprasternal notch to above liver."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Multislices thoracic CT in axial slices shows mediastinal mass extending from suprasternal notch to above liver."
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Thyroid gland",
+      "findings": {
+        "value": "Normal-sized thyroid: right lobe 38×13×11 mm with 3 cc volume, left lobe 38×13×12 mm with 3.3 cc volume, and normal isthmus with a 2.5 mm colloid cyst in the right lobe.",
+        "src": {
+          "page": 3,
+          "quote": "Ultrasonographic examination showed a normal sized thyroid (Right lobe: 38×13×11 mm with 3 cc volume, Left lobe: 38×13×12 mm with 3.3 cc volume, and normal isthmus): with a 2.5 mm colloid cyst in the right lobe."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Ultrasonographic examination showed a normal sized thyroid (Right lobe: 38×13×11 mm with 3 cc volume, Left lobe: 38×13×12 mm with 3.3 cc volume, and normal isthmus): with a 2.5 mm colloid cyst in the right lobe."
+      }
+    },
+    {
+      "specimen": "Bronchial fluid",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Negative for malignancy",
+        "src": {
+          "page": 2,
+          "quote": "cytology of bronchial fluid was negative for malignancy"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "cytology of bronchial fluid was negative for malignancy"
+      }
+    },
+    {
+      "specimen": "Mediastinal mass",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Papillary thyroid carcinoma",
+        "src": {
+          "page": 2,
+          "quote": "Histopathology examination of the mass showed a papillary thyroid carcinoma."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology examination of the mass showed a papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Thymus",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Atrophic thymus without any neoplastic involvement",
+        "src": {
+          "page": 2,
+          "quote": "Thymus was atrophic and without any neoplastic involvement."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thymus was atrophic and without any neoplastic involvement."
+      }
+    },
+    {
+      "specimen": "Thyroid gland after thyroidectomy",
+      "method": "Histopathologic evaluation",
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Normal thyroid tissue without tumoral involvement",
+        "src": {
+          "page": 3,
+          "quote": "Total thyroidectomy was performed and histopathologic evaluation showed a normal thyroid tissue without tumoral involvement (figure 3)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. Normal thyroid gland cells with colloid achieved post thyroidectomy"
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 2,
+          "quote": "Immunohistochemistry studies confirmed the diagnosis and TTF1 was positive (figure 2)."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry studies confirmed the diagnosis and TTF1 was positive (figure 2)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Mediastinal mass resection",
+        "src": {
+          "page": 3,
+          "quote": "the primary treatment after mediastinal mass resection is total thyroidectomy"
+        }
+      },
+      "detail": {
+        "value": "Resection of the mediastinal mass",
+        "src": {
+          "page": 3,
+          "quote": "after mediastinal mass resection"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "the primary treatment after mediastinal mass resection is total thyroidectomy"
+      }
+    },
+    {
+      "type": {
+        "value": "Total thyroidectomy",
+        "src": {
+          "page": 3,
+          "quote": "Total thyroidectomy was performed"
+        }
+      },
+      "detail": {
+        "value": "Complete thyroid resection",
+        "src": {
+          "page": 3,
+          "quote": "Complete thyroid resection, not only excludes the thyroid gland as the primary source of malignancy but also facilitates future patient management by serum thyroglobulin level measurement and whole body iodine scintigraphy."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy",
+        "src": {
+          "page": 3,
+          "quote": "Total thyroidectomy was performed"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "To exclude the thyroid gland as the primary source of malignancy and facilitate future management by serum thyroglobulin measurement and whole-body iodine scintigraphy.",
+        "src": {
+          "page": 3,
+          "quote": "Complete thyroid resection, not only excludes the thyroid gland as the primary source of malignancy but also facilitates future patient management by serum thyroglobulin level measurement and whole body iodine scintigraphy."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Complete thyroid resection, not only excludes the thyroid gland as the primary source of malignancy but also facilitates future patient management by serum thyroglobulin level measurement and whole body iodine scintigraphy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

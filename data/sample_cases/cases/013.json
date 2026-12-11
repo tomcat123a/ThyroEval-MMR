@@ -1,0 +1,341 @@
+{
+  "case_id": "013",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 84,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "An 84-year-old man presented to the hospital after finding a neck mass and was diagnosed with anaplastic thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "An 84-year-old man was diagnosed with ATC. The patient came to our hospital because he found a neck mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasonography, fine-needle aspiration biopsy, core needle biopsy, pathology, immunohistochemistry, and PET-CT were performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent thyroid ultrasonography, which revealed a huge thyroid mass, and then underwent a fine-needle aspiration biopsy of the thyroid (FNA). Post-operative pathology suggested low-undifferentiated carcinoma of the thyroid... He underwent another thyroid core needle aspiration biopsy (Core Needle Biopsy, CNB), and the postoperative pathology and immunohistochemistry suggested ATC..."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After multidisciplinary evaluation",
+      "phase": "pre-treatment",
+      "event": "The patient was evaluated by a multidisciplinary team; surgery was considered unsuitable, and the patient and relatives did not accept radiotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was evaluated comprehensively by multidisciplinary... Given the advanced age of the patient, the pathology of undifferentiated carcinoma with distant metastases, and the poor surgical outcome, the surgeon felt this patient should undergo tumor reduction therapy. On the other hand, the patient and his relatives did not accept radiotherapy."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Treatment",
+      "phase": "intra-operative",
+      "event": "Ultrasound-guided radiofrequency ablation was performed using a multiple-procedure strategy, combined with immunotherapy and targeted therapy.",
+      "src": {
+        "page": 3,
+        "quote": "After the MDT discussion, we finally suggested that the patient could try ultrasound-guided RFA combined with immunotherapy and targeted therapy (Treprostinil plus Anrotinib) of the thyroid tumor for treatment. Due to the large size of the mass, we used a multiple-procedure strategy to minimize surgical risk."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "End of RFA procedure",
+      "phase": "post-treatment",
+      "event": "Contrast-enhanced ultrasound showed no significant residual contrast perfusion in the ablated area, suggesting complete ablation.",
+      "src": {
+        "page": 3,
+        "quote": "At the end of the procedure, ultrasound and contrast-enhanced ultrasound (CEUS) were used to assess the efficacy of the RFA procedure. The results showed no significant contrast perfusion in the ablated area, suggesting complete ablation."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "First and third months after RFA",
+      "phase": "post-treatment",
+      "event": "The mass had shrunk by 20–30% compared with the previous examination; neck pain was significantly relieved, with no other uncomfortable symptoms.",
+      "src": {
+        "page": 3,
+        "quote": "We followed up on this patient in the first and third month after RFA and found that the mass had shrunk by 20–30% compared with the previous one. The patient’s symptoms, including neck pain, were also significantly relieved, and there were no other uncomfortable symptoms."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Huge thyroid mass.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent thyroid ultrasonography, which revealed a huge thyroid mass"
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Right parapharyngeal space, cervical lymph nodes, both lungs, and mediastinal lymph nodes",
+      "findings": "Increased FDG metabolism in the right parapharyngeal space, cervical lymph nodes, both lungs, and mediastinal lymph nodes; systemic multiple metastases were considered.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The patient’s PET-CT scan showed increased FDG metabolism in the right parapharyngeal space, cervical lymph nodes, both lungs, and mediastinal lymph nodes; systemic multiple metastases were considered."
+      }
+    },
+    {
+      "modality": "SPECT scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Hypermetabolic thyroid nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "SPECT scan suggested a hypermetabolic thyroid nodule."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Ultrasound imaging suggested a thyroid nodule lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The patient’s ultrasound imaging suggested a thyroid nodule lesion."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "intra-operative",
+      "site": "Ablated thyroid lesion",
+      "findings": "Before RFA, contrast-enhanced ultrasound suggested contrast filling within the lesion; at the end of the procedure, there was no significant local contrast filling of the lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Before RFA, the CEUS results suggested contrast filling within the lesion... At the end of the procedure, CEUS results suggested no significant local contrast filling of the lesion."
+      }
+    },
+    {
+      "modality": "Postoperative ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Thyroid lesion",
+      "findings": "One month after RFA, the lesion was 20% smaller than before.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "One month after RFA, the lesion was 20% smaller than before."
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Post-operative pathology suggested low-undifferentiated carcinoma of the thyroid, categorized as TBSRTC category VI.",
+      "src": {
+        "page": 2,
+        "quote": "Post-operative pathology suggested low-undifferentiated carcinoma of the thyroid (TBSRTC category VI)."
+      }
+    },
+    {
+      "specimen": "Thyroid core needle biopsy",
+      "method": "Core needle biopsy",
+      "examination_category": "Pathology",
+      "findings": "Postoperative pathology and immunohistochemistry after core needle biopsy suggested anaplastic thyroid carcinoma (ATC).",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the postoperative pathology and immunohistochemistry suggested ATC with B-3, CK-P (+), Ki-67(+) 90%, P53(+), P40(+), Pax-8(+), TTF-1(+), BRAF V600E(I2) (−), and Her-2 (−)."
+      }
+    },
+    {
+      "specimen": "Abnormal cervical lymph nodes",
+      "method": "Fine-needle aspiration biopsy",
+      "examination_category": "Pathology",
+      "findings": "Pathology suggested lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "We also performed FNA of the abnormal lymph nodes in the neck, and the pathology suggested lymph node metastasis."
+      }
+    },
+    {
+      "marker": "CKP",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "CK-P (+)"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Positive, 90%",
+      "src": {
+        "page": 2,
+        "quote": "Ki-67(+) 90%"
+      }
+    },
+    {
+      "marker": "P53",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "P53(+)"
+      }
+    },
+    {
+      "marker": "P40",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "P40(+)"
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Pax-8(+)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "TTF-1(+)"
+      }
+    },
+    {
+      "marker": "BRAF V600E",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "BRAF V600E(−)"
+      }
+    },
+    {
+      "marker": "HER-2",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Her-2 (−)"
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": 56,
+      "unit": "IU/ml",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests were unremarkable except for an elevated thyroid peroxidase antibody (56 IU/ml)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Radiofrequency ablation",
+      "detail": "Ultrasound-guided RFA of the thyroid tumor using a multiple-procedure strategy and multipoint needle entry.",
+      "dose_or_extent": "An 18-07s 10F radiofrequency needle was inserted into multiple right-sided thyroid nodules. The ablated area visibly vaporized and covered approximately 50% of the mass. Pulsed-mode power was 45 W for the first procedure and 40 W for the second procedure; total ablation time was 2 minutes 30 seconds.",
+      "sessions": "Multiple procedures; first and second procedures reported",
+      "rationale": "The patient was considered unsuitable for surgery because of advanced age, poor surgical outcome, extensive tracheal invasion, and refusal of radiotherapy; RFA was selected for palliative tumor reduction and relief of neck compression symptoms.",
+      "src": {
+        "page": 3,
+        "quote": "Due to the large size of the mass, we used a multiple-procedure strategy to minimize surgical risk... an 18-07s 10F was inserted into multiple right-sided thyroid nodules... the ablation area was visibly vaporized and covered approximately 50% of the mass... with a power of 45w and 40w for the first procedure and the second, respectively... The total ablation time was 2 minutes and 30 seconds."
+      }
+    },
+    {
+      "type": "Immunotherapy",
+      "detail": "Treprostinil plus Anrotinib was combined with ultrasound-guided RFA.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Combined with RFA and targeted therapy for treatment of advanced anaplastic thyroid cancer and tumor shrinkage.",
+      "src": {
+        "page": 3,
+        "quote": "After the MDT discussion, we finally suggested that the patient could try ultrasound-guided RFA combined with immunotherapy and targeted therapy (Treprostinil plus Anrotinib) of the thyroid tumor for treatment."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Anrotinib plus Treprostinil was combined with ultrasound-guided RFA.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Combined with RFA and immunotherapy for treatment of advanced anaplastic thyroid cancer and tumor shrinkage.",
+      "src": {
+        "page": 3,
+        "quote": "After the MDT discussion, we finally suggested that the patient could try ultrasound-guided RFA combined with immunotherapy and targeted therapy (Treprostinil plus Anrotinib) of the thyroid tumor for treatment."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Contrast-enhanced ultrasound immediately after RFA",
+        "result": "No significant contrast perfusion in the ablated area, suggesting complete ablation.",
+        "src": {
+          "page": 3,
+          "quote": "The results showed no significant contrast perfusion in the ablated area, suggesting complete ablation."
+        }
+      },
+      {
+        "assessment": "Tumor size at follow-up",
+        "result": "The mass had shrunk by 20–30% at the first and third months after RFA compared with the previous examination.",
+        "src": {
+          "page": 3,
+          "quote": "We followed up on this patient in the first and third month after RFA and found that the mass had shrunk by 20–30% compared with the previous one."
+        }
+      },
+      {
+        "assessment": "Symptoms at follow-up",
+        "result": "Neck pain was significantly relieved, and there were no other uncomfortable symptoms.",
+        "src": {
+          "page": 3,
+          "quote": "The patient’s symptoms, including neck pain, were also significantly relieved, and there were no other uncomfortable symptoms."
+        }
+      },
+      {
+        "assessment": "Treatment complications",
+        "result": "No associated complications were observed.",
+        "src": {
+          "page": 1,
+          "quote": "the follow-up of this patient showed a satisfactory outcome with no associated complications."
+        }
+      }
+    ],
+    "follow_up_duration": "Follow-up at the first and third months after RFA",
+    "adverse_events": "No associated complications or other uncomfortable symptoms were reported.",
+    "adherence_tolerability": "The patient was willing to continue maintenance treatment and further follow-up.",
+    "src": {
+      "page": 3,
+      "quote": "The patient was willing to continue to receive maintenance treatment and further follow-up."
+    }
+  }
+}

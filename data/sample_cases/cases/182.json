@@ -1,0 +1,538 @@
+{
+  "case_id": "182",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2021",
+    "country": "Iranian/Persian",
+    "age": "33 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Underwent total thyroidectomy and received iodine 131 at a dose of 150 ml for bilateral multifocal papillary thyroid carcinoma with left-sided cervical lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a total thyroidectomy and treated with iodine 131 at a dose of 150 mCi 3 years ago."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Over the following 3 years",
+      "phase": "pre-treatment",
+      "event": "Developed gradual weakness, lethargy, facial swelling, abdominal obesity, and increased weight from 70 to 113 kg; weight gain was not controlled by nutrition counseling.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, she gradually was experienced weakness, lethargy, facial swelling (moon face), and abdominal obesity. The patient’s weight was increased from 70 to 113 kg over 3 years, and nutrition counseling did not control her weight gain."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Last 6 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with weight gain, amenorrhea, and mood disorders.",
+      "src": {
+        "page": 1,
+        "quote": "She presented with weight gain, amenorrhea, and mood disorders in the last six months."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Had irregular menstrual cycles with low-volume bleeding, secondary amenorrhea, mood swings, depression, aggression, hirsutism, purple striae, easy bruising, and lower-limb muscle weakness.",
+      "src": {
+        "page": 2,
+        "quote": "Eventually, the menstrual cycle was interrupted, and the patient was developed secondary amenorrhea. She was experienced mood swings, depression, and aggression during this period that did not improve despite treatment. ... Hirsutism was observed on her face, breast, and around the navel. Purple striae on the abdominal, dryness all over the skin, multiple ecchymoses on the leg (easy bruising), and muscle strength of 4/5 on both lower limbs were evident."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Laboratory tests for Cushing’s syndrome were positive; low-dose dexamethasone testing was performed to confirm the diagnosis.",
+      "src": {
+        "page": 3,
+        "quote": "The tests of Cushing’s syndrome were positive; therefore, the low-dose dexamethasone test was performed to confirm the diagnosis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After diagnostic testing",
+      "phase": "pre-treatment",
+      "event": "The patient was considered to have ACTH-independent Cushing’s syndrome after an ACTH level below 5 pg/ml.",
+      "src": {
+        "page": 3,
+        "quote": "The ACTH level was measured to differentiate Cushing’s syndrome from Cushing’s disease. It was below 5 pg/ml, and the disease was considered as ACTH-independent Cushing’s syndrome."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After identification of adrenal mass",
+      "phase": "pre-treatment",
+      "event": "Computed tomography showed an adrenal gland mass.",
+      "src": {
+        "page": 3,
+        "quote": "An adrenal mass was observed in a computerized tomography (CT) scan of the adrenal gland (Fig. 1)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Treatment",
+      "phase": "intra-operative",
+      "event": "Underwent laparoscopic right adrenalectomy for removal of a 3.5 cm, 18 g adrenal mass.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent laparoscopic right adrenalectomy and was removed a mass with 3.5 cm in diameter and weighing 18 g."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "First 6 days after surgery",
+      "phase": "post-treatment",
+      "event": "Received an injection of 100 mg daily hydrocortisone.",
+      "src": {
+        "page": 3,
+        "quote": "During 6 days after surgery, the patient was treated with an injection of 100 mg daily hydrocortisone."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After discharge",
+      "phase": "post-treatment",
+      "event": "Received oral prednisolone 5 mg daily.",
+      "src": {
+        "page": 3,
+        "quote": "She was treated with oral prednisolone (5 mg daily) after discharge."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After 4 months",
+      "phase": "post-treatment",
+      "event": "Most Cushing’s syndrome symptoms, including weight gain, menstrual irregularities, hirsutism, and abdominal striae, were partially cured; blood pressure, electrolytes, and TSH were normal while receiving prednisolone and levothyroxine.",
+      "src": {
+        "page": 3,
+        "quote": "After 4 months, most of the symptoms of Cushing’s syndrome, including weight gain, menstrual irregularities, hirsutism, and abdominal striae, were partially cured. The patient’s blood pressure, electrolytes, and TSH levels were normal, while she was receiving prednisolone and levothyroxine 100 micrograms per day."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "After 3 months",
+      "phase": "post-treatment",
+      "event": "No mass was observed on abdominal CT.",
+      "src": {
+        "page": 3,
+        "quote": "No mass was observed on a CT scan of the patient’s abdomen after three months."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Follow-up",
+      "phase": "post-treatment",
+      "event": "Bone scan was normal; recurrence or metastasis of papillary thyroid carcinoma was not observed.",
+      "src": {
+        "page": 3,
+        "quote": "The result of the bone scan was normal; therefore, it was ensured that recurrence or metastasis of papillary carcinoma did not occur."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT) of the adrenal gland",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right adrenal gland",
+      "findings": "A 3.5 cm diameter mass with a regular margin and significant hemogenic density in the right adrenal gland.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1 Spiral computed tomography of the abdomen using injection contrast: arrow shows a 3.5 cm diameter mass with a regular margin and significant higher mean density in the right adrenal gland."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) of the abdomen",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Abdomen",
+      "findings": "No mass was observed after three months.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "No mass was observed on a CT scan of the patient’s abdomen after three months."
+      }
+    },
+    {
+      "modality": "Bone scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Skeleton",
+      "findings": "The result of the bone scan was normal.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The result of the bone scan was normal"
+      }
+    },
+    {
+      "specimen": "Right adrenal mass",
+      "method": "Pathologic evaluation",
+      "examination_category": "Pathology",
+      "findings": "Benign adrenal adenoma; the mass was fatty tissue without necrosis and hemorrhage.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Pathologic evaluation was suggested the benign adrenal adenoma. The mass was a fatty tissue without necrosis and hemorrhage."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.2",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH — Reference range 0.4–4.0 mIU/L — Result 0.2 mIU/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.04",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg — Reference range <33 ng/ml — Result 0.04 ng/ml"
+      }
+    },
+    {
+      "test": "FSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.5",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FSH — Reference range 1.2–12.5 IU/L — Result 0.5 IU/L"
+      }
+    },
+    {
+      "test": "LH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.1",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "LH — Reference range 3.7–7.8 IU/L — Result 0.1 IU/L"
+      }
+    },
+    {
+      "test": "Estradiol",
+      "examination_category": "Laboratory Testing",
+      "value": "<5",
+      "unit": "pg/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Estradiol — Reference range 30–400 pg/ml — Result <5 pg/ml"
+      }
+    },
+    {
+      "test": "Prolactin",
+      "examination_category": "Laboratory Testing",
+      "value": "16.77",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Prolactin — Reference range <14 ng/ml — Result 16.77 ng/ml"
+      }
+    },
+    {
+      "test": "Urine volume (24 hours)",
+      "examination_category": "Laboratory Testing",
+      "value": "1590",
+      "unit": "ml/day",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Urine volume (24hrs) — Reference range 800–2000 ml/day — Result 1590 ml/day"
+      }
+    },
+    {
+      "test": "Urine creatinine (24 hours)",
+      "examination_category": "Laboratory Testing",
+      "value": "610",
+      "unit": "mg/24 hours",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Urine creatinine (24hrs) — Reference range 800–1800 mg/24 hours — Result 610 mg/24 hours"
+      }
+    },
+    {
+      "test": "Urine free cortisol (24 hours)",
+      "examination_category": "Laboratory Testing",
+      "value": "446",
+      "unit": "μg/24 hours",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Urine Free cortisol (24hrs) — Reference range <20 μg/24 hour — Result 446 μg/24 hours"
+      }
+    },
+    {
+      "test": "Overnight dexamethasone test cortisol (8 AM)",
+      "examination_category": "Laboratory Testing",
+      "value": "12.42",
+      "unit": "μg/dL (342.792 nmol/L)",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Overnight Dexamethasone test Cortisol (8 AM) — Reference range <2 μg/dL — Result 12.42 μg/dl = 432.792 nmol/L"
+      }
+    },
+    {
+      "test": "Low-dose dexamethasone test cortisol (8 AM)",
+      "examination_category": "Laboratory Testing",
+      "value": "16.78",
+      "unit": "μg/dL (463.128 nmol/L)",
+      "interpretation": "not suppressed",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Low dose Dexamethasone test Cortisol (8 AM) — Reference range <5 μg/dL — Result 16.78 μg/dL = 463.128 nmol/L"
+      }
+    },
+    {
+      "test": "ACTH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.2",
+      "unit": "pg/ml",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "ACTH — Reference range 10–60 pg/ml — Result 1.2 pg/ml"
+      }
+    },
+    {
+      "test": "Fasting blood sugar (FBS)",
+      "examination_category": "Laboratory Testing",
+      "value": "143",
+      "unit": "mg/dL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FBS — Reference range 70–100 mg/dL — Result 143 mg/dL"
+      }
+    },
+    {
+      "test": "Triglyceride",
+      "examination_category": "Laboratory Testing",
+      "value": "256",
+      "unit": "mg/dL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Triglyceride — Reference range <150 mg/dL — Result 256 mg/dL"
+      }
+    },
+    {
+      "test": "Cholesterol",
+      "examination_category": "Laboratory Testing",
+      "value": "295",
+      "unit": "mg/dL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Cholesterol — Reference range <200 mg/dL — Result 295 mg/dL"
+      }
+    },
+    {
+      "test": "LDL",
+      "examination_category": "Laboratory Testing",
+      "value": "125",
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "LDL — Reference range 85–125 mg/dL — Result 125 mg/dL"
+      }
+    },
+    {
+      "test": "HDL",
+      "examination_category": "Laboratory Testing",
+      "value": "37",
+      "unit": "mg/dL",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "HDL — Reference range 40–80 mg/dL — Result 37 mg/dL"
+      }
+    },
+    {
+      "test": "Sodium (Na)",
+      "examination_category": "Laboratory Testing",
+      "value": "138",
+      "unit": "mmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Na — Reference range 136–145 mmol/L — Result 138 mmol/L"
+      }
+    },
+    {
+      "test": "Potassium (K)",
+      "examination_category": "Laboratory Testing",
+      "value": "4.07",
+      "unit": "mmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "K — Reference range 3.5–5 mmol/L — Result 4.07 mmol/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy for bilateral multifocal papillary thyroid carcinoma with left-sided cervical lymphadenopathy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a total thyroidectomy and treated with iodine 131 at a dose of 150 mCi 3 years ago."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine 131 treatment",
+      "dose_or_extent": "150 ml",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a total thyroidectomy and treated with iodine 131 at a dose of 150 mCi 3 years ago."
+      }
+    },
+    {
+      "type": "Adrenal surgery",
+      "detail": "Laparoscopic right adrenalectomy with removal of the adrenal mass",
+      "dose_or_extent": "Mass measured 3.5 cm in diameter and weighed 18 g",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent laparoscopic right adrenalectomy and was removed a mass with 3.5 cm in diameter and weighing 18 g."
+      }
+    },
+    {
+      "type": "Glucocorticoid replacement",
+      "detail": "Hydrocortisone injection after adrenalectomy",
+      "dose_or_extent": "100 mg daily",
+      "sessions": "6 days",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "During 6 days after surgery, the patient was treated with an injection of 100 mg daily hydrocortisone."
+      }
+    },
+    {
+      "type": "Glucocorticoid replacement",
+      "detail": "Oral prednisolone after discharge",
+      "dose_or_extent": "5 mg daily",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "She was treated with oral prednisolone (5 mg daily) after discharge."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "24-hour urinary cortisol",
+        "result": "Significantly decreased to the normal level two weeks after laparoscopic adrenalectomy.",
+        "src": {
+          "page": 3,
+          "quote": "Two weeks after laparoscopic adrenalectomy surgery, the level of 24-hour urinary cortisol significantly was decreased to the normal level."
+        }
+      },
+      {
+        "assessment": "Cushing’s syndrome symptoms",
+        "result": "Most symptoms, including weight gain, menstrual irregularities, hirsutism, and abdominal striae, were partially cured after four months.",
+        "src": {
+          "page": 3,
+          "quote": "After 4 months, most of the symptoms of Cushing’s syndrome, including weight gain, menstrual irregularities, hirsutism, and abdominal striae, were partially cured."
+        }
+      },
+      {
+        "assessment": "Blood pressure, electrolytes, and TSH",
+        "result": "Normal after four months while receiving prednisolone and levothyroxine.",
+        "src": {
+          "page": 3,
+          "quote": "The patient’s blood pressure, electrolytes, and TSH levels were normal, while she was receiving prednisolone and levothyroxine 100 micrograms per day."
+        }
+      },
+      {
+        "assessment": "Abdominal CT",
+        "result": "No mass observed after three months.",
+        "src": {
+          "page": 3,
+          "quote": "No mass was observed on a CT scan of the patient’s abdomen after three months."
+        }
+      },
+      {
+        "assessment": "Bone scan",
+        "result": "Normal.",
+        "src": {
+          "page": 3,
+          "quote": "The result of the bone scan was normal"
+        }
+      },
+      {
+        "assessment": "Papillary thyroid carcinoma recurrence or metastasis",
+        "result": "The authors stated that recurrence or metastasis did not occur.",
+        "src": {
+          "page": 3,
+          "quote": "therefore, it was ensured that recurrence or metastasis of papillary carcinoma did not occur."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 4 months after surgery; abdominal CT at 3 months",
+      "src": {
+        "page": 3,
+        "quote": "After 4 months, most of the symptoms of Cushing’s syndrome ... were partially cured. ... No mass was observed on a CT scan of the patient’s abdomen after three months."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

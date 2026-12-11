@@ -1,0 +1,350 @@
+{
+  "case_id": "301",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2016",
+    "country": "Kashmiri origin",
+    "age": 65,
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "A 65-year-old man with essential hypertension and type II diabetes mellitus was referred to a tertiary referral center with obstructive jaundice.",
+      "src": {
+        "page": 1,
+        "quote": "A 65-year-old man of Kashmiri origin with a history of essential hypertension and type II diabetes mellitus was referred to our tertiary referral center with a diagnosis of obstructive jaundice."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Whole-body PET-CT documented a liver lesion, a metabolically active thyroid nodule, and a per portal lymph node.",
+      "src": {
+        "page": 1,
+        "quote": "The PET-CT scan documented a fluorodeoxyglucose (FDG) avid space-occupying lesion in segments IV and II of his liver ... along with a metabolically active thyroid nodule ... In addition, a 2.9×2.3 cm periportal lymph node with SUVmax 7.6 was also noted."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Further imaging",
+      "phase": "pre-treatment",
+      "event": "MRCP showed an ill-defined heterogeneous signal-intensity mass lesion in the liver with periportal lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "These findings were confirmed by magnetic resonance cholangiopancreatography (MRCP) which showed an ill-defined heterogeneous signal intensity mass lesion ... Multiple heterogeneous lymph nodes ... were seen in his periportal region."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Tissue evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided FNAC of the liver lesion was reported as papillary adenocarcinoma, while FNAC of the thyroid was labeled follicular neoplasm, Bethesda IV.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography (USG)-guided fine needle aspiration cytology (FNAC) of the liver lesion was reported as papillary adenocarcinoma. FNAC from his thyroid was labelled as follicular neoplasm (Bethesda IV category;"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Subsequent tissue evaluation",
+      "phase": "pre-treatment",
+      "event": "USG-guided core-cut biopsy of the liver lesion demonstrated metastatic deposits of follicular carcinoma with surrounding areas of necrosis; immunohistochemistry supported a thyroid primary.",
+      "src": {
+        "page": 3,
+        "quote": "An USG-guided core-cut biopsy of the liver lesion was carried out and hematoxylin and eosin examination of this revealed metastatic deposits of follicular carcinoma with surrounding areas of necrosis ... positive for thyroid transcription factor 1 (TTF-1), cytokeratin (CK) 19 and CK20, and negative for mucin (MUC1), establishing this thyroid as the primary source of the liver lesion."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After PET-CT and pathological evaluation",
+      "phase": "pre-treatment",
+      "event": "The patient was finally diagnosed with follicular carcinoma of the thyroid with isolated hepatic metastasis and obstructive jaundice.",
+      "src": {
+        "page": 3,
+        "quote": "In view of PET-CT and pathological findings he was finally diagnosed to have follicular carcinoma of the thyroid with isolated hepatic metastasis with obstructive jaundice"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Planned treatment",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy followed by radioactive iodine-131 ablation was scheduled; preoperative biliary drainage by biliary stenting was considered because of altered LFTs.",
+      "src": {
+        "page": 3,
+        "quote": "was scheduled for total thyroidectomy followed by radioactive I131 ablation (RIA). In view of his altered LFTs, it was decided to subject him to preoperative biliary drainage by biliary stenting."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After planned biliary drainage",
+      "phase": "post-treatment",
+      "event": "The patient developed acute cholangitis and severe sepsis, which proved fatal.",
+      "src": {
+        "page": 3,
+        "quote": "However, unfortunately, post-procedure he developed acute cholangitis and severe sepsis which proved fatal for him."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "18F-fluorodeoxyglucose positron emission tomography-computed tomography (FDG PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Liver",
+      "findings": "FDG-avid space-occupying lesion in segments IV and II measuring approximately 7.2×5.2 cm, with maximum SUV 15.6, compressing the left hepatic duct and causing upstream dilatation.",
+      "from_figure": true,
+      "src": {
+        "page": 1,
+        "quote": "The PET-CT scan documented a fluorodeoxyglucose (FDG) avid space-occupying lesion in segments IV and II of his liver that measured approximately 7.2×5.2 cm, maximum standardized uptake value (SUVmax) of 15.6, compressing his left hepatic duct, along with a metabolically active thyroid nodule (SUVmax 32.0)."
+      }
+    },
+    {
+      "modality": "18F-fluorodeoxyglucose positron emission tomography-computed tomography (FDG PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Hypodense nodule measuring 1.7×1.7×1.9 cm with increased uptake, maximum SUV 32.0.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "18F-fluorodeoxyglucose positron emission tomography-computed tomography image showing hypodense nodule, 1.7×1.7×1.9 cm, with increased uptake (maximum standardized uptake value 32.0) in right lobe of thyroid"
+      }
+    },
+    {
+      "modality": "18F-fluorodeoxyglucose positron emission tomography-computed tomography (FDG PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Periportal lymph node",
+      "findings": "Periportal lymph node measuring 2.9×2.3 cm with maximum SUV 7.6.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "18F-fluorodeoxyglucose positron emission tomography-computed tomography image showing 2.9×2.3 cm periportal lymph node with maximum standardized uptake value 7.6"
+      }
+    },
+    {
+      "modality": "Magnetic resonance cholangiopancreatography (MRCP)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Liver and periportal region",
+      "findings": "Ill-defined heterogeneous signal-intensity mass lesion, hyperintense on T2-weighted imaging and hypointense on T1-weighted imaging, predominantly occupying segments II, III, IV, VI and VIII, measuring approximately 7.5×8.5 cm, predominantly involving the left ductal system and causing upstream dilatation; multiple heterogeneous periportal lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "MRCP ... showed an ill-defined heterogeneous signal intensity mass lesion (hyperintense on T2-weighted image and hypointense on T1-weighted image), predominantly occupying segments II, III, IV, V, VI, VII and VIII and measuring approximately 7.5×8.5 cm. The lesion was shown to predominantly involve the left ductal system causing upstream dilatation. Multiple heterogeneous lymph nodes ... were seen in his periportal region."
+      }
+    },
+    {
+      "specimen": "Liver lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Reported as papillary adenocarcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography (USG)-guided fine needle aspiration cytology (FNAC) of the liver lesion was reported as papillary adenocarcinoma."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Follicular neoplasm, Bethesda IV category; thyroid aspirate showed many syncytial cell clusters forming follicles, nuclear crowding, and overlapping.",
+      "src": {
+        "page": 2,
+        "quote": "FNAC from his thyroid was labelled as follicular neoplasm (Bethesda IV category;"
+      }
+    },
+    {
+      "specimen": "Core-cut biopsy of liver lesion",
+      "method": "Hematoxylin and eosin examination",
+      "examination_category": "Pathology",
+      "findings": "Metastatic deposits of follicular carcinoma with surrounding areas of necrosis. Microfollicular groups, few with abnormal colloid in small central lumen. Cells exhibiting nuclear hyperchromasia and coarse chromatin.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "hematoxylin and eosin examination of this revealed metastatic deposits of follicular carcinoma with surrounding areas of necrosis"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the liver biopsy was positive for thyroid transcription factor 1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "Cytokeratin 19 (CK19)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "positive for ... cytokeratin (CK) 19"
+      }
+    },
+    {
+      "marker": "Cytokeratin 20 (CK20)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "positive for ... CK20"
+      }
+    },
+    {
+      "marker": "Mucin (MUC1)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "negative for mucin (MUC1)"
+      }
+    },
+    {
+      "test": "Total bilirubin",
+      "examination_category": "Laboratory Testing",
+      "value": 10.1,
+      "unit": "mg/dl",
+      "interpretation": "Grossly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "grossly elevated bilirubin (total bilirubin 10.1 mg/dl"
+      }
+    },
+    {
+      "test": "Direct bilirubin",
+      "examination_category": "Laboratory Testing",
+      "value": 7.2,
+      "unit": "mg/dl",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "direct bilirubin 7.2 mg/dl"
+      }
+    },
+    {
+      "test": "Indirect bilirubin",
+      "examination_category": "Laboratory Testing",
+      "value": 2.9,
+      "unit": "mg/dl",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "indirect bilirubin 2.90 mg/dl"
+      }
+    },
+    {
+      "test": "Alkaline phosphatase",
+      "examination_category": "Laboratory Testing",
+      "value": "elevated",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and alkaline phosphatase levels"
+      }
+    },
+    {
+      "test": "Complete blood count",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The results of a complete blood count (CBC) ... were normal."
+      }
+    },
+    {
+      "test": "Coagulation assay",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The results of a complete blood count (CBC), coagulation assay ... were normal."
+      }
+    },
+    {
+      "test": "Kidney function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and kidney function tests (KFTs) were normal."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Total thyroidectomy",
+      "detail": "Scheduled as definitive treatment",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "Scheduled for treatment of the thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "was scheduled for total thyroidectomy followed by radioactive I131 ablation (RIA)"
+      }
+    },
+    {
+      "type": "Radioactive iodine-131 ablation",
+      "detail": "Scheduled after total thyroidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Scheduled as subsequent treatment for the thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "was scheduled for total thyroidectomy followed by radioactive I131 ablation (RIA)"
+      }
+    },
+    {
+      "type": "Biliary drainage by biliary stenting",
+      "detail": "Planned preoperative biliary drainage",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Because of altered liver function tests",
+      "src": {
+        "page": 3,
+        "quote": "In view of his altered LFTs, it was decided to subject him to preoperative biliary drainage by biliary stenting."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-procedure clinical course",
+        "result": "Developed acute cholangitis and severe sepsis, which proved fatal.",
+        "src": {
+          "page": 3,
+          "quote": "post-procedure he developed acute cholangitis and severe sepsis which proved fatal for him."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Acute cholangitis and severe sepsis",
+      "src": {
+        "page": 3,
+        "quote": "he developed acute cholangitis and severe sepsis which proved fatal for him."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "case_id": "122",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "55 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before diagnosis",
+      "phase": "pre-treatment",
+      "event": "Presented with neck swelling and shortness of breath for several months, with additional reported symptoms.",
+      "src": {
+        "page": 1,
+        "quote": "A 55-year-old Asian female with a known case of hypertension and no significant personal or family history of endocrine disorders presented with complaints of neck swelling and shortness of breath for the last few months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasound of the thyroid gland showed a hypoechoic nodule in the right thyroid lobe.",
+      "src": {
+        "page": 1,
+        "quote": "Ultrasound of the thyroid gland showed a hypoechoic nodule in the right lobe of the thyroid gland."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Biopsy of the right thyroid lobe showed malignant neoplasm with atypical round plasmacytoid polygonal cells arranged in nests.",
+      "src": {
+        "page": 2,
+        "quote": "A biopsy of the right thyroid lobe was performed, which revealed a single small piece of tissue infiltrated by the malignant neoplasm and showed nests of atypical round, plasmacytoid polygonal cells"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "MRI and CT imaging demonstrated extensive right thyroid and cervical disease with carotid encasement.",
+      "src": {
+        "page": 2,
+        "quote": "MRI of the neck without contrast showed a large heterogeneous soft tissue mass arising from the right thyroid that measures up to 6.5 cm in transverse diameter and 8.5 cm craniocaudally."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Treatment decision",
+      "phase": "pre-treatment",
+      "event": "CT angiography showed an unresectable mass; palliative radiation therapy was administered.",
+      "src": {
+        "page": 3,
+        "quote": "It showed irresectable disease. Palliative radiation therapy was given to gross disease mediastinum and neck for 20 Gy in 5 fractions of rapid arc."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Post-treatment follow-up",
+      "phase": "post-treatment",
+      "event": "Follow-up ultrasound showed an interval decrease in the size of the right thyroid lobe.",
+      "src": {
+        "page": 3,
+        "quote": "A follow-up ultrasound of the thyroid showed an interval decrease in the size of the right thyroid lobe."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound of the thyroid gland",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Hypoechoic nodule.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ultrasound of the thyroid gland showed a hypoechoic nodule in the right lobe of the thyroid gland."
+      }
+    },
+    {
+      "modality": "MRI of the neck without contrast",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right thyroid and neck",
+      "findings": "Large heterogeneous soft tissue mass arising from the right thyroid, measuring up to 6.5 cm in transverse diameter and 8.5 cm craniocaudally; displacement of the trachea to the contralateral left side; extra-thyroid disease laterally; involvement of the strap muscles; abutment of vascular structures; superior vena cava compression; carotid encasement; and bilateral enlarged cervical lymph nodes at levels II and III.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "MRI of the neck without contrast showed a large heterogeneous soft tissue mass arising from the right thyroid that measures up to 6.5 cm in transverse diameter and 8.5 cm craniocaudially. The mass was displacing the trachea to the contralateral left side. Though the anterior thyroid capsule was intact, there was extra-thyroid disease on the lateral side. There was also the involvement of the strap muscles of the neck over the lateral aspect superiorly. It was abutting the vascular structures, compressing SVC, encasement of carotid and B/L enlarge cervical LN levels II and III."
+      }
+    },
+    {
+      "modality": "CT of the chest, abdomen, and pelvis with contrast",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest, abdomen, and pelvis",
+      "findings": "No abnormal or metastatic disease was reported.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT of the chest, abdomen, and pelvis with contrast was unremarkable for hepatic, pulmonary, or nodal metastasis."
+      }
+    },
+    {
+      "modality": "CT angiogram",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and superior mediastinum",
+      "findings": "Large centrally necrotic nodal mass at station level VII with extension to the supraclavicular region and inferiorly reaching the superior mediastinum; encasement of the right common carotid artery approximately 10 mm below the bifurcation.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A CT angiogram showed a large, centrally necrotic nodal mass at station level VII, with extension up to the supraclavicular region and inferiorly reaching up to the superior mediastinum. There was a 360-degree encasement of the right common carotid artery, approximately 10 mm below the bifurcation."
+      }
+    },
+    {
+      "modality": "Follow-up ultrasound of the thyroid",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Interval decrease in the size of the right thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A follow-up ultrasound of the thyroid showed an interval decrease in the size of the right thyroid lobe."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe biopsy",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Tissue infiltrated by malignant neoplasm with nests of atypical round, plasmacytoid polygonal cells, suggestive of medullary carcinoma of the thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A biopsy of the right thyroid lobe was performed, which revealed a single small piece of tissue infiltrated by the malignant neoplasm and showed nests of atypical round, plasmacytoid polygonal cells, suggestive of medullary carcinoma of the thyroid."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "The immunohistochemical stain was calcitonin negative"
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunohistochemical staining for calcitonin and carcinoembryonic antigen was negative"
+      }
+    },
+    {
+      "marker": "Chromogranin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "chromogranin positive"
+      }
+    },
+    {
+      "marker": "Synaptophysin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "synaptophysin positive"
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "<2",
+      "unit": "pg/ml",
+      "interpretation": "Within the reported reference range of 0-5 pg/ml",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Calcitonin was <2 pg/ml (0-5)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and CEA was also within normal limits"
+      }
+    },
+    {
+      "test": "Thyroid profile",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "workup showed a normal thyroid profile"
+      }
+    },
+    {
+      "test": "Plasma metanephrines",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "plasma metanephrines, normetanephrine, calcium, vitamin D, and PTH intact"
+      }
+    },
+    {
+      "test": "Plasma normetanephrine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "plasma metanephrines, normetanephrine, calcium, vitamin D, and PTH intact"
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "plasma metanephrines, normetanephrine, calcium, vitamin D, and PTH intact"
+      }
+    },
+    {
+      "test": "Vitamin D",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "plasma metanephrines, normetanephrine, calcium, vitamin D, and PTH intact"
+      }
+    },
+    {
+      "test": "Intact parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "plasma metanephrines, normetanephrine, calcium, vitamin D, and PTH intact"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Radiation therapy",
+      "detail": "Palliative radiation therapy to gross disease in the mediastinum and neck using RapidArc.",
+      "dose_or_extent": "20 Gy",
+      "sessions": "5 fractions",
+      "rationale": "The disease was reported as irresectable.",
+      "src": {
+        "page": 3,
+        "quote": "It showed irresectable disease. Palliative radiation therapy was given to gross disease mediastinum and neck for 20 Gy in 5 fractions of rapid arc."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Follow-up thyroid ultrasound",
+        "result": "Interval decrease in the size of the right thyroid lobe.",
+        "src": {
+          "page": 3,
+          "quote": "A follow-up ultrasound of the thyroid showed an interval decrease in the size of the right thyroid lobe."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "case_id": "043",
+  "metadata": {
+    "subtype": "MTC,PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "77 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "Initial presentation",
+        "src": {
+          "page": 1,
+          "quote": "presented to the emergency department after an RTA"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Presented to the emergency department after a road traffic accident with chest pain and shortness of breath.",
+        "src": {
+          "page": 1,
+          "quote": "he was complaining only of chest pain and shortness of breath (SOB) that began after the RTA"
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Initial trauma evaluation",
+        "src": {
+          "page": 1,
+          "quote": "the emergency and trauma team performed a full assessment"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "CT of the neck identified bilateral thyroid nodules with invasion of the right side of the trachea.",
+        "src": {
+          "page": 1,
+          "quote": "the neck CT of bilateral thyroid nodules with invasion of the right side of the trachea"
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "After two days of admission",
+        "src": {
+          "page": 2,
+          "quote": "After two days of admission during which the patient was stabilized"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Thyroid ultrasound was performed for more accurate imaging.",
+        "src": {
+          "page": 2,
+          "quote": "A thyroid ultrasound (US) was performed to obtain more accurate imaging"
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Immediately after ultrasound",
+        "src": {
+          "page": 2,
+          "quote": "Immediately thereafter, a bilateral thyroid fine-needle aspiration (FNA) was performed"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Bilateral thyroid fine-needle aspiration was performed; the right FNA showed a follicular neoplasm and the left FNA was inconclusive.",
+        "src": {
+          "page": 2,
+          "quote": "There was a follicular neoplasm in the right FNA, and the evaluation of the left FNA was unsatisfactory."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "Fifth day of admission",
+        "src": {
+          "page": 2,
+          "quote": "the patient was discharged on the fifth day"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Discharged after stabilization because there was no severe or critical illness.",
+        "src": {
+          "page": 2,
+          "quote": "Since there was no severe or critical illness, the patient was discharged on the fifth day"
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Later follow-up",
+        "src": {
+          "page": 2,
+          "quote": "Later, during a follow-up with the patient’s otolaryngologist"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Total thyroidectomy was recommended.",
+        "src": {
+          "page": 2,
+          "quote": "the decision was made to perform a total thyroidectomy (TTx)"
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "Four months after thyroid FNA",
+        "src": {
+          "page": 2,
+          "quote": "The TTx was conducted four months after the thyroid FNA."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "During total thyroidectomy, invasion of the right lower thyroid lobe into the trachea was noted; the tracheal lesion was not removed because there was no tissue diagnosis or staging at that time.",
+        "src": {
+          "page": 2,
+          "quote": "During the TTx, the surgeon noticed that the right lower thyroid lobe had invaded the trachea. However, as there was no tissue diagnosis and staging at that time, the surgeon decided not to remove the tracheal lesion."
+        }
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "After total thyroidectomy",
+        "src": {
+          "page": 2,
+          "quote": "After the specimens were sent to pathology"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Pathology confirmed a right upper-lobe medullary thyroid carcinoma and papillary thyroid carcinomas in the right lower lobe and left lobe.",
+        "src": {
+          "page": 2,
+          "quote": "the thyroid revealed a right upper MTC measuring 0.7 cm, a right lower PTC measuring 2.5 cm, and a left lobe PTC measuring 0.9 cm"
+        }
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "Postoperative further assessment",
+        "src": {
+          "page": 3,
+          "quote": "Upon further assessment, the patient’s laboratory levels were as follows"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Laboratory testing and genetic testing were performed; genetic testing did not reveal known mutations associated with MEN2A, MEN2B, or familial MTC.",
+        "src": {
+          "page": 3,
+          "quote": "Genetic testing associated with thyroid cancer was performed and did not reveal any of the known mutations, such as RET gene mutation for MEN2A, MEN2B, or familial MTC."
+        }
+      }
+    },
+    {
+      "order": 10,
+      "time_point": {
+        "value": "After postoperative assessment",
+        "src": {
+          "page": 3,
+          "quote": "the patient refused any further surgery. Instead, the patient received diagnostic radioactive iodine (RAI)"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient refused further surgery and received diagnostic radioactive iodine with iodine-131 at a dose of 3 mCi.",
+        "src": {
+          "page": 3,
+          "quote": "the patient refused any further surgery. Instead, the patient received diagnostic radioactive iodine (RAI) with a 131-whole body scan at a dose of 3 mCi"
+        }
+      }
+    },
+    {
+      "order": 11,
+      "time_point": {
+        "value": "Four months after total thyroidectomy",
+        "src": {
+          "page": 3,
+          "quote": "Four months after the TTx, the patient underwent therapeutic RAI"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Therapeutic radioactive iodine was administered with a 131-whole-body scan at a dose of 150 mCi; intense uptake was seen in the right thyroid bed.",
+        "src": {
+          "page": 3,
+          "quote": "the patient underwent therapeutic RAI with a 131-whole body scan at a dose of 150 mCi that also showed intense uptake in the right thyroid bed"
+        }
+      }
+    },
+    {
+      "order": 12,
+      "time_point": {
+        "value": "Three months after therapeutic RAI",
+        "src": {
+          "page": 3,
+          "quote": "Three months later, the patient came for a follow-up."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Follow-up assessment was performed; the patient was clinically well except for hoarseness of voice, and final staging CT showed no further progression or metastasis.",
+        "src": {
+          "page": 3,
+          "quote": "Except for the hoarseness of voice, the patient was feeling well clinically. ... The final staging CT scan showed no further progression or metastasis."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Computed tomography of the neck",
+        "src": {
+          "page": 1,
+          "quote": "the neck CT of bilateral thyroid nodules with invasion of the right side of the trachea"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Neck and thyroid",
+        "src": {
+          "page": 1,
+          "quote": "the neck CT of bilateral thyroid nodules with invasion of the right side of the trachea"
+        }
+      },
+      "findings": {
+        "value": "Bilateral thyroid nodules with invasion of the right side of the trachea.",
+        "src": {
+          "page": 1,
+          "quote": "the neck CT of bilateral thyroid nodules with invasion of the right side of the trachea"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "the neck CT of bilateral thyroid nodules with invasion of the right side of the trachea"
+      }
+    },
+    {
+      "modality": {
+        "value": "CT scan",
+        "src": {
+          "page": 2,
+          "quote": "FIGURE 1: CT scan showing tracheal invasion. (A) CT scan showing preoperative right tracheal invasion. (B) CT scan showing the remaining postoperative right tracheal invasion."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Right trachea",
+        "src": {
+          "page": 2,
+          "quote": "(A) CT scan showing preoperative right tracheal invasion."
+        }
+      },
+      "findings": {
+        "value": "Preoperative right tracheal invasion.",
+        "src": {
+          "page": 2,
+          "quote": "(A) CT scan showing preoperative right tracheal invasion."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: CT scan showing tracheal invasion. (A) CT scan showing preoperative right tracheal invasion."
+      }
+    },
+    {
+      "modality": {
+        "value": "CT scan",
+        "src": {
+          "page": 2,
+          "quote": "(B) CT scan showing the remaining postoperative right tracheal invasion."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Right trachea",
+        "src": {
+          "page": 2,
+          "quote": "(B) CT scan showing the remaining postoperative right tracheal invasion."
+        }
+      },
+      "findings": {
+        "value": "Remaining postoperative right tracheal invasion.",
+        "src": {
+          "page": 2,
+          "quote": "(B) CT scan showing the remaining postoperative right tracheal invasion."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "(B) CT scan showing the remaining postoperative right tracheal invasion."
+      }
+    },
+    {
+      "modality": {
+        "value": "Thyroid ultrasound",
+        "src": {
+          "page": 2,
+          "quote": "The US showed five thyroid nodules, three on the right measuring 3.2 cm, 2.6 cm, and 0.6 cm TIRAD-4, and two on the left measuring 2 cm and 0.6 cm TIRAD-3"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Both thyroid lobes",
+        "src": {
+          "page": 2,
+          "quote": "The US showed five thyroid nodules, three on the right ... and two on the left"
+        }
+      },
+      "findings": {
+        "value": "Five thyroid nodules: three on the right measuring 3.2 cm, 2.6 cm, and 0.6 cm, classified as TIRAD-4; and two on the left measuring 2 cm and 0.6 cm, classified as TIRAD-3.",
+        "src": {
+          "page": 2,
+          "quote": "The US showed five thyroid nodules, three on the right measuring 3.2 cm, 2.6 cm, and 0.6 cm TIRAD-4, and two on the left measuring 2 cm and 0.6 cm TIRAD-3"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The US showed five thyroid nodules, three on the right measuring 3.2 cm, 2.6 cm, and 0.6 cm TIRAD-4, and two on the left measuring 2 cm and 0.6 cm TIRAD-3"
+      }
+    },
+    {
+      "modality": {
+        "value": "Right thyroid ultrasound",
+        "src": {
+          "page": 2,
+          "quote": "FIGURE 2: Largest thyroid nodule. Right thyroid ultrasound image showing the largest nodule measuring 3.2 cm."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Right thyroid lobe",
+        "src": {
+          "page": 2,
+          "quote": "Right thyroid ultrasound image showing the largest nodule measuring 3.2 cm."
+        }
+      },
+      "findings": {
+        "value": "Largest right thyroid nodule measuring 3.2 cm.",
+        "src": {
+          "page": 2,
+          "quote": "Right thyroid ultrasound image showing the largest nodule measuring 3.2 cm."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 2: Largest thyroid nodule. Right thyroid ultrasound image showing the largest nodule measuring 3.2 cm."
+      }
+    },
+    {
+      "modality": {
+        "value": "131-whole-body scan",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 3: 131-Whole body scan at a dose of 150 mCi. Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+        }
+      },
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Right thyroid bed",
+        "src": {
+          "page": 3,
+          "quote": "Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+        }
+      },
+      "findings": {
+        "value": "Intense uptake in the right thyroid bed representing residual thyroid disease.",
+        "src": {
+          "page": 3,
+          "quote": "Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: 131-Whole body scan at a dose of 150 mCi. Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+      }
+    },
+    {
+      "modality": {
+        "value": "Staging CT scan",
+        "src": {
+          "page": 4,
+          "quote": "FIGURE 4: Staging CT scan. CT scan showing a cross-section of the neck with stable findings and no further metastasis."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Neck",
+        "src": {
+          "page": 4,
+          "quote": "CT scan showing a cross-section of the neck with stable findings and no further metastasis."
+        }
+      },
+      "findings": {
+        "value": "Stable neck findings with no further metastasis.",
+        "src": {
+          "page": 4,
+          "quote": "CT scan showing a cross-section of the neck with stable findings and no further metastasis."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 4: Staging CT scan. CT scan showing a cross-section of the neck with stable findings and no further metastasis."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Bilateral thyroid nodules",
+        "src": {
+          "page": 2,
+          "quote": "a bilateral thyroid fine-needle aspiration (FNA) was performed on the most prominent nodules on both sides"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Right FNA showed a follicular neoplasm; evaluation of the left FNA was unsatisfactory/inconclusive.",
+        "src": {
+          "page": 2,
+          "quote": "There was a follicular neoplasm in the right FNA, and the evaluation of the left FNA was unsatisfactory."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "There was a follicular neoplasm in the right FNA, and the evaluation of the left FNA was unsatisfactory."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Total thyroidectomy specimen",
+        "src": {
+          "page": 2,
+          "quote": "After the specimens were sent to pathology"
+        }
+      },
+      "method": {
+        "value": "Histopathological examination",
+        "src": {
+          "page": 2,
+          "quote": "the thyroid revealed a right upper MTC measuring 0.7 cm, a right lower PTC measuring 2.5 cm, and a left lobe PTC measuring 0.9 cm"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Right upper-lobe medullary thyroid carcinoma measuring 0.7 cm, right lower-lobe papillary thyroid carcinoma measuring 2.5 cm, and left-lobe papillary thyroid carcinoma measuring 0.9 cm. None of the lesions showed angioinvasion, lymphatic invasion, or necrosis.",
+        "src": {
+          "page": 2,
+          "quote": "the thyroid revealed a right upper MTC measuring 0.7 cm, a right lower PTC measuring 2.5 cm, and a left lobe PTC measuring 0.9 cm. None of the lesions showed any angioinvasion, lymphatic invasion, or necrosis."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the thyroid revealed a right upper MTC measuring 0.7 cm, a right lower PTC measuring 2.5 cm, and a left lobe PTC measuring 0.9 cm. None of the lesions showed any angioinvasion, lymphatic invasion, or necrosis."
+      }
+    },
+    {
+      "test": {
+        "value": "Genetic testing associated with thyroid cancer",
+        "src": {
+          "page": 3,
+          "quote": "Genetic testing associated with thyroid cancer was performed"
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "No known mutations were revealed, including RET gene mutation for MEN2A, MEN2B, or familial MTC.",
+        "src": {
+          "page": 3,
+          "quote": "did not reveal any of the known mutations, such as RET gene mutation for MEN2A, MEN2B, or familial MTC"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Genetic testing associated with thyroid cancer was performed and did not reveal any of the known mutations, such as RET gene mutation for MEN2A, MEN2B, or familial MTC."
+      }
+    },
+    {
+      "test": {
+        "value": "Calcitonin",
+        "src": {
+          "page": 3,
+          "quote": "calcitonin 2 pg/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "2",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "calcitonin 2 pg/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Carcinoembryonic antigen",
+        "src": {
+          "page": 3,
+          "quote": "carcinoembryonic antigen (CEA) 10 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "10",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "carcinoembryonic antigen (CEA) 10 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 3,
+          "quote": "thyroglobulin (TG) 19 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "19",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroglobulin (TG) 19 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin antibody",
+        "src": {
+          "page": 3,
+          "quote": "thyroglobulin antibody 5 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "5",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroglobulin antibody 5 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroid-stimulating hormone",
+        "src": {
+          "page": 3,
+          "quote": "thyroid-stimulating hormone (TSH) 0.1 mIU/L"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.1",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroid-stimulating hormone (TSH) 0.1 mIU/L"
+      }
+    },
+    {
+      "test": {
+        "value": "Parathyroid hormone",
+        "src": {
+          "page": 3,
+          "quote": "parathyroid hormone 40 pg/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "40",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "parathyroid hormone 40 pg/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Metanephrine",
+        "src": {
+          "page": 3,
+          "quote": "metanephrine 38 pg/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "38",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "metanephrine 38 pg/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Normetanephrine",
+        "src": {
+          "page": 3,
+          "quote": "normetanephrine 87 pg/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "87",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "normetanephrine 87 pg/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Calcitonin",
+        "src": {
+          "page": 3,
+          "quote": "calcitonin 2 pg/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "2",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "calcitonin 2 pg/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Carcinoembryonic antigen",
+        "src": {
+          "page": 3,
+          "quote": "CEA 4.3 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "4.3",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CEA 4.3 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 3,
+          "quote": "TG 0.5 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.5",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TG 0.5 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin antibody",
+        "src": {
+          "page": 3,
+          "quote": "thyroglobulin antibody 9.8 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "9.8",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroglobulin antibody 9.8 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroid-stimulating hormone",
+        "src": {
+          "page": 3,
+          "quote": "TSH 0.0 mIU/L"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.0",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TSH 0.0 mIU/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 2,
+          "quote": "The TTx was conducted four months after the thyroid FNA."
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy.",
+        "src": {
+          "page": 2,
+          "quote": "the decision was made to perform a total thyroidectomy (TTx)"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy; tracheal lesion not removed.",
+        "src": {
+          "page": 2,
+          "quote": "the surgeon decided not to remove the tracheal lesion"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "The decision was made during follow-up after thyroid FNA; the tracheal lesion was not removed because there was no tissue diagnosis or staging at the time of surgery.",
+        "src": {
+          "page": 2,
+          "quote": "as there was no tissue diagnosis and staging at that time, the surgeon decided not to remove the tracheal lesion"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the decision was made to perform a total thyroidectomy (TTx)"
+      }
+    },
+    {
+      "type": {
+        "value": "Diagnostic radioactive iodine",
+        "src": {
+          "page": 3,
+          "quote": "the patient received diagnostic radioactive iodine (RAI) with a 131-whole body scan at a dose of 5 mCi"
+        }
+      },
+      "detail": {
+        "value": "Iodine-131 whole-body scan.",
+        "src": {
+          "page": 3,
+          "quote": "diagnostic radioactive iodine (RAI) with a 131-whole body scan"
+        }
+      },
+      "dose_or_extent": {
+        "value": "3 mCi",
+        "src": {
+          "page": 3,
+          "quote": "at a dose of 3 mCi"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "The patient refused further surgery.",
+        "src": {
+          "page": 3,
+          "quote": "the patient refused any further surgery. Instead, the patient received diagnostic radioactive iodine (RAI)"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "the patient refused any further surgery. Instead, the patient received diagnostic radioactive iodine (RAI) with a 131-whole body scan at a dose of 5 mCi"
+      }
+    },
+    {
+      "type": {
+        "value": "Therapeutic radioactive iodine",
+        "src": {
+          "page": 3,
+          "quote": "the patient underwent therapeutic RAI with a 131-whole body scan at a dose of 150 mCi"
+        }
+      },
+      "detail": {
+        "value": "Iodine-131 whole-body scan and therapeutic radioactive iodine.",
+        "src": {
+          "page": 3,
+          "quote": "the patient underwent therapeutic RAI with a 131-whole body scan"
+        }
+      },
+      "dose_or_extent": {
+        "value": "150 mCi",
+        "src": {
+          "page": 3,
+          "quote": "at a dose of 150 mCi"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "The scan showed intense uptake in the right thyroid bed representing residual thyroid disease.",
+        "src": {
+          "page": 3,
+          "quote": "that also showed intense uptake in the right thyroid bed representing residual thyroid disease"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Four months after the TTx, the patient underwent therapeutic RAI with a 131-whole body scan at a dose of 150 mCi that also showed intense uptake in the right thyroid bed representing residual thyroid disease."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Postoperative complication",
+          "src": {
+            "page": 3,
+            "quote": "the patient had complications only of recurrent nerve injury post-TTx with hoarseness of voice"
+          }
+        },
+        "result": {
+          "value": "Recurrent nerve injury with hoarseness of voice.",
+          "src": {
+            "page": 3,
+            "quote": "recurrent nerve injury post-TTx with hoarseness of voice"
+          }
+        },
+        "src": {
+          "page": 3,
+          "quote": "the patient had complications only of recurrent nerve injury post-TTx with hoarseness of voice"
+        }
+      },
+      {
+        "assessment": {
+          "value": "131-whole-body scan",
+          "src": {
+            "page": 3,
+            "quote": "Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+          }
+        },
+        "result": {
+          "value": "Intense uptake in the right thyroid bed representing residual thyroid disease.",
+          "src": {
+            "page": 3,
+            "quote": "Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+          }
+        },
+        "src": {
+          "page": 3,
+          "quote": "Intense uptake in the right thyroid bed is colored red centrally and represents residual thyroid disease."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Clinical follow-up",
+          "src": {
+            "page": 3,
+            "quote": "Except for the hoarseness of voice, the patient was feeling well clinically."
+          }
+        },
+        "result": {
+          "value": "Feeling well clinically except for hoarseness of voice.",
+          "src": {
+            "page": 3,
+            "quote": "Except for the hoarseness of voice, the patient was feeling well clinically."
+          }
+        },
+        "src": {
+          "page": 3,
+          "quote": "Except for the hoarseness of voice, the patient was feeling well clinically."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Final staging CT",
+          "src": {
+            "page": 3,
+            "quote": "The final staging CT scan showed no further progression or metastasis."
+          }
+        },
+        "result": {
+          "value": "No further progression or metastasis.",
+          "src": {
+            "page": 3,
+            "quote": "The final staging CT scan showed no further progression or metastasis."
+          }
+        },
+        "src": {
+          "page": 3,
+          "quote": "The final staging CT scan showed no further progression or metastasis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Three months after therapeutic radioactive iodine",
+      "src": {
+        "page": 3,
+        "quote": "Three months later, the patient came for a follow-up."
+      }
+    },
+    "adverse_events": {
+      "value": "Recurrent nerve injury with hoarseness of voice after total thyroidectomy.",
+      "src": {
+        "page": 3,
+        "quote": "the patient had complications only of recurrent nerve injury post-TTx with hoarseness of voice"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

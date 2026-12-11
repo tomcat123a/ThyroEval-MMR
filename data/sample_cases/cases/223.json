@@ -1,0 +1,358 @@
+{
+  "case_id": "223",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": "48 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "January 2018",
+      "phase": "pre-treatment",
+      "event": "Referred for treatment of pancreatitis after recent epigastric pain.",
+      "src": {
+        "page": 2,
+        "quote": "A 48-year-old man with a recent history of epigastric pain was referred ... for the treatment of pancreatitis in January 2018."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "January 31, 2018",
+      "phase": "intra-operative",
+      "event": "Underwent resection of masses in the pancreatic body, liver surface, and diaphragm.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient was transferred to the Pancreas Surgery Department of our institution and underwent resection of masses located in the pancreatic body, surface of the liver, and diaphragm on January 31, 2018."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "February 13, 2018",
+      "phase": "pre-treatment",
+      "event": "Underwent neck ultrasound and ultrasound-guided fine-needle aspiration; cytology revealed primary PTC.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient underwent ultrasound examination and received an ultrasound-guided fine-needle aspiration (US-FNA) in the neck on February 13, 2018 ... US-FNA cytology revealed primary PTC."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "May 8, 2018",
+      "phase": "pre-treatment",
+      "event": "Presented to a thyroid surgeon with severe protein-energy malnutrition.",
+      "src": {
+        "page": 2,
+        "quote": "An appointment was fixed with a thyroid surgeon from our institution on May 8, 2018. During the consultation, the patient presented with severe protein-energy malnutrition."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "June 14, 2018",
+      "phase": "pre-treatment",
+      "event": "Admitted to the Thyroid and Parathyroid Surgery Center for evaluation before thyroid surgery.",
+      "src": {
+        "page": 2,
+        "quote": "After nutritional conditioning, in June 14, 2018, he was admitted to the Thyroid and Parathyroid Surgery Center for an evaluation prior to thyroid surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "July 2, 2018",
+      "phase": "post-treatment",
+      "event": "Underwent total thyroidectomy, bilateral central neck dissection, left lateral neck dissection, and bilateral excision of the parotid and salivary glands.",
+      "src": {
+        "page": 2,
+        "quote": "Specifically, on July 2, 2018, the patient received a total thyroidectomy, bilateral central neck dissection, left lateral neck dissection, and bilateral excision of both parotid glands and salivary glands."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "August 2018",
+      "phase": "post-treatment",
+      "event": "Suspended oral sodium levothyroxine treatment and received 200 mCi of I-131 after preparation for radioactive iodine ablation.",
+      "src": {
+        "page": 3,
+        "quote": "In order to prepare for the radioactive iodine (RAI) ablation therapy, oral sodium levothyroxine treatment was suspended in August 2018. After 2 weeks, RAI ablation therapy with 200 mCi of I-131 was administered."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "December 2018 to approximately August 2019",
+      "phase": "post-treatment",
+      "event": "Received lenvatinib chemotherapy for approximately 8 months.",
+      "src": {
+        "page": 3,
+        "quote": "Additionally, the patient ... was treated with lenvatinib chemotherapy from December 2018. After ~8 months of treatment, the metastatic lesions had lessened on computed tomography."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "August 6, 2019",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin was 15.84 μg/L and the patient was alive without apparent symptoms.",
+      "src": {
+        "page": 3,
+        "quote": "Additionally, serum thyroglobulin had decreased to 15.84 μg/L (from 313.60 μg/L) as of August 6, 2019. Currently, the patient is alive with no apparent symptom."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Abdominal ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Pancreatic body and right liver",
+      "findings": "Hypoechoic pancreatic body nodule measuring 2.2 × 2.1 × 1.8 cm, dilation of the main pancreatic duct, and slightly hyperechoic intrahepatic nodule measuring 0.7 cm in the right liver.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Abdominal ultrasound examination ... revealed a hypoechoic nodule (2.2 × 2.1 × 1.8 cm) in the pancreatic body, dilation of the main duct ... and a slightly hyper-echoic intrahepatic nodule (diameter: 0.7 cm) in the right liver."
+      }
+    },
+    {
+      "modality": "Ultrasound examination",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid, cervical lymph nodes, parotid and salivary regions, left gluteus maximus",
+      "findings": "Very large hypoechoic mass measuring 7.3 × 5.9 × 5.1 cm in the thyroid isthmus and entire left lobe; multiple right-lobe hypoechoic nodules of approximately 0.2–0.3 cm; swollen left cervical lymph nodes; bilateral parotid and salivary-region masses; and a left gluteus maximus mass.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound examination revealed the following findings: a very large hypoechoic mass (7.3 × 5.9 × 5.1 cm) in the isthmus and entire left lobe of the thyroid, multiple hypoechoic nodules (~0.2–0.3 cm) in the thyroid's right lobe, several swollen lymph nodes in the left cervical lateral compartment, several masses in the bilateral parotid region, several nodules in the bilateral salivary region, and a mass in the left gluteus maximus."
+      }
+    },
+    {
+      "modality": "18F-fluorodeoxyglucose positron-emission tomography/computed tomography (18F-FDG-PET/CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Multiple body regions",
+      "findings": "Abnormal uptake in the thyroid isthmus and left lobe, bilateral parotid glands, left salivary gland, cervical region, bilateral lungs, pancreatic head, right kidney, and multiple bones, ribs, muscles, and subcutaneous tissues.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 2 | Whole-body 18-fluorodeoxyglucose positron-emission tomography/computed tomography imaging showing that some regions in the patient's body had widespread abnormal uptake."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right posterior liver, right kidney, and other locations",
+      "findings": "Several small masses in the upper segment of the right posterior liver and a mass in the upper pole of the right kidney; compared with an earlier CT approximately 5 months before, the masses had increased in size and were considered metastatic lesions upon initial presentation.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "An abdominal CT scan after the first operation showed several small masses in the upper segment of the right posterior lobe of the liver and a mass in the upper pole of the right kidney. Compared with the previous CT scan, the latest CT scan conducted ~5 months earlier showed that the size of the masses ... increased. The two masses and the resected masses were considered as metastatic lesions upon initial presentation."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right pulmonary, right kidney, pancreatic head, and left gluteus maximus lesions",
+      "findings": "Metastatic lesions decreased in size after chemotherapy with lenvatinib.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 3 | Computed tomography (CT) images showing that the size of the metastatic lesions had decreased ... before chemotherapy (lenvatinib) ... after chemotherapy (lenvatinib)."
+      }
+    },
+    {
+      "specimen": "Neck mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cytology revealed primary papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "US-FNA cytology revealed primary PTC."
+      }
+    },
+    {
+      "specimen": "Pancreatic body, liver surface, and diaphragm masses",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Carcinoma cells aggregating in papillary architecture, with folded nuclei and nuclear grooves; findings were consistent with metastatic papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The pathological examination of the masses' tissue revealed carcinoma cells aggregating in papillary architecture, with folded nuclei, cells were forming nuclear grooves (Figure 1)."
+      }
+    },
+    {
+      "specimen": "Thyroid, parotid glands, salivary glands, cervical lymph nodes, and other resected lesions",
+      "method": "Postoperative histological examination",
+      "examination_category": "Pathology",
+      "findings": "Results were consistent with papillary thyroid carcinoma with multiple regional lymph node metastases and distant parotid and salivary metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Results were consistent with PTC with multiple regional lymph nodes metastases and distant parotid and salivary metastases."
+      }
+    },
+    {
+      "marker": "TG, PAX-8, TTF-1, CK19, HBME-1, Galectin-3, P53, WT-1, DPC4, CA19-9, and MUC1",
+      "examination_category": "Pathology",
+      "result": "Positive in tissue from the resected masses.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analyses showed tissue positivity for the following markers: TG, PAX-8, TTF-1, CK19, HBME-1, Galectin-3, P53, WT-1, DPC4, CA19-9, and MUC1."
+      }
+    },
+    {
+      "marker": "MUC5AC, MUC6, and MUC2",
+      "examination_category": "Pathology",
+      "result": "Not expressed.",
+      "src": {
+        "page": 2,
+        "quote": "The following markers were not expressed: MUC5AC, MUC6, and MUC2."
+      }
+    },
+    {
+      "test": "Next-generation sequencing",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation was positive; TERT promoter mutation C288T was identified in the primary thyroid tumor, pancreatic metastasis, and cervical lymph node metastasis. The tested genes were otherwise negative as reported.",
+      "src": {
+        "page": 4,
+        "quote": "Only BRAF V600E mutation was positive. Furthermore, we identified TERT promoter mutation (C288T) by means of additional testing in the primary thyroid tumor, the pancreatic and cervical lymph node metastasis."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "303.00",
+      "unit": "μg/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient's serum thyroglobulin (Tg) level was 303.00 μg/L (normal range: 1.4–78 μg/L)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "15.84",
+      "unit": "μg/L",
+      "interpretation": "Decreased from 313.60 μg/L",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Additionally, serum thyroglobulin had decreased to 15.84 μg/L (from 313.60 μg/L) as of August 6, 2019."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Resection of masses in the pancreatic body, surface of the liver, and diaphragm; subsequent cholecystectomy, choleenterostomy, and enterolysis for obstructive jaundice.",
+      "dose_or_extent": "Resection of the described masses; extent of biliary and adhesiolysis procedures as reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of pancreatitis and management of obstructive jaundice.",
+      "src": {
+        "page": 2,
+        "quote": "The patient ... underwent resection of masses located in the pancreatic body, surface of the liver, and diaphragm ... [and] underwent cholecystectomy, choledochostomy, and enterolysis of prior surgery due to obstructive jaundice."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, bilateral central neck dissection, left lateral neck dissection, and bilateral excision of both parotid and salivary glands.",
+      "dose_or_extent": "Total thyroidectomy with bilateral central and left lateral neck dissection and bilateral parotid and salivary gland excision",
+      "sessions": "1 reported operation",
+      "rationale": "Palliative therapy and treatment of the thyroid primary and associated regional/distant lesions.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent palliative therapy. Specifically, on July 2, 2018, the patient received a total thyroidectomy, bilateral central neck dissection, left lateral neck dissection, and bilateral excision of both parotid glands and salivary glands."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Oral sodium levothyroxine was suspended for preparation, followed by radioactive iodine treatment.",
+      "dose_or_extent": "200 mCi I-131",
+      "sessions": "1 reported administration",
+      "rationale": "Preparation for and treatment with radioactive iodine after total thyroidectomy.",
+      "src": {
+        "page": 3,
+        "quote": "After 2 weeks, RAI ablation therapy with 200 mCi of I-131 was administered."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Thyroid stimulating hormone repression therapy with oral sodium levothyroxine.",
+      "dose_or_extent": "not reported",
+      "sessions": "continuous treatment",
+      "rationale": "TSH repression therapy after thyroid surgery and RAI treatment.",
+      "src": {
+        "page": 3,
+        "quote": "Subsequently, the patient underwent TSH repression therapy with oral sodium levothyroxine."
+      }
+    },
+    {
+      "type": "Systemic anticancer therapy",
+      "detail": "Lenvatinib chemotherapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "approximately 8 months",
+      "rationale": "Treatment of metastatic lesions after post-therapeutic whole-body scan showed no uptake in the metastatic lesions and RAI was considered useless for those lesions.",
+      "src": {
+        "page": 6,
+        "quote": "Because the WBS post-therapeutic RAI ablation was negative for the metastasizing lesions, the RAI ablation therapy was useless for the treatment of distant metastases. ... treatment with lenvatinib, a tyrosine kinase inhibitor with antiangiogenic properties, was initiated for distant metastases."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-therapeutic whole-body scan",
+        "result": "Showed uptake only in the thyroid bed and no uptake in the metastatic lesions.",
+        "src": {
+          "page": 3,
+          "quote": "A whole-body scan (WBS) following therapeutic RAI ablation showed uptake only in the thyroid bed and no uptake in the metastasizing lesions."
+        }
+      },
+      {
+        "assessment": "Computed tomography after approximately 8 months of lenvatinib",
+        "result": "Multiple metastatic lesions had decreased in size.",
+        "src": {
+          "page": 3,
+          "quote": "After ~8 months of treatment, the metastatic lesions had lessened on computed tomography (Figure 3)."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin after treatment",
+        "result": "Decreased to 15.84 μg/L from 313.60 μg/L.",
+        "src": {
+          "page": 3,
+          "quote": "Additionally, serum thyroglobulin had decreased to 15.84 μg/L (from 313.60 μg/L) as of August 6, 2019."
+        }
+      },
+      {
+        "assessment": "Clinical status at August 6, 2019",
+        "result": "Alive with no apparent symptoms and in stable clinical condition after 13 months of follow-up.",
+        "src": {
+          "page": 1,
+          "quote": "After 13 months of follow-up, the patient is currently in stable clinical conditions."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "13 months",
+      "src": {
+        "page": 1,
+        "quote": "After 13 months of follow-up, the patient is currently in stable clinical conditions."
+      }
+    },
+    "adverse_events": {
+      "value": "not reported"
+    },
+    "adherence_tolerability": {
+      "value": "The patient did not present with tumor-related symptoms during lenvatinib treatment and was able to continue treatment without withholding it for long intervals.",
+      "src": {
+        "page": 6,
+        "quote": "Because the patient did not present with tumor-related symptoms during treatment with lenvatinib and was able to continue with the treatment without withholding it for long intervals, it is likely to achieve long-term survival."
+      }
+    }
+  }
+}

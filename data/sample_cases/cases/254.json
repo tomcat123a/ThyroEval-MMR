@@ -1,0 +1,268 @@
+{
+  "case_id": "254",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2018",
+    "country": "Pakistan",
+    "age": "55 years",
+    "sex": "female",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before presentation",
+      "phase": "pre-treatment",
+      "event": "The mediastinal mass progressively increased over two years.",
+      "src": {
+        "page": 2,
+        "quote": "A 55-year old female (BMI: 30.7 kg/m2) presented with a progressively increasing mediastinal mass for the last two years."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "CT of the chest, abdomen and pelvis showed a 15 × 15 cm localized anterior mediastinal mass invading the sternal bone and protruding outward from the skin; the thyroid appeared benign on CT.",
+      "src": {
+        "page": 2,
+        "quote": "A CT scan of chest, abdomen and pelvis showed a 15*15 cm localized anterior mediastinal mass invading through the sternal bone in the center and protruding outward from the skin. On CT Scan the thyroid appeared benign."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic evaluation",
+      "phase": "pre-treatment",
+      "event": "Trucut biopsy of the anterior mediastinal mass showed thyroid tissue with TTF-1-positive cells characteristic of thyroid follicular cells; thyroid profile was within normal limits and thyroglobulin antibodies were greater than 6000 ng/ml.",
+      "src": {
+        "page": 3,
+        "quote": "A trucut biopsy of the anterior mediastinal mass showed cores of thyroid tissue with TTF-1 positive cells – a characteristic of thyroid follicular cells. Her initial thyroid profile was within normal limits, however, she had raised thyroglobulin antibodies (>6000 ng/ml)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Bone scan showed metastasis in ribs and a long bone; the case was discussed in a tumor board meeting.",
+      "src": {
+        "page": 3,
+        "quote": "Patient also had a bone scan which showed metastasis in ribs and long bone. At this time the case was discussed in tumor board meeting..."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Definitive surgery",
+      "phase": "intra-operative",
+      "event": "The patient underwent a mid-sternal body excision with complete removal of the tumor and total thyroidectomy; the sternum was reconstructed with prolene mesh and sternal wires.",
+      "src": {
+        "page": 4,
+        "quote": "Patient underwent a mid-sternal body excision along with complete removal of tumor and total thyroidectomy. The sternum was reconstructed with prolene mesh and sternal wires..."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Six weeks after surgery",
+      "phase": "post-treatment",
+      "event": "Radioiodine ablation was administered with a dose of 80 mCi.",
+      "src": {
+        "page": 4,
+        "quote": "Radioablation was done as per the plan after 6 weeks of surgery. A dosage of 80 mCi was administered to the patient."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After radioiodine therapy",
+      "phase": "post-treatment",
+      "event": "A post-therapy scan showed good uptake of the therapeutic dose by postoperative residual functioning thyroid tissue over the thyroid bed.",
+      "src": {
+        "page": 4,
+        "quote": "With a post therapy scan showing good uptake of therapeutic dose by post-operative residual functioning thyroid tissue over thyroid bed..."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Nine months after treatment",
+      "phase": "post-treatment",
+      "event": "The patient was doing well without revival of disease.",
+      "src": {
+        "page": 4,
+        "quote": "Patient continues to do well without any revival of disease after 9 months."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "CT scan of chest, abdomen and pelvis",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Anterior mediastinum and thyroid",
+      "findings": "15 × 15 cm localized anterior mediastinal mass invading the sternal bone in the center and protruding outward from the skin; the thyroid appeared benign.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A CT scan of chest, abdomen and pelvis showed a 15*15 cm localized anterior mediastinal mass invading through the sternal bone in the center and protruding outward from the skin. On CT Scan the thyroid appeared benign."
+      }
+    },
+    {
+      "modality": "CT scan of chest",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Anterior mediastinum",
+      "findings": "Mediastinal mass.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. CT scan of chest showing a mediastinal mass."
+      }
+    },
+    {
+      "modality": "Bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Ribs and long bone",
+      "findings": "Metastasis in ribs and long bone.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Patient also had a bone scan which showed metastasis in ribs and long bone."
+      }
+    },
+    {
+      "modality": "Post-radiotherapy bone scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "not specified",
+      "findings": "Good iodine uptake.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3. Post radiotherapy bone scan showing good iodine uptake."
+      }
+    },
+    {
+      "specimen": "Trucut biopsy of anterior mediastinal mass",
+      "method": "Trucut biopsy",
+      "examination_category": "Pathology",
+      "findings": "Cores of thyroid tissue with TTF-1-positive cells characteristic of thyroid follicular cells.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A trucut biopsy of the anterior mediastinal mass showed cores of thyroid tissue with TTF-1 positive cells – a characteristic of thyroid follicular cells."
+      }
+    },
+    {
+      "specimen": "Mediastinal mass surgical specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicular variant of papillary thyroid cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The biopsy of the thyroid specimen showed benign thyroid tissue, however, the mediastinal mass showed follicular variant of papillary thyroid cancer (See Fig. 4)."
+      }
+    },
+    {
+      "specimen": "Mediastinal tumor tissue",
+      "method": "H&E staining",
+      "examination_category": "Pathology",
+      "findings": "Tumor infiltration into bone, cartilage, and muscle fibers; tumor cells showed follicular arrangement and nuclei exhibiting enlargement, overlapping and clearing.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 4. [A] Tumor infiltration into bone (arrows). (HnE stain;100× magnification) [B] Tumor infiltration into cartilage (arrows). (HnE stain;40× magnification) [C] Tumor infiltration into muscle fibers (arrows). (HnE stain; 400× magnification) [D] Tumor cells showing follicular arrangement and nuclei exhibiting enlargement, overlapping and clearing. (HnE stain;400× magnification)."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in cells characteristic of thyroid follicular cells.",
+      "src": {
+        "page": 3,
+        "quote": "A trucut biopsy of the anterior mediastinal mass showed cores of thyroid tissue with TTF-1 positive cells – a characteristic of thyroid follicular cells."
+      }
+    },
+    {
+      "test": "Thyroid profile",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Her initial thyroid profile was within normal limits..."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": ">6000",
+      "unit": "ng/ml",
+      "interpretation": "Raised",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "however, she had raised thyroglobulin antibodies (>6000 ng/ml)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Mid-sternal body excision with complete removal of the mediastinal tumor and total thyroidectomy; sternal reconstruction with prolene mesh and sternal wires.",
+      "dose_or_extent": "Complete tumor removal, mid-sternal body excision and total thyroidectomy",
+      "sessions": "1 operation",
+      "rationale": "The tumor board decided that the patient would benefit from complete excision of the mediastinal mass, followed by total thyroidectomy.",
+      "src": {
+        "page": 4,
+        "quote": "we mutually decided that this patient will benefit from a complete excision of the mediastinal mass, total thyroidectomy followed by radio-iodine ablation with radiotherapy which will take care of the residual metastatic disease in bone."
+      }
+    },
+    {
+      "type": "Radioiodine ablation",
+      "detail": "Radioiodine ablation after surgery.",
+      "dose_or_extent": "80 mCi",
+      "sessions": "not reported",
+      "rationale": "Planned to treat residual metastatic disease in bone.",
+      "src": {
+        "page": 4,
+        "quote": "Radioablation was done as per the plan after 6 weeks of surgery. A dosage of 80 mCi was administered to the patient."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-therapy scan",
+        "result": "Good uptake of the therapeutic dose by postoperative residual functioning thyroid tissue over the thyroid bed.",
+        "src": {
+          "page": 4,
+          "quote": "With a post therapy scan showing good uptake of therapeutic dose by post-operative residual functioning thyroid tissue over thyroid bed..."
+        }
+      },
+      {
+        "assessment": "Clinical status at 9 months",
+        "result": "Patient continued to do well without revival of disease.",
+        "src": {
+          "page": 4,
+          "quote": "Patient continues to do well without any revival of disease after 9 months."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "9 months",
+      "src": {
+        "page": 4,
+        "quote": "Patient continues to do well without any revival of disease after 9 months."
+      }
+    },
+    "adverse_events": {
+      "value": "Intraoperative bleeding from both internal thoracic arteries; postoperative pain and bilateral atelectasis secondary to paradoxical breathing.",
+      "src": {
+        "page": 4,
+        "quote": "The surgery lasted 4 h, patient developed bleeding from both internal thoracic arteries, which was controlled eventually... Post operatively patient complained of pain and developed bilateral atelectasis secondary to paradoxical breathing."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

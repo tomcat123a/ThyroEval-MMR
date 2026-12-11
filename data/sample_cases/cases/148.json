@@ -1,0 +1,448 @@
+{
+  "case_id": "148",
+  "metadata": {
+    "subtype": "Metastatic thyroid carcinoma",
+    "year": "2022",
+    "country": "not reported",
+    "age": 77,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "November 2020",
+      "phase": "pre-treatment",
+      "event": "Presented to hospital with weight loss, throat pain, and right-sided neck swelling.",
+      "src": {
+        "page": 2,
+        "quote": "A 77-year-old lady with known hypertension on treatment for the past 15 years presented to our hospital in November, 2020 with his history of weight loss of over 20 kg over 6 months, throat pain and right sided neck swelling since July, 2020."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "November 2020",
+      "phase": "pre-treatment",
+      "event": "PET-CT demonstrated a large metabolically active right thyroid nodule, an FDG-avid segment VIII liver lesion, and metastasis on fine needle aspiration cytology.",
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography (PET)-computed tomography was done for evaluation of primary disease and possible distant metastases, which showed a large solid metabolically active thyroid nodule in the right lobe... Another FDG-avid lesion was seen in segment VIII of the liver, which following fine needle aspiration cytology was proven to be metastasis from papillary thyroid cancer."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After multidisciplinary consultation",
+      "phase": "pre-treatment",
+      "event": "Disease was deemed unresectable and chemotherapy with docetaxel, cisplatin and 5-fluorouracil was started; it was discontinued after the first cycle because of toxicity requiring intensive care unit admission.",
+      "src": {
+        "page": 2,
+        "quote": "the disease was deemed unresectable and the patient was started on chemotherapy with docetaxel, cisplatin and 5-fluorouracil (DCF) regimen. However, it was discontinued after the first cycle in view of toxicity requiring intensive care unit (ICU) admission."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "25 August 2020 to 24 October 2020",
+      "phase": "pre-treatment",
+      "event": "Received nine cycles of paclitaxel and carboplatin.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently received nine cycles of paclitaxel and carboplatin from 25/8/2020 till 24/10/2020."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After paclitaxel and carboplatin",
+      "phase": "pre-treatment",
+      "event": "Response scan showed no significant change in the primary lesion, new metabolically active mediastinal nodes, bilateral pulmonary nodules, a stable segment VIII liver lesion, and tumour thrombus in the right internal jugular vein, suggesting disease progression.",
+      "src": {
+        "page": 2,
+        "quote": "Response scan showed no significant change in the size of the primary lesion along with new onset metabolically active mediastinal nodes, bilateral pulmonary nodules, stable liver lesion in segment VIII and tumour thrombus in the right internal jugular vein, suggesting disease progression."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After molecular tumour board discussion",
+      "phase": "pre-treatment",
+      "event": "Started Lenvatinib at 10 mg/day with palliative intent, with toxicity monitoring during the first week and dose escalation to 14 mg/day.",
+      "src": {
+        "page": 3,
+        "quote": "patient was started on Lenvatinib (10 mg/day) with palliative intent. Patient was monitored for toxicity for the first week after initiating therapy and dose was escalated to 14 mg/day."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Following dose escalation",
+      "phase": "pre-treatment",
+      "event": "Tolerated Lenvatinib well for the next 3 months, with clinical improvement and decreased size of the thyroid mass and liver lesion on PET-CT, but the disease remained unresectable.",
+      "src": {
+        "page": 3,
+        "quote": "Patient tolerated the treatment well for the next 3 months with clinical improvement in symptoms and decrease in size of the thyroid mass and liver lesion in the response PET-CT. However, it was still deemed unresectable in view of extensive locoregional disease."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Four months after initiating Lenvatinib",
+      "phase": "post-treatment",
+      "event": "Developed hypertensive emergency with acute severe headache and left arm weakness; MRI showed findings suggestive of atypical PRES.",
+      "src": {
+        "page": 3,
+        "quote": "Four months after initiating Lenvatinib, patient had an episode of hypertensive emergency, with blood pressure of 200/120 mm Hg and acute onset severe headache and left arm weakness. MRI revealed a chronic lacunar infarct in the right posterior part of pons with T2-weighted and fluid-attenuated inversion recovery (FLAIR) hyperintense signals in bilateral centrum semiovale, periventricular white matter predominantly along the posterior horns, bilateral thalamus, midbrain and pons- suggestive of atypical PRES."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After hospitalization",
+      "phase": "post-treatment",
+      "event": "Lenvatinib was discontinued and steroids were administered; left arm weakness resolved within 1 week.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was admitted for management, following discontinuation of Lenvatinib and administration of steroids there was improvement in the patient's symptoms. The left arm weakness resolved completely within 1 week of discontinuation."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "At the time of writing",
+      "phase": "post-treatment",
+      "event": "Treated with steroids for nephrotic syndrome and Pazopanib for thyroid cancer; tolerated treatment well and had no residual neurological deficits.",
+      "src": {
+        "page": 3,
+        "quote": "At the time of writing, patient is on treatment with steroids for nephrotic syndrome and Pazopanib for thyroid cancer, which she is tolerating well. The patient has no residual neurological deficits suggesting complete reversal of changes seen with PRES."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Positron emission tomography-computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid, liver, mediastinum, lungs, right internal jugular vein",
+      "findings": "Large solid metabolically active right thyroid nodule measuring 9.5 × 6.0 × 9.7 cm, an FDG-avid lesion in segment VIII of the liver, later new metabolically active mediastinal nodes, bilateral pulmonary nodules, stable liver lesion, and tumour thrombus in the right internal jugular vein.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography (PET)-computed tomography was done for evaluation of primary disease and possible distant metastases, which showed a large solid metabolically active thyroid nodule in the right lobe, measuring 9.5 × 6.0 × 9.7 cm... Another FDG-avid lesion was seen in segment VIII of the liver... Response scan showed no significant change in the size of the primary lesion along with new onset metabolically active mediastinal nodes, bilateral pulmonary nodules, stable liver lesion in segment VIII and tumour thrombus in the right internal jugular vein"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI) of the brain",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Chronic lacunar infarct in the right posterior pons with T2-weighted and FLAIR hyperintense signals in the bilateral centrum semiovale, periventricular white matter predominantly along the posterior horns, bilateral thalamus, midbrain, and pons.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Upper panel of Fluid-attenuated inversion recovery (FLAIR) sequence images show hyperintense signal in the centrum semiovale and corona radiata (A), periventricular white matter (B), and brainstem (C). There was no significant post-contrast enhancement (D), restriction on diffusion weighted images (E) or associated T1 abnormality (F). The T2 hyperintensity along the tine in the brain-stem extending along the basal ganglia into the corona-radiata and centrum semiovale with the given clinical history and treatment details were diagnostic of atypical PRES, likely Lenvatinib induced"
+      }
+    },
+    {
+      "specimen": "Liver lesion, segment VIII",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Metastasis from papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Another FDG-avid lesion was seen in segment VIII of the liver, which following fine needle aspiration cytology was proven to be metastasis from papillary thyroid cancer."
+      }
+    },
+    {
+      "specimen": "Thyroid mass",
+      "method": "Repeat biopsy",
+      "examination_category": "Pathology",
+      "findings": "Features consistent with follicular neoplasm of thyroid, favouring carcinoma; poorly differentiated thyroid carcinoma could not be excluded.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "It revealed features consistent with follicular neoplasm of thyroid, favouring carcinoma. A possibility of poorly differentiated thyroid carcinoma could not be excluded."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Tumour cells expressed TTF1.",
+      "src": {
+        "page": 2,
+        "quote": "On immunohistochemistry, tumour cells expressed TTF1 and focally expressed HBME-1."
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Focally expressed.",
+      "src": {
+        "page": 2,
+        "quote": "On immunohistochemistry, tumour cells expressed TTF1 and focally expressed HBME-1."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Labelling index 10%–12%.",
+      "src": {
+        "page": 2,
+        "quote": "Ki-67 (MIB-1) labelling index was 10%–12%."
+      }
+    },
+    {
+      "test": "Next generation sequencing",
+      "examination_category": "Other",
+      "result": "Tier I pathogenic missense mutation in exon 9 of PIK3CA; Tier I pathogenic missense mutation in exon 3 of NRAS; Tier III variant of unknown significance missense mutation in exon 1 of MYOD1.",
+      "src": {
+        "page": 2,
+        "quote": "NGS report showed Tier I (Pathogenic) missense mutation in exon 9 of PIK3CA gene, Tier I (Pathogenic) missense mutation in exon 3 of NRAS gene and Tier III (variant of unknown significance) missense mutation in exon 1 of MYOD1 gene."
+      }
+    },
+    {
+      "test": "24-hour urinary protein",
+      "examination_category": "Laboratory Testing",
+      "value": 3376,
+      "unit": "mg/24 h",
+      "interpretation": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "Associated with this patient was proteinuria (24-hour proteinuria 3376 mg/24 h)"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Associated with this patient was proteinuria (24-hour proteinuria 3376 mg/24 h)"
+      }
+    },
+    {
+      "test": "Serum albumin",
+      "examination_category": "Laboratory Testing",
+      "value": 2.4,
+      "unit": "g/dl",
+      "interpretation": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "hypoalbuminemia (2.4 g/dl)"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "hypoalbuminemia (2.4 g/dl)"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 7.0,
+      "unit": "g/dl",
+      "interpretation": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "low haemoglobin (7.0 g/dl)"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "low haemoglobin (7.0 g/dl)"
+      }
+    },
+    {
+      "test": "Hypothyroidism",
+      "examination_category": "Laboratory Testing",
+      "value": "not reported",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "hypothyroidism"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "hypothyroidism"
+      }
+    },
+    {
+      "test": "Serum sodium",
+      "examination_category": "Laboratory Testing",
+      "value": 128,
+      "unit": "mmol/L",
+      "interpretation": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "The serum sodium and creatinine were 128 mmol/L and 1.29 mg/dl respectively."
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The serum sodium and creatinine were 128 mmol/L and 1.29 mg/dl respectively."
+      }
+    },
+    {
+      "test": "Creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": 1.29,
+      "unit": "mg/dl",
+      "interpretation": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "serum urea and creatinine were 128 ... and 1.29 mg/dl respectively"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum urea and creatinine were 128 ... and 1.29 mg/dl respectively"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Chemotherapy",
+      "detail": "Docetaxel, cisplatin and 5-fluorouracil regimen",
+      "dose_or_extent": "not reported",
+      "sessions": "One cycle",
+      "rationale": {
+        "value": "Treatment of unresectable disease",
+        "src": {
+          "page": 2,
+          "quote": "the disease was deemed unresectable and the patient was started on chemotherapy with docetaxel, cisplatin and 5-fluorouracil (DCF) regimen."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the disease was deemed unresectable and the patient was started on chemotherapy with docetaxel, cisplatin and 5-fluorouracil (DCF) regimen. However, it was discontinued after the first cycle in view of toxicity requiring intensive care unit (ICU) admission."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Paclitaxel and carboplatin",
+      "dose_or_extent": "not reported",
+      "sessions": "Nine cycles",
+      "rationale": {
+        "value": "not reported",
+        "src": {
+          "page": 2,
+          "quote": "The patient subsequently received nine cycles of paclitaxel and carboplatin from 25/8/2020 till 24/10/2020."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently received nine cycles of paclitaxel and carboplatin from 25/8/2020 till 24/10/2020."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "Started at 10 mg/day and escalated to 14 mg/day",
+      "sessions": "Continuous treatment for approximately 4 months before discontinuation",
+      "rationale": {
+        "value": "Palliative intent; subsequently continued because of clinico-radiological benefit",
+        "src": {
+          "page": 3,
+          "quote": "patient was started on Lenvatinib (10 mg/day) with palliative intent... dose was escalated to 14 mg/day... Lenvatinib therapy was continued further in view of clinico-radiological benefit."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "patient was started on Lenvatinib (10 mg/day) with palliative intent... dose was escalated to 14 mg/day."
+      }
+    },
+    {
+      "type": "Corticosteroid therapy",
+      "detail": "Steroids administered after hospitalization for PRES and continued for nephrotic syndrome",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Management of symptoms after Lenvatinib-associated PRES and treatment of nephrotic syndrome",
+        "src": {
+          "page": 3,
+          "quote": "following discontinuation of Lenvatinib and administration of steroids there was improvement in the patient's symptoms... patient is on treatment with steroids for nephrotic syndrome"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The patient was admitted for management, following discontinuation of Lenvatinib and administration of steroids there was improvement in the patient's symptoms."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Pazopanib for thyroid cancer",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "not reported",
+        "src": {
+          "page": 3,
+          "quote": "patient is on treatment with steroids for nephrotic syndrome and Pazopanib for thyroid cancer"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "patient is on treatment with steroids for nephrotic syndrome and Pazopanib for thyroid cancer, which she is tolerating well."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurological symptoms",
+        "result": "Left arm weakness resolved completely within 1 week of Lenvatinib discontinuation; no residual neurological deficits at the time of writing.",
+        "src": {
+          "page": 3,
+          "quote": "The left arm weakness resolved completely within 1 week of discontinuation... The patient has no residual neurological deficits suggesting complete reversal of changes seen with PRES."
+        }
+      },
+      {
+        "assessment": "Thyroid mass and liver lesion",
+        "result": "Decreased in size on response PET-CT after Lenvatinib treatment.",
+        "src": {
+          "page": 3,
+          "quote": "clinical improvement in symptoms and decrease in size of the thyroid mass and liver lesion in the response PET-CT"
+        }
+      },
+      {
+        "assessment": "PRES",
+        "result": "Clinical and radiological findings improved after discontinuation of Lenvatinib.",
+        "src": {
+          "page": 1,
+          "quote": "Her clinical and radiological findings improved after discontinuing Lenvatinib"
+        }
+      },
+      {
+        "assessment": "Subsequent treatment",
+        "result": "Tolerating steroids for nephrotic syndrome and Pazopanib for thyroid cancer well.",
+        "src": {
+          "page": 3,
+          "quote": "patient is on treatment with steroids for nephrotic syndrome and Pazopanib for thyroid cancer, which she is tolerating well."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 4 months after initiation of Lenvatinib, with subsequent follow-up at the time of writing",
+      "src": {
+        "page": 3,
+        "quote": "Four months after initiating Lenvatinib... At the time of writing, patient is on treatment with steroids for nephrotic syndrome and Pazopanib for thyroid cancer"
+      }
+    },
+    "adverse_events": {
+      "value": "Lenvatinib-associated grade 4 toxicity comprising atypical PRES involving the brainstem and nephrotic syndrome; hypertensive emergency with blood pressure 200/120 mm Hg",
+      "src": {
+        "page": 3,
+        "quote": "The final diagnosis was Lenvatinib induced Nephrotic syndrome. The final diagnosis was Lenvatinib associated grade 4 toxicity (Atypical PRES [involving brainstem] and Nephrotic syndrome)."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Tolerated Lenvatinib well for the first 3 months; later Lenvatinib was discontinued after PRES, and she was tolerating Pazopanib well at the time of writing.",
+      "src": {
+        "page": 3,
+        "quote": "Patient tolerated the treatment well for the next 3 months... following discontinuation of Lenvatinib... Pazopanib for thyroid cancer, which she is tolerating well."
+      }
+    }
+  }
+}

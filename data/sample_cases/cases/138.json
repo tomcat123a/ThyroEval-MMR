@@ -1,0 +1,699 @@
+{
+  "case_id": "138",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "63 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "14 years before current presentation",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Left radical nephrectomy was performed; clear cell renal cell carcinoma was diagnosed",
+        "src": {
+          "page": 1,
+          "quote": "She underwent left radical nephrectomy 14 years prior to her current presentation and was diagnosed with ccRCC."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "She underwent left radical nephrectomy 14 years prior to her current presentation and was diagnosed with ccRCC."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Approximately 1 year before current presentation",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "A right renal mass was discovered and treated with right robotic nephrectomy; histology showed grade 1 ccRCC, stage pT1b",
+        "src": {
+          "page": 1,
+          "quote": "Approximately a year ago, a right radical renal mass was discovered, for which the patient underwent a right robotic nephrectomy. Histological examination revealed grade 1 ccRCC, stage pT1b."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "Approximately a year ago, a right radical renal mass was discovered, for which the patient underwent a right robotic nephrectomy. Histological examination revealed grade 1 ccRCC, stage pT1b."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Current presentation, during renal transplant workup",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Multinodular thyroid was discovered; ultrasound showed heterogeneous bilateral thyroid nodules, including three predominant right-lobe nodules and a largest nodule measuring 1.9 cm",
+        "src": {
+          "page": 1,
+          "quote": "During the clinical workup, a multinodular thyroid was discovered, and investigation with ultrasound (US) demonstrated heterogeneous bilateral nodules, with three predominant nodules on the right lobe of the thyroid, with the largest nodule measuring 1.9 cm."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "During the clinical workup, a multinodular thyroid was discovered, and investigation with ultrasound (US) demonstrated heterogeneous bilateral nodules, with three predominant nodules on the right lobe of the thyroid, with the largest nodule measuring 1.9 cm."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before thyroidectomy",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Ultrasound-guided fine needle aspiration was performed; findings were consistent with benign follicular nodules except for one nodule with atypia of undetermined significance",
+        "src": {
+          "page": 1,
+          "quote": "The FNA findings were consistent with benign follicular nodules; however, one of the nodules showed atypia of undetermined significance."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "The FNA findings were consistent with benign follicular nodules; however, one of the nodules showed atypia of undetermined significance."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After FNA",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Total thyroidectomy was performed at an outside facility and the lesion was diagnosed as follicular adenoma with background nodular goiter",
+        "src": {
+          "page": 2,
+          "quote": "The patient underwent total thyroidectomy at an outside facility and was diagnosed with follicular adenoma and background nodular goiter. The specimen was reviewed at our lab as part of her pre-transplant workup."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy at an outside facility and was diagnosed with follicular adenoma and background nodular goiter. The specimen was reviewed at our lab as part of her pre-transplant workup."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After pathology review",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Histologic and immunohistochemical examination identified a follicular thyroid neoplasm with an adjacent clear-cell neoplasm consistent with tumor-to-tumor metastasis of ccRCC into follicular variant papillary thyroid carcinoma",
+        "src": {
+          "page": 4,
+          "quote": "The histomorphological features and immunoprofile were consistent with tumor-to-tumor metastasis of ccRCC into papillary thyroid carcinoma, encapsulated follicular variant (FVPTC)."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The histomorphological features and immunoprofile were consistent with tumor-to-tumor metastasis of ccRCC into papillary thyroid carcinoma, encapsulated follicular variant (FVPTC)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Three months later",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Re-excision of thyroid tissue remnants yielded multiple foci of papillary thyroid carcinoma; the largest focus measured 0.2 cm in greatest dimension",
+        "src": {
+          "page": 6,
+          "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma. The largest focus was 0.2 cm in greatest dimension."
+        }
+      },
+      "src": {
+        "page": 6,
+        "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma. The largest focus was 0.2 cm in greatest dimension."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Ultrasound (US)",
+        "src": {
+          "page": 1,
+          "quote": "Investigation with ultrasound (US) demonstrated heterogeneous bilateral nodules"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Thyroid",
+        "src": {
+          "page": 1,
+          "quote": "Investigation with ultrasound (US) demonstrated heterogeneous bilateral nodules, with three predominant nodules on the right lobe of the thyroid"
+        }
+      },
+      "findings": {
+        "value": "Heterogeneous bilateral thyroid nodules; three predominant nodules in the right lobe, largest 1.9 cm; no suspicious lymph nodes",
+        "src": {
+          "page": 1,
+          "quote": "Investigation with ultrasound (US) demonstrated heterogeneous bilateral nodules, with three predominant nodules on the right lobe of the thyroid, with the largest nodule measuring 1.9 cm. No suspicious lymph nodes were seen"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Investigation with ultrasound (US) demonstrated heterogeneous bilateral nodules, with three predominant nodules on the right lobe of the thyroid, with the largest nodule measuring 1.9 cm. No suspicious lymph nodes were seen"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroid nodules",
+        "src": {
+          "page": 1,
+          "quote": "The nodules were sampled by US-guided fine needle aspiration (FNA)."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Findings consistent with benign follicular nodules; one nodule showed atypia of undetermined significance",
+        "src": {
+          "page": 1,
+          "quote": "The FNA findings were consistent with benign follicular nodules; however, one of the nodules showed atypia of undetermined significance."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "The FNA findings were consistent with benign follicular nodules; however, one of the nodules showed atypia of undetermined significance."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Largest right thyroid nodule",
+        "src": {
+          "page": 2,
+          "quote": "Histologic examination of the largest right thyroid nodule revealed a well-defined encapsulated lesion"
+        }
+      },
+      "method": {
+        "value": "Histologic examination, hematoxylin and eosin staining",
+        "src": {
+          "page": 2,
+          "quote": "Histologic examination of the largest right thyroid nodule revealed a well-defined encapsulated lesion"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Well-defined encapsulated lesion composed exclusively of small, relatively uniform follicles; lining cells showed nuclear enlargement, elongation, clearing, overlapping, and nuclear grooves; focal capsular invasion was present; an adjacent clear cell neoplastic population measured 1.6 cm and was arranged in sheets and nests with clear cytoplasm and a rich vascular network; no necrosis, mitoses, or vascular invasion were appreciated; other nodules in the right lobe and isthmus showed pure morphology of papillary thyroid carcinoma",
+        "src": {
+          "page": 2,
+          "quote": "Histologic examination of the largest right thyroid nodule revealed a well-defined encapsulated lesion composed exclusively of small, relatively uniform follicles. The lining cells exhibited nuclear enlargement, elongation, clearing, and marginal formation of chromatin, along with nuclear grooves. A focal capsular invasion was evident. Juxtaposed to the follicular lesion, a second population of a slightly different neoplastic process was identified (1.6 cm). It was primarily composed of sheets and nests of cells with clear cytoplasm and a rich vascular network in the background (Figures 3, 4). The cells showed small round nuclei with inconspicuous nucleoli. No necrosis, mitoses, or vascular invasion were appreciated. Other nodules in the right lobe and the isthmus with pure morphology of papillary thyroid carcinoma were also appreciated. The remaining thyroid tissue showed multinodular goiter. The tumor was less than 0.1 cm from the surgical margin."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histologic examination of the largest right thyroid nodule revealed a well-defined encapsulated lesion composed exclusively of small, relatively uniform follicles. The lining cells exhibited nuclear enlargement, elongation, clearing, and marginal formation of chromatin, along with nuclear grooves. A focal capsular invasion was evident. Juxtaposed to the follicular lesion, a second population of a slightly different neoplastic process was identified. It was primarily composed of sheets and nests of cells with clear cytoplasm and a rich vascular network in the background. The cells showed small round nuclei with inconspicuous nucleoli. No necrosis, mitoses, or vascular invasion were appreciated."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Largest thyroid nodule",
+        "src": {
+          "page": 2,
+          "quote": "FIGURE 1: Largest thyroid nodule shows an encapsulated lesion composed of small follicles"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining, x2",
+        "src": {
+          "page": 2,
+          "quote": "FIGURE 1: Largest thyroid nodule shows an encapsulated lesion composed of small follicles (black arrows), with a second population of clear cells (red arrows), hematoxylin and eosin stained section (H&E; x2)."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Encapsulated lesion composed of small follicles with a second population of clear cells",
+        "src": {
+          "page": 2,
+          "quote": "FIGURE 1: Largest thyroid nodule shows an encapsulated lesion composed of small follicles (black arrows), with a second population of clear cells (red arrows), hematoxylin and eosin stained section (H&E; x2)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Largest thyroid nodule shows an encapsulated lesion composed of small follicles (black arrows), with a second population of clear cells (red arrows), hematoxylin and eosin stained section (H&E; x2)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroid lesion",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 2: The lining cells exhibit nuclear enlargement, clearing, overlapping, and nuclear grooves"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining, x20",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 2: The lining cells exhibit nuclear enlargement, clearing, overlapping, and nuclear grooves, hematoxylin and eosin stained section (H&E; x20)."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Lining cells with nuclear enlargement, clearing, overlapping, and nuclear grooves",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 2: The lining cells exhibit nuclear enlargement, clearing, overlapping, and nuclear grooves, hematoxylin and eosin stained section (H&E; x20)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: The lining cells exhibit nuclear enlargement, clearing, overlapping, and nuclear grooves, hematoxylin and eosin stained section (H&E; x20)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroid lesion",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 3: A second population of clear cells is seen adjacent to the follicles"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining, x4",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 3: A second population of clear cells is seen adjacent to the follicles (red arrows), hematoxylin and eosin stained section (H&E; x4)."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Second population of clear cells adjacent to the follicles",
+        "src": {
+          "page": 3,
+          "quote": "FIGURE 3: A second population of clear cells is seen adjacent to the follicles (red arrows), hematoxylin and eosin stained section (H&E; x4)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: A second population of clear cells is seen adjacent to the follicles (red arrows), hematoxylin and eosin stained section (H&E; x4)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Clear cell component",
+        "src": {
+          "page": 4,
+          "quote": "FIGURE 4: Clear cells are arranged in nests and sheets with small round nuclei, inconspicuous nucleoli, and a rich vascular background"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining, x10",
+        "src": {
+          "page": 4,
+          "quote": "FIGURE 4: Clear cells are arranged in nests and sheets with small round nuclei, inconspicuous nucleoli, and a rich vascular background, hematoxylin and eosin stained section (H&E; x10)."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Clear cells arranged in nests and sheets with small round nuclei, inconspicuous nucleoli, and a rich vascular background",
+        "src": {
+          "page": 4,
+          "quote": "FIGURE 4: Clear cells are arranged in nests and sheets with small round nuclei, inconspicuous nucleoli, and a rich vascular background, hematoxylin and eosin stained section (H&E; x10)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 4: Clear cells are arranged in nests and sheets with small round nuclei, inconspicuous nucleoli, and a rich vascular background, hematoxylin and eosin stained section (H&E; x10)."
+      }
+    },
+    {
+      "marker": {
+        "value": "PAX-8",
+        "src": {
+          "page": 4,
+          "quote": "Both neoplasms were positive for PAX-8."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Both neoplasms positive",
+        "src": {
+          "page": 4,
+          "quote": "Both neoplasms were positive for PAX-8."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Both neoplasms were positive for PAX-8."
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF-1",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to TTF-1"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in follicular component",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to TTF-1"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The follicular component was immunoreactive to TTF-1"
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to ... thyroglobulin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in follicular component",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+      }
+    },
+    {
+      "marker": {
+        "value": "CK7",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to ... CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in follicular component",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+      }
+    },
+    {
+      "marker": {
+        "value": "CK19",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to ... CK19"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in follicular component",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+      }
+    },
+    {
+      "marker": {
+        "value": "HBME-1",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to ... HBME-1"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in follicular component",
+        "src": {
+          "page": 4,
+          "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The follicular component was immunoreactive to TTF-1, thyroglobulin, CK7, CK19, and HBME-1."
+      }
+    },
+    {
+      "marker": {
+        "value": "CD10",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for CD10"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in clear cell component",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+      }
+    },
+    {
+      "marker": {
+        "value": "Carbonic anhydrase 9 (CAIX)",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for ... carbonic anhydrase 9 (CAIX)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in clear cell component",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+      }
+    },
+    {
+      "marker": {
+        "value": "Galectin-3",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for ... galectin-3"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in clear cell component",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+      }
+    },
+    {
+      "marker": {
+        "value": "Vimentin",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for ... vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in clear cell component",
+        "src": {
+          "page": 4,
+          "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The clear cell component showed immunoreactivity for CD10, carbonic anhydrase 9 (CAIX), galectin-3, and vimentin."
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in metastatic RCC component",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF-1",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in metastatic RCC component",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK7",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in metastatic RCC component",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK19",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in metastatic RCC component",
+        "src": {
+          "page": 7,
+          "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "PAX-8, CD10, galectin-3, vimentin (+); TG, TTF-1, CK7, CK19 (-)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 2,
+          "quote": "The patient underwent total thyroidectomy at an outside facility"
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy",
+        "src": {
+          "page": 2,
+          "quote": "The patient underwent total thyroidectomy at an outside facility"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy at an outside facility and was diagnosed with follicular adenoma and background nodular goiter."
+      }
+    },
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 6,
+          "quote": "The patient underwent re-excision of thyroid tissue remnants three months later"
+        }
+      },
+      "detail": {
+        "value": "Re-excision of thyroid tissue remnants",
+        "src": {
+          "page": 6,
+          "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 6,
+        "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Pathology of re-excised thyroid remnants",
+          "src": {
+            "page": 6,
+            "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma."
+          }
+        },
+        "result": {
+          "value": "Multiple foci of papillary thyroid carcinoma; largest focus 0.2 cm in greatest dimension",
+          "src": {
+            "page": 6,
+            "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma. The largest focus was 0.2 cm in greatest dimension."
+          }
+        },
+        "src": {
+          "page": 6,
+          "quote": "The patient underwent re-excision of thyroid tissue remnants three months later, which yielded multiple foci of papillary thyroid carcinoma. The largest focus was 0.2 cm in greatest dimension."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months to re-excision of thyroid tissue remnants",
+      "src": {
+        "page": 6,
+        "quote": "The patient underwent re-excision of thyroid tissue remnants three months later"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "case_id": "326",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "Egypt",
+    "age": 61,
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "18 months before presentation",
+        "src": {
+          "page": 1,
+          "quote": "He had a history of total thyroidectomy with right radical neck dissection 18 months ago"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Total thyroidectomy with right radical neck dissection was performed.",
+        "src": {
+          "page": 1,
+          "quote": "He had a history of total thyroidectomy with right radical neck dissection 18 months ago"
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "He had a history of total thyroidectomy with right radical neck dissection 18 months ago"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "After the initial surgery, at intervals of 6 and 12 months",
+        "src": {
+          "page": 1,
+          "quote": "which were followed by two doses of radioactive iodine at intervals of 6 and 12 months"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Two doses of radioactive iodine were administered.",
+        "src": {
+          "page": 1,
+          "quote": "which were followed by two doses of radioactive iodine at intervals of 6 and 12 months"
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "which were followed by two doses of radioactive iodine at intervals of 6 and 12 months"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "18 months after initial surgery",
+        "src": {
+          "page": 1,
+          "quote": "He presented to our cancer clinic at Mansoura Oncology Centre with a recurrent PTC."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "The patient presented with recurrent papillary thyroid cancer, a recurrent right lower parotid-region mass, left cervical lymphadenopathy, and left axillary lymphadenopathy.",
+        "src": {
+          "page": 1,
+          "quote": "He presented to our cancer clinic at Mansoura Oncology Centre with a recurrent PTC. He had a history of total thyroidectomy with right radical neck dissection 18 months ago"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "On clinical examination, there was a recurrent mass at the right lower parotid region, left cervical and axillary lymphadenopathy."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "During recurrent disease evaluation",
+        "src": {
+          "page": 2,
+          "quote": "Imaging was performed in the form of a computed tomography (CT) scan of his neck, chest and abdomen"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "CT imaging of the neck, chest, and abdomen was performed, followed by fine-needle aspiration from left cervical and left axillary lymph nodes.",
+        "src": {
+          "page": 2,
+          "quote": "Imaging was performed in the form of a computed tomography (CT) scan of his neck, chest and abdomen... Fine-needle aspiration from his left cervical lymph nodes as well as from his left axillary lymph node"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Imaging was performed in the form of a computed tomography (CT) scan of his neck, chest and abdomen... Fine-needle aspiration from his left cervical lymph nodes as well as from his left axillary lymph node"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After recurrent disease evaluation",
+        "src": {
+          "page": 2,
+          "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Removal of the recurrent right intraparotid mass, left comprehensive neck dissection, and left axillary dissection was performed.",
+        "src": {
+          "page": 2,
+          "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Postoperatively",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative histopathology revealed recurrent papillary cancer"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Postoperative histopathology showed recurrent papillary cancer at the right intraparotid mass, infiltration of 10 lymph nodes out of 16 from the left neck dissection, and infiltration of one lymph node out of 11 in the axilla by papillary thyroid cancer.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative histopathology revealed recurrent papillary cancer at the right intraparotid mass, infiltration of 10 lymph nodes out of 16 lymph nodes of the left neck dissection and infiltration of one lymph node out of 11 lymph nodes in axilla by PTC"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Postoperative histopathology revealed recurrent papillary cancer at the right intraparotid mass, infiltration of 10 lymph nodes out of 16 lymph nodes of the left neck dissection and infiltration of one lymph node out of 11 lymph nodes in axilla by PTC"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "10 days after surgery",
+        "src": {
+          "page": 3,
+          "quote": "Fig. 4 Postoperative picture of the patient 10 days after surgery"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Postoperative picture was obtained 10 days after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "Fig. 4 Postoperative picture of the patient 10 days after surgery"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Fig. 4 Postoperative picture of the patient 10 days after surgery"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Computed tomography (CT) scan",
+        "src": {
+          "page": 2,
+          "quote": "Imaging was performed in the form of a computed tomography (CT) scan of his neck, chest and abdomen"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Neck, chest, and abdomen",
+        "src": {
+          "page": 2,
+          "quote": "Imaging was performed in the form of a computed tomography (CT) scan of his neck, chest and abdomen"
+        }
+      },
+      "findings": {
+        "value": "Multiple bilateral cervical lymphadenopathies, with the largest node at level III measuring 2.5 cm in diameter; a right intraparotid lesion measuring 2.5 × 3.5 cm; and left axillary lymph nodes, the largest measuring 3 cm in diameter.",
+        "src": {
+          "page": 2,
+          "quote": "which showed: 1) multiple bilateral cervical lymphadenopathies of which the largest node was 2.5cm in diameter at level III, 2) right intraparotid lesion 2.5×3.5cm in diameter, and 3) left axillary lymph nodes of which the largest node was 3cm in diameter"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "which showed: 1) multiple bilateral cervical lymphadenopathies of which the largest node was 2.5cm in diameter at level III, 2) right intraparotid lesion 2.5×3.5cm in diameter, and 3) left axillary lymph nodes of which the largest node was 3cm in diameter"
+      }
+    },
+    {
+      "modality": {
+        "value": "Computed tomography",
+        "src": {
+          "page": 2,
+          "quote": "Fig. 1 Computed tomography showing significant axillary lymph node"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Axillary lymph node",
+        "src": {
+          "page": 2,
+          "quote": "Fig. 1 Computed tomography showing significant axillary lymph node"
+        }
+      },
+      "findings": {
+        "value": "Significant axillary lymph node.",
+        "src": {
+          "page": 2,
+          "quote": "Fig. 1 Computed tomography showing significant axillary lymph node"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Computed tomography showing significant axillary lymph node"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Left cervical lymph nodes and left axillary lymph node",
+        "src": {
+          "page": 2,
+          "quote": "Fine-needle aspiration from his left cervical lymph nodes as well as from his left axillary lymph node revealed metastatic PTC."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Metastatic papillary thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "Fine-needle aspiration from his left cervical lymph nodes as well as from his left axillary lymph node revealed metastatic PTC."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration from his left cervical lymph nodes as well as from his left axillary lymph node revealed metastatic PTC."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Right intraparotid mass, left neck dissection lymph nodes, and axillary lymph nodes",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative histopathology revealed recurrent papillary cancer at the right intraparotid mass, infiltration of 10 lymph nodes out of 16 lymph nodes of the left neck dissection and infiltration of one lymph node out of 11 lymph nodes in axilla by PTC"
+        }
+      },
+      "method": {
+        "value": "Postoperative histopathology",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative histopathology revealed recurrent papillary cancer"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Recurrent papillary cancer at the right intraparotid mass; infiltration of 10 of 16 left neck dissection lymph nodes; and infiltration of 1 of 11 axillary lymph nodes by papillary thyroid cancer.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative histopathology revealed recurrent papillary cancer at the right intraparotid mass, infiltration of 10 lymph nodes out of 16 lymph nodes of the left neck dissection and infiltration of one lymph node out of 11 lymph nodes in axilla by PTC"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative histopathology revealed recurrent papillary cancer at the right intraparotid mass, infiltration of 10 lymph nodes out of 16 lymph nodes of the left neck dissection and infiltration of one lymph node out of 11 lymph nodes in axilla by PTC"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Axillary lymph node",
+        "src": {
+          "page": 2,
+          "quote": "Fig. 3 Histopathology of axillary lymph node showing metastatic papillary cancer"
+        }
+      },
+      "method": {
+        "value": "Histopathology",
+        "src": {
+          "page": 2,
+          "quote": "Fig. 3 Histopathology of axillary lymph node showing metastatic papillary cancer"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Metastatic papillary cancer.",
+        "src": {
+          "page": 2,
+          "quote": "Fig. 3 Histopathology of axillary lymph node showing metastatic papillary cancer"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 3 Histopathology of axillary lymph node showing metastatic papillary cancer"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 2,
+          "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+        }
+      },
+      "detail": {
+        "value": "Removal of the recurrent right intraparotid mass, left comprehensive neck dissection, and left axillary dissection.",
+        "src": {
+          "page": 2,
+          "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Right intraparotid mass removal, left comprehensive neck dissection, and left axillary dissection",
+        "src": {
+          "page": 2,
+          "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "The resections were performed with an aim to cure the patient.",
+        "src": {
+          "page": 3,
+          "quote": "In summary, we reported a case of axillary LNM from recurrent PTC. Both the recurrent tumor and lymphadenopathy from the neck to axilla were resected with an aim to cure the patient."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "He was managed by removal of the recurrent right intraparotid mass, left comprehensive neck dissection and left axillary dissection"
+      }
+    },
+    {
+      "type": {
+        "value": "Radioactive iodine",
+        "src": {
+          "page": 1,
+          "quote": "which were followed by two doses of radioactive iodine at intervals of 6 and 12 months"
+        }
+      },
+      "detail": {
+        "value": "Two doses of radioactive iodine were administered after total thyroidectomy and right radical neck dissection.",
+        "src": {
+          "page": 1,
+          "quote": "He had a history of total thyroidectomy with right radical neck dissection 18 months ago, which were followed by two doses of radioactive iodine at intervals of 6 and 12 months."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": {
+        "value": 2,
+        "src": {
+          "page": 1,
+          "quote": "which were followed by two doses of radioactive iodine at intervals of 6 and 12 months"
+        }
+      },
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "He had a history of total thyroidectomy with right radical neck dissection 18 months ago, which were followed by two doses of radioactive iodine at intervals of 6 and 12 months."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Postoperative recovery",
+          "src": {
+            "page": 2,
+            "quote": "He had an excellent recovery without complications."
+          }
+        },
+        "result": {
+          "value": "Excellent recovery without complications.",
+          "src": {
+            "page": 2,
+            "quote": "He had an excellent recovery without complications."
+          }
+        },
+        "src": {
+          "page": 2,
+          "quote": "He had an excellent recovery without complications."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "No complications reported.",
+      "src": {
+        "page": 2,
+        "quote": "He had an excellent recovery without complications."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

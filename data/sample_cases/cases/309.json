@@ -1,0 +1,303 @@
+{
+  "case_id": "309",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2016",
+    "country": "not reported",
+    "age": 76,
+    "sex": "Female",
+    "licence": "Creative Commons Attribution License CC BY 3.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial diagnosis",
+      "phase": "pre-treatment",
+      "event": "Thyroid tumor and lung metastasis were diagnosed by roentgenography and computed tomography; thyroid biopsy revealed papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A 76-year-old woman was diagnosed as having a thyroid tumor and lung metastasis by roentgenography and computed tomography at a health check. Biopsy of the thyroid tumor extending into the mediastinum revealed papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After initial thyroid treatment",
+      "phase": "pre-treatment",
+      "event": "She underwent thyroid resection with mediastinal lymph node dissection; internal radioisotope therapy was ineffective for multiple small lung metastases.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent surgical resection of thyroid with dissection of the mediastinum lymph node area. Internal radioisotope therapy was not effective for her multiple small lung metastases."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "15 months after initial treatment",
+      "phase": "pre-treatment",
+      "event": "She developed posterior neck and left shoulder pain, dysesthesia in the legs, and motor weakness in both legs.",
+      "src": {
+        "page": 2,
+        "quote": "She did well for 15 months, but later she developed posterior neck and left shoulder pain and dysesthesia in the right leg and then the left leg, and motor weakness in both legs."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Subsequently",
+      "phase": "pre-treatment",
+      "event": "She developed weakness in the left upper extremity; MRI disclosed a small cervical spinal intramedullary metastatic lesion at C6 and C7, and nine small brain lesions were observed.",
+      "src": {
+        "page": 2,
+        "quote": "Then, she experienced weakness in the left upper extremity. Magnetic resonance imaging (MRI) disclosed a small cervical spinal intramedullary mass lesion at the level of C6 and C7 on the left side. In addition, nine small brain lesions were observed"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Treatment period",
+      "phase": "intra-operative",
+      "event": "The cervical spinal intramedullary metastatic tumor was treated with VMAT SRT, and the nine brain metastatic tumors were treated with DCA SRS.",
+      "src": {
+        "page": 2,
+        "quote": "The cervical spinal intramedullary metastatic tumor was treated by VMAT SRT and the nine brain metastatic tumors were treated by DCA SRS"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Two months after SRT",
+      "phase": "post-treatment",
+      "event": "The spinal tumor decreased in size; three brain lesions disappeared and six decreased in size. Motor weakness in the left extremities and right leg was fully improved, and she could walk again without a cane.",
+      "src": {
+        "page": 3,
+        "quote": "Later, single fraction SRS of 22 Gy ... was performed for each of the nine small brain tumors ... The spinal tumor had decreased in size on follow-up MRI two months after SRT. Three of the nine brain lesions had disappeared and six were decreased in size on follow-up MRI two months after SRS. Motor weakness in the left extremities and right leg was fully improved, and she could walk again without a cane within two months after SRT."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Five months after SRT",
+      "phase": "post-treatment",
+      "event": "The spinal tumor continued to decrease in size; eight brain lesions had disappeared and one had decreased in size.",
+      "src": {
+        "page": 3,
+        "quote": "The decrease in size of the spinal tumor was sustained on follow-up MRI five months after SRT. Eight of the nine brain lesions had disappeared and one was decreased in size on follow-up MRI five months after SRS."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "roentgenography",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Lung",
+      "findings": "Used at a health check in the diagnosis of a thyroid tumor and lung metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A 76-year-old woman was diagnosed as having a thyroid tumor and lung metastasis by roentgenography and computed tomography at a health check."
+      }
+    },
+    {
+      "modality": "computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and lung",
+      "findings": "Used at a health check in the diagnosis of a thyroid tumor and lung metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A 76-year-old woman was diagnosed as having a thyroid tumor and lung metastasis by roentgenography and computed tomography at a health check."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Cervical spinal cord",
+      "findings": "Small cervical spinal intramedullary mass lesion at the level of C6 and C7 on the left side.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Magnetic resonance imaging (MRI) disclosed a small cervical spinal intramedullary mass lesion at the level of C6 and C7 on the left side."
+      }
+    },
+    {
+      "modality": "Gadolinium-enhanced magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Cervical spinal lesion",
+      "findings": "A spinal intramedullary lesion at the level of the cervical C6 and 7th vertebrae.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A spinal intramedullary lesion (arrows) at the level of cervical (C) sixth and 7th vertebra shrank within two months after volumetric arc modulated therapy (VMAT) SRT."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Nine small brain lesions were observed.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "In addition, nine small brain lesions were observed (Figure 2)."
+      }
+    },
+    {
+      "modality": "Iodine-enhanced computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cervical spinal lesion",
+      "findings": "Used for dose planning on the Eclipse radiation treatment planning system.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Sagittal (left upper), axial (right upper), and coronal (right lower) images of iodine enhancement computed tomography (CT) on Eclipse (Varian, Tokyo) RTPS workstation."
+      }
+    },
+    {
+      "modality": "Follow-up MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Cervical spinal cord",
+      "findings": "The spinal tumor decreased in size two months after SRT, and the decrease in size was sustained five months after SRT.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The spinal tumor had decreased in size on follow-up MRI two months after SRT... The decrease in size of the spinal tumor was sustained on follow-up MRI five months after SRT."
+      }
+    },
+    {
+      "modality": "Follow-up MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Three of nine brain lesions disappeared and six decreased in size two months after SRS; eight disappeared and one decreased in size five months after SRS.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Three of the nine brain lesions had disappeared and six were decreased in size on follow-up MRI two months after SRS... Eight of the nine brain lesions had disappeared and one was decreased in size on follow-up MRI five months after SRS."
+      }
+    },
+    {
+      "modality": "MRI inspection",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Thoracic, lumbar, and sacral spine",
+      "findings": "The thoracic, lumbar, and sacral spine remained intact throughout the course.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "MRI inspection showed that the thoracic, lumbar, and sacral spine remained intact throughout the course."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Biopsy of the thyroid tumor extending into the mediastinum revealed papillary thyroid carcinoma."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Surgical resection of the thyroid with dissection of the mediastinal lymph node area.",
+      "dose_or_extent": "Thyroid resection with mediastinal lymph node dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She underwent surgical resection of thyroid with dissection of the mediastinal lymph node area."
+      }
+    },
+    {
+      "type": "Internal radioisotope therapy",
+      "detail": "Internal radioisotope therapy for multiple small lung metastases.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The therapy was not effective for her multiple small lung metastases.",
+      "src": {
+        "page": 2,
+        "quote": "Internal radioisotope therapy was not effective for her multiple small lung metastases."
+      }
+    },
+    {
+      "type": "VMAT stereotactic radiotherapy",
+      "detail": "Volumetric modulated arc therapy stereotactic radiotherapy for the cervical spinal intramedullary metastatic tumor, with simultaneous spinal cord sparing and boost to the tumor.",
+      "dose_or_extent": "100% dose = 39 Gy in 13 fractions; prescription D95 (dose to 95% volume of target) = 95% dose; maximum/boost dose = 46.3 Gy",
+      "sessions": "13 fractions",
+      "rationale": "The dose was delivered to the spinal tumor while sparing the surrounding normal spinal cord.",
+      "src": {
+        "page": 2,
+        "quote": "The cervical spinal intramedullary metastatic tumor was treated by VMAT SRT ... A total dose of 39 Gy (90% dose) was delivered in 13 fractions for the spinal lesion (prescription, D95=95% dose; maximum dose=46.3 Gy)."
+      }
+    },
+    {
+      "type": "Dynamic conformal arc stereotactic radiosurgery",
+      "detail": "DCA SRS for the nine small brain metastatic tumors using a three-day therapy schedule, with three tumors treated per day.",
+      "dose_or_extent": "22 Gy per brain tumor",
+      "sessions": "Single fraction for each of nine lesions; three treatment days",
+      "rationale": "The brain lesions were small and were treated with single-fraction stereotactic radiosurgery.",
+      "src": {
+        "page": 3,
+        "quote": "Later, single fraction SRS of 22 Gy (prescription, D95=100% dose=22 Gy) was performed for each of the nine small brain tumors in three-day therapy, in which three tumors each were treated per day."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Spinal tumor on follow-up MRI two months after SRT",
+        "result": "Decreased in size.",
+        "src": {
+          "page": 3,
+          "quote": "The spinal tumor had decreased in size on follow-up MRI two months after SRT."
+        }
+      },
+      {
+        "assessment": "Brain lesions on follow-up MRI two months after SRS",
+        "result": "Three of nine lesions had disappeared and six had decreased in size.",
+        "src": {
+          "page": 3,
+          "quote": "Three of the nine brain lesions had disappeared and six were decreased in size on follow-up MRI two months after SRS."
+        }
+      },
+      {
+        "assessment": "Neurological function within two months and at the end of six-month follow-up after SRT",
+        "result": "Motor weakness in the left extremities and right leg was fully improved, and she could walk again without a cane within two months after SRT. At the end of the six-month follow-up after SRT, only slight dysesthesia in the right leg remained, possibly due to lumbar spondylosis.",
+        "src": {
+          "page": 3,
+          "quote": "Motor weakness in the left extremities and right leg was fully improved, and she could walk again without a cane within two months after SRT. She had only slight dysesthesia in the right leg, possibly due to lumbar spondylosis at the end of the six-month follow-up after SRT."
+        }
+      },
+      {
+        "assessment": "Spinal tumor on follow-up MRI five months after SRT",
+        "result": "Continued to decrease in size.",
+        "src": {
+          "page": 3,
+          "quote": "The spinal tumor continued to decrease in size on follow-up MRI five months after SRT."
+        }
+      },
+      {
+        "assessment": "Brain lesions on follow-up MRI five months after SRS",
+        "result": "Eight of nine lesions had disappeared and one had decreased in size.",
+        "src": {
+          "page": 3,
+          "quote": "Eight of the nine brain lesions had disappeared and one was decreased in size on follow-up MRI five months after SRS."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Five-month imaging follow-up and six-month clinical follow-up after SRT/SRS",
+      "src": {
+        "page": 3,
+        "quote": "The decrease in size of the spinal tumor was sustained on follow-up MRI five months after SRT... She had only slight dysesthesia in the right leg, possibly due to lumbar spondylosis at the end of the six-month follow-up after SRT."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

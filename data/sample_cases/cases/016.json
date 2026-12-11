@@ -1,0 +1,238 @@
+{
+  "case_id": "016",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "50 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution International 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Over a period of years",
+      "phase": "unspecified",
+      "event": "Scalp swelling gradually increased in size.",
+      "src": {
+        "page": 2,
+        "quote": "Swelling over the scalp over a period of years, gradually increasing to the present size."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before presentation",
+      "phase": "pre-treatment",
+      "event": "The patient reported a fall with trauma to the scalp and developed a non-resolving hematoma.",
+      "src": {
+        "page": 1,
+        "quote": "A 50-year-old man with a history of trauma on the scalp developed non resolving hematoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Recent times before presentation",
+      "phase": "pre-treatment",
+      "event": "The swelling persisted despite conventional treatment, leading the patient to seek medical opinion.",
+      "src": {
+        "page": 2,
+        "quote": "Since then, the swelling was present which on the conventional treatment did not recede. Therefore, he sought the medical opinion."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial surgical evaluation",
+      "phase": "pre-treatment",
+      "event": "The patient was examined by surgeons and provisionally diagnosed with a skin adnexal tumor.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was examined by the surgeons with a provisional diagnosis of skin adnexal tumor."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Unguided FNAC of the scalp swelling was performed; the aspirate was bloody and smears were stained with May-Grunwald-Giemsa and Papanicolaou stains.",
+      "src": {
+        "page": 2,
+        "quote": "As the swelling was obvious the patient was sent for unguided FNAC in cytopathology OPD. The FNAC was carried out using standard procedure. The aspirate was bloody in character. The smear of the aspirate underwent the staining of May-Grunwald-Giemsa and Papanicolaou stain."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After scalp FNAC",
+      "phase": "pre-treatment",
+      "event": "The scalp FNAC suggested follicular thyroid carcinoma metastasis, prompting thyroid evaluation with ultrasound and contrast-enhanced CT of the neck and thorax.",
+      "src": {
+        "page": 3,
+        "quote": "The clinician upon the cytopathology report of the scalp FNA sent patient for evaluation for Contrast-Enhanced Computed Tomography (CECT) neck with thorax."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After imaging and thyroid evaluation",
+      "phase": "pre-treatment",
+      "event": "Thyroid FNAC was performed on deeply located thyroid lesions.",
+      "src": {
+        "page": 3,
+        "quote": "The lobe underwent USG-guided FNAC of deeply located thyroid lesions by standard methods."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Treatment",
+      "phase": "intra-operative",
+      "event": "The patient underwent thyroidectomy and excision of metastatic scalp lesions.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent thyroidectomy for both thyroid and metastatic lesions on the scalp."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-treatment, 1 year after surgery",
+      "phase": "post-treatment",
+      "event": "Routine follow-up showed no recurrence.",
+      "src": {
+        "page": 3,
+        "quote": "The patient is receiving routine follow-up and there is no recurrence at 1-year post-surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "USG of the thyroid",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Deeply placed nodule of higher Thyroid Imaging Reporting & Data System (TIRADS) category; the specific category was not reported.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The USG of the thyroid showed a deeply placed nodule of higher Thyroid Imaging Reporting & Data System (TIRADS)."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography of the neck and thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thorax",
+      "findings": "Heterogeneously enhancing soft tissue density lesion in the right lobe of the thyroid with intraparenchymal location, measuring 9 x 6.5 x 6 cm, causing deviation of the trachea, esophagus, and larynx toward the left. The lesion was deep to the right common carotid artery, causing lateral displacement. The left thyroid lobe was reported as normal. A small right-sided lymph node showed heterogeneous enhancement.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The CECT neck showed heterogeneously enhancing soft tissue density lesion in the right lobe of thyroid placed with intraparenchymal tissue location. The swelling was placed deeply with a size of 9 x 6.5 x 6 cm, which was causing deviation of trachea, esophagus and larynx towards the left. The lesion within the right lobe of thyroid was seen in the deep right common carotid artery, causing its lateral displacement. The CECT neck and thoracoabdomen also showed the lymph node on the right side of small size showing heterogeneous enhancement. The left lobe of the thyroid was reported to be normal."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography of the neck and thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thorax and abdomen",
+      "findings": "A lytic lesion in the body of T10 vertebra; a few small yet multiple heterogeneously enhancing soft-tissue densities in the bilateral lung parenchyma at the basal segment of the left lower lobe; multiple metastatic lesions in liver segments III, IV, V, VI, and VIII; a simple cortical cyst at the pole of the left kidney; and a scalp mass measuring 6.5 x 6 x 3 cm with punctuate calcification, bony erosion of the frontal and parietal bone, and no appreciable brain involvement. The scalp lesion was diagnosed as a metastatic nodule.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The patient was also reported to have a lytic lesion in the body of T10 vertebrae. A few small yet multiple heterogeneously enhancing soft tissue densities were reported in the bilateral lung parenchyma in the basal segment of the left lower lobe. The CECT also reported the characteristic of mass on the scalp which on FNAC was reported as metastasis of Thyroid Follicular Carcinoma as below... The liver showed multiple metastatic lesions in segments III, IV, V, VI & VIII. The pole of the left kidney was reported to carry a simple cortical cyst."
+      }
+    },
+    {
+      "modality": "Computed tomography scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Head/scalp",
+      "findings": "Soft tissue swelling eroding the partial bone underneath.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 4: computer tomography scan of head showing soft tissue swelling eroding partial bone underneath"
+      }
+    },
+    {
+      "specimen": "FNAC aspirate from scalp swelling",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Multiple monolayered cell sheets and globoid cell sheets with internal microfollicles; isolated microfollicles of dissociated follicular cells; cuboidal cells with hyperchromatic nuclei, mild pleomorphism, granular uneven chromatin, and frequent nucleoli; cells entrapped within native stroma; hemorrhagic background with sparse lymphocytes and isolated stromal fragments. The diagnosis of deposits of thyroid follicular carcinoma was suggested without differential diagnosis.",
+      "src": {
+        "page": 2,
+        "quote": "The smear showed multiple monolayered cell sheets as well as cell sheets with the globoid shape of thyroid follicular cells with internal microfollicles. Also seen are isolated microfollicles of dissociated follicular cells. Cells are cuboidal in shape and carry hyperchromatic nuclei with mild pleomorphism, granular uneven chromatin and frequent nucleoli... The diagnosis of deposits of Thyroid Follicular Carcinoma was suggested without differential diagnosis."
+      }
+    },
+    {
+      "specimen": "FNAC aspirate from deeply located thyroid lesions",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Multiple sheets of follicular cells with internal microfollicles; multiple microfollicles and isolated follicular cells; hyperchromatic nuclei with frequent nucleation; occasional mild pleomorphism and uneven chromatin; cuboidal and granular cytoplasm; reduced bare nuclei; rare thick colloid; thyroid stromal cells; and hemorrhagic background.",
+      "src": {
+        "page": 3,
+        "quote": "The smear showed multiple sheets of follicular cells with internal microfollicles. Also seen in smears are multiple microfollicles and a few isolated follicular cells. The nuclei of follicular cells show hyperchromasia and frequent nucleation. A few cells show mild nuclear pleomorphism and uneven chromatin. The cytoplasm of the cells is cuboidal and granular in a few. The background shows reduced bare nuclei and a rare small flake of thick colloid. Also seen in smears are thyroid stromal cells of thin and thick character entrapping microfollicles. The background is generally hemorrhagic."
+      }
+    },
+    {
+      "specimen": "Site/specimen unclear from the contradictory Figure 5 caption",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Figure 5 caption: metastatic follicular thyroid carcinoma thyroid; section showing malignant thyroid follicles accompanied by solid growth pattern.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 5: photomicrograph, metastatic follicular thyroid carcinoma thyroid: section showing malignant thyroid follicles accompanied by solid growth pattern (HP, 40X, HE)"
+      }
+    },
+    {
+      "specimen": "Site/specimen unclear from the contradictory Figure 6 caption",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Figure 6 caption: primary follicular thyroid carcinoma scalp; section showing malignant thyroid follicles and malignant follicular cells.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 6: photomicrograph, primary follicular thyroid carcinoma scalp: section showing malignant thyroid follicles and malignant follicular cells (HP, 40X, HE)"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1 (TTF1)",
+      "examination_category": "Pathology",
+      "result": "Positive in sections of the thyroid and excised scalp tumor.",
+      "src": {
+        "page": 3,
+        "quote": "The IHC for thyroid transcription factor 1 (TTF1) was carried out on the section of tumor of the thyroid and excised tumor from the scalp and was positive for it."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and excision of metastatic lesions on the scalp.",
+      "dose_or_extent": "Total thyroidectomy; excision of scalp metastatic lesions",
+      "sessions": "not reported",
+      "rationale": "The surgeon advised total thyroidectomy after the cytopathology report of follicular neoplasm favoring follicular carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The patient with cytopathology report of follicular neoplasm favoring follicular carcinoma was advised to undergo a total thyroidectomy by the surgeon. The patient underwent thyroidectomy for both thyroid and metastatic lesions on the scalp."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative follow-up at 1 year",
+        "result": "The patient was receiving routine follow-up with no recurrence at 1 year after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "The patient is receiving routine follow-up and there is no recurrence at 1-year post-surgery."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year post-surgery",
+      "src": {
+        "page": 3,
+        "quote": "there is no recurrence at 1-year post-surgery"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

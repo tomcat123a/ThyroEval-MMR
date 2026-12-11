@@ -1,0 +1,719 @@
+{
+  "case_id": "005",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "51 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before the reported radioactive iodine treatments",
+      "phase": "pre-treatment",
+      "event": "The patient had papillary thyroid carcinoma after thyroidectomy and was hospitalized for radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "A 51-year-old Chinese female patient with a history of PTC post-thyroidectomy was hospitalized for RAI therapy."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial thyroid cancer workup",
+      "phase": "pre-treatment",
+      "event": "The thyroid cancer was reported as TNM T3aN1aM0; immunohistochemical staining showed BRAF positivity.",
+      "src": {
+        "page": 2,
+        "quote": "The TNM stage of PTC was T3aN1aM0. Immunohistochemical staining showed: BRAF (+)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "First radioactive iodine treatment",
+      "phase": "intra-operative",
+      "event": "Because of multiple lesions, large PTC volume, thyroglobulin 1.58 ng/mL, and BRAF positivity, 100 mCi of 131I was administered.",
+      "src": {
+        "page": 2,
+        "quote": "Because of multiple lesions, PTC volume is large, thyroglobulin 1.58ng/ml and BRAF (+), 100 mCi of 131I was administered."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Two months after the first radioactive iodine treatment",
+      "phase": "post-treatment",
+      "event": "Red blood cells were 3.89×10^12/L, packed cell volume was 3.32×10^-1, and hemoglobin was 105.00 g/L, almost unchanged.",
+      "src": {
+        "page": 2,
+        "quote": "Two months after RAI treatment, her red blood cells (RBCs) (3.89×10^12/L, reference range: 3.8–5.1×10^12/L) were still normal, packet cell volume (PCV) was down to 3.32×10^-1 (reference range: 0.35–0.45) and her Hb (105.00g/L) was almost unchanged."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Seven months after the first radioactive iodine treatment",
+      "phase": "pre-treatment",
+      "event": "The patient was hospitalized for further radioactive iodine therapy; hemocyte analysis was abnormal with RBCs 1.29×10^12/L, hemoglobin 45.00 g/L, and PCV 1.37×10^-1. She was temporarily given prednisone acetate 5 mg three times daily, compound vitamin B one tablet, and vitamin C 0.1 g. Thyroglobulin was 0.62 ng/mL and thyroglobulin antibody was 21.20 IU/mL, compared with 13.79 IU/mL after the first RAI treatment. Nuclear medicine doctors did not notice the anemia before administering 130 mCi of 131I the next day.",
+      "src": {
+        "page": 3,
+        "quote": "the first RAI treatment (thyroglobulin antibody: 13.79IU/ml), and the indication of several cervical lymph nodes, combined with the fact that nuclear medicine doctors did not notice the patient’s anemia status. The 130mCi of 131I was administered."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Second radioactive iodine treatment",
+      "phase": "intra-operative",
+      "event": "The patient received 130 mCi of 131I.",
+      "src": {
+        "page": 3,
+        "quote": "The second RAI treatment of 131I (130mCi) was administered."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "The day after the second radioactive iodine treatment",
+      "phase": "post-treatment",
+      "event": "Erythropenia was detected, with RBC 1.39×10^12/L, hemoglobin 47.00 g/L, and PCV 1.45×10^-1.",
+      "src": {
+        "page": 3,
+        "quote": "The day after second RAI treatment, she was noted to have erythropenia (RBCs 1.39×10^12/L, Hb 47.00g/L and PCV 1.45×10^-1)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One month after the second radioactive iodine treatment",
+      "phase": "post-treatment",
+      "event": "The patient was referred to hematology with one week of fatigue; hemoglobin decreased to 28.00 g/L and RBCs to 0.79×10^12/L. Bone marrow aspiration and biopsy were performed, and primary myelofibrosis was diagnosed. Initial treatment consisted of erythropoietin injection 10000 IU once every other day, meglumine adenosine cyclophosphate 180 mg once per day, and red blood cell transfusions several times.",
+      "src": {
+        "page": 3,
+        "quote": "One month after second RAI treatment, she was referred to the Department of Hematology with 1 week of fatigue... Her laboratory results showed Hb drop down to 28.00 g/L, RBCs of 0.79×10^12/L, PCV of 0.87×10^-1. Bone marrow aspiration and biopsy was shown in Figure 2. A diagnosis of primary myelofibrosis was made. The patient was treated with erythropoietin injection (10000iu once every other day), meglumine adenosine cyclophosphate (180mg once per day), and transfused with red blood cells several times."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "The following four months",
+      "phase": "post-treatment",
+      "event": "The patient was repeatedly admitted to hospital four times; reticulocyte counts remained below the normal range, and she received erythropoietin, cyclic adenosine monophosphate, prednisone, and multiple red blood cell transfusions.",
+      "src": {
+        "page": 3,
+        "quote": "In the following 4 months, the patient was repeatedly admitted to the hospital for 4 times, and the percentage of reticulocytes and reticulocyte count were lower than the normal ranges."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "17 August 2022",
+      "phase": "post-treatment",
+      "event": "The patient was diagnosed with pure red cell aplasia and treated with erythropoietin, adenosine cyclophosphate, prednisone acetate, and cyclosporine.",
+      "src": {
+        "page": 3,
+        "quote": "She was diagnosed with PRCA on 17th August 2022. The treatment changed to erythropoietin injection (10000iu once per day), adenosine cyclophosphate (40mg once per day), prednisone acetate (10mg once per day) and cyclosporine (25mg twice per day)."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Follow-up through 2024",
+      "phase": "post-treatment",
+      "event": "At follow-up, treatment included cyclosporine 100 mg twice daily, stanazolol 2 mg three times daily, and diammonium glycyrrhizinate 150 mg three times daily; hemoglobin and RBC counts returned to the normal range in 2024.",
+      "src": {
+        "page": 3,
+        "quote": "At follow-up, she was treatment with cyclosporine (100mg twice per day), stanazolol (2mg three times per day) and diammonium glycyrrhizinate (150mg three times per day). Her reticulocyte percentage was higher than the normal range, while Hb and RBCs count were normal and returned to the normal range in 2024."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and surrounding lymph nodes",
+      "findings": "The ultrasound indicated thyroidectomy; lymph nodes in the right neck region III and left neck region IV were displayed, and right supraclavicular lymph nodes were displayed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "ultrasound of the thyroid and surrounding lymph nodes indicated thyroidectomy, the lymph nodes in the right neck region III and the left neck region IV were displayed, and the right supraclavicular lymph nodes were displayed."
+      }
+    },
+    {
+      "specimen": "Thyroid carcinoma surgical specimen",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, with three of the four lesions invading the capsule.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathological diagnosis of the patient was papillary thyroid carcinoma, with three of the four invading the capsule."
+      }
+    },
+    {
+      "specimen": "Bone marrow biopsy",
+      "method": "Light microscopy",
+      "examination_category": "Pathology",
+      "findings": "In panel A, the proportions of granulocytes and erythrocytes increased, granulocyte hyperplasia was dominant, and most granulocytes and erythroid cells were mainly mature stage cells; no obvious proliferation of immature cells was found. In panel B, no hemosiderin deposition was found; there was local interstitial serous degeneration and mild reticular fiber hyperplasia.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 Pathological examination of bone marrow biopsy in patients with light microscope. (A) The proportions of granulocytes and erythrocytes increased, and granulocyte hyperplasia was dominant... (B) No hemosiderin deposition was found; local interstitial was serous degeneration; local interstitial reticular fiber mild hyperplasia"
+      }
+    },
+    {
+      "marker": "BRAF",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining showed: BRAF (+)."
+      }
+    },
+    {
+      "marker": "MPO",
+      "examination_category": "Pathology",
+      "result": "More positive",
+      "src": {
+        "page": 3,
+        "quote": "MPO (more+), CD71 (less+); both granulocytes and erythroid cells were mainly mature stage cells."
+      }
+    },
+    {
+      "marker": "CD71",
+      "examination_category": "Pathology",
+      "result": "Less positive",
+      "src": {
+        "page": 3,
+        "quote": "MPO (more+), CD71 (less+); both granulocytes and erythroid cells were mainly mature stage cells."
+      }
+    },
+    {
+      "marker": "CD34",
+      "examination_category": "Pathology",
+      "result": "Individually positive",
+      "src": {
+        "page": 3,
+        "quote": "CD34 and CD117 (individual+) were positive."
+      }
+    },
+    {
+      "marker": "CD117",
+      "examination_category": "Pathology",
+      "result": "Individually positive",
+      "src": {
+        "page": 3,
+        "quote": "CD34 and CD117 (individual+) were positive."
+      }
+    },
+    {
+      "marker": "Lysozyme",
+      "examination_category": "Pathology",
+      "result": "Partially positive",
+      "src": {
+        "page": 3,
+        "quote": "Monocyte mild hyperplasia, lysozyme (partial+)."
+      }
+    },
+    {
+      "marker": "CD61",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "Some mature megakaryocytes were scattered, CD61(+)."
+      }
+    },
+    {
+      "marker": "CD20",
+      "examination_category": "Pathology",
+      "result": "Partially positive",
+      "src": {
+        "page": 3,
+        "quote": "Lymphocyte proliferation, local lymphocyte formation, CD20 (partial+)."
+      }
+    },
+    {
+      "marker": "CD30",
+      "examination_category": "Pathology",
+      "result": "More positive",
+      "src": {
+        "page": 3,
+        "quote": "Lymphocyte proliferation, local lymphocyte formation, CD20 (partial+), CD30 (more+)."
+      }
+    },
+    {
+      "marker": "Reticular fiber staining",
+      "examination_category": "Pathology",
+      "result": "Local 1+~2+",
+      "src": {
+        "page": 3,
+        "quote": "Local interstitial reticular fiber mild hyperplasia, reticular fiber staining: (local 1+~2+)."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1.58",
+      "unit": "ng/mL",
+      "interpretation": "Reported in the context of multiple lesions, large PTC volume, and BRAF positivity.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Because of multiple lesions, PTC volume is large, thyroglobulin 1.58ng/ml and BRAF (+), 100 mCi of 131I was administered."
+      }
+    },
+    {
+      "test": "Iodine uptake rate at 3 hours",
+      "examination_category": "Laboratory Testing",
+      "value": "2.2",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The 3h iodine uptake rate was 2.2%"
+      }
+    },
+    {
+      "test": "Iodine uptake rate at 6 hours",
+      "examination_category": "Laboratory Testing",
+      "value": "1.9",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the 6h iodine uptake rate was 1.9%"
+      }
+    },
+    {
+      "test": "Iodine uptake rate at 12 hours",
+      "examination_category": "Laboratory Testing",
+      "value": "0.8",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and the 12h iodine uptake rate was 0.8%."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "106.00",
+      "unit": "g/L",
+      "interpretation": "Almost normal but below the female reference range of 115-150 g/L before the first RAI treatment.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her hemocyte analysis was normal except for hemoglobin (Hb), which was almost normal (106.00g/L, female reference range: 115-150g/L)"
+      }
+    },
+    {
+      "test": "Rheumatic autoimmune antibody series",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": "not reported",
+      "interpretation": "Negative.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient's antibody series related to rheumatic immune diseases was negative."
+      }
+    },
+    {
+      "test": "Red blood cells",
+      "examination_category": "Laboratory Testing",
+      "value": "3.89×10^12/L",
+      "unit": "10^12/L",
+      "interpretation": "Still normal two months after the first RAI treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Two months after RAI treatment, her red blood cells (RBCs) (3.89×10^12/L, reference range: 3.8–5.1×10^12/L) were still normal"
+      }
+    },
+    {
+      "test": "Packed cell volume",
+      "examination_category": "Laboratory Testing",
+      "value": "3.32×10^-1",
+      "unit": "not reported",
+      "interpretation": "Decreased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "packet cell volume (PCV) was down to 3.32×10^-1"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "105.00",
+      "unit": "g/L",
+      "interpretation": "Almost unchanged two months after the first RAI treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and her Hb (105.00g/L) was almost unchanged."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.62",
+      "unit": "ng/mL",
+      "interpretation": "Reported seven months after the first RAI treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroglobulin was 0.62ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "13.79",
+      "unit": "IU/mL",
+      "interpretation": "Reported after the first RAI treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "after the first RAI treatment (thyroglobulin antibody: 13.79IU/ml)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "21.20",
+      "unit": "IU/mL",
+      "interpretation": "Reported seven months after the first RAI treatment.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin antibody was 21.20IU/ml"
+      }
+    },
+    {
+      "test": "Red blood cells",
+      "examination_category": "Laboratory Testing",
+      "value": "1.29×10^12/L",
+      "unit": "10^12/L",
+      "interpretation": "Abnormal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her hemocyte analysis was abnormal (RBCs 1.29×10^12/L, Hb 45.00g/L and PCV 1.37×10^-1)."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "45.00",
+      "unit": "g/L",
+      "interpretation": "Abnormal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her hemocyte analysis was abnormal (RBCs 1.29×10^12/L, Hb 45.00g/L and PCV 1.37×10^-1)."
+      }
+    },
+    {
+      "test": "Packed cell volume",
+      "examination_category": "Laboratory Testing",
+      "value": "1.37×10^-1",
+      "unit": "not reported",
+      "interpretation": "Abnormal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her hemocyte analysis was abnormal (RBCs 1.29×10^12/L, Hb 45.00g/L and PCV 1.37×10^-1)."
+      }
+    },
+    {
+      "test": "Red blood cells",
+      "examination_category": "Laboratory Testing",
+      "value": "1.39×10^12/L",
+      "unit": "10^12/L",
+      "interpretation": "Erythropenia.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The day after second RAI treatment, she was noted to have erythropenia (RBCs 1.39×10^12/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "47.00",
+      "unit": "g/L",
+      "interpretation": "Abnormal.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Hb 47.00g/L"
+      }
+    },
+    {
+      "test": "Packed cell volume",
+      "examination_category": "Laboratory Testing",
+      "value": "1.45×10^-1",
+      "unit": "not reported",
+      "interpretation": "Abnormal.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and PCV 1.45×10^-1"
+      }
+    },
+    {
+      "test": "Red blood cells",
+      "examination_category": "Laboratory Testing",
+      "value": "0.79×10^12/L",
+      "unit": "10^12/L",
+      "interpretation": "Decreased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Her laboratory results showed Hb drop down to 28.00 g/L, RBCs of 0.79×10^12/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "28.00",
+      "unit": "g/L",
+      "interpretation": "Decreased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Her laboratory results showed Hb drop down to 28.00 g/L"
+      }
+    },
+    {
+      "test": "Packed cell volume",
+      "examination_category": "Laboratory Testing",
+      "value": "0.87×10^-1",
+      "unit": "not reported",
+      "interpretation": "Decreased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "PCV of 0.87×10^-1."
+      }
+    },
+    {
+      "test": "Ferritin",
+      "examination_category": "Laboratory Testing",
+      "value": "360.2",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Ferritin 360.2 ng/mL"
+      }
+    },
+    {
+      "test": "Iron",
+      "examination_category": "Laboratory Testing",
+      "value": "49.16",
+      "unit": "umol/L",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Iron 49.16 umol/L"
+      }
+    },
+    {
+      "test": "Serum transferrin",
+      "examination_category": "Laboratory Testing",
+      "value": "2.04",
+      "unit": "g/L",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Serum transferrin 2.04 g/L"
+      }
+    },
+    {
+      "test": "Folate",
+      "examination_category": "Laboratory Testing",
+      "value": "4.17",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Folate 4.17 ng/mL"
+      }
+    },
+    {
+      "test": "Vitamin B12",
+      "examination_category": "Laboratory Testing",
+      "value": "287.3",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Vitamin B12 287.3 pg/mL"
+      }
+    },
+    {
+      "test": "Parvovirus B19 IgM",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "index",
+      "interpretation": "Negative according to the listed reference range.",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Parvovirus B19 IgM <0.1 index"
+      }
+    },
+    {
+      "test": "Parvovirus B19 IgG",
+      "examination_category": "Laboratory Testing",
+      "value": "19",
+      "unit": "index",
+      "interpretation": "Above the listed reference range.",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "Parvovirus B19 IgG 19 index"
+      }
+    },
+    {
+      "test": "EB virus DNA determination",
+      "examination_category": "Laboratory Testing",
+      "value": "lower than the lower limit of detection",
+      "unit": "not reported",
+      "interpretation": "Not detected below the lower limit of detection.",
+      "phase": "unspecified",
+      "src": {
+        "page": 4,
+        "quote": "EB virus DNA determination lower than the lower limit of detection"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A 51-year-old Chinese female patient with a history of PTC post-thyroidectomy"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "First treatment with 131I",
+      "dose_or_extent": "100 mCi",
+      "sessions": "1",
+      "rationale": "Because of multiple lesions, large PTC volume, thyroglobulin 1.58 ng/mL, and BRAF positivity.",
+      "src": {
+        "page": 2,
+        "quote": "Because of multiple lesions, PTC volume is large, thyroglobulin 1.58ng/ml and BRAF (+), 100 mCi of 131I was administered."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Second treatment with 131I",
+      "dose_or_extent": "130 mCi",
+      "sessions": "1",
+      "rationale": "Further radioactive iodine therapy was administered.",
+      "src": {
+        "page": 3,
+        "quote": "The second RAI treatment of 131I (130mCi) was administered."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Euthyrox and prednisone acetate",
+      "dose_or_extent": "Prednisone acetate 10 mg three times daily initially, then reduced to 5 mg three times daily for three days and 5 mg once daily for three days",
+      "sessions": "not reported",
+      "rationale": "Routine treatment after radioactive iodine therapy.",
+      "src": {
+        "page": 3,
+        "quote": "After RAI treatment, euthyrox was given routine treatment, plus prednisone acetate tablets 10 mg tid for three days, reduced to 5 mg tid for three days, and continued to reduce to 5 mg qd for three days before stopping treatment."
+      }
+    },
+    {
+      "type": "Supportive treatment",
+      "detail": "Erythropoietin, cyclic adenosine monophosphate, prednisone, and multiple red blood cell transfusions",
+      "dose_or_extent": "Erythropoietin 10000 IU once daily; cyclic adenosine monophosphate 180 mg once daily; prednisone acetate 15 mg once daily",
+      "sessions": "Repeated treatment and multiple transfusions over four months",
+      "rationale": "Treatment for anemia and low reticulocyte counts.",
+      "src": {
+        "page": 3,
+        "quote": "Each admission she was given erythropoietin injection (10000iu once per day), cyclic adenosine monophosphate (180mg once per day), prednisone acetate (15mg once per day), and multiple blood transfusions."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Erythropoietin, adenosine cyclophosphate, prednisone acetate, and cyclosporine",
+      "dose_or_extent": "Erythropoietin 10000 IU once daily; adenosine cyclophosphate 40 mg once daily; prednisone acetate 10 mg once daily; cyclosporine 25 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "Treatment after diagnosis of pure red cell aplasia.",
+      "src": {
+        "page": 3,
+        "quote": "She was diagnosed with PRCA on 17th August 2022. The treatment changed to erythropoietin injection (10000iu once per day), adenosine cyclophosphate (40mg once per day), prednisone acetate (10mg once per day) and cyclosporine (25mg twice per day)."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Cyclosporine, stanazolol, and diammonium glycyrrhizinate",
+      "dose_or_extent": "Cyclosporine 100 mg twice daily; stanazolol 2 mg three times daily; diammonium glycyrrhizinate 150 mg three times daily",
+      "sessions": "Follow-up treatment",
+      "rationale": "The authors state that prednisone acetate combined with cyclosporine was effective for acquired pure red cell aplasia.",
+      "src": {
+        "page": 3,
+        "quote": "At follow-up, she was treatment with cyclosporine (100mg twice per day), stanazolol (2mg three times per day) and diammonium glycyrrhizinate (150mg three times per day)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Hemoglobin and red blood cell counts",
+        "result": "Hemoglobin and red blood cell counts returned to the normal range in 2024.",
+        "src": {
+          "page": 3,
+          "quote": "while Hb and RBCs count were normal and returned to the normal range in 2024."
+        }
+      },
+      {
+        "assessment": "Reticulocyte percentage",
+        "result": "Higher than the normal range at follow-up.",
+        "src": {
+          "page": 3,
+          "quote": "Her reticulocyte percentage was higher than the normal range"
+        }
+      },
+      {
+        "assessment": "Two-year follow-up",
+        "result": "The article reports follow-up for two years.",
+        "src": {
+          "page": 1,
+          "quote": "Pure red-cell aplasia after radioactive iodine treatment in a patient with papillary thyroid cancer and follow up for two years: a case report"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Two years",
+      "src": {
+        "page": 1,
+        "quote": "follow up for two years"
+      }
+    },
+    "adverse_events": {
+      "value": "Pure red cell aplasia with severe anemia and erythropenia after radioactive iodine treatment.",
+      "src": {
+        "page": 1,
+        "quote": "Acquired pure red cell aplasia (PRCA) has attracted more and more attention in PRCA... Here we report a case of PRCA after radioactive iodine therapies"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

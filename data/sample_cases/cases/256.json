@@ -1,0 +1,205 @@
+{
+  "case_id": "256",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": "69 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At diagnosis",
+      "phase": "pre-treatment",
+      "event": "Diagnosed with stage IV C follicular thyroid carcinoma (pT3pN1bM1 20/21) with concomitant lung and mediastinal lymph node metastasis",
+      "src": {
+        "page": 1,
+        "quote": "A 69-year-old female patient was diagnosed with stage IV C follicular thyroid carcinoma (pT3pN1bM1 20/21) with concomitant lung and mediastinal lymph node metastasis."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Chest and abdominal CT demonstrated large mediastinal and hilar lymph nodes exerting a mass effect on the bronchus and hilar vessels",
+      "src": {
+        "page": 1,
+        "quote": "Preoperative chest and abdominal computed tomography scan (CT scan) demonstrated large mediastinal and hilar lymph nodes exerting a mass effect on the bronchus and hilar vessels, especially in the right lower lobe."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial treatment",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy, radical neck dissection, and mediastinal lymph node resection by right posterolateral thoracotomy",
+      "src": {
+        "page": 1,
+        "quote": "The patient was treated with total thyroidectomy, radical neck dissection, and mediastinal lymph node resection by right posterolateral thoracotomy"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Received postoperative radioiodine ablation; iodine-131 whole-body scintigraphy combined with SPECT/CT showed an additional osteolytic lesion of the right iliac bone",
+      "src": {
+        "page": 1,
+        "quote": "followed by postoperative radioiodine ablation. Posttherapeutic iodine-131 whole-body scintigraphy combined with single-photon emission computed tomography/computed tomography (I131-SPECT/CT) showed an additional osteolytic lesion of the right iliac bone."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Six months later",
+      "phase": "post-treatment",
+      "event": "PET-CT revealed stability of the multiple lung lesions and showed occlusion of the right superior pulmonary vein by a thrombus adjacent to a hypermetabolic hilar mass",
+      "src": {
+        "page": 1,
+        "quote": "Positron emission and computed tomography (PET-CT) scan performed 6 months later revealed stability of the multiple lung lesions. Nevertheless, the right superior pulmonary vein appeared occluded by a thrombus and in close contact with a hypermetabolic (SUV max 9.5) hilar mass with a 5 cm diameter."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After detection of pulmonary vein thrombosis",
+      "phase": "post-treatment",
+      "event": "Started dalteparin 200 U/kg once daily for 1 month, followed by dalteparin 150 U/kg daily for another 6 months",
+      "src": {
+        "page": 1,
+        "quote": "Anticoagulation with dalteparin 200 U/Kg once a day for 1 month was started followed by dalteparin 150 U/Kg daily for another 6 months."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Six-month follow-up",
+      "phase": "post-treatment",
+      "event": "Remained asymptomatic without thromboembolic events or clinical bleeding complications; PET-CT showed stability of the right pulmonary vein thrombosis and lung and mediastinal lymph node metastasis",
+      "src": {
+        "page": 1,
+        "quote": "At six months’ follow-up, the patient was still asymptomatic. She did not experience any other thrombotic event or embolic or bleeding complications. PET-CT scan revealed stability of the right pulmonary vein thrombosis as well as of the lung and mediastinal lymph node metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT) scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Mediastinal and hilar lymph nodes",
+      "findings": "Large mediastinal and hilar lymph nodes, with the largest located in station VII (subcarinal nodes) measuring 5.6 cm in diameter, resulting in a mass effect on the bronchus and hilar vessels",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Preoperative computed tomography (CT) scan. This CT demonstrates large mediastinal and hilar lymph nodes with the largest being located in station VII (subcarinal nodes) with a 5.6 cm diameter (arrow) resulting in a mass effect on the bronchus and hilar vessels."
+      }
+    },
+    {
+      "modality": "Posttherapeutic iodine-131 whole-body scintigraphy combined with single-photon emission computed tomography/computed tomography (I131-SPECT/CT)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Right iliac bone",
+      "findings": "Additional osteolytic lesion of the right iliac bone",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Posttherapeutic iodine-131 whole-body scintigraphy combined with single-photon emission computed tomography/computed tomography (I131-SPECT/CT) showed an additional osteolytic lesion of the right iliac bone."
+      }
+    },
+    {
+      "modality": "Positron emission and computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Right superior pulmonary vein and right hilar mass",
+      "findings": "The right superior pulmonary vein appears occluded by a thrombus and is in close contact with a hypermetabolic hilar mass; SUV max 9.5 and mass diameter 5 cm",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 2: PET-FDG computed tomography scan performed 6 months after surgery and radioiodine ablation. The right superior pulmonary vein appears occluded by a thrombus (arrow)."
+      }
+    },
+    {
+      "modality": "Positron emission and computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Lung and mediastinal lymph nodes",
+      "findings": "Stability of the multiple lung lesions and mediastinal lymph node metastasis",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "PET-CT scan revealed stability of the right pulmonary vein thrombosis as well as of the lung and mediastinal lymph node metastasis."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, radical neck dissection, and mediastinal lymph node resection by right posterolateral thoracotomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "The patient was treated with total thyroidectomy, radical neck dissection, and mediastinal lymph node resection by right posterolateral thoracotomy"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Postoperative radioiodine ablation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "followed by postoperative radioiodine ablation."
+      }
+    },
+    {
+      "type": "Anticoagulation",
+      "detail": "Dalteparin",
+      "dose_or_extent": "200 U/kg once daily for 1 month, followed by 150 U/kg daily",
+      "sessions": "Another 6 months",
+      "rationale": "Low-molecular-weight heparin was preferred with the objective of preventing local extension of the thrombus and embolic phenomena",
+      "src": {
+        "page": 2,
+        "quote": "Interventional treatments (thrombolysis, thrombectomy) were excluded and anticoagulation alone with low-molecular weight heparin was preferred with the objective of preventing local extension of the thrombus, as well as embolic phenomena"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical status at six months",
+        "result": "Still asymptomatic; no other thrombotic event, embolic complication, or bleeding complication",
+        "src": {
+          "page": 1,
+          "quote": "At six months’ follow-up, the patient was still asymptomatic. She did not experience any other thrombotic event or embolic or bleeding complications."
+        }
+      },
+      {
+        "assessment": "PET-CT at six months",
+        "result": "Stability of the right pulmonary vein thrombosis and of the lung and mediastinal lymph node metastasis",
+        "src": {
+          "page": 1,
+          "quote": "PET-CT scan revealed stability of the right pulmonary vein thrombosis as well as of the lung and mediastinal lymph node metastasis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 1,
+        "quote": "At six months’ follow-up"
+      }
+    },
+    "adverse_events": {
+      "value": "No thromboembolic events, embolic complications, or bleeding complications reported",
+      "src": {
+        "page": 1,
+        "quote": "She did not experience any other thrombotic event or embolic or bleeding complications."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

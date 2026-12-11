@@ -1,0 +1,205 @@
+{
+  "case_id": "014",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 56,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 months before the current condition",
+      "phase": "pre-treatment",
+      "event": "Drainage of a spontaneous left parietal subdural hematoma.",
+      "src": {
+        "page": 1,
+        "quote": "A 56-year-old female patient with a surgical history of drainage of a left parietal subdural hematoma 3 months prior to the current condition. The hematoma was spontaneous and was resolved by drainage without complications."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "1 month before the current condition",
+      "phase": "pre-treatment",
+      "event": "History of paraphasia, occasional headaches, and echolalia.",
+      "src": {
+        "page": 1,
+        "quote": "In addition, the patient had a history of paraphasia, occasional headaches, and echolalia 1 month prior to her current condition."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "15 days before admission",
+      "phase": "pre-treatment",
+      "event": "Fine needle biopsy of a thyroid nodule because of a neck lesion with increased volume and pain; pathology reported papillary carcinoma of the thyroid.",
+      "src": {
+        "page": 1,
+        "quote": "Fifteen days prior to her admission, a fine needle biopsy was performed on the thyroid due to a neck lesion with increased volume and pain. The pathology study reported papillary carcinoma of the thyroid."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before sudden neurological deterioration",
+      "phase": "pre-treatment",
+      "event": "Admitted as scheduled for thyroidectomy and wide neck resection.",
+      "src": {
+        "page": 1,
+        "quote": "She was admitted as scheduled for thyroidectomy and wide neck resection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Upon admission",
+      "phase": "pre-treatment",
+      "event": "Presented with sudden neurological deterioration, intense headache, motor aphasia, and right-sided weakness; urgent simple and contrast-enhanced cranial CT was performed.",
+      "src": {
+        "page": 1,
+        "quote": "Upon admission, she presented sudden neurological deterioration, intense headache, motor aphasia, and weakness of the right side of the body. An urgent simple and contrast-enhanced cranial tomography was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During neurosurgery",
+      "phase": "intra-operative",
+      "event": "A transulcal posterior parietal approach was performed through the previous parietal craniotomy; subtotal resection of the tumor was performed.",
+      "src": {
+        "page": 1,
+        "quote": "A transulcal posterior parietal approach was performed... A subtotal resection was performed since the solid portion of the tumor was found with abundant blood vessels and adhered to the choroid plexus, with abundant bleeding."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Immediate postoperative period",
+      "phase": "post-treatment",
+      "event": "Neurological improvement was observed.",
+      "src": {
+        "page": 1,
+        "quote": "The patient improved neurologically in the immediate postoperative period"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "2 days after surgery",
+      "phase": "post-treatment",
+      "event": "Discharged with improved consciousness and strength.",
+      "src": {
+        "page": 1,
+        "quote": "and was discharged 2 days later with improved consciousness and strength."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Continued oncological treatment and treatment of the cranial metastatic lesion with radiotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "The cranial metastatic lesion was complemented with radiotherapy"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Intraventricular tumor with a high volume and distortion of the lateral ventricle shape; different density within the tumor indicating intratumoral hemorrhage.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Contrast computed tomography (CT). (a–c) Intraventricular tumor, with a high volume, with the lateral ventricle shape. Different density in the tumor meaning intratumorally hemorrhage."
+      }
+    },
+    {
+      "modality": "Control computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Control CT after resection of a low-density lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Contrast computed tomography (CT). (e–c) Control CT with resection of low-density lesion."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The pathology study reported papillary carcinoma of the thyroid.",
+      "src": {
+        "page": 1,
+        "quote": "Fifteen days prior to her admission, a fine needle biopsy was performed on the thyroid due to a neck lesion with increased volume and pain. The pathology study reported papillary carcinoma of the thyroid."
+      }
+    },
+    {
+      "specimen": "Resected brain tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastatic lesion in the brain from thyroid papillary gland cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The histopathological report confirmed a metastatic lesion in the brain of the thyroid papillary gland."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Neurosurgical resection",
+      "detail": "Transulcal posterior parietal approach through the previous parietal craniotomy, followed by subtotal resection of the intraventricular tumor.",
+      "dose_or_extent": "Subtotal resection",
+      "sessions": "not reported",
+      "rationale": "The solid portion of the tumor had abundant blood vessels, was adhered to the choroid plexus, and caused abundant bleeding.",
+      "src": {
+        "page": 1,
+        "quote": "A subtotal resection was performed since the solid portion of the tumor was found with abundant blood vessels and adhered to the choroid plexus, with abundant bleeding."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Adjuvant radiotherapy for the cranial metastatic lesion.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The cranial metastatic lesion was complemented with radiotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "The cranial metastatic lesion was complemented with radiotherapy"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Immediate postoperative neurological status",
+        "result": "Neurological improvement.",
+        "src": {
+          "page": 1,
+          "quote": "The patient improved neurologically in the immediate postoperative period"
+        }
+      },
+      {
+        "assessment": "Discharge status",
+        "result": "Discharged 2 days later with improved consciousness and strength.",
+        "src": {
+          "page": 1,
+          "quote": "and was discharged 2 days later with improved consciousness and strength."
+        }
+      },
+      {
+        "assessment": "Subsequent treatment",
+        "result": "Continued oncological treatment.",
+        "src": {
+          "page": 1,
+          "quote": "The patient improved neurologically in the immediate postoperative period and was discharged 2 days later with improved consciousness and strength. The patient continued her oncological treatment"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

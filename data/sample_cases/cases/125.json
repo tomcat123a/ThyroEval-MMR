@@ -1,0 +1,273 @@
+{
+  "case_id": "125",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 39,
+    "sex": "male",
+    "licence": "Creative Commons Non Commercial CC BY-NC: This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License (https://creativecommons.org/licenses/by-nc/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Five years before presentation",
+      "phase": "pre-treatment",
+      "event": "Papillary thyroid carcinoma was diagnosed and staged T3N1aM0; the patient underwent total thyroidectomy, 131I therapy, and two neck dissections.",
+      "src": {
+        "page": 1,
+        "quote": "We report the case of a 39-year-old man with a history of PTC staged T3N1aM0 that was diagnosed five years earlier and treated with total thyroidectomy, 131I therapy and two neck dissections."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "During follow-up",
+      "phase": "pre-treatment",
+      "event": "The patient developed headache and purulent rhinorrhea.",
+      "src": {
+        "page": 1,
+        "quote": "During follow-up, he presented symptoms of headache and purulent rhinorrhea."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During evaluation of the sinonasal symptoms",
+      "phase": "pre-treatment",
+      "event": "Cervical and facial CT and MRI were performed, showing abnormalities involving the frontal sinuses, anterior ethmoid, and right frontal recess.",
+      "src": {
+        "page": 1,
+        "quote": "A cervical and facial computed tomography (CT) (Figure 1A) and a magnetic resonance imaging (MRI) (Figure 1B) showed opacification of the frontal sinuses and the anterior ethmoid sinuses without signs of angiogenesis, bone destruction, or calcification."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After imaging",
+      "phase": "pre-treatment",
+      "event": "The patient underwent endoscopic sinus surgery after antibiotic therapy and local nasal treatment did not produce symptomatic improvement.",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent endoscopic sinus surgery following antibiotic therapy and local nasal treatment as there was no symptomatic improvement."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During endoscopic sinus surgery",
+      "phase": "intra-operative",
+      "event": "After anterior ethmoidectomy, a bleeding lesion mimicking thyroid tissue was found in the frontal recess and biopsied.",
+      "src": {
+        "page": 1,
+        "quote": "After the anterior ethmoidectomy was performed, a bleeding lesion mimicking thyroid tissue was observed in the frontal recess and biopsied"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After biopsy",
+      "phase": "post-treatment",
+      "event": "Histologic examination revealed papillary carcinoma cells, establishing the diagnosis of papillary thyroid carcinoma metastasis.",
+      "src": {
+        "page": 1,
+        "quote": "Histologic examination revealed papillary carcinoma cells. Diagnosis of PTC metachronous metastasis was established."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After diagnosis",
+      "phase": "intra-operative",
+      "event": "A complete endoscopic resection was performed using a Draf III technique, as decided at the multidisciplinary oncological meeting.",
+      "src": {
+        "page": 1,
+        "quote": "A complete endoscopic resection, as decided at the multidisciplinary oncological meeting, using Draf 3 technique, was carried out."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After endoscopic resection",
+      "phase": "post-treatment",
+      "event": "The patient received 131I therapy.",
+      "src": {
+        "page": 1,
+        "quote": "Surgery was followed by 131I therapy."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Follow-up after treatment",
+      "phase": "post-treatment",
+      "event": "The patient remained on regular follow-up with no evidence of recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "He has been on regular follow-up until this day and no evidence of recurrence was observed"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Frontal sinuses and anterior ethmoid",
+      "findings": "Opacification of the frontal sinuses and anterior ethmoid without signs of bone erosion, angiogenesis, or calcification.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (A) Sagittal and coronal CT scan showing opacification of the frontal sinuses and the anterior ethmoid without any sign of bone erosion."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI), T1-weighted with contrast",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right frontal recess, frontal sinus, and anterior ethmoid",
+      "findings": "Heterogeneous mass inside the right frontal recess with inflammatory filling of the frontal sinus and anterior ethmoid.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (B). Sagittal and coronal RMI T1 fat sat with contrast showing a heterogeneous mass inside the right frontal recess with an inflammatory filling of the frontal sinus and the anterior ethmoid."
+      }
+    },
+    {
+      "specimen": "Biopsy of the frontal recess lesion; sinonasal mucosa",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Sinonasal mucosa infiltrated by islands of malignant cells displaying a papillary architecture. The papillae contain a thin fibro-vascular core lined by a single layer of cuboidal cells. Nuclei are enlarged and crowded, sometimes overlapping; a few nuclear grooves and pseudoinclusions can be seen.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. Fragments of sinonasal mucosa infiltrated by islands of malignant cells displaying a papillary architecture. The papillae contain a thin fibro-vascular core lined by a single layer of cuboidal cells. The nuclei are enlarged and crowded, sometimes overlapping. A few nuclear grooves and pseudoinclusions can be seen."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Expressed",
+      "src": {
+        "page": 3,
+        "quote": "The cells express both TTF1 and PAX8."
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Expressed",
+      "src": {
+        "page": 3,
+        "quote": "The cells express both TTF1 and PAX8."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "no elevation",
+      "unit": "not reported",
+      "interpretation": "No elevation in thyroglobulin level",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "There was no elevation in thyroglobulin level."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "treated with total thyroidectomy"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "131I therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "131I therapy"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Two neck dissections",
+      "dose_or_extent": "Two neck dissections",
+      "sessions": "2",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "and two neck dissections."
+      }
+    },
+    {
+      "type": "Medical therapy",
+      "detail": "Antibiotic therapy and local nasal treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment was attempted before surgery; there was no symptomatic improvement.",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent endoscopic sinus surgery following antibiotic therapy and local nasal treatment as there was no symptomatic improvement."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Endoscopic sinus surgery with anterior ethmoidectomy, biopsy, and complete endoscopic resection using a Draf III technique",
+      "dose_or_extent": "Complete endoscopic resection; Draf III technique",
+      "sessions": "not reported",
+      "rationale": "The Draf III technique was selected for better access to the different lesions and better control during follow-up.",
+      "src": {
+        "page": 3,
+        "quote": "Our decision to perform a Draf III technique was explained by better access to the different lesions and better control during follow-up."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "131I therapy after sinus surgery",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "Surgery was followed by 131I therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful",
+        "src": {
+          "page": 1,
+          "quote": "The postoperative period was uneventful."
+        }
+      },
+      {
+        "assessment": "Follow-up for recurrence",
+        "result": "The patient remained on regular follow-up until the time of publication, with no evidence of recurrence.",
+        "src": {
+          "page": 2,
+          "quote": "He has been on regular follow-up until this day and no evidence of recurrence was observed"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Until the time of publication",
+      "src": {
+        "page": 2,
+        "quote": "He has been on regular follow-up until this day"
+      }
+    },
+    "adverse_events": {
+      "value": "No adverse events reported; the postoperative period was uneventful.",
+      "src": {
+        "page": 1,
+        "quote": "The postoperative period was uneventful."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

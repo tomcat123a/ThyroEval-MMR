@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="t d">
+  <title id="t">Evidence audit and question construction</title>
+  <desc id="d">An image-based extraction is audited against source pages. Five components form the RSS. A narrowly scoped repair is rechecked once. Only time-available facts reach the answering model.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#527082"/></marker></defs>
+  <rect width="960" height="440" rx="14" fill="#f4f7f8"/>
+  <g font-family="Arial,sans-serif" fill="#16364b">
+    <text x="26" y="42" font-size="26" font-weight="bold">How source evidence becomes a scored answer</text>
+    <g fill="white" stroke="#92adb7"><rect x="26" y="72" width="245" height="80" rx="8"/><rect x="322" y="72" width="302" height="80" rx="8"/><rect x="676" y="72" width="257" height="80" rx="8"/></g>
+    <g text-anchor="middle"><text x="149" y="103" font-size="19">PDF page images</text><text x="149" y="132">Index patient only</text><text x="473" y="103" font-size="19">Structured CARE record</text><text x="473" y="132">Facts with page anchors</text><text x="805" y="103" font-size="19">Independent image audit</text><text x="805" y="132">Fidelity and issue paths</text></g>
+    <g stroke="#527082" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M271 112h47"/><path d="M624 112h48"/><path d="M473 152v31"/><path d="M805 152v15H560v16"/></g>
+    <g fill="#d8eee9" stroke="#70a599"><rect x="26" y="186" width="598" height="90" rx="8"/><rect x="676" y="186" width="257" height="90" rx="8"/></g>
+    <g text-anchor="middle"><text x="325" y="216" font-size="19">RSS: pathway + modalities + time + decision/outcome + fidelity</text><text x="325" y="245">Score 0-10; QA requires RSS at least 6 and an accepted audit.</text>
+    <text x="805" y="216" font-size="18">Repair flagged fields once</text><text x="805" y="244">Recheck images; rescore</text></g>
+    <g stroke="#527082" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M624 219h48"/><path d="M676 254h-48"/><path d="M149 276v49"/></g>
+    <g fill="#163e51"><rect x="26" y="329" width="267" height="85" rx="8"/><rect x="347" y="329" width="267" height="85" rx="8"/><rect x="669" y="329" width="264" height="85" rx="8"/></g>
+    <g fill="white" text-anchor="middle"><text x="159" y="360" font-size="18">Author and review QA</text><text x="159" y="388">Set the decision time</text><text x="480" y="360" font-size="18">Answer in isolation</text><text x="480" y="388">Question + known facts only</text><text x="801" y="360" font-size="18">Score against reference</text><text x="801" y="388">Six dimensions, each 1-5</text></g>
+    <g stroke="#527082" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M293 371h50"/><path d="M614 371h51"/></g>
+  </g>
+</svg>

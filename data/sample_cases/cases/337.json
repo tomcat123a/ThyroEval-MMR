@@ -1,0 +1,273 @@
+{
+  "case_id": "337",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": 51,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Five years before the reported eruption",
+      "phase": "pre-treatment",
+      "event": "The patient had a history of thyroid cancer that progressed despite thyroidectomy, radioactive iodine ablation therapy, chemotherapy, targeted therapy, radiation, and other novel agents.",
+      "src": {
+        "page": 1,
+        "quote": "She had a five-year history of thyroid cancer which had progressed despite thyroidectomy, radioactive iodine ablation therapy, chemotherapy, targeted therapy, radiation, and other novel agents."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "One month before rash development",
+      "phase": "pre-treatment",
+      "event": "She began a clinical trial combination of vandetanib 300 mg by mouth daily and everolimus 5 mg by mouth daily.",
+      "src": {
+        "page": 1,
+        "quote": "One month prior to the development of the rash, she had begun therapy on a clinical trial with a combination of vandetanib at 300 mg by mouth daily and everolimus, a mammalian target of rapamycin (mTOR) inhibitor, at 5 mg by mouth daily"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Approximately 2 weeks before the visit",
+      "phase": "pre-treatment",
+      "event": "She reported heavy sun exposure and daily sun exposure without sunscreen.",
+      "src": {
+        "page": 1,
+        "quote": "She reported heavy sun exposure approximately 2 weeks prior to the visit, but did use SPF 50 sunscreen and wore long sleeves and long pants. However, she said, since that episode of heavy sun exposure, daily sun exposure without use of sunscreen."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Over 3 to 4 days",
+      "phase": "pre-treatment",
+      "event": "A cutaneous eruption developed while she was receiving vandetanib-based therapy.",
+      "src": {
+        "page": 1,
+        "quote": "presented with a cutaneous eruption that developed over 3 to 4 days while treated on a phase 1 clinical trial with vandetanib-based therapy"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "One day after the rash was first noted",
+      "phase": "pre-treatment",
+      "event": "Erythematous plaques began on the chest and posterior neck, with vesiculation of the posterior neck plaques one day after the rash was first noticed.",
+      "src": {
+        "page": 1,
+        "quote": "The erythematous eczematous plaques started on the chest and posterior neck, with vesiculation of the posterior neck plaques one day after the rash was first noted."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "At clinical evaluation",
+      "phase": "post-treatment",
+      "event": "Because of a Grade 3 skin rash, vandetanib and everolimus were stopped; the study drugs had been held for 1 day before the visit.",
+      "src": {
+        "page": 2,
+        "quote": "She held the study drugs for 1 day prior to the visit but otherwise was 100% compliant over the past month. Due to Grade 3 skin rash, the patient stopped the vandetanib and everolimus after being seen in clinic."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After drug discontinuation",
+      "phase": "post-treatment",
+      "event": "She received methylprednisolone, hydroxyzine, clobetasol shampoo, triamcinolone 0.1% cream, an antibiotic to prevent superinfection, and aggressive photoprotection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was prescribed a 4 mg methylprednisolone dose pack, hydroxyzine for itching, clobetasol shampoo, triamcinolone 0.1% cream and an antibiotic to prevent superinfection. Aggressive photoprotection was also recommended."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Subsequent dermatology evaluation",
+      "phase": "post-treatment",
+      "event": "A 4 mm punch biopsy was performed, and the patient was diagnosed with photoallergic dermatitis; laboratory results included a normal complete blood count and comprehensive metabolic panel.",
+      "src": {
+        "page": 2,
+        "quote": "A 4 mm punch biopsy showed superficial perivascular dermatitis with eosinophils and focal spongiosis. Histologic features were consistent with a reaction to an internal antigen, such as a medication leading to photo allergic reaction (Figure 2). ... the patient was diagnosed with photoallergic dermatitis. Laboratory results included a normal complete blood count and comprehensive metabolic panel."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After biopsy and dermatology evaluation",
+      "phase": "post-treatment",
+      "event": "Dermatology placed the patient on an oral prednisone taper and vandetanib continued to be held.",
+      "src": {
+        "page": 2,
+        "quote": "Dermatology placed the patient on an oral prednisone taper. Vandetanib continued to be held."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After an additional week",
+      "phase": "post-treatment",
+      "event": "Erythema decreased and there was no further blistering or new involvement, although rare eczematous plaques remained.",
+      "src": {
+        "page": 2,
+        "quote": "After an additional week, the patient noted decreased erythema and no further blistering. There were no new areas of involvement, but she continued to have rare eczematous plaques that may have been post inflammatory erythema."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Two weeks after resolution of the rash",
+      "phase": "post-treatment",
+      "event": "Vandetanib was re-challenged after completion of the steroid taper and institution of strict photoprotection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was re-challenged with vandetanib two weeks after resolution of the rash after completion of the steroid taper and with institution of strict photoprotection."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "After vandetanib re-challenge",
+      "phase": "post-treatment",
+      "event": "The rash did not return, and the patient tolerated the study drug well while continuing follow-up with the phase 1 clinic.",
+      "src": {
+        "page": 2,
+        "quote": "The rash did not return and the patient is tolerating the study drug well. She continues to follow-up with the phase 1 clinic."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "specimen": "Skin punch biopsy",
+      "method": "4 mm punch biopsy; hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Superficial perivascular dermatitis with eosinophils and focal spongiosis; superficial and deep perivascular lymphocytic infiltrate, epidermal spongiosis with exocytosis of lymphocytes, and perivascular lymphocytes with eosinophils",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 Hematoxylin and eosin (H&E) A) skin punch with superficial and deep perivascular lymphocytic infiltrate and epidermal spongiosis, B) epidermal spongiosis with exocytosis of lymphocytes (*) C) perivascular lymphocytes with eosinophils (arrow)"
+      }
+    },
+    {
+      "test": "Complete blood count",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory results included a normal complete blood count and comprehensive metabolic panel."
+      }
+    },
+    {
+      "test": "Comprehensive metabolic panel",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory results included a normal complete blood count and comprehensive metabolic panel."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Targeted systemic therapy",
+      "detail": "Vandetanib administered as part of a phase 1 clinical trial combination with everolimus",
+      "dose_or_extent": "Vandetanib 300 mg by mouth daily; everolimus 5 mg by mouth daily",
+      "sessions": "not reported",
+      "rationale": "Treatment for metastatic follicular thyroid carcinoma on a phase 1 clinical trial",
+      "src": {
+        "page": 1,
+        "quote": "she had begun therapy on a clinical trial with a combination of vandetanib at 300 mg by mouth daily and everolimus, a mammalian target of rapamycin (mTOR) inhibitor, at 5 mg by mouth daily"
+      }
+    },
+    {
+      "type": "Drug discontinuation",
+      "detail": "Vandetanib and everolimus were stopped after the patient was seen in clinic because of a Grade 3 skin rash",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Due to Grade 3 skin rash",
+      "src": {
+        "page": 2,
+        "quote": "Due to Grade 3 skin rash, the patient stopped the vandetanib and everolimus after being seen in clinic."
+      }
+    },
+    {
+      "type": "Dermatologic treatment",
+      "detail": "Methylprednisolone dose pack, hydroxyzine for itching, clobetasol shampoo, triamcinolone 0.1% cream, and an antibiotic to prevent superinfection",
+      "dose_or_extent": "Methylprednisolone 4 mg dose pack; triamcinolone 0.1% cream; other doses not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of the cutaneous eruption and prevention of superinfection",
+      "src": {
+        "page": 2,
+        "quote": "The patient was prescribed a 4 mg methylprednisolone dose pack, hydroxyzine for itching, clobetasol shampoo, triamcinolone 0.1% cream and an antibiotic to prevent superinfection."
+      }
+    },
+    {
+      "type": "Photoprotection",
+      "detail": "Aggressive and subsequently strict photoprotection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of the suspected photoallergic dermatitis and to support vandetanib re-challenge",
+      "src": {
+        "page": 2,
+        "quote": "Aggressive photoprotection was also recommended. ... The patient was re-challenged with vandetanib two weeks after resolution of the rash after completion of the steroid taper and with institution of strict photoprotection."
+      }
+    },
+    {
+      "type": "Systemic corticosteroid",
+      "detail": "Oral prednisone taper",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of the photoallergic dermatitis",
+      "src": {
+        "page": 2,
+        "quote": "Dermatology placed the patient on an oral prednisone taper."
+      }
+    },
+    {
+      "type": "Drug re-challenge",
+      "detail": "Vandetanib was resumed after resolution of the rash",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient was re-challenged after rash resolution, completion of the steroid taper, and institution of strict photoprotection",
+      "src": {
+        "page": 2,
+        "quote": "The patient was re-challenged with vandetanib two weeks after resolution of the rash after completion of the steroid taper and with institution of strict photoprotection."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical course after treatment and drug discontinuation",
+        "result": "Decreased erythema, no further blistering, and no new areas of involvement; rare eczematous plaques remained.",
+        "src": {
+          "page": 2,
+          "quote": "After an additional week, the patient noted decreased erythema and no further blistering. There were no new areas of involvement, but she continued to have rare eczematous plaques that may have been post inflammatory erythema."
+        }
+      },
+      {
+        "assessment": "Outcome after vandetanib re-challenge",
+        "result": "The rash did not return, and the patient tolerated the study drug well.",
+        "src": {
+          "page": 2,
+          "quote": "The rash did not return and the patient is tolerating the study drug well."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Grade 3 skin rash diagnosed as photoallergic dermatitis, with erythematous plaques, pruritus, desquamation, and vesiculation in sun-exposed areas",
+      "src": {
+        "page": 1,
+        "quote": "The patient described the rash as pruritic with desquamation. ... Due to Grade 3 skin rash, the patient stopped the vandetanib and everolimus"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "She was otherwise 100% compliant over the preceding month; after re-challenge, the rash did not recur and she tolerated the study drug well.",
+      "src": {
+        "page": 2,
+        "quote": "She held the study drugs for 1 day prior to the visit but otherwise was 100% compliant over the past month. ... The rash did not return and the patient is tolerating the study drug well."
+      }
+    }
+  }
+}

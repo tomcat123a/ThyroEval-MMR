@@ -1,0 +1,503 @@
+{
+  "case_id": "056",
+  "metadata": {
+    "subtype": "MTC,PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 66,
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At age 66, during hospitalization",
+      "phase": "unspecified",
+      "event": "The thyroid gland was examined during hospitalization in the Department of Internal Neurology.",
+      "src": {
+        "page": 1,
+        "quote": "A Chinese man of 66 years of age with a clinical history of 7 years of cerebral infarction had his thyroid gland examined while hospitalized in the Department of Internal Neurology."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative",
+      "phase": "pre-treatment",
+      "event": "Ultrasound showed three thyroid nodules and swollen cervical lymph nodes; serum calcitonin and CEA were elevated.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid ultrasonography revealed three separate nodules in the thyroid, suspected to be associated with lymph node metastasis. ... Preoperative serum calcitonin and carcinoembryonic antigen levels were elevated."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative",
+      "phase": "pre-treatment",
+      "event": "Four-part fine-needle aspiration was performed; cytology was atypical or of unclear significance, and molecular testing identified an HRAS mutation without a BRAF gene mutation in the left nodule.",
+      "src": {
+        "page": 2,
+        "quote": "The patient received a four-part fine needle aspiration (FNA) at our hospital. Atypical cellular lesions of unclear significance were found ... the nodule of the left lobe’s genetic test showed that the HRAS gene had a mutation but no BRAF gene mutation."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intra-operative",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with radical bilateral cervical lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "After excluding all surgical contraindications, a total thyroidectomy with radical lymph node dissection was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Intra-operative",
+      "phase": "intra-operative",
+      "event": "A greyish-white nodule was observed; three nodules were identified in the left thyroid lobe and isthmus, and 83 cervical lymph nodes were dissected.",
+      "src": {
+        "page": 2,
+        "quote": "A greyish-white nodule was observed. Three nodules were identified in the left thyroid lobe and isthmus. ... A total of 83 lymph nodes, ranging from 1.8 cm to 2 cm in maximum diameter, were isolated by bilateral cervical lymph node dissection."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative pathological examination",
+      "phase": "post-treatment",
+      "event": "Of 23 metastatic lymph nodes, 21 had medullary carcinoma metastases and two had mixed medullary and papillary thyroid carcinoma metastases; the thyroid contained mixed medullary-papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Of the 23 metastatic nodes, 21 had medullary carcinoma metastases, and two had mixed medullary and papillary thyroid carcinoma metastases. ... The left lobe of the thyroid gland is a mixed medullary-papillary carcinoma, while most of the components are medullary carcinomas, and approximately 10% are papillary carcinomas."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "14 days after hospitalization",
+      "phase": "post-treatment",
+      "event": "The patient was discharged and administered levothyroxine, alfacalcidol, and calcium carbonate tablets to regulate hormone levels after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "After 14 days of hospitalisation, the patient was discharged and was administered levothyroxine, alfacalcidol, and calcium carbonate tablets to regulate hormone levels after surgery."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One month after surgery",
+      "phase": "post-treatment",
+      "event": "At re-examination, TSH was 12.71 uIU/mL, calcium was normal, and PTH was slightly lower than the average value.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was reexamined in our hospital one month after surgery, and the TSH was 12.71 uIU/mL, exceeding the average value; calcium reached the normal level, while PTH was still slightly lower than the average value."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Three months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient's condition remained relatively stable; an appointment for iodine-131 therapy had been made, but treatment had not yet been received.",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s condition has been relatively stable until now (Three months later). He had made an appointment for 131I therapy but had not yet received 131I therapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Three separate thyroid nodules: an iso-echoic mass in the left lobe measuring 2.5 cm and a hypoechoic nodule in the right lobe measuring 0.7 cm; swollen lymph nodes in left neck zones II, III, IV, and V and right neck zone IV, suspected to be associated with lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "An ultrasound scan showed an iso-echoic mass in the left lobe measuring 2.5 cm and a hypoechoic nodule in the right lobe measuring 0.7 cm. Swollen lymph nodes were found in zones II, III, IV, V of the left neck, and zone IV of the right neck, so the possibility of secondary changes was considered."
+      }
+    },
+    {
+      "modality": "thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "In the discussion, ultrasonography was described as showing enlarged lymph nodes at levels II, III, IV, and VI on the left side of the neck and level IV on the right, differing from the level V left-neck designation reported on page 2.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "Ultrasonography of the patient showed enlarged lymph nodes at levels II, III, IV, and VI of the left side of the neck and level IV of the right neck."
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Abnormally enhanced lymph nodes were present at levels II, III, IV, and VI on both the left and right sides of the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "Enhanced CT showed abnormally enhanced lymph nodes at levels II, III, IV, and VI on the left and right sides of the neck."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Cervical lymph nodes",
+      "findings": "The article states that lymphatic metastasis was determined by ultrasonography and MRI; specific MRI findings were not reported.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "Lymphatic metastasis was determined by ultrasonography and MRI"
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe lump",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypical cellular lesions of unclear significance.",
+      "src": {
+        "page": 2,
+        "quote": "Atypical cellular lesions of unclear significance were found on fine-needle aspiration of a right lobe lump."
+      }
+    },
+    {
+      "specimen": "Left and right thyroid lobe nodules",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Nodule cytology results from the left and right lobes were identical; the article later states that both lobes were categorized as atypia of undetermined significance (AUS).",
+      "src": {
+        "page": 2,
+        "quote": "Nodule cytology results from the left and right lobes were identical"
+      }
+    },
+    {
+      "specimen": "Right cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Blood composition with many epithelial cell nests, consistent with papillary carcinoma; thyroglobulin was greater than 500,000 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "The lymph nodes in the VI right side of the neck showed blood composition with many epithelial cell nests, consistent with papillary carcinoma, Tg > 500.000 ng/mL."
+      }
+    },
+    {
+      "specimen": "Left level II cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Blood composition with many lymphocytes; thyroglobulin was 0.85 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspirate of the lymph nodes in the left II region of the neck revealed blood composition with many lymphocytes, Tg 0.85 ng/mL."
+      }
+    },
+    {
+      "specimen": "Thyroid gland and cervical lymph nodes",
+      "method": "Postoperative histopathological examination with haematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Three thyroid nodules were identified, including a larger left-lobe/isthmus nodule measuring 4.5 cm and two grey-white nodules measuring 0.6 cm and 0.7 cm. Of 83 dissected cervical lymph nodes, 23 were metastatic; 21 had medullary carcinoma metastases and two had mixed medullary and papillary thyroid carcinoma metastases. The left thyroid lobe contained mixed medullary-papillary carcinoma, predominantly medullary carcinoma with approximately 10% papillary carcinoma; a papillary thyroid carcinoma with maximum diameter 0.6 cm was found in the right lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The maximum diameter of the larger nodule was 4.5 cm, and two grey-white nodules were seen with the maximum diameter of 0.6 cm and 0.7 cm, respectively. A total of 83 lymph nodes ... Of the 23 metastatic nodes, 21 had medullary carcinoma metastases, and two had mixed medullary and papillary thyroid carcinoma metastases. At the time of pathological examination, a PTC with a maximum diameter of 0.6 cm is found in the right lobe of the thyroid. The left lobe of the thyroid gland is a mixed medullary-papillary carcinoma, while most of the components are medullary carcinomas, and approximately 10% are papillary carcinomas."
+      }
+    },
+    {
+      "specimen": "Cervical lymph nodes",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "No lymph node metastasis was found in the left level II, left intermuscular, or right level III lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "According to the postoperative pathology, no lymph node metastasis was found in the left level II, left intermuscular, and right level III lymph nodes."
+      }
+    },
+    {
+      "specimen": "Mixed medullary-papillary thyroid carcinoma",
+      "method": "Haematoxylin and eosin staining, 200× magnification",
+      "examination_category": "Pathology",
+      "findings": "The upper part is medullary thyroid carcinoma and the lower part is papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 The upper part is MTC and the lower part is PTC."
+      }
+    },
+    {
+      "specimen": "Mixed medullary-papillary thyroid carcinoma",
+      "method": "Haematoxylin and eosin staining, 200× magnification",
+      "examination_category": "Pathology",
+      "findings": "The upper right is papillary thyroid carcinoma and the lower left is medullary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 The upper right is PTC, and the lower left is MTC."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "MTC on the left and PTC on the right.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 3 TTF1 immunohistochemistry showed MTC on the left and PTC on the right."
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive for PTC.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 4 PAX8 immunohistochemistry was positive for PTC."
+      }
+    },
+    {
+      "marker": "CT",
+      "examination_category": "Pathology",
+      "result": "Positive for MTC.",
+      "src": {
+        "page": 4,
+        "quote": "Figure 5 CT immunohistochemistry was positive for MTC."
+      }
+    },
+    {
+      "marker": "CEA",
+      "examination_category": "Pathology",
+      "result": "Positive for MTC.",
+      "src": {
+        "page": 4,
+        "quote": "Figure 6 CEA immunohistochemistry was positive for MTC."
+      }
+    },
+    {
+      "marker": "TG",
+      "examination_category": "Pathology",
+      "result": "Negative in MTC and positive in PTC.",
+      "src": {
+        "page": 4,
+        "quote": "Figure 7 TG immunohistochemistry was negative in MTC and positive in PTC."
+      }
+    },
+    {
+      "test": "HRAS gene mutation testing of the left thyroid lobe nodule",
+      "examination_category": "Other",
+      "result": "HRAS gene mutation detected; no BRAF gene mutation detected.",
+      "src": {
+        "page": 2,
+        "quote": "The nodule of the left lobe’s genetic test showed that the HRAS gene had a mutation but no BRAF gene mutation."
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum levels of free thyroxine, free triiodothyronine, thyrotropin, anti-thyroglobulin antibodies, anti-thyroperoxidase antibodies, thyrotropin receptor antibody, and thyroglobulin were within the normal ranges."
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum levels of free thyroxine, free triiodothyronine, thyrotropin, anti-thyroglobulin antibodies, anti-thyroperoxidase antibodies, thyrotropin receptor antibody, and thyroglobulin were within the normal ranges."
+      }
+    },
+    {
+      "test": "Thyrotropin",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum levels of free thyroxine, free triiodothyronine, thyrotropin, anti-thyroglobulin antibodies, anti-thyroperoxidase antibodies, thyrotropin receptor antibody, and thyroglobulin were within the normal ranges."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "elevated",
+      "unit": "not reported",
+      "interpretation": "elevated preoperatively and remained elevated after surgery",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative serum calcitonin and carcinoembryonic antigen levels were elevated."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "elevated",
+      "unit": "not reported",
+      "interpretation": "elevated preoperatively and remained elevated after surgery",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative serum calcitonin and carcinoembryonic antigen levels were elevated."
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcium, phosphorus, and parathyroid hormone levels were normal."
+      }
+    },
+    {
+      "test": "Phosphorus",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcium, phosphorus, and parathyroid hormone levels were normal."
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcium, phosphorus, and parathyroid hormone levels were normal."
+      }
+    },
+    {
+      "test": "Thyroglobulin in right level VI lymph-node aspirate",
+      "examination_category": "Laboratory Testing",
+      "value": ">500,000",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg > 500.000 ng/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin in left level II lymph-node aspirate",
+      "examination_category": "Laboratory Testing",
+      "value": "0.85",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg 0.85 ng/mL."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "12.71",
+      "unit": "uIU/mL",
+      "interpretation": "exceeding the average value",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient was reexamined in our hospital one month after surgery, and the TSH was 12.71 uIU/mL, exceeding the average value"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral radical cervical lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy; bilateral radical cervical lymph node dissection; 83 cervical lymph nodes dissected.",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy with radical lymph node dissection was performed. ... A total of 83 lymph nodes ... were isolated by bilateral cervical lymph node dissection."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine, alfacalcidol, and calcium carbonate tablets administered after surgery to regulate hormone levels.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To regulate hormone levels after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was discharged and was administered levothyroxine, alfacalcidol, and calcium carbonate tablets to regulate hormone levels after surgery."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Iodine-131 therapy was planned and an appointment was made, but it had not yet been administered.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "He had made an appointment for 131I therapy but had not yet received 131I therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative serum calcitonin and CEA",
+        "result": "Remained elevated.",
+        "src": {
+          "page": 2,
+          "quote": "After the surgical procedure, the serum calcitonin and CEA levels remained elevated"
+        }
+      },
+      {
+        "assessment": "Postoperative calcium and parathyroid hormone at one month",
+        "result": "Calcium reached the normal level; PTH was still slightly lower than the average value.",
+        "src": {
+          "page": 2,
+          "quote": "calcium reached the normal level, while PTH was still slightly lower than the average value."
+        }
+      },
+      {
+        "assessment": "Clinical condition at three months",
+        "result": "Relatively stable.",
+        "src": {
+          "page": 2,
+          "quote": "The patient’s condition has been relatively stable until now (Three months later)."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Three months after surgery",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s condition has been relatively stable until now (Three months later)."
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative hypoparathyroidism, with parathyroid hormone levels below the normal range; alfacalcidol and calcium carbonate were administered after surgery. Postoperative haemorrhage or haematoma did not occur.",
+      "src": {
+        "page": 2,
+        "quote": "After the surgical procedure, the serum calcitonin and CEA levels remained elevated, whereas parathyroid hormone (PTH) levels were below the normal range. After 14 days of hospitalisation, the patient was discharged and was administered levothyroxine, alfacalcidol, and calcium carbonate tablets to regulate hormone levels after surgery."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

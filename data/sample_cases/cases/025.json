@@ -1,0 +1,988 @@
+{
+  "case_id": "025",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2025",
+    "country": "Zibo, Shandong Province, China",
+    "age": "55 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution–NonCommercial (unported, v3.0) License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "October 17, 2021",
+      "phase": "pre-treatment",
+      "event": "Presentation with a one-month history of an incidental left-sided thyroid mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 55-year-old female presented on October 17, 2021, with a one-month history of an incidental finding of a left-sided thyroid mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound, enhanced CT of the neck, PET-CT, and fine-needle aspiration biopsy of the thyroid mass were performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a series of comprehensive diagnostic evaluations, including a thyroid ultrasound (Figure 1), enhanced CT of the neck (Figure 2), PET-CT (Figure 3), and a fine needle aspiration biopsy of the thyroid mass (Figure 4)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After multidisciplinary team evaluation",
+      "phase": "pre-treatment",
+      "event": "Combination treatment with anlotinib, albumin-bound paclitaxel, and tislelizumab was initiated.",
+      "src": {
+        "page": 2,
+        "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen: anlotinib 8 mg orally, to be taken continuously for two weeks, followed by a one-week break; albumin-bound paclitaxel 400 mg, administered via intravenous infusion every three weeks; lobaplatin 20 mg, delivered intravenously over five consecutive days, with a 15-day interval before the next cycle; and tislelizumab 200 mg, administered intravenously every three weeks."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After one treatment cycle",
+      "phase": "post-treatment",
+      "event": "Follow-up thyroid ultrasound showed noticeable enlargement of the left lobe with an internal hypoechoic mass measuring approximately 94 × 59 × 56 mm, slightly decreased in size compared with previous assessments.",
+      "src": {
+        "page": 2,
+        "quote": "After one treatment cycle, a follow-up thyroid ultrasound indicated a noticeable enlargement of the left lobe with an internal hypoechoic mass measuring approximately 94×59×56 mm, which had slightly decreased in size compared to previous assessments."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After three treatment cycles",
+      "phase": "post-treatment",
+      "event": "Chest CT showed multiple nodules of varying sizes in both lungs; the largest measured approximately 2.7 × 1.9 cm in the dorsal segment of the right lower lobe and was slightly smaller than before. The neck mass was significantly reduced, dysphagia improved, respiratory distress substantially improved, carotid sinus pressure symptoms resolved when turning the head, and Horner's syndrome symptoms disappeared.",
+      "src": {
+        "page": 2,
+        "quote": "After three treatment cycles, a chest CT scan showed multiple nodules of varying sizes across both lungs, with the largest measuring approximately 2.7 cm × 1.9 cm in the dorsal segment of the right lower lobe, also slightly smaller than before. Post-treatment, after three cycles, there was a significant reduction in the neck mass, marked alleviation of dysphagia, substantial improvement in respiratory distress, resolution of symptoms associated with carotid sinus pressure when turning the head, and disappearance of Horner’s syndrome symptoms."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After six cycles of treatment",
+      "phase": "post-treatment",
+      "event": "The patient's tumor was visibly reduced in size.",
+      "src": {
+        "page": 5,
+        "quote": "After six cycles of treatment, the patient’s tumor was visibly reduced in size."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "During treatment",
+      "phase": "post-treatment",
+      "event": "Treatment was discontinued because of grade IV myelosuppression with severe thrombocytopenia and high treatment costs.",
+      "src": {
+        "page": 7,
+        "quote": "However, due to severe thrombocytopenia reaching grade IV myelosuppression and the high costs involved, the patient and their family decided to discontinue treatment."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One month after treatment cessation",
+      "phase": "post-treatment",
+      "event": "The tumor rapidly progressed, causing tracheal compression, asphyxiation, and death.",
+      "src": {
+        "page": 1,
+        "quote": "One month later, the tumor rapidly progressed, leading to tracheal compression and asphyxiation, causing her death."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Thyroid ultrasound",
+        "src": {
+          "page": 2,
+          "quote": "The patient underwent a series of comprehensive diagnostic evaluations, including a thyroid ultrasound (Figure 1)"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Left thyroid lobe",
+        "src": {
+          "page": 2,
+          "quote": "The left thyroid lobe is enlarged with a hypoechoic nodule (105 × 67 × 40 mm)."
+        }
+      },
+      "findings": {
+        "value": "Enlarged left thyroid lobe with a hypoechoic nodule measuring 105 × 67 × 40 mm. The nodule's inferior margin extended posteriorly to the clavicle and the superior margin was well-defined. Internal echogenicity was uneven with a cystic-solid appearance. Color Doppler showed minimal blood flow signals. The trachea was displaced to the right. No significant lymph node enlargement was observed. TI-RADS category 4a.",
+        "src": {
+          "page": 2,
+          "quote": "The left thyroid lobe is enlarged with a hypoechoic nodule (105 × 67 × 40 mm). The nodule’s inferior margin extends posteriorly to the clavicle, while the superior margin is well-defined. Internal echogenicity is uneven, with a cystic-solid appearance. Color Doppler shows minimal blood flow signals. The trachea is displaced to the right. No significant lymph node enlargement is observed. Conclusion: Left thyroid lobe nodule, TI-RADS category 4a."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 The left thyroid lobe is enlarged with a hypoechoic nodule (105 × 67 × 40 mm)."
+      }
+    },
+    {
+      "modality": {
+        "value": "Enhanced CT of the neck",
+        "src": {
+          "page": 2,
+          "quote": "enhanced CT of the neck (Figure 2)"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Left neck extending to the upper mediastinum",
+        "src": {
+          "page": 3,
+          "quote": "A large soft tissue mass (6.3 × 5.9×9.8 cm) extends from the left neck to the upper mediastinum"
+        }
+      },
+      "findings": {
+        "value": "Large soft-tissue mass measuring 6.3 × 5.9 × 9.8 cm extending from the left neck to the upper mediastinum, displacing adjacent blood vessels and compressing the trachea, main bronchus, and esophagus. The left thyroid lobe was indistinct with progressive, uneven contrast enhancement. A low-density filling defect in the left internal jugular vein suggested a thrombus. No enlarged lymph nodes were seen. Multiple pulmonary nodules and bilateral maxillary sinusitis were present.",
+        "src": {
+          "page": 3,
+          "quote": "A large soft tissue mass (6.3 × 5.9×9.8 cm) extends from the left neck to the upper mediastinum, displacing adjacent blood vessels and compressing the trachea, main bronchus, and esophagus. The left thyroid lobe is indistinct, with progressive, uneven contrast enhancement. A low-density filling defect in the left internal jugular vein suggests a thrombus. No enlarged lymph nodes are seen. Multiple pulmonary nodules and bilateral maxillary sinusitis are present."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 A large soft tissue mass (6.3 × 5.9×9.8 cm) extends from the left neck to the upper mediastinum, displacing adjacent blood vessels and compressing the trachea, main bronchus, and esophagus."
+      }
+    },
+    {
+      "modality": {
+        "value": "PET-CT",
+        "src": {
+          "page": 2,
+          "quote": "PET-CT (Figure 3)"
+        }
+      },
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Thyroid and lungs",
+        "src": {
+          "page": 4,
+          "quote": "A large, heterogeneously dense soft tissue mass extends from the thyroid bone to T5, with central necrosis and solid components, showing markedly increased FDG uptake, suggestive of a malignant thyroid tumor. Scattered solid nodules of various sizes near the hilum in both lung fields showed increased FDG uptake, suggesting metastatic thyroid involvement."
+        }
+      },
+      "findings": {
+        "value": "Large heterogeneously dense soft-tissue mass extending from the hyoid bone to T5 with central necrosis and solid components and markedly increased FDG uptake. Scattered solid nodules of various sizes near the hila in both lungs also showed increased FDG uptake.",
+        "src": {
+          "page": 4,
+          "quote": "A large, heterogeneously dense soft tissue mass extends from the hyoid bone to T5, with central necrosis and solid components, showing markedly increased FDG uptake, suggestive of a malignant thyroid tumor. Scattered solid nodules of various sizes near the hilum in both lung fields showed increased FDG uptake, suggesting metastatic thyroid involvement."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 3 A large, heterogeneously dense soft tissue mass extends from the thyroid bone to T5, with central necrosis and solid components, showing markedly increased FDG uptake."
+      }
+    },
+    {
+      "modality": {
+        "value": "Follow-up thyroid ultrasound",
+        "src": {
+          "page": 2,
+          "quote": "After one treatment cycle, a follow-up thyroid ultrasound indicated a noticeable enlargement of the left lobe with an internal hypoechoic mass measuring approximately 94×59×56 mm"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Left thyroid lobe",
+        "src": {
+          "page": 2,
+          "quote": "a noticeable enlargement of the left lobe with an internal hypoechoic mass measuring approximately 94×59×56 mm"
+        }
+      },
+      "findings": {
+        "value": "Internal hypoechoic mass measuring approximately 94 × 59 × 56 mm; it was slightly decreased in size compared with previous assessments.",
+        "src": {
+          "page": 2,
+          "quote": "After one treatment cycle, a follow-up thyroid ultrasound indicated a noticeable enlargement of the left lobe with an internal hypoechoic mass measuring approximately 94×59×56 mm, which had slightly decreased in size compared to previous assessments."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After one treatment cycle, a follow-up thyroid ultrasound indicated a noticeable enlargement of the left lobe with an internal hypoechoic mass measuring approximately 94×59×56 mm"
+      }
+    },
+    {
+      "modality": {
+        "value": "Chest CT",
+        "src": {
+          "page": 2,
+          "quote": "After three treatment cycles, a chest CT scan showed multiple nodules of varying sizes across both lungs"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Both lungs",
+        "src": {
+          "page": 2,
+          "quote": "multiple nodules of varying sizes across both lungs, with the largest measuring approximately 2.7 cm × 1.9 cm in the dorsal segment of the right lower lobe"
+        }
+      },
+      "findings": {
+        "value": "Multiple pulmonary nodules of varying sizes in both lungs; the largest measured approximately 2.7 × 1.9 cm in the dorsal segment of the right lower lobe and was slightly smaller than before.",
+        "src": {
+          "page": 2,
+          "quote": "After three treatment cycles, a chest CT scan showed multiple nodules of varying sizes across both lungs, with the largest measuring approximately 2.7 cm × 1.9 cm in the dorsal segment of the right lower lobe, also slightly smaller than before."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After three treatment cycles, a chest CT scan showed multiple nodules of varying sizes across both lungs"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Fine-needle aspiration biopsy specimen from the thyroid mass",
+        "src": {
+          "page": 2,
+          "quote": "a fine needle aspiration biopsy of the thyroid mass (Figure 4)"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Clusters of irregular and spindle-shaped atypical cells.",
+        "src": {
+          "page": 5,
+          "quote": "Reveals clusters of irregular and spindle-shaped atypical cells."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Figure 4 Reveals clusters of irregular and spindle-shaped atypical cells."
+      }
+    },
+    {
+      "marker": {
+        "value": "Vimentin",
+        "src": {
+          "page": 5,
+          "quote": "Vimentin (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 5,
+          "quote": "Vimentin (+)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "The immunohistochemistry results are as follows: Vimentin (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Smooth Muscle Actin (SMA)",
+        "src": {
+          "page": 5,
+          "quote": "Smooth Muscle Actin (SMA) positive (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 5,
+          "quote": "Smooth Muscle Actin (SMA) positive (+)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Smooth Muscle Actin (SMA) positive (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CD56",
+        "src": {
+          "page": 5,
+          "quote": "CD56 focal positive (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Focally positive",
+        "src": {
+          "page": 5,
+          "quote": "CD56 focal positive (+)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "CD56 focal positive (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Galectin-3",
+        "src": {
+          "page": 5,
+          "quote": "Galectin-3 focal positive (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Focally positive",
+        "src": {
+          "page": 5,
+          "quote": "Galectin-3 focal positive (+)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Galectin-3 focal positive (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Cytokeratins AE1/AE3",
+        "src": {
+          "page": 5,
+          "quote": "cytokeratins AE1/AE3 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "cytokeratins AE1/AE3 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "cytokeratins AE1/AE3 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK7",
+        "src": {
+          "page": 5,
+          "quote": "CK7 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "CK7 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "CK7 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK8/18",
+        "src": {
+          "page": 5,
+          "quote": "CK8/18 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "CK8/18 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "CK8/18 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK19",
+        "src": {
+          "page": 5,
+          "quote": "CK19 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "CK19 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "CK19 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Desmin",
+        "src": {
+          "page": 5,
+          "quote": "Desmin negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Desmin negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Desmin negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroid Transcription Factor-1 (TTF-1)",
+        "src": {
+          "page": 5,
+          "quote": "Thyroid Transcription Factor-1 (TTF-1) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Thyroid Transcription Factor-1 (TTF-1) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Thyroid Transcription Factor-1 (TTF-1) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Neuron-Specific Enolase (NSE)",
+        "src": {
+          "page": 5,
+          "quote": "Neuron-Specific Enolase (NSE) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Neuron-Specific Enolase (NSE) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Neuron-Specific Enolase (NSE) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Chromogranin A (CgA)",
+        "src": {
+          "page": 5,
+          "quote": "Chromogranin A (CgA) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Chromogranin A (CgA) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Chromogranin A (CgA) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Synaptophysin (Syn)",
+        "src": {
+          "page": 5,
+          "quote": "Synaptophysin (Syn) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Synaptophysin (Syn) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Synaptophysin (Syn) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin (TG)",
+        "src": {
+          "page": 5,
+          "quote": "Thyroglobulin (TG) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Thyroglobulin (TG) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Thyroglobulin (TG) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Calcitonin (CT)",
+        "src": {
+          "page": 5,
+          "quote": "Calcitonin (CT) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Calcitonin (CT) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Calcitonin (CT) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Parathyroid Hormone (PTH)",
+        "src": {
+          "page": 5,
+          "quote": "Parathyroid Hormone (PTH) negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "Parathyroid Hormone (PTH) negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Parathyroid Hormone (PTH) negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CD68",
+        "src": {
+          "page": 5,
+          "quote": "CD68 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "CD68 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "CD68 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "PAX-8",
+        "src": {
+          "page": 5,
+          "quote": "PAX-8 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "PAX-8 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "PAX-8 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "P53",
+        "src": {
+          "page": 5,
+          "quote": "P53 negative (-)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 5,
+          "quote": "P53 negative (-)"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "P53 negative (-)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Ki-67",
+        "src": {
+          "page": 5,
+          "quote": "Ki-67 positive (+) with a proliferation index of 40%"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive, proliferation index 40%",
+        "src": {
+          "page": 5,
+          "quote": "Ki-67 positive (+) with a proliferation index of 40%"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Ki-67 positive (+) with a proliferation index of 40%"
+      }
+    },
+    {
+      "test": {
+        "value": "BRAF gene testing",
+        "src": {
+          "page": 6,
+          "quote": "the patient’s biopsy pathology only included testing for the BRAF gene"
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "not reported",
+        "src": {
+          "page": 6,
+          "quote": "the patient’s biopsy pathology only included testing for the BRAF gene"
+        }
+      },
+      "src": {
+        "page": 6,
+        "quote": "the patient’s biopsy pathology only included testing for the BRAF gene"
+      }
+    },
+    {
+      "test": {
+        "value": "BRCA1/2 gene testing",
+        "src": {
+          "page": 5,
+          "quote": "BRCA1/2 genes are wild-type."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "Wild-type",
+        "src": {
+          "page": 5,
+          "quote": "BRCA1/2 genes are wild-type."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "BRCA1/2 genes are wild-type."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Targeted therapy",
+        "src": {
+          "page": 2,
+          "quote": "anlotinib 8 mg orally, to be taken continuously for two weeks, followed by a one-week break"
+        }
+      },
+      "detail": {
+        "value": "Anlotinib",
+        "src": {
+          "page": 2,
+          "quote": "anlotinib 8 mg orally, to be taken continuously for two weeks, followed by a one-week break"
+        }
+      },
+      "dose_or_extent": {
+        "value": "8 mg orally; continuous administration for two weeks followed by a one-week break",
+        "src": {
+          "page": 2,
+          "quote": "anlotinib 8 mg orally, to be taken continuously for two weeks, followed by a one-week break"
+        }
+      },
+      "sessions": {
+        "value": "not reported",
+        "src": {
+          "page": 2,
+          "quote": "anlotinib 8 mg orally, to be taken continuously for two weeks, followed by a one-week break"
+        }
+      },
+      "rationale": {
+        "value": "Treatment regimen prescribed following multidisciplinary team evaluation.",
+        "src": {
+          "page": 2,
+          "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen: anlotinib 8 mg orally, to be taken continuously for two weeks, followed by a one-week break"
+      }
+    },
+    {
+      "type": {
+        "value": "Chemotherapy",
+        "src": {
+          "page": 2,
+          "quote": "albumin-bound paclitaxel 400 mg, administered via intravenous infusion every three weeks; lobaplatin 20 mg, delivered intravenously over five consecutive days"
+        }
+      },
+      "detail": {
+        "value": "Albumin-bound paclitaxel and lobaplatin",
+        "src": {
+          "page": 2,
+          "quote": "albumin-bound paclitaxel 400 mg ... lobaplatin 20 mg"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Albumin-bound paclitaxel 400 mg intravenously every three weeks; lobaplatin 20 mg intravenously over five consecutive days with a 15-day interval before the next cycle",
+        "src": {
+          "page": 2,
+          "quote": "albumin-bound paclitaxel 400 mg, administered via intravenous infusion every three weeks; lobaplatin 20 mg, delivered intravenously over five consecutive days, with a 15-day interval before the next cycle"
+        }
+      },
+      "sessions": {
+        "value": "Six cycles reported",
+        "src": {
+          "page": 5,
+          "quote": "After six cycles of treatment, the patient’s tumor was visibly reduced in size."
+        }
+      },
+      "rationale": {
+        "value": "Treatment regimen prescribed following multidisciplinary team evaluation.",
+        "src": {
+          "page": 2,
+          "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen: albumin-bound paclitaxel 400 mg, administered via intravenous infusion every three weeks; lobaplatin 20 mg, delivered intravenously over five consecutive days"
+      }
+    },
+    {
+      "type": {
+        "value": "Immunotherapy",
+        "src": {
+          "page": 2,
+          "quote": "tislelizumab 200 mg, administered intravenously every three weeks"
+        }
+      },
+      "detail": {
+        "value": "Tislelizumab",
+        "src": {
+          "page": 2,
+          "quote": "tislelizumab 200 mg, administered intravenously every three weeks"
+        }
+      },
+      "dose_or_extent": {
+        "value": "200 mg intravenously every three weeks",
+        "src": {
+          "page": 2,
+          "quote": "tislelizumab 200 mg, administered intravenously every three weeks"
+        }
+      },
+      "sessions": {
+        "value": "Six cycles reported",
+        "src": {
+          "page": 5,
+          "quote": "After six cycles of treatment, the patient’s tumor was visibly reduced in size."
+        }
+      },
+      "rationale": {
+        "value": "Treatment regimen prescribed following multidisciplinary team evaluation.",
+        "src": {
+          "page": 2,
+          "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Following a multidisciplinary team evaluation, the patient was prescribed the following treatment regimen: ... tislelizumab 200 mg, administered intravenously every three weeks."
+      }
+    },
+    {
+      "type": {
+        "value": "Treatment discontinuation",
+        "src": {
+          "page": 7,
+          "quote": "due to severe thrombocytopenia reaching grade IV myelosuppression and the high costs involved, the patient and their family decided to discontinue treatment"
+        }
+      },
+      "detail": {
+        "value": "Discontinuation of combination treatment",
+        "src": {
+          "page": 7,
+          "quote": "the patient and their family decided to discontinue treatment"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Severe thrombocytopenia reaching grade IV myelosuppression and high treatment costs.",
+        "src": {
+          "page": 7,
+          "quote": "due to severe thrombocytopenia reaching grade IV myelosuppression and the high costs involved"
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "However, due to severe thrombocytopenia reaching grade IV myelosuppression and the high costs involved, the patient and their family decided to discontinue treatment."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Tumor response after three treatment cycles",
+          "src": {
+            "page": 2,
+            "quote": "Post-treatment, after three cycles, there was a significant reduction in the neck mass"
+          }
+        },
+        "result": {
+          "value": "Significant reduction in neck mass, marked alleviation of dysphagia, substantial improvement in respiratory distress, resolution of carotid sinus pressure symptoms when turning the head, and disappearance of Horner's syndrome symptoms.",
+          "src": {
+            "page": 2,
+            "quote": "Post-treatment, after three cycles, there was a significant reduction in the neck mass, marked alleviation of dysphagia, substantial improvement in respiratory distress, resolution of symptoms associated with carotid sinus pressure when turning the head, and disappearance of Horner’s syndrome symptoms."
+          }
+        },
+        "src": {
+          "page": 2,
+          "quote": "Post-treatment, after three cycles, there was a significant reduction in the neck mass, marked alleviation of dysphagia, substantial improvement in respiratory distress, resolution of symptoms associated with carotid sinus pressure when turning the head, and disappearance of Horner’s syndrome symptoms."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Tumor response after six treatment cycles",
+          "src": {
+            "page": 5,
+            "quote": "After six cycles of treatment, the patient’s tumor was visibly reduced in size."
+          }
+        },
+        "result": {
+          "value": "The tumor was visibly reduced in size.",
+          "src": {
+            "page": 5,
+            "quote": "After six cycles of treatment, the patient’s tumor was visibly reduced in size."
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "Figure 5 After six cycles of treatment, the patient’s tumor was visibly reduced in size."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Treatment-related adverse event",
+          "src": {
+            "page": 7,
+            "quote": "severe thrombocytopenia reaching grade IV myelosuppression"
+          }
+        },
+        "result": {
+          "value": "Severe thrombocytopenia reaching grade IV myelosuppression.",
+          "src": {
+            "page": 7,
+            "quote": "due to severe thrombocytopenia reaching grade IV myelosuppression"
+          }
+        },
+        "src": {
+          "page": 7,
+          "quote": "However, due to severe thrombocytopenia reaching grade IV myelosuppression and the high costs involved, the patient and their family decided to discontinue treatment."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Outcome after treatment discontinuation",
+          "src": {
+            "page": 1,
+            "quote": "One month later, the tumor rapidly progressed, leading to tracheal compression and asphyxiation, causing her death."
+          }
+        },
+        "result": {
+          "value": "Rapid tumor progression followed by tracheal compression, asphyxiation, and death.",
+          "src": {
+            "page": 1,
+            "quote": "One month later, the tumor rapidly progressed, leading to tracheal compression and asphyxiation, causing her death."
+          }
+        },
+        "src": {
+          "page": 1,
+          "quote": "One month later, the tumor rapidly progressed, leading to tracheal compression and asphyxiation, causing her death."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "One month after treatment cessation",
+      "src": {
+        "page": 1,
+        "quote": "One month later, the tumor rapidly progressed, leading to tracheal compression and asphyxiation, causing her death."
+      }
+    },
+    "adverse_events": {
+      "value": "Severe thrombocytopenia reaching grade IV myelosuppression.",
+      "src": {
+        "page": 7,
+        "quote": "due to severe thrombocytopenia reaching grade IV myelosuppression"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Treatment was discontinued because of severe thrombocytopenia, grade IV myelosuppression, and high treatment costs.",
+      "src": {
+        "page": 7,
+        "quote": "due to severe thrombocytopenia reaching grade IV myelosuppression and the high costs involved, the patient and their family decided to discontinue treatment"
+      }
+    }
+  }
+}

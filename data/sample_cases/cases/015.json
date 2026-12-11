@@ -1,0 +1,397 @@
+{
+  "case_id": "015",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "45 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "Before surgery",
+        "src": {
+          "page": 1,
+          "quote": "A 45-year-old male, with a history of smoking and gastroesophageal reflux disease (GERD), was scheduled for a right-sided hemithyroidectomy following the diagnosis of papillary thyroid carcinoma."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Scheduled for right-sided hemithyroidectomy after diagnosis of papillary thyroid carcinoma",
+        "src": {
+          "page": 1,
+          "quote": "A 45-year-old male, with a history of smoking and gastroesophageal reflux disease (GERD), was scheduled for a right-sided hemithyroidectomy following the diagnosis of papillary thyroid carcinoma."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "During the surgical procedure",
+        "src": {
+          "page": 1,
+          "quote": "During the surgical procedure, the anesthesiologist performed an intraoperative bronchoscopy to assist with intubation"
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Intraoperative bronchoscopy performed to assist with intubation and revealed multiple exophytic nodular lesions on the anterior tracheal wall",
+        "src": {
+          "page": 1,
+          "quote": "During the surgical procedure, the anesthesiologist performed an intraoperative bronchoscopy to assist with intubation, which revealed multiple exophytic nodular lesions on the anterior tracheal wall, raising suspicion for TPO."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Following intraoperative bronchoscopy",
+        "src": {
+          "page": 1,
+          "quote": "A subsequent non-contrast computed tomography (CT) scan of the chest demonstrated irregular nodular thickening along the anterior wall of the trachea"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Non-contrast CT chest performed and showed irregular nodular thickening along the anterior tracheal wall",
+        "src": {
+          "page": 1,
+          "quote": "A subsequent non-contrast computed tomography (CT) scan of the chest demonstrated irregular nodular thickening along the anterior wall of the trachea, predominantly involving its lower third (Figure 1)."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "After CT evaluation",
+        "src": {
+          "page": 2,
+          "quote": "Flexible bronchoscopy further confirmed the presence of multiple exophytic, papillomatous lesions along the anterior and lateral walls of the trachea"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Flexible bronchoscopy confirmed multiple papillomatous lesions and identified additional upper-airway lesions",
+        "src": {
+          "page": 2,
+          "quote": "Flexible bronchoscopy further confirmed the presence of multiple exophytic, papillomatous lesions along the anterior and lateral walls of the trachea, as shown in Figure 2D. In addition, bronchoscopy revealed a 3-4 mm cold ulcer/perforation with a central line on the hard palate, as can be seen in Figure 2A. Exophytic inter-arytenoid lesions and two polypoid or leukoplakic lesions on the right vocal cord were also observed."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After biopsy and bronchoalveolar lavage",
+        "src": {
+          "page": 2,
+          "quote": "Histopathological examination of the biopsy specimens revealed benign small bone fragments with overlying respiratory mucosa"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Biopsy and bronchoalveolar lavage results were obtained; antibiotics were prescribed",
+        "src": {
+          "page": 2,
+          "quote": "Bronchoalveolar lavage (BAL) cytology showed mild chronic inflammation, and microbiological cultures identified the presence of Streptococcus pneumoniae and methicillin-resistant Staphylococcus aureus (MRSA), despite no clinical symptoms of respiratory infection. ENT referral was obtained, and the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "12 months planned follow-up",
+        "src": {
+          "page": 3,
+          "quote": "follow-up with bronchoscopy and CT imaging was advised in 12 months."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Follow-up bronchoscopy and CT imaging advised in 12 months",
+        "src": {
+          "page": 3,
+          "quote": "follow-up with bronchoscopy and CT imaging was advised in 12 months."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Non-contrast computed tomography (CT) chest",
+        "src": {
+          "page": 1,
+          "quote": "A subsequent non-contrast computed tomography (CT) scan of the chest demonstrated irregular nodular thickening along the anterior wall of the trachea, predominantly involving its lower third (Figure 1)."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Trachea",
+        "src": {
+          "page": 1,
+          "quote": "irregular nodular thickening along the anterior wall of the trachea, predominantly involving its lower third"
+        }
+      },
+      "findings": {
+        "value": "Irregular nodular thickening with calcified submucosal densities along the anterior tracheal wall, sparing the posterior membranous wall; preserved airway lumen and no significant airway narrowing",
+        "src": {
+          "page": 2,
+          "quote": "(A) Soft tissue window shows irregular nodular thickening with calcified submucosal densities along the anterior tracheal wall (red arrows), sparing the posterior membranous wall. (B) Lung window highlights the extent of anterior wall nodularity (red arrows) without significant luminal narrowing. (C) A slightly lower lung window shows submucosal densities (red arrows) with sparing of the posterior tracheal wall and a preserved airway lumen."
+        }
+      },
+      "from_figure": true
+    },
+    {
+      "modality": {
+        "value": "Flexible bronchoscopy",
+        "src": {
+          "page": 2,
+          "quote": "Flexible bronchoscopy further confirmed the presence of multiple exophytic, papillomatous lesions along the anterior and lateral walls of the trachea"
+        }
+      },
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Trachea, hard palate, inter-arytenoid region, and right vocal cord",
+        "src": {
+          "page": 2,
+          "quote": "In addition, bronchoscopy revealed a 3-4 mm cold ulcer/perforation with a central line on the hard palate... Exophytic inter-arytenoid lesions and two polypoid or leukoplakic lesions on the right vocal cord were also observed."
+        }
+      },
+      "findings": {
+        "value": "Multiple papillomatous or exophytic nodules on the anterior and lateral tracheal walls; 3-4 mm cold ulcer/perforation of the hard palate; exophytic inter-arytenoid lesions; two polypoid or leukoplakic lesions on the right vocal cord",
+        "src": {
+          "page": 2,
+          "quote": "(A) A 3-4 mm cold ulcer/perforation of the hard palate. (B) Exophytic inter-arytenoid lesions and two polypoid/leukoplakic lesions on the right vocal cord. (C) Bright green crusted secretion in the subglottic area. (D) Multiple papillomatous/exophytic nodules on the anterior and lateral walls."
+        }
+      },
+      "from_figure": true
+    },
+    {
+      "specimen": {
+        "value": "Bronchoalveolar lavage (BAL)",
+        "src": {
+          "page": 2,
+          "quote": "Bronchoalveolar lavage (BAL) cytology showed mild chronic inflammation"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": {
+        "value": "Mild chronic inflammation",
+        "src": {
+          "page": 2,
+          "quote": "Bronchoalveolar lavage (BAL) cytology showed mild chronic inflammation"
+        }
+      }
+    },
+    {
+      "specimen": {
+        "value": "Tracheal nodule biopsy",
+        "src": {
+          "page": 2,
+          "quote": "Histopathological examination of the biopsy specimens revealed benign small bone fragments with overlying respiratory mucosa"
+        }
+      },
+      "method": {
+        "value": "Histopathological examination",
+        "src": {
+          "page": 2,
+          "quote": "Histopathological examination of the biopsy specimens"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Benign small bone fragments with overlying respiratory mucosa, without atypia or malignancy",
+        "src": {
+          "page": 2,
+          "quote": "Histopathological examination of the biopsy specimens revealed benign small bone fragments with overlying respiratory mucosa, with no evidence of atypia or malignancy (Figure 3)."
+        }
+      },
+      "from_figure": false
+    },
+    {
+      "test": "Bronchoalveolar lavage microbiological culture",
+      "examination_category": "Laboratory Testing",
+      "value": "Streptococcus pneumoniae and methicillin-resistant Staphylococcus aureus (MRSA)",
+      "unit": "not reported",
+      "interpretation": "Bacterial organisms identified despite no clinical symptoms of respiratory infection",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Bronchoalveolar lavage (BAL) cytology showed mild chronic inflammation, and microbiological cultures identified the presence of Streptococcus pneumoniae and methicillin-resistant Staphylococcus aureus (MRSA), despite no clinical symptoms of respiratory infection."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 1,
+          "quote": "was scheduled for a right-sided hemithyroidectomy following the diagnosis of papillary thyroid carcinoma"
+        }
+      },
+      "detail": {
+        "value": "Right-sided hemithyroidectomy for papillary thyroid carcinoma",
+        "src": {
+          "page": 1,
+          "quote": "A 45-year-old male... was scheduled for a right-sided hemithyroidectomy following the diagnosis of papillary thyroid carcinoma."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "was scheduled for a right-sided hemithyroidectomy following the diagnosis of papillary thyroid carcinoma"
+      }
+    },
+    {
+      "type": {
+        "value": "Bronchoscopy",
+        "src": {
+          "page": 1,
+          "quote": "During the surgical procedure, the anesthesiologist performed an intraoperative bronchoscopy to assist with intubation"
+        }
+      },
+      "detail": {
+        "value": "Intraoperative bronchoscopy to assist with intubation and evaluate the airway",
+        "src": {
+          "page": 1,
+          "quote": "During the surgical procedure, the anesthesiologist performed an intraoperative bronchoscopy to assist with intubation"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "To assist with intubation",
+        "src": {
+          "page": 1,
+          "quote": "During the surgical procedure, the anesthesiologist performed an intraoperative bronchoscopy to assist with intubation"
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "During the surgical procedure, the anesthesiologist performed an intraoperative bronchoscopy to assist with intubation"
+      }
+    },
+    {
+      "type": {
+        "value": "Antibiotic therapy",
+        "src": {
+          "page": 2,
+          "quote": "the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate"
+        }
+      },
+      "detail": {
+        "value": "Moxifloxacin and amoxicillin-clavulanate for bacterial infections identified on BAL cultures",
+        "src": {
+          "page": 2,
+          "quote": "ENT referral was obtained, and the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Treatment of identified bacterial infections",
+        "src": {
+          "page": 2,
+          "quote": "the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "ENT referral was obtained, and the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate."
+      }
+    },
+    {
+      "type": {
+        "value": "No specific intervention for TPO",
+        "src": {
+          "page": 2,
+          "quote": "No specific intervention was pursued for TPO, given the benign nature of the condition and the absence of significant airway obstruction"
+        }
+      },
+      "detail": {
+        "value": "TPO was managed conservatively",
+        "src": {
+          "page": 2,
+          "quote": "No specific intervention was pursued for TPO, given the benign nature of the condition and the absence of significant airway obstruction"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Benign nature of the condition and absence of significant airway obstruction",
+        "src": {
+          "page": 2,
+          "quote": "No specific intervention was pursued for TPO, given the benign nature of the condition and the absence of significant airway obstruction"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "No specific intervention was pursued for TPO, given the benign nature of the condition and the absence of significant airway obstruction"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Respiratory status",
+          "src": {
+            "page": 1,
+            "quote": "The patient was asymptomatic from a respiratory standpoint"
+          }
+        },
+        "result": {
+          "value": "No respiratory symptoms reported",
+          "src": {
+            "page": 1,
+            "quote": "The patient was asymptomatic from a respiratory standpoint"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Airway obstruction",
+          "src": {
+            "page": 1,
+            "quote": "revealing typical tracheal nodularity with no airway obstruction"
+          }
+        },
+        "result": {
+          "value": "No airway obstruction",
+          "src": {
+            "page": 1,
+            "quote": "revealing typical tracheal nodularity with no airway obstruction"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Bacterial infections identified by BAL cultures",
+          "src": {
+            "page": 2,
+            "quote": "the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate"
+          }
+        },
+        "result": {
+          "value": "Infections resolved after antibiotic therapy",
+          "src": {
+            "page": 2,
+            "quote": "ENT referral was obtained, and the bacterial infections resolved after a course of moxifloxacin and amoxicillin-clavulanate."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": "12 months planned; actual duration not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

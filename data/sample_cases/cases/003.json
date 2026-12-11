@@ -1,0 +1,313 @@
+{
+  "case_id": "003",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "62 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "During a check-up",
+      "phase": "pre-treatment",
+      "event": "A 5 cm hyperechoic left ovarian lesion with an internal cystic component was detected in an asymptomatic postmenopausal woman and was suspected to be a mature cystic teratoma.",
+      "src": {
+        "page": 2,
+        "quote": "During a check-up, a 62-year-old postmenopausal asymptomatic woman was found to have a 5 cm hyperechoic lesion with an internal cystic component in her left ovary, suspected to be a mature cystic teratoma."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Transvaginal ultrasound confirmed a thin-walled cystic lesion without solid components. Serum CA125, HE4, CA19-9, and CEA were within normal limits. A preliminary diagnosis of mature cystic teratoma was made.",
+      "src": {
+        "page": 2,
+        "quote": "A transvaginal ultrasound confirmed the presence of a thin-walled cystic lesion at the left ovary, without any solid components. Preoperative serum levels of CA125, HE4, CA19-9, and CEA were all within normal limits. A malignancy of mature cystic teratoma was made."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Subsequent surgery",
+      "phase": "intra-operative",
+      "event": "Total hysterectomy with bilateral salpingo-oophorectomy was performed, removing an unruptured thin-walled ovarian tumor.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent total hysterectomy with bilateral salpingo-oophorectomy, during which an unruptured thin-walled ovarian tumor was removed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative pathological examination",
+      "phase": "post-treatment",
+      "event": "Histopathology identified a 2 cm classic papillary thyroid carcinoma arising within a 4.7 cm mature cystic teratoma, without lymphovascular invasion or ovarian surface involvement.",
+      "src": {
+        "page": 2,
+        "quote": "Histopathological report identified a 2 cm classic subtype of papillary thyroid carcinoma arising within a 4.7 cm mature teratoma, without lymphovascular invasion or involvement of the ovarian surface"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative evaluation",
+      "phase": "post-treatment",
+      "event": "Thyroid ultrasound, thyroid function tests, and PET imaging showed no abnormalities or metastasis. After pathology review and confirmation of the absence of aggressive tumor behavior, shared decision-making led to no further treatment.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid ultrasound, thyroid function tests, and PET imaging showed no abnormalities or metastasis. After reviewing the pathology and confirming the absence of aggressive tumor behavior, shared decision-making led to opting against further treatment."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Three-year follow-up",
+      "phase": "post-treatment",
+      "event": "No recurrence or metastasis of the tumor was detected on computed tomography.",
+      "src": {
+        "page": 2,
+        "quote": "During a 3-year follow-up, no recurrence or metastasis of the tumor was detected on computed tomography."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound of the abdomen",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left ovary",
+      "findings": "A 5 cm hyperechoic lesion with an internal cystic component.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Ultrasound of the abdomen showing a 5 cm hyperechoic lesion with an internal cystic component in the left ovary."
+      }
+    },
+    {
+      "modality": "Transvaginal ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left ovary",
+      "findings": "Thin-walled cystic lesion without any solid components.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A transvaginal ultrasound confirmed the presence of a thin-walled cystic lesion at the left ovary, without any solid components."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Thyroid",
+      "findings": "No abnormalities.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound and thyroid function tests were normal"
+      }
+    },
+    {
+      "modality": "PET imaging",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Not specified",
+      "findings": "No evidence of metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "PET imaging showed no evidence of metastasis."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Not specified",
+      "findings": "No recurrence or metastasis detected during 3-year follow-up.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "During a 3-year follow-up, no recurrence or metastasis of the tumor was detected on computed tomography."
+      }
+    },
+    {
+      "specimen": "Ovarian tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 2 cm classic subtype of papillary thyroid carcinoma arising within a 4.7 cm mature cystic teratoma, without lymphovascular invasion or ovarian surface involvement.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological report identified a 2 cm classic subtype of papillary thyroid carcinoma arising within a 4.7 cm mature teratoma, without lymphovascular invasion or involvement of the ovarian surface"
+      }
+    },
+    {
+      "specimen": "Ovarian lesion",
+      "method": "Histology, H&E staining",
+      "examination_category": "Pathology",
+      "findings": "A focus of papillary thyroid carcinoma within a mature cystic teratoma; papillary thyroid carcinoma characterized by clusters of thyroid follicles lined by cells with overlapping, clear nuclei, and irregular nuclear membranes.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: Pathology. (A) Focus of papillary thyroid carcinoma arising within a mature cystic teratoma (H&E, 20x), (B) higher magnification of papillary thyroid carcinoma within a mature cystic teratoma (H&E, 40x), and (C) papillary thyroid carcinoma part is characterized by clusters of thyroid follicles, lined by cells with overlapping, clear nuclei, and irregular nuclear membranes (H&E, 400x)."
+      }
+    },
+    {
+      "test": "CA125",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative serum levels of CA125, HE4, CA19-9, and CEA were all within normal limits."
+      }
+    },
+    {
+      "test": "HE4",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative serum levels of CA125, HE4, CA19-9, and CEA were all within normal limits."
+      }
+    },
+    {
+      "test": "CA19-9",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative serum levels of CA125, HE4, CA19-9, and CEA were all within normal limits."
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative serum levels of CA125, HE4, CA19-9, and CEA were all within normal limits."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.29",
+      "unit": "mIU/L",
+      "interpretation": "Within reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function tests were normal (thyroid-stimulating hormone [TSH] 1.29 mIU/L [reference range, 0.35–4.94]"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.88",
+      "unit": "ng/dL",
+      "interpretation": "Within reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free T4 0.88 ng/dL [reference range, 0.7–1.48]"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "not measured",
+      "unit": "not reported",
+      "interpretation": "Not measured because the intact native thyroid gland would limit its interpretive value and would not have influenced the management plan.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum thyroglobulin was not measured, as the presence of an intact native thyroid gland would limit its interpretive value in this setting, and would not have influenced the management plan."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total hysterectomy with bilateral salpingo-oophorectomy for removal of the ovarian tumor.",
+      "dose_or_extent": "Total hysterectomy with bilateral salpingo-oophorectomy; unruptured thin-walled ovarian tumor removed.",
+      "sessions": "1 operation",
+      "rationale": "Removal of the suspected ovarian tumor and treatment of the ovarian mass.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent total hysterectomy with bilateral salpingo-oophorectomy, during which an unruptured thin-walled ovarian tumor was removed."
+      }
+    },
+    {
+      "type": "Thyroidectomy",
+      "detail": "Not performed.",
+      "dose_or_extent": "Not performed",
+      "sessions": "not reported",
+      "rationale": "After reviewing the pathology and confirming the absence of aggressive tumor behavior, shared decision-making led to opting against further treatment.",
+      "src": {
+        "page": 2,
+        "quote": "The role for a total thyroidectomy and radioactive iodine ablation was discussed. However, after reviewing the pathology and confirming the absence of aggressive behavior in the papillary thyroid carcinoma, a shared decision was made not to pursue further management."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Not performed.",
+      "dose_or_extent": "Not performed",
+      "sessions": "not reported",
+      "rationale": "After reviewing the pathology and confirming the absence of aggressive tumor behavior, shared decision-making led to opting against further treatment.",
+      "src": {
+        "page": 2,
+        "quote": "The role for a total thyroidectomy and radioactive iodine ablation was discussed. However, after reviewing the pathology and confirming the absence of aggressive behavior in the papillary thyroid carcinoma, a shared decision was made not to pursue further management."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Thyroid ultrasound and thyroid function tests",
+        "result": "No abnormalities; TSH 1.29 mIU/L and free T4 0.88 ng/dL.",
+        "src": {
+          "page": 2,
+          "quote": "Thyroid ultrasound and thyroid function tests were normal (thyroid-stimulating hormone [TSH] 1.29 mIU/L [reference range, 0.35–4.94] and free T4 0.88 ng/dL [reference range, 0.7–1.48]"
+        }
+      },
+      {
+        "assessment": "PET imaging",
+        "result": "No evidence of metastasis.",
+        "src": {
+          "page": 2,
+          "quote": "PET imaging showed no evidence of metastasis."
+        }
+      },
+      {
+        "assessment": "Computed tomography during follow-up",
+        "result": "No recurrence or metastasis detected.",
+        "src": {
+          "page": 2,
+          "quote": "During a 3-year follow-up, no recurrence or metastasis of the tumor was detected on computed tomography."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 years",
+      "src": {
+        "page": 2,
+        "quote": "During a 3-year follow-up"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

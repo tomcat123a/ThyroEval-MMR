@@ -1,0 +1,903 @@
+{
+  "case_id": "187",
+  "metadata": {
+    "subtype": "PDTC,PTC",
+    "year": "2021",
+    "country": "Turkey",
+    "age": "63 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "6 years before presentation",
+        "src": {
+          "page": 2,
+          "quote": "known history of CLL for 6 years"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "The patient had chronic lymphocytic leukemia and was in remission under complete blood count monitoring.",
+        "src": {
+          "page": 2,
+          "quote": "The patient was on remission and was followed by complete blood count monitoring."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "1 month before presentation",
+        "src": {
+          "page": 2,
+          "quote": "The patient presented with a 1-month history of neck mass"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "The patient developed a neck mass; examination showed hard solitary central-sided cervical lymphadenopathy.",
+        "src": {
+          "page": 2,
+          "quote": "The patient presented with a 1-month history of neck mass measuring 1.5 cm in clinical examination revealed a hard solitary central-sided cervical lymphadenopathy."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Initial workup",
+        "src": {
+          "page": 2,
+          "quote": "Neck ultrasonography (USG) confirmed the clinical diagnosis"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Neck ultrasonography confirmed cervical lymphadenopathy and identified a left-sided thyroid nodule measuring 1 cm.",
+        "src": {
+          "page": 2,
+          "quote": "Neck ultrasonography (USG) confirmed the clinical diagnosis with the presence of a left-sided thyroid nodule measuring 1 cm."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Initial surgery",
+        "src": {
+          "page": 2,
+          "quote": "The patient then underwent total thyroidectomy with central cervical lymph node dissection."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Total thyroidectomy with central cervical lymph node dissection was performed.",
+        "src": {
+          "page": 2,
+          "quote": "The patient then underwent total thyroidectomy with central cervical lymph node dissection."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After initial surgery",
+        "src": {
+          "page": 2,
+          "quote": "He was then referred for radioactive iodine (RAI) ablation treatment."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient was referred for radioactive iodine ablation treatment.",
+        "src": {
+          "page": 2,
+          "quote": "He was then referred for radioactive iodine (RAI) ablation treatment."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Three months after radioactive iodine therapy",
+        "src": {
+          "page": 2,
+          "quote": "Three months after RAI therapy, our patient presented with a new hard mass"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "A new hard mass appeared on the left side of the neck.",
+        "src": {
+          "page": 2,
+          "quote": "Three months after RAI therapy, our patient presented with a new hard mass on the left side of the neck."
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "After recurrence with internal jugular vein tumor thrombus",
+        "src": {
+          "page": 2,
+          "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Left radical neck dissection with segmental resection of the left internal jugular vein containing the tumor thrombus was performed; 32 lymph nodes were removed and 11 had metastases.",
+        "src": {
+          "page": 2,
+          "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed. In total, 32 lymph nodes were removed, 11 of them had metastases."
+        }
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "After the second operation",
+        "src": {
+          "page": 2,
+          "quote": "Furthermore, metastatic lesions were found in the brain, lung, and bone. Radiotherapy and chemotherapy were performed."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Metastatic lesions were identified in the brain, lung, and bone, and radiotherapy and chemotherapy were performed.",
+        "src": {
+          "page": 2,
+          "quote": "Furthermore, metastatic lesions were found in the brain, lung, and bone. Radiotherapy and chemotherapy were performed."
+        }
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "After radiotherapy and chemotherapy",
+        "src": {
+          "page": 2,
+          "quote": "He was hospitalized to intensive care unit, but unfortunately he died."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient was hospitalized in the intensive care unit and died.",
+        "src": {
+          "page": 2,
+          "quote": "He was hospitalized to intensive care unit, but unfortunately he died."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Neck ultrasonography (USG)",
+        "src": {
+          "page": 2,
+          "quote": "Neck ultrasonography (USG) confirmed the clinical diagnosis with the presence of a left-sided thyroid nodule measuring 1 cm."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Neck and thyroid",
+        "src": {
+          "page": 2,
+          "quote": "Neck ultrasonography (USG) confirmed the clinical diagnosis with the presence of a left-sided thyroid nodule measuring 1 cm."
+        }
+      },
+      "findings": {
+        "value": "Left-sided thyroid nodule measuring 1 cm; the clinical diagnosis was cervical lymphadenopathy.",
+        "src": {
+          "page": 2,
+          "quote": "Neck ultrasonography (USG) confirmed the clinical diagnosis with the presence of a left-sided thyroid nodule measuring 1 cm."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Neck ultrasonography (USG) confirmed the clinical diagnosis with the presence of a left-sided thyroid nodule measuring 1 cm."
+      }
+    },
+    {
+      "modality": {
+        "value": "Radiological examination",
+        "src": {
+          "page": 2,
+          "quote": "Radiological examination showed a solid mass 9 cm in size arising from the operated area and invading the left jugular vein wall with intravascular tumor thrombus"
+        }
+      },
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Operated left neck area and left jugular vein",
+        "src": {
+          "page": 2,
+          "quote": "Radiological examination showed a solid mass 9 cm in size arising from the operated area and invading the left jugular vein wall with intravascular tumor thrombus"
+        }
+      },
+      "findings": {
+        "value": "Solid mass measuring 9 cm arising from the operated area, invading the left jugular vein wall, with intravascular tumor thrombus.",
+        "src": {
+          "page": 2,
+          "quote": "Radiological examination showed a solid mass 9 cm in size arising from the operated area and invading the left jugular vein wall with intravascular tumor thrombus"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Radiological examination showed a solid mass 9 cm in size arising from the operated area and invading the left jugular vein wall with intravascular tumor thrombus"
+      }
+    },
+    {
+      "modality": {
+        "value": "T1 weighted image",
+        "src": {
+          "page": 2,
+          "quote": "T1 weighted image of the neck with tumor thrombus in the left IJV (g)"
+        }
+      },
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Neck and left internal jugular vein",
+        "src": {
+          "page": 2,
+          "quote": "T1 weighted image of the neck with tumor thrombus in the left IJV (g)"
+        }
+      },
+      "findings": {
+        "value": "Tumor thrombus in the left internal jugular vein.",
+        "src": {
+          "page": 2,
+          "quote": "T1 weighted image of the neck with tumor thrombus in the left IJV (g)"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "T1 weighted image of the neck with tumor thrombus in the left IJV (g)"
+      }
+    },
+    {
+      "modality": {
+        "value": "Body CT scan",
+        "src": {
+          "page": 2,
+          "quote": "Bone marrow biopsy and body CT-scan revealed no further evidence of extranodal disease."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Body",
+        "src": {
+          "page": 2,
+          "quote": "Bone marrow biopsy and body CT-scan revealed no further evidence of extranodal disease."
+        }
+      },
+      "findings": {
+        "value": "No further evidence of extranodal disease.",
+        "src": {
+          "page": 2,
+          "quote": "Bone marrow biopsy and body CT-scan revealed no further evidence of extranodal disease."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Bone marrow biopsy and body CT-scan revealed no further evidence of extranodal disease."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Lymph nodes sampled by fine-needle aspiration",
+        "src": {
+          "page": 2,
+          "quote": "Lymph nodes were sampled by FNA and the results were consistent with PTC metastases."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Consistent with papillary thyroid carcinoma metastases.",
+        "src": {
+          "page": 2,
+          "quote": "Lymph nodes were sampled by FNA and the results were consistent with PTC metastases."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Lymph nodes were sampled by FNA and the results were consistent with PTC metastases."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroidectomy specimen",
+        "src": {
+          "page": 2,
+          "quote": "The histopathological findings were consistent with the presence of classical papillary thyroid microcarcinomas in the left lobe 0.9 cm and 0.1 cm in size."
+        }
+      },
+      "method": {
+        "value": "Histopathological examination",
+        "src": {
+          "page": 2,
+          "quote": "The histopathological findings were consistent with the presence of classical papillary thyroid microcarcinomas"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Classical papillary thyroid microcarcinomas in the left lobe measuring 0.9 cm and 0.1 cm; tumor capsules were absent and there was minimal extrathyroidal extension.",
+        "src": {
+          "page": 2,
+          "quote": "The histopathological findings were consistent with the presence of classical papillary thyroid microcarcinomas in the left lobe 0.9 cm and 0.1 cm in size. Tumor capsules were absent. There was minimal extrathyroidal extension."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathological findings were consistent with the presence of classical papillary thyroid microcarcinomas in the left lobe 0.9 cm and 0.1 cm in size. Tumor capsules were absent. There was minimal extrathyroidal extension."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Central cervical lymph nodes",
+        "src": {
+          "page": 2,
+          "quote": "In total, 6 lymph nodes were removed, 2 of them were positive for PTC metastasis."
+        }
+      },
+      "method": {
+        "value": "Histopathological examination",
+        "src": {
+          "page": 2,
+          "quote": "Pathological examination verified that the removed tumor thrombus tissue showed poorly differentiated features"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Six lymph nodes were removed and two were positive for papillary thyroid carcinoma metastasis; perinodal invasion was present. Some of the same lymph nodes were also positive for lymph node involvement by chronic lymphocytic leukemia.",
+        "src": {
+          "page": 2,
+          "quote": "In total, 6 lymph nodes were removed, 2 of them were positive for PTC metastasis. Perinodal invasion was present. There were findings in the same lymph nodes which were also positive for lymph node involvement with the patient's known CLL"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "There were findings in the same lymph nodes which were also positive for lymph node involvement with the patient's known CLL [Figure 1e, f]."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Left radical neck dissection specimen and removed internal jugular vein tumor thrombus",
+        "src": {
+          "page": 2,
+          "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed."
+        }
+      },
+      "method": {
+        "value": "Histopathological examination",
+        "src": {
+          "page": 2,
+          "quote": "Pathological examination verified that the removed tumor thrombus tissue showed poorly differentiated features"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Thirty-two lymph nodes were removed and 11 had metastases. The removed tumor thrombus showed poorly differentiated features, with vascular and perinodal invasion.",
+        "src": {
+          "page": 2,
+          "quote": "In total, 32 lymph nodes were removed, 11 of them had metastases. Pathological examination verified that the removed tumor thrombus tissue showed poorly differentiated features [Figure 1c, d]. There were vascular and perinodal invasion."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Pathological examination verified that the removed tumor thrombus tissue showed poorly differentiated features [Figure 1c, d]."
+      }
+    },
+    {
+      "marker": {
+        "value": "CD20, CD5, CD23, and PAX5",
+        "src": {
+          "page": 2,
+          "quote": "The diagnosis was supported by immunohistochemistry that showed positivity with CD20, CD5, CD23, and PAX5+."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 2,
+          "quote": "immunohistochemistry that showed positivity with CD20, CD5, CD23, and PAX5+"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The diagnosis was supported by immunohistochemistry that showed positivity with CD20, CD5, CD23, and PAX5+."
+      }
+    },
+    {
+      "marker": {
+        "value": "Ki-67",
+        "src": {
+          "page": 2,
+          "quote": "There was a Ki-67 expression (25%)."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Expression 25%",
+        "src": {
+          "page": 2,
+          "quote": "There was a Ki-67 expression (25%)."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "There was a Ki-67 expression (25%)."
+      }
+    },
+    {
+      "test": {
+        "value": "BRAF V600E mutation analysis",
+        "src": {
+          "page": 2,
+          "quote": "The BRAF V600E mutation was not found."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "Not found",
+        "src": {
+          "page": 2,
+          "quote": "The BRAF V600E mutation was not found."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The BRAF V600E mutation was not found."
+      }
+    },
+    {
+      "test": {
+        "value": "White blood cell count",
+        "src": {
+          "page": 2,
+          "quote": "white blood cell count of 22.7 K/uL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "22.7",
+      "unit": {
+        "value": "K/uL",
+        "src": {
+          "page": 2,
+          "quote": "white blood cell count of 22.7 K/uL"
+        }
+      },
+      "interpretation": {
+        "value": "Leukocytosis",
+        "src": {
+          "page": 2,
+          "quote": "He had leukocytosis"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "He had leukocytosis with dominant neutrophile series (white blood cell count of 22.7 K/uL with 88.6% neutrophile)."
+      }
+    },
+    {
+      "test": {
+        "value": "Neutrophils",
+        "src": {
+          "page": 2,
+          "quote": "with 88.6% neutrophile"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "88.6",
+      "unit": {
+        "value": "%",
+        "src": {
+          "page": 2,
+          "quote": "with 88.6% neutrophile"
+        }
+      },
+      "interpretation": {
+        "value": "Dominant neutrophil series",
+        "src": {
+          "page": 2,
+          "quote": "He had leukocytosis with dominant neutrophile series"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "He had leukocytosis with dominant neutrophile series (white blood cell count of 22.7 K/uL with 88.6% neutrophile)."
+      }
+    },
+    {
+      "test": {
+        "value": "Hematocrit",
+        "src": {
+          "page": 2,
+          "quote": "Hematocrit value was slightly below normal"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "35.8",
+      "unit": {
+        "value": "%",
+        "src": {
+          "page": 2,
+          "quote": "35.8%"
+        }
+      },
+      "interpretation": {
+        "value": "Slightly below normal",
+        "src": {
+          "page": 2,
+          "quote": "Hematocrit value was slightly below normal"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Hematocrit value was slightly below normal and platelet count was normal (35.8% and 219 K/uL, respectively)."
+      }
+    },
+    {
+      "test": {
+        "value": "Platelet count",
+        "src": {
+          "page": 2,
+          "quote": "platelet count was normal"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "219",
+      "unit": {
+        "value": "K/uL",
+        "src": {
+          "page": 2,
+          "quote": "219 K/uL"
+        }
+      },
+      "interpretation": {
+        "value": "Normal",
+        "src": {
+          "page": 2,
+          "quote": "platelet count was normal"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Hematocrit value was slightly below normal and platelet count was normal (35.8% and 219 K/uL, respectively)."
+      }
+    },
+    {
+      "test": {
+        "value": "TSH",
+        "src": {
+          "page": 2,
+          "quote": "serum values were: TSH; 67.0 μU/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "67.0",
+      "unit": {
+        "value": "μU/mL",
+        "src": {
+          "page": 2,
+          "quote": "TSH; 67.0 μU/mL"
+        }
+      },
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "When he received RAI therapy, serum values were: TSH; 67.0 μU/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 2,
+          "quote": "thyroglobulin (tg): 64.5 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "64.5",
+      "unit": {
+        "value": "ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "thyroglobulin (tg): 64.5 ng/mL"
+        }
+      },
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "When he received RAI therapy, serum values were: TSH; 67.0 μU/mL; thyroglobulin (tg): 64.5 ng/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Antithyroglobulin antibodies (anti-Tg)",
+        "src": {
+          "page": 2,
+          "quote": "anti-thyroglobulin antibodies (anti-Tg): 12.2 IU/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "12.2",
+      "unit": {
+        "value": "IU/mL",
+        "src": {
+          "page": 2,
+          "quote": "anti-thyroglobulin antibodies (anti-Tg): 12.2 IU/mL"
+        }
+      },
+      "interpretation": {
+        "value": "Within the stated reference range (<115)",
+        "src": {
+          "page": 2,
+          "quote": "12.2 IU/mL (reference range <115)"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin antibodies (anti-Tg): 12.2 IU/mL (reference range <115)"
+      }
+    },
+    {
+      "test": {
+        "value": "TSH",
+        "src": {
+          "page": 2,
+          "quote": "Serum values were: TSH: 0.08 μU/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.08",
+      "unit": {
+        "value": "μU/mL",
+        "src": {
+          "page": 2,
+          "quote": "TSH: 0.08 μU/mL"
+        }
+      },
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Three months after RAI therapy, our patient presented with a new hard mass on the left side of the neck. Serum values were: TSH: 0.08 μU/mL"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 2,
+          "quote": "tg: 0.7 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.7",
+      "unit": {
+        "value": "ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "tg: 0.7 ng/mL"
+        }
+      },
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum values were: TSH: 0.08 μU/mL; tg: 0.7 ng/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 2,
+          "quote": "The patient then underwent total thyroidectomy with central cervical lymph node dissection."
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy with central cervical lymph node dissection.",
+        "src": {
+          "page": 2,
+          "quote": "The patient then underwent total thyroidectomy with central cervical lymph node dissection."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy and central cervical lymph node dissection",
+        "src": {
+          "page": 2,
+          "quote": "The patient then underwent total thyroidectomy with central cervical lymph node dissection."
+        }
+      },
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient then underwent total thyroidectomy with central cervical lymph node dissection."
+      }
+    },
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 2,
+          "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed."
+        }
+      },
+      "detail": {
+        "value": "Left radical neck dissection with segmental resection of the left internal jugular vein containing the tumor thrombus.",
+        "src": {
+          "page": 2,
+          "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Left radical neck dissection and segmental left internal jugular vein resection",
+        "src": {
+          "page": 2,
+          "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed."
+        }
+      },
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A left radical neck dissection with segmental resection of the left IJV that contained the tumor thrombus was performed."
+      }
+    },
+    {
+      "type": {
+        "value": "Radioactive iodine ablation",
+        "src": {
+          "page": 2,
+          "quote": "He was then referred for radioactive iodine (RAI) ablation treatment."
+        }
+      },
+      "detail": {
+        "value": "Radioactive iodine ablation treatment.",
+        "src": {
+          "page": 2,
+          "quote": "He was then referred for radioactive iodine (RAI) ablation treatment."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "He was then referred for radioactive iodine (RAI) ablation treatment."
+      }
+    },
+    {
+      "type": {
+        "value": "Radiotherapy",
+        "src": {
+          "page": 2,
+          "quote": "Radiotherapy and chemotherapy were performed."
+        }
+      },
+      "detail": {
+        "value": "Radiotherapy for metastatic lesions.",
+        "src": {
+          "page": 2,
+          "quote": "Furthermore, metastatic lesions were found in the brain, lung, and bone. Radiotherapy and chemotherapy were performed."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Furthermore, metastatic lesions were found in the brain, lung, and bone. Radiotherapy and chemotherapy were performed."
+      }
+    },
+    {
+      "type": {
+        "value": "Chemotherapy",
+        "src": {
+          "page": 2,
+          "quote": "Radiotherapy and chemotherapy were performed."
+        }
+      },
+      "detail": {
+        "value": "Doxorubicin treatment was then started.",
+        "src": {
+          "page": 3,
+          "quote": "Doxorubicin treatment was then started."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Furthermore, metastatic lesions were found in the brain, lung, and bone. Radiotherapy and chemotherapy were performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Survival outcome after thyroidectomy",
+          "src": {
+            "page": 1,
+            "quote": "our patient died approximately 12 months after thyroidectomy"
+          }
+        },
+        "result": {
+          "value": "The patient died approximately 12 months after thyroidectomy.",
+          "src": {
+            "page": 1,
+            "quote": "our patient died approximately 12 months after thyroidectomy"
+          }
+        },
+        "src": {
+          "page": 1,
+          "quote": "our patient died approximately 12 months after thyroidectomy"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Clinical status after metastatic disease and treatment",
+          "src": {
+            "page": 2,
+            "quote": "He was hospitalized to intensive care unit, but unfortunately he died."
+          }
+        },
+        "result": {
+          "value": "The patient was hospitalized in the intensive care unit and died.",
+          "src": {
+            "page": 2,
+            "quote": "He was hospitalized to intensive care unit, but unfortunately he died."
+          }
+        },
+        "src": {
+          "page": 2,
+          "quote": "He was hospitalized to intensive care unit, but unfortunately he died."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Approximately 12 months after thyroidectomy",
+      "src": {
+        "page": 1,
+        "quote": "our patient died approximately 12 months after thyroidectomy"
+      }
+    },
+    "adverse_events": {
+      "value": "Shortness of breath and fever; hospitalization in the intensive care unit.",
+      "src": {
+        "page": 2,
+        "quote": "Our patient complained of shortness of breath and fever. He was hospitalized to intensive care unit"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

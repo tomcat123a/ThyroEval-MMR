@@ -1,0 +1,301 @@
+{
+  "case_id": "155",
+  "metadata": {
+    "subtype": "PTC",
+    "year": 2021,
+    "country": "not reported",
+    "age": 42,
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "7 weeks before admission",
+      "phase": "pre-treatment",
+      "event": "Underwent total thyroidectomy for papillary thyroid carcinoma with intermediate risk of recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "A 42-year-old woman with papillary thyroid carcinoma and intermediate risk of recurrence underwent total thyroidectomy 7 weeks prior to an elective radioactive iodine (RAI) treatment"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before admission for elective RAI treatment",
+      "phase": "pre-treatment",
+      "event": "Thyroid hormone replacement therapy was withheld; preadmission TSH was over 100 mIU/mL.",
+      "src": {
+        "page": 2,
+        "quote": "therefore, thyroid hormone replacement therapy was withheld. Her preadmission thyroid-stimulating hormone (TSH) level was over 100 mIU/mL."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "First day of admission",
+      "phase": "pre-treatment",
+      "event": "Developed or was found to have psychotic symptoms, refused RAI treatment, and attempted to leave the hospital.",
+      "src": {
+        "page": 2,
+        "quote": "On the first day of admission, she was found to have flat affect, paranoid delusion, and visual and auditory hallucinations... She refused the RAI treatment and tried to leave the hospital."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During admission",
+      "phase": "pre-treatment",
+      "event": "RAI treatment was deferred; psychiatry consultation was obtained, and treatment with haloperidol, quetiapine, and levothyroxine 100 µg daily was started.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, a psychiatry consultation was made, and the RAI treatment was deferred. She was diagnosed with hypothyroidism-induced psychosis and was commenced on oral haloperidol, quetiapine, and levothyroxine 100 µg daily."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After discharge",
+      "phase": "post-treatment",
+      "event": "Discharged from the RAI treatment unit and managed as an outpatient for psychotic symptoms and hypothyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "With multidisciplinary agreement, she was discharged from the RAI treatment unit and managed her psychotic symptoms and hypothyroidism in an outpatient setting."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2 weeks after discharge",
+      "phase": "post-treatment",
+      "event": "Reported no further visual or auditory hallucinations and less paranoia; TSH remained over 100 mIU/mL while free T4 was within the normal range.",
+      "src": {
+        "page": 2,
+        "quote": "At her follow-up visit 2 weeks later, she reported that she no longer had any visual or auditory hallucination and less paranoid. Her TSH level was still over 100 mIU/mL; however, her free T4 level was within normal ranges of 0.84 ng/dL"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "2 months after discharge",
+      "phase": "post-treatment",
+      "event": "TSH decreased to 0.1 mIU/mL, with increased free T3 and free T4 levels; psychotic symptoms continued to improve over subsequent visits.",
+      "src": {
+        "page": 2,
+        "quote": "At 2 months after discharge, her TSH level had decreased to 0.1 mIU/mL, along with increased free T3 and free T4 levels of 4.12 ng/dL ... and 1.81 ng/dL, respectively. Upon several follow-up visits, her symptoms continued to improve"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "4 months after the first attempt",
+      "phase": "post-treatment",
+      "event": "Was rescheduled for RAI treatment using recombinant human TSH instead of levothyroxine withdrawal and had an uneventful RAI treatment.",
+      "src": {
+        "page": 2,
+        "quote": "She was then re-scheduled for the RAI treatment with the use of recombinant human TSH (rhTSH) instead of levothyroxine withdrawal protocol. She had an uneventful RAI treatment with rhTSH protocol 4 months after the first attempt."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": ">100",
+      "unit": "mIU/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her preadmission thyroid-stimulating hormone (TSH) level was over 100 mIU/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 73.4,
+      "unit": "ng/mL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "baseline laboratory findings ... were unremarkable, except for the TSH level of over 100 mIU/mL and a high thyroglobulin level of 73.4 ng/mL."
+      }
+    },
+    {
+      "test": "Free thyroxine (free T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.84,
+      "unit": "ng/dL",
+      "interpretation": "Within normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her free T4 level was within normal ranges of 0.84 ng/dL (reference range, 0.7–1.48 ng/dL)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": ">100",
+      "unit": "mIU/mL",
+      "interpretation": "Still elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her TSH level was still over 100 mIU/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.1,
+      "unit": "mIU/mL",
+      "interpretation": "Decreased",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At 2 months after discharge, her TSH level had decreased to 0.1 mIU/mL"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (free T3)",
+      "examination_category": "Laboratory Testing",
+      "value": 4.12,
+      "unit": "ng/dL",
+      "interpretation": "Increased",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "along with increased free T3 and free T4 levels of 4.12 ng/dL (reference range, 1.88–3.18 pg/mL)"
+      }
+    },
+    {
+      "test": "Free thyroxine (free T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.81,
+      "unit": "ng/dL",
+      "interpretation": "Increased",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "along with increased free T3 and free T4 levels of 4.12 ng/dL ... and 1.81 ng/dL, respectively."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Medication",
+      "detail": "Oral haloperidol",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of psychotic symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "was commenced on oral haloperidol, quetiapine, and levothyroxine 100 µg daily."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Oral quetiapine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of psychotic symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "was commenced on oral haloperidol, quetiapine, and levothyroxine 100 µg daily."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "100 µg daily",
+      "sessions": "not reported",
+      "rationale": "Thyroid hormone replacement for hypothyroidism-induced psychosis.",
+      "src": {
+        "page": 2,
+        "quote": "was commenced on oral haloperidol, quetiapine, and levothyroxine 100 µg daily."
+      }
+    },
+    {
+      "type": "Radioactive iodine treatment",
+      "detail": "Elective RAI treatment was deferred during the admission.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient developed psychotic symptoms, refused RAI treatment, and attempted to leave the hospital.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, a psychiatry consultation was made, and the RAI treatment was deferred."
+      }
+    },
+    {
+      "type": "Radioactive iodine treatment",
+      "detail": "RAI treatment using a recombinant human TSH protocol instead of levothyroxine withdrawal.",
+      "dose_or_extent": "not reported",
+      "sessions": "One treatment",
+      "rationale": "Use of recombinant human TSH instead of the levothyroxine withdrawal protocol after the initial attempt.",
+      "src": {
+        "page": 2,
+        "quote": "She was then re-scheduled for the RAI treatment with the use of recombinant human TSH (rhTSH) instead of levothyroxine withdrawal protocol. She had an uneventful RAI treatment with rhTSH protocol 4 months after the first attempt."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Psychotic symptoms at 2-week follow-up",
+        "result": "No further visual or auditory hallucinations and less paranoia.",
+        "src": {
+          "page": 2,
+          "quote": "she reported that she no longer had any visual or auditory hallucination and less paranoid."
+        }
+      },
+      {
+        "assessment": "Thyroid function at 2-week follow-up",
+        "result": "TSH remained over 100 mIU/mL; free T4 was 0.84 ng/dL and within the reference range.",
+        "src": {
+          "page": 2,
+          "quote": "Her TSH level was still over 100 mIU/mL; however, her free T4 level was within normal ranges of 0.84 ng/dL"
+        }
+      },
+      {
+        "assessment": "Psychotic symptoms during subsequent follow-up",
+        "result": "Symptoms continued to improve.",
+        "src": {
+          "page": 2,
+          "quote": "Upon several follow-up visits, her symptoms continued to improve"
+        }
+      },
+      {
+        "assessment": "Thyroid function during subsequent follow-up",
+        "result": "TSH and free thyroid hormone levels were consistently within the appropriate ranges.",
+        "src": {
+          "page": 2,
+          "quote": "her symptoms continued to improve and finally resolved with her TSH and free thyroid hormone levels being consistently within the appropriate ranges."
+        }
+      },
+      {
+        "assessment": "RAI treatment 4 months after the first attempt",
+        "result": "Uneventful RAI treatment with the rhTSH protocol.",
+        "src": {
+          "page": 2,
+          "quote": "She had an uneventful RAI treatment with rhTSH protocol 4 months after the first attempt."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 4 months after the first RAI treatment attempt",
+      "src": {
+        "page": 2,
+        "quote": "She had an uneventful RAI treatment with rhTSH protocol 4 months after the first attempt."
+      }
+    },
+    "adverse_events": {
+      "value": "Myxedema psychosis associated with levothyroxine withdrawal during preparation for RAI treatment.",
+      "src": {
+        "page": 1,
+        "quote": "A 42-year-old woman with papillary thyroid carcinoma and recent total thyroidectomy had developed flat affect, paranoid delusion, and visual and auditory hallucinations during inpatient admission for elective radioactive iodine treatment."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient initially refused RAI treatment; subsequent RAI treatment using the rhTSH protocol was uneventful.",
+      "src": {
+        "page": 2,
+        "quote": "She refused the RAI treatment and tried to leave the hospital... She had an uneventful RAI treatment with rhTSH protocol 4 months after the first attempt."
+      }
+    }
+  }
+}

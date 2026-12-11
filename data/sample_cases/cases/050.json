@@ -1,0 +1,257 @@
+{
+  "case_id": "050",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "early 50s",
+    "sex": "woman",
+    "licence": "Creative Commons Non Commercial CC BY-NC"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1 week after discovering thyroid nodules",
+      "phase": "pre-treatment",
+      "event": "Hospital admission for evaluation of thyroid nodules.",
+      "src": {
+        "page": 2,
+        "quote": "was admitted to the hospital 1 week after discovering thyroid nodules"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "During the disease course",
+      "phase": "pre-treatment",
+      "event": "Neck color ultrasound identified a suspicious left thyroid lesion and abnormal right neck lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "During the disease course, relevant examinations were completed. Color ultrasound of the neck revealed a hypoechoic area in the lower part of the left thyroid lobe"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided FNA of the left inferior thyroid nodule and right neck area IV lymph node was performed; chest CT and PET/CT were obtained.",
+      "src": {
+        "page": 2,
+        "quote": "To further clarify the nature of the lesion, ultrasound-guided fine-needle aspiration cytology (FNAC) of the left inferior polar nodules of the thyroid gland was performed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After preoperative examinations",
+      "phase": "pre-treatment",
+      "event": "The patient and her family voluntarily chose radical surgery for left lobe thyroid carcinoma with central group lymph node dissection.",
+      "src": {
+        "page": 3,
+        "quote": "The patient and her family voluntarily chose to proceed with radical surgery for left lobe thyroid carcinoma with central group lymph node dissection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "The diagnosis of coexisting papillary thyroid carcinoma and sarcoidosis was confirmed based on preoperative examinations and postoperative histopathological results.",
+      "src": {
+        "page": 3,
+        "quote": "The diagnosis of coexisting papillary thyroid carcinoma and sarcoidosis was confirmed based on preoperative examinations and postoperative histopathological results."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "1 month postoperatively",
+      "phase": "post-treatment",
+      "event": "Follow-up with chest CT and neck ultrasound was arranged; at 1 month postoperatively, thyroid function remained normal, neck ultrasound showed no abnormalities, and there were no respiratory symptoms.",
+      "src": {
+        "page": 3,
+        "quote": "One month postoperatively, the patient’s thyroid function remained normal, and neck ultrasound showed no abnormalities or respiratory symptoms."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Color ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Lower part of the left thyroid lobe",
+      "findings": "Hypoechoic area measuring 0.9 × 1.29 cm, aspect ratio >1, unclear boundary, and multiple strong internal echoes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Color ultrasound of the neck showing a hypoechoic area in the lower part of the left thyroid lobe, measuring 0.9 × 1.29 cm and exhibiting an aspect ratio of >1, an unclear boundary, and multiple strong echoes inside."
+      }
+    },
+    {
+      "modality": "Color ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Inferior portion of the right thyroid lobe",
+      "findings": "First-order echo measuring 0.75 × 0.47 cm, with a clear boundary and no strong focal echoes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The inferior lobe of the right thyroid lobe appeared to have a first-order echo and exhibited a size of 0.75 × 0.47 cm, a clear boundary, and no strong focal echoes."
+      }
+    },
+    {
+      "modality": "Color ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right neck area IV",
+      "findings": "Hypoechoic lymph nodes measuring 1.34 × 1.0 cm with a poorly defined structure.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Color ultrasound of the neck showing hypoechoic lymph nodes, 1.34 × 1.0 cm in size, with poorly defined structure in area IV of the right neck."
+      }
+    },
+    {
+      "modality": "Chest computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right lung, mediastinum, and right hilum",
+      "findings": "Lesions in the upper tip segment of the right lung and enlarged lymph nodes in the mediastinum and right hilum.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Chest computed tomography (CT) revealed lesions in the upper tip segment of the right lung. Enlarged lymph nodes were observed in the mediastinum and right hilum of the lung."
+      }
+    },
+    {
+      "modality": "Fluorodeoxyglucose PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Right clavicular region, mediastinum, and bilateral hilar lymph nodes",
+      "findings": "Increased glucose metabolism in the right clavicular region, mediastinum, and bilateral hilar lymph nodes, consistent with benign disease (sarcoidosis).",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figures 3 and 4. PET/CT showing increased glucose metabolism in the right clavicular region, mediastinum, and bilateral hilar lymph nodes, consistent with benign disease (sarcoidosis)."
+      }
+    },
+    {
+      "specimen": "Left inferior polar thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Propensity for papillary thyroid carcinoma with a BRAF V600E (+) mutation.",
+      "src": {
+        "page": 2,
+        "quote": "The results indicated a propensity for papillary thyroid carcinoma with a BRAF V600E (+) mutation."
+      }
+    },
+    {
+      "specimen": "Right neck area IV lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Showed epithelioid cells and lymphocytes.",
+      "src": {
+        "page": 2,
+        "quote": "The FNAC results from area IV of the right neck showed epithelioid cells and lymphocytes."
+      }
+    },
+    {
+      "specimen": "Postoperative thyroid and lymph node specimens",
+      "method": "Postoperative histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The diagnosis of coexisting papillary thyroid carcinoma and sarcoidosis was confirmed based on preoperative examinations and postoperative histopathological results.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The diagnosis of coexisting papillary thyroid carcinoma and sarcoidosis was confirmed based on preoperative examinations and postoperative histopathological results."
+      }
+    },
+    {
+      "test": "BRAF V600E gene mutation testing",
+      "examination_category": "Other",
+      "result": "Positive (+).",
+      "src": {
+        "page": 2,
+        "quote": "The results indicated a propensity for papillary thyroid carcinoma with a BRAF V600E (+) mutation."
+      }
+    },
+    {
+      "test": "Thyroid function",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Thyroid function was normal."
+      }
+    },
+    {
+      "test": "Thyroid function",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Remained normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "One month postoperatively, the patient’s thyroid function remained normal"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Radical surgery for left lobe thyroid carcinoma with central group lymph node dissection.",
+      "dose_or_extent": "Left thyroid lobe surgery with central group lymph node dissection",
+      "sessions": "1",
+      "rationale": "The patient and her family voluntarily chose surgery after preoperative evaluation; the reported diagnostic assessment supported limiting surgery to the left-sided lesion rather than performing more extensive surgery for the right neck lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "The patient and her family voluntarily chose to proceed with radical surgery for left lobe thyroid carcinoma with central group lymph node dissection."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Thyroid function at 1 month postoperatively",
+        "result": "Remained normal.",
+        "src": {
+          "page": 3,
+          "quote": "One month postoperatively, the patient’s thyroid function remained normal"
+        }
+      },
+      {
+        "assessment": "Neck ultrasound at 1 month postoperatively",
+        "result": "Showed no abnormalities.",
+        "src": {
+          "page": 3,
+          "quote": "neck ultrasound showed no abnormalities"
+        }
+      },
+      {
+        "assessment": "Respiratory symptoms at 1 month postoperatively",
+        "result": "No respiratory symptoms were reported.",
+        "src": {
+          "page": 3,
+          "quote": "or respiratory symptoms"
+        }
+      },
+      {
+        "assessment": "Sarcoidosis treatment status",
+        "result": "Sarcoidosis had not been treated; regular follow-up was considered necessary to monitor disease progression.",
+        "src": {
+          "page": 5,
+          "quote": "Although our patient has undergone thyroid surgery, sarcoidosis has not been treated. Given the association between malignancy and sarcoidosis, regular follow-up is necessary to monitor disease progression."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 month postoperatively",
+      "src": {
+        "page": 3,
+        "quote": "One month postoperatively"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

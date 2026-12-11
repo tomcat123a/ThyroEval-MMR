@@ -1,0 +1,339 @@
+{
+  "case_id": "349",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2014",
+    "country": "not reported",
+    "age": "62 years",
+    "sex": "female",
+    "licence": "CC BY-NC-SA 3.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 months before hospital referral",
+      "phase": "unspecified",
+      "event": "Onset of episodic, progressively worsening stridor, exertional dyspnoea and dry cough",
+      "src": {
+        "page": 1,
+        "quote": "A 62-year-old female patient was recently referred to our hospital with a 3-months history of an episodic, but progressively worsening stridor, exertional dyspnoea and dry cough."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At hospital referral",
+      "phase": "unspecified",
+      "event": "Clinical examination identified a hard right thyroid nodule and ipsilateral level III and IV cervical lymphadenopathy",
+      "src": {
+        "page": 1,
+        "quote": "Clinical examination of the right side of the neck revealed a hard 3 cm × 5 cm solitary thyroid nodule with ipsilateral level III and IV cervical lymphadenopathy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound, fine-needle aspiration cytology and laryngeal examination were performed",
+      "src": {
+        "page": 1,
+        "quote": "Subsequent thyroid function tests were within normal limits... neck ultrasonography (US) confirmed a solitary thyroid nodule... Fine-needle aspiration cytology of the thyroid nodule revealed a papillary thyroid carcinoma, and papillary thyroid cells in the enlarged lymph nodes. A fibre-optic laryngeal examination revealed a narrow glottis"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative imaging",
+      "phase": "pre-treatment",
+      "event": "Computed tomography demonstrated a large right thyroid nodule and a right jugulo-digastric heterogeneous mass partially compressing the right internal jugular vein",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) imaging showed a large hypo dense nodule with areas of cystic degeneration and calcification occupying the right lobe of the thyroid gland and invading the left lobe and a large, well defined, heterogeneously enhancing mass in the right jugulo-digastric region representing a pathological lymph node partially compressing the right IJV."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Operation",
+      "phase": "intra-operative",
+      "event": "Right neck dissection was performed; a 2 cm × 3 cm hard intraluminal mass was removed from the distended right internal jugular vein by longitudinal venotomy, and the vein was repaired",
+      "src": {
+        "page": 2,
+        "quote": "Surgery was considered for treatment and a total thyroidectomy with right neck dissection was done. A tumour thrombus was discovered in the distended right IJV... the distended right IJV showed a 2 cm × 3 cm hard intraluminal mass. Longitudinal venotomy revealed a tumour thrombus with no endothelial adhesion and was easily removed. The vein was repaired using 6-0 prolene and the tracheal invasion was shaved successfully."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative histopathology",
+      "phase": "post-treatment",
+      "event": "Histopathology and immunohistochemistry identified undifferentiated anaplastic carcinoma in the right thyroid lobe and tracheal tissue shavings, and papillary thyroid carcinoma in the right internal jugular vein intraluminal mass",
+      "src": {
+        "page": 2,
+        "quote": "Histopathology and immunohistochemistry analysis of the right thyroid lobe mass and the tissue shavings of the trachea revealed stage (pT4bN1Mx) undifferentiated anaplastic carcinoma... Histology of the right IJV intraluminal mass revealed a papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Ablative radioiodine and external beam radiotherapy to the neck were administered",
+      "src": {
+        "page": 2,
+        "quote": "The surgery was followed by ablative radioiodine plus external beam radiotherapy to the neck."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "16 months after treatment",
+      "phase": "post-treatment",
+      "event": "Patient was alive and functional without local recurrence or distant metastasis",
+      "src": {
+        "page": 2,
+        "quote": "The patient is alive and functional 16 months later with no signs of local recurrence or distant metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Solitary thyroid nodule with cystic changes and calcification, with cervical lymphadenopathy; the ipsilateral internal jugular vein was distended, but no intravascular masses were seen on ultrasonography",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Subsequent thyroid function tests were within normal limits... neck ultrasonography (US) confirmed a solitary thyroid nodule showing cystic changes and calcification with cervical lymphadenopathy. The ipsilateral IJV was also noted to be distended but the ultrasonography was unable to comment on any intravascular masses."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Large hypodense nodule with areas of cystic degeneration and calcification occupying the right thyroid lobe and invading the left lobe; large well-defined heterogeneously enhancing right jugulo-digastric mass representing a pathological lymph node and partially compressing the right internal jugular vein",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. (a and b) Computed tomography (CT) images of the neck. The yellow arrow in the left image (a) points towards a large nodule with areas of cystic degeneration and calcification occupying the right lobe of the thyroid gland. The yellow arrow in the right image (b) denotes a mass at the right jugular digastric region with multiple areas of necrosis."
+      }
+    },
+    {
+      "modality": "Fibre-optic laryngeal examination",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Larynx",
+      "findings": "Narrow glottis with a postnasal drip; vocal cords appeared normal but had diminished mobility",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A fibre-optic laryngeal examination revealed a narrow glottis with a postnasal drip, the vocal cords appeared normal, but with diminished mobility."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule and enlarged cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma in the thyroid nodule and papillary thyroid cells in the enlarged lymph nodes",
+      "src": {
+        "page": 1,
+        "quote": "Fine-needle aspiration cytology of the thyroid nodule revealed a papillary thyroid carcinoma, and papillary thyroid cells in the enlarged lymph nodes."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe mass and tissue shavings of the trachea",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Undifferentiated anaplastic carcinoma, reported as pT4bN1Mx",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology and immunohistochemistry analysis of the right thyroid lobe mass and the tissue shavings of the trachea revealed stage (pT4bN1Mx) undifferentiated anaplastic carcinoma"
+      }
+    },
+    {
+      "specimen": "Right internal jugular vein intraluminal mass",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Histology of the right IJV intraluminal mass revealed a papillary thyroid carcinoma."
+      }
+    },
+    {
+      "marker": "Cytokeratin 7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry analysis expressed positive cytokeratin 7"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry analysis expressed ... positive thyroid transcription factor-1"
+      }
+    },
+    {
+      "marker": "Vimentin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry analysis expressed ... positive vimentin"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry analysis expressed ... negative thyroglobulin"
+      }
+    },
+    {
+      "marker": "Cytokeratin 20",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry analysis expressed ... negative ... cytokeratin 20"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.8",
+      "unit": "mIU/L",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Serum thyroid function tests were within normal limits (TSH 1.8 Miu/L"
+      }
+    },
+    {
+      "test": "Free T3",
+      "examination_category": "Laboratory Testing",
+      "value": "4",
+      "unit": "pmol/L",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Free T3 4 pmol/L"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "16.3",
+      "unit": "pmol/L",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Free T4 16.3 pmol/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": ">115",
+      "unit": "IU/mL",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Thyroglobulin level was >115 IU/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with right neck dissection; tracheal invasion was shaved",
+      "dose_or_extent": "Total thyroidectomy, right neck dissection and tracheal shaving",
+      "sessions": "1 operation",
+      "rationale": "Surgery was considered for treatment of the locally advanced thyroid neoplasm and associated disease",
+      "src": {
+        "page": 2,
+        "quote": "Surgery was considered for treatment and a total thyroidectomy with right neck dissection was done... the tracheal invasion was shaved successfully."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Longitudinal venotomy and removal of the right internal jugular vein tumour thrombus, followed by venous repair",
+      "dose_or_extent": "2 cm × 3 cm intraluminal mass removed; vein repaired using 6-0 prolene",
+      "sessions": "1 operation",
+      "rationale": "The tumour thrombus had no endothelial adhesion and was considered removable",
+      "src": {
+        "page": 2,
+        "quote": "Longitudinal venotomy revealed a tumour thrombus with no endothelial adhesion and was easily removed. The vein was repaired using 6-0 prolene"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Ablative radioiodine",
+      "dose_or_extent": "Not reported",
+      "sessions": "Not reported",
+      "rationale": "Not reported",
+      "src": {
+        "page": 2,
+        "quote": "The surgery was followed by ablative radioiodine"
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "External beam radiotherapy to the neck",
+      "dose_or_extent": "Not reported",
+      "sessions": "Not reported",
+      "rationale": "Not reported",
+      "src": {
+        "page": 2,
+        "quote": "The surgery was followed by ablative radioiodine plus external beam radiotherapy to the neck."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Vital status and functional status at 16 months",
+        "result": "Alive and functional",
+        "src": {
+          "page": 2,
+          "quote": "The patient is alive and functional 16 months later"
+        }
+      },
+      {
+        "assessment": "Local recurrence at 16 months",
+        "result": "No signs of local recurrence",
+        "src": {
+          "page": 2,
+          "quote": "with no signs of local recurrence"
+        }
+      },
+      {
+        "assessment": "Distant metastasis at 16 months",
+        "result": "No signs of distant metastasis",
+        "src": {
+          "page": 2,
+          "quote": "or distant metastasis"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "16 months",
+      "src": {
+        "page": 2,
+        "quote": "The patient is alive and functional 16 months later"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

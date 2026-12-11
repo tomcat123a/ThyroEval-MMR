@@ -1,0 +1,413 @@
+{
+  "case_id": "372",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2012",
+    "country": "not reported",
+    "age": "19 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY 2.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 14 years",
+      "phase": "pre-treatment",
+      "event": "Investigation for thyroid dysfunction as the presumed cause of amenorrhea; serum hormone levels were normal at that time.",
+      "src": {
+        "page": 1,
+        "quote": "She had been investigated for thyroid dysfunction as the presumed cause of her amenorrhea at the age of 14 years. Her serum hormone levels were normal at that time"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Age 19 years",
+      "phase": "pre-treatment",
+      "event": "Referral for evaluation of primary amenorrhea.",
+      "src": {
+        "page": 1,
+        "quote": "A 19-year-old Caucasian woman was referred to our clinic for evaluation of amenorrhea."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Abdominal and pelvic ultrasonography and MRI were performed; type I MRKH syndrome was suspected because of total absence of the uterus and fallopian tubes.",
+      "src": {
+        "page": 2,
+        "quote": "Investigations included abdominal and pelvic ultrasonography and magnetic resonance imaging (MRI). Type I MRKH syndrome was suspected because of the total absence of the uterus and fallopian tubes."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial thyroid evaluation",
+      "phase": "pre-treatment",
+      "event": "Thyroid examination, thyroid function testing, thyroid ultrasonography, FNAB and scintigraphy led to a diagnosis of thyroid cancer and referral for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The combination of clinical features, cytological examination findings, and imaging findings led to a diagnosis of nodular goiter highly suspicious for malignancy. She was referred to our Surgery Department for total thyroidectomy with selective lymph node dissection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After diagnostic evaluation",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with selective lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "She was referred to our Surgery Department for total thyroidectomy with selective lymph node dissection."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Four weeks after surgery",
+      "phase": "post-treatment",
+      "event": "Radioiodine therapy was administered with a single 3.7 GBq (100 mCi) dose.",
+      "src": {
+        "page": 3,
+        "quote": "At four weeks after surgery, our patient underwent radioiodine therapy with a single 3.7GBq (100mCi) dose."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Four weeks after surgery",
+      "phase": "post-treatment",
+      "event": "A subsequent iodine-131 whole-body scan showed minimal residual thyroid tissue in the thyroid bed and no evidence of lymph node or distant metastases.",
+      "src": {
+        "page": 3,
+        "quote": "A subsequent iodine 131 whole-body scan (I-131 WBS) showed minimal residual thyroid tissue in the thyroid bed, and no evidence of lymph node or distant metastases."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After radioiodine therapy",
+      "phase": "post-treatment",
+      "event": "Lifelong suppressive hormonal replacement with L-thyroxine, 125 μg daily, was started.",
+      "src": {
+        "page": 3,
+        "quote": "Our patient started life-long suppressive hormonal replacement with L-thyroxine, 125μg daily."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Six weeks after treatment",
+      "phase": "post-treatment",
+      "event": "Serum TSH was 0.083 mIU/L, indicating successful suppression of TSH.",
+      "src": {
+        "page": 3,
+        "quote": "After six weeks of treatment, her serum TSH level was 0.083mIU/L, indicating successful suppression of the TSH."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Six months after treatment",
+      "phase": "post-treatment",
+      "event": "Two intramuscular injections of recombinant human TSH were administered.",
+      "src": {
+        "page": 3,
+        "quote": "After six months of treatment, we administered two intra-muscular injections of recombinant human TSH (rhTSH)."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "48 hours after the second rhTSH injection",
+      "phase": "post-treatment",
+      "event": "TSH was greater than 100 mIU/L, thyroglobulin was less than 0.1 μg/L, anti-thyroglobulin antibody was less than 10 kIU/L, and iodine-131 whole-body scan was negative.",
+      "src": {
+        "page": 3,
+        "quote": "At 48 hours after the second injection, her serum TSH level was >100mIU/L, serum thyroglobulin (Tg) level was <0.1μg/L (undetectable), and her serum anti-Tg antibody level was <10kIU/L (negative). I-131 WBS after administration of 185MBq of I-131 was negative"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Pelvic ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Pelvis",
+      "findings": "Absence of the uterus and presence of both ovaries.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Pelvic ultrasonography images showing absence of the uterus, and the presence of both ovaries."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Abdomen and pelvis",
+      "findings": "Performed as part of the investigation of primary amenorrhea; detailed findings not reported.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Investigations included abdominal and pelvic ultrasonography and magnetic resonance imaging (MRI)."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland",
+      "findings": "Hypoechoic left thyroid nodule with increased central vascularity.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasonography showed a hypoechoic left thyroid nodule with increased central vascularity."
+      }
+    },
+    {
+      "modality": "Tc-99m pertechnetate thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland",
+      "findings": "Cold nodule in the left lobe with no metabolic activity.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Tc-99m pertechnetate thyroid scintigraphy (185MBq) showed a nodule in the left lobe with no metabolic activity ('cold' nodule) (Figure 2)."
+      }
+    },
+    {
+      "modality": "Iodine-131 whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Minimal residual thyroid tissue in the thyroid bed; no evidence of lymph node or distant metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A subsequent iodine 131 whole-body scan (I-131 WBS) showed minimal residual thyroid tissue in the thyroid bed, and no evidence of lymph node or distant metastases."
+      }
+    },
+    {
+      "modality": "Iodine-131 whole-body scan after rhTSH stimulation",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Negative findings after administration of 185 MBq of iodine-131.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "I-131 WBS after administration of 185MBq of I-131 was negative"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule fine needle aspiration biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "High cellularity; cytological examination showed follicular lesions classified as Thy3 according to the latest classification system.",
+      "src": {
+        "page": 2,
+        "quote": "The FNAB showed high cellularity in the nodule, and cytological examination showed follicular lesions that were classified as Thy3 according to the latest classification system"
+      }
+    },
+    {
+      "specimen": "Surgical thyroid specimen and removed lymph nodes",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma measuring 2.1 cm in diameter in the left lobe, with invasion of the thyroid capsule; three of 16 removed lymph nodes were positive for cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathological examination of the surgical specimen confirmed a 2.1cm diameter papillary thyroid carcinoma in the left lobe with invasion of the thyroid capsule. Three of 16 removed lymph nodes were positive for cancer."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.4",
+      "unit": "mIU/L",
+      "interpretation": "Within the reported normal range of 0.4 to 4.2 mIU/L",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Her serum hormone levels were normal at that time, with thyroid stimulating hormone (TSH) level of 1.4mIU/L (normal range 0.4 to 4.2mIU/L)"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "14.6",
+      "unit": "pmol/L",
+      "interpretation": "Reported as normal; the source prints the reference range as 12 to 2.4 pmol/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "4.2mIU/L) and free thyroxine (FT4) level of 14.6pmol/L (normal range 12 to 2.4pmol/L), and no further investigation was warranted."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.8",
+      "unit": "mIU/L",
+      "interpretation": "Normal serum level",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function testing showed normal serum levels of TSH (1.8mIU/L) and anti-thyroid peroxidase antibody (<34mIU/L)."
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<34",
+      "unit": "mIU/L",
+      "interpretation": "Normal serum level",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function testing showed normal serum levels of TSH (1.8mIU/L) and anti-thyroid peroxidase antibody (<34mIU/L)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.083",
+      "unit": "mIU/L",
+      "interpretation": "Successful suppression of TSH",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "After six weeks of treatment, her serum TSH level was 0.083mIU/L, indicating successful suppression of the TSH."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH) after recombinant human TSH stimulation",
+      "examination_category": "Laboratory Testing",
+      "value": ">100",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At 48 hours after the second injection, her serum TSH level was >100mIU/L"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "μg/L",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum thyroglobulin (Tg) level was <0.1μg/L (undetectable)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<10",
+      "unit": "kIU/L",
+      "interpretation": "Negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum anti-Tg antibody level was <10kIU/L (negative)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with selective lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy; selective lymph node dissection",
+      "sessions": "1",
+      "rationale": "The patient was referred for surgery because the clinical, cytological and imaging findings indicated nodular goiter highly suspicious for malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "She was referred to our Surgery Department for total thyroidectomy with selective lymph node dissection."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Iodine-131 radioiodine ablation",
+      "dose_or_extent": "3.7 GBq (100 mCi)",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "At four weeks after surgery, our patient underwent radioiodine therapy with a single 3.7GBq (100mCi) dose."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "L-thyroxine suppressive hormonal replacement",
+      "dose_or_extent": "125 μg daily",
+      "sessions": "not reported",
+      "rationale": "TSH suppression",
+      "src": {
+        "page": 3,
+        "quote": "Our patient started life-long suppressive hormonal replacement with L-thyroxine, 125μg daily."
+      }
+    },
+    {
+      "type": "TSH stimulation",
+      "detail": "Recombinant human TSH administered by intramuscular injection",
+      "dose_or_extent": "not reported",
+      "sessions": "2 injections",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "After six months of treatment, we administered two intra-muscular injections of recombinant human TSH (rhTSH)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Iodine-131 whole-body scan three days after radioiodine therapy",
+        "result": "Minimal residual thyroid tissue in the thyroid bed.",
+        "src": {
+          "page": 3,
+          "quote": "Figure 3 Iodine 131 whole body scans. (A) Scan three days after therapy, showing minimal residual thyroid tissue in the thyroid bed."
+        }
+      },
+      {
+        "assessment": "Iodine-131 whole-body scan six months after radioiodine therapy",
+        "result": "Negative findings.",
+        "src": {
+          "page": 3,
+          "quote": "Figure 3 Iodine 131 whole body scans. (B) Scan six months after therapy demonstrating negative findings."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin after rhTSH stimulation",
+        "result": "Less than 0.1 μg/L and undetectable.",
+        "src": {
+          "page": 3,
+          "quote": "serum thyroglobulin (Tg) level was <0.1μg/L (undetectable)"
+        }
+      },
+      {
+        "assessment": "Serum anti-thyroglobulin antibody after rhTSH stimulation",
+        "result": "Less than 10 kIU/L and negative.",
+        "src": {
+          "page": 3,
+          "quote": "serum anti-Tg antibody level was <10kIU/L (negative)"
+        }
+      },
+      {
+        "assessment": "Overall clinical outcome",
+        "result": "The authors considered the patient cured of thyroid cancer and planned long-term follow-up.",
+        "src": {
+          "page": 3,
+          "quote": "We considered her cured of thyroid cancer, and will undergo long-term follow-up."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Six months after treatment, with planned long-term follow-up",
+      "src": {
+        "page": 3,
+        "quote": "After six months of treatment... We considered her cured of thyroid cancer, and will undergo long-term follow-up."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "case_id": "153",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2021",
+    "country": "Al Ahsa, Saudi Arabia",
+    "age": "48 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before presentation",
+      "phase": "pre-treatment",
+      "event": "Recurrent, mildly painful midline neck swelling had been present for one and a half months.",
+      "src": {
+        "page": 2,
+        "quote": "a history of recurrent, mildly painful midline neck swelling, which had been occurring for one and a half months before presentation."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial ENT evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a small painless midline neck mass at the hyoid bone; flexible nasolaryngoscopy showed bilateral vocal cord movement without a noticeable lesion.",
+      "src": {
+        "page": 2,
+        "quote": "the physical examination was unremarkable, except for a small, painless, midline neck mass at the level of the hyoid bone. Flexible nasolaryngoscopy revealed bilateral vocal cord movement with no noticeable lesion."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound revealed fluctuant hypoechoic cystic structures, and a thyroglossal duct cyst diagnosis was determined; conservative management and six-monthly ENT and ultrasound follow-up were planned.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound (US) was conducted, revealing fluctuant hypoechoic cystic structures, all of which were thin and without internal vascularity. A TGDC diagnosis was determined, and the patient was managed conservatively."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After 1.6 years of follow-up",
+      "phase": "pre-treatment",
+      "event": "Follow-up ultrasound showed a 5 × 8 mm hypoechoic neck lesion and an incidental 9 × 8 mm left thyroid nodule, without cervical lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "After 1.6 years, follow-up neck US showed a hypoechoic lesion in the midline and slightly to the right side of the neck, measuring 5 × 8 mm at the level of the hyoid bone. An isoechoic nodule, measuring 9 × 8 mm, was also incidentally discovered in the left thyroid lobe. The isthmus was normal in thickness and echogenicity, and there was no cervical lymphadenopathy."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After follow-up ultrasound",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided fine-needle aspiration biopsy of the left thyroid gland nodule was performed using the complete aseptic technique with one needle pass.",
+      "src": {
+        "page": 2,
+        "quote": "Then, a US-guided FNA biopsy from the left thyroid gland nodule was conducted using the complete aseptic technique; one needle pass was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Computed tomography showed a cystic lesion in the infrahyoid strap muscle abutting the thyroid cartilage and slightly off midline toward the right, suggestive of a thyroglossal duct cyst; a small left thyroid lobe nodule was also seen.",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) showed a cystic lesion in the infrahyoid location in the substance of the strap muscle abutting the thyroid cartilage, slightly off midline towards the right side, suggestive of a TGDC. A small nodule was also seen in the left lobe of the thyroid"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy, the Sistrunk procedure, and central neck dissection were performed.",
+      "src": {
+        "page": 2,
+        "quote": "He chose the second one. Total thyroidectomy, the Sistrunk procedure, and central neck dissection were implemented"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative day 3",
+      "phase": "post-treatment",
+      "event": "The patient was discharged on 150 mg of levothyroxine.",
+      "src": {
+        "page": 1,
+        "quote": "After three days, the patient was discharged on 150 mg of levothyroxine."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative follow-up",
+      "phase": "post-treatment",
+      "event": "Clinical examination, ultrasound, CT, and thyroid function tests were unremarkable; the incision healed normally without complications.",
+      "src": {
+        "page": 2,
+        "quote": "Follow-up with clinical examination, US, CT, and thyroid function tests was unremarkable, and the incision healed normally with no complications."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Midline neck/hyoid region",
+      "findings": "Fluctuant hypoechoic cystic structures, thin and without internal vascularity.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound (US) was conducted, revealing fluctuant hypoechoic cystic structures, all of which were thin and without internal vascularity."
+      }
+    },
+    {
+      "modality": "Follow-up neck US",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Midline and slightly right-sided neck at the level of the hyoid bone",
+      "findings": "Hypoechoic lesion measuring 5 × 8 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "follow-up neck US showed a hypoechoic lesion in the midline and slightly to the right side of the neck, measuring 5 × 8 mm at the level of the hyoid bone."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Isoechoic nodule measuring 9 × 8 mm; the isthmus was normal in thickness and echogenicity, and there was no cervical lymphadenopathy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An isoechoic nodule, measuring 9 × 8 mm, was also incidentally discovered in the left thyroid lobe. The isthmus was normal in thickness and echogenicity, and there was no cervical lymphadenopathy"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Infrahyoid strap muscle adjacent to the thyroid cartilage",
+      "findings": "Cystic lesion in the infrahyoid strap muscle abutting the thyroid cartilage, slightly off midline toward the right; described as suggestive of a thyroglossal duct cyst. A small left thyroid lobe nodule was also seen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) showed a cystic lesion in the infrahyoid location in the substance of the strap muscle abutting the thyroid cartilage, slightly off midline towards the right side, suggestive of a TGDC. A small nodule was also seen in the left lobe of the thyroid"
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration biopsy specimen from the left thyroid gland nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma, categorized as Bethesda Level VI.",
+      "src": {
+        "page": 2,
+        "quote": "The FNA biopsy showed malignant papillary thyroid carcinoma, categorized as Level VI by the Bethesda system."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Groups of follicular epithelial cells arranged in papillary structures and loosely cohesive sheets, with several intranuclear inclusions and nuclear grooves, as well as gummy colloid. Diagnosed as classical papillary thyroid carcinoma measuring 1.2 cm in the left lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathology of the thyroid nodule specimen showed groups of follicular epithelial cells, arranged in papillary structures and in loosely cohesive sheets, with several intranuclear inclusions and nuclear grooves present, as well as gummy colloid. The patient, therefore, was diagnosed with classical papillary thyroid carcinoma (T1bN0aM0), measuring 1.2 cm in the left lobe"
+      }
+    },
+    {
+      "specimen": "Thyroglossal duct cyst specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Free of papillary carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "and a TGDC, which was free of papillary carcinoma."
+      }
+    },
+    {
+      "specimen": "Central neck lymph nodes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "No metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Lymph nodes showed no metastasis."
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "unremarkable",
+      "unit": "not reported",
+      "interpretation": "Unremarkable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Follow-up with clinical examination, US, CT, and thyroid function tests was unremarkable"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, Sistrunk procedure for the thyroglossal duct cyst, and central neck dissection",
+      "dose_or_extent": "Total thyroidectomy with Sistrunk procedure and central neck dissection",
+      "sessions": "not reported",
+      "rationale": "The authors state that the patient was offered hemithyroidectomy or total thyroidectomy and chose total thyroidectomy; the Sistrunk procedure and central neck dissection were implemented.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was given the options of hemithyroidectomy or total thyroidectomy, and he chose the second one. Total thyroidectomy, the Sistrunk procedure, and central neck dissection were implemented"
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine after surgery",
+      "dose_or_extent": "150 mg",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "After three days, the patient was discharged on 150 mg of levothyroxine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative clinical examination, ultrasound, CT, and thyroid function tests",
+        "result": "Unremarkable",
+        "src": {
+          "page": 2,
+          "quote": "Follow-up with clinical examination, US, CT, and thyroid function tests was unremarkable"
+        }
+      },
+      {
+        "assessment": "Surgical incision",
+        "result": "Healed normally",
+        "src": {
+          "page": 2,
+          "quote": "the incision healed normally with no complications."
+        }
+      },
+      {
+        "assessment": "Postoperative complications",
+        "result": "No complications reported",
+        "src": {
+          "page": 2,
+          "quote": "the patient was doing well, and the surgical wound was clean. On day three, the patient was discharged on 150 mg of levothyroxine."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1.6 years before detection of the thyroid nodule and subsequent treatment; later postoperative follow-up duration not reported",
+      "src": {
+        "page": 2,
+        "quote": "After 1.6 years, follow-up neck US showed a hypoechoic lesion... An isoechoic nodule... was also incidentally discovered in the left thyroid lobe."
+      }
+    },
+    "adverse_events": "No complications reported",
+    "adherence_tolerability": "not reported"
+  }
+}

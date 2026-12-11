@@ -1,0 +1,459 @@
+{
+  "case_id": "078",
+  "metadata": {
+    "subtype": "Differentiated thyroid carcinoma with micropapillary carcinomas in the right lobe and isthmus and metastatic follicular thyroid carcinoma",
+    "year": "2024",
+    "country": "not reported",
+    "age": 78,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2002",
+      "phase": "pre-treatment",
+      "event": "Partial resection of the left thyroid lobe at an outside hospital; the patient was officially diagnosed with fetal adenoma of the thyroid gland.",
+      "src": {
+        "page": 2,
+        "quote": "underwent partial resection of the left lobe of the thyroid gland at an outside hospital in 2002 and was officially diagnosed with a fetal adenoma of the thyroid gland"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "December 2020",
+      "phase": "pre-treatment",
+      "event": "A mass appeared on the right side of the chest wall.",
+      "src": {
+        "page": 2,
+        "quote": "In December 2020, the patient presented with a mass on the right side of the chest wall."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "11 October 2021",
+      "phase": "pre-treatment",
+      "event": "The patient consulted endocrinology because of warmth and tremor in both hands; biochemical testing showed hyperthyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "On October 11, 2021, the patient consulted the Department of Endocrinology of the hospital due to concern regarding warmth and tremor in both hands. By chemiluminescence, the thyroid hormone indicators were as follows... The endocrinologist diagnosed hyperthyroidism"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "14 October 2021",
+      "phase": "pre-treatment",
+      "event": "PET-CT showed bone destruction of the right fourth anterior rib and the left arch of the T5 vertebra, with a soft-tissue mass shadow and increased metabolic activity.",
+      "src": {
+        "page": 2,
+        "quote": "PET-CT examination on October 14, 2021, revealed bone destruction of the right 4th anterior rib and the left arch of the T5 vertebra with soft tissue mass shadow, increased metabolic activity"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "November 2021",
+      "phase": "pre-treatment",
+      "event": "A right rib biopsy was performed and priority was given to metastasis of follicular thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "In November, 2021, a further right rib biopsy was performed, and priority was given to metastasis of follicular thyroid carcinoma"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "6 May 2022",
+      "phase": "pre-treatment",
+      "event": "SPECT showed a few residual glandular shadows in the left thyroid lobe and multiple clustered nucleoid-concentrated shadows in the left parietal lobe of the thyroid gland, upper thoracic vertebrae, sternum, and anterior upper chest wall.",
+      "src": {
+        "page": 2,
+        "quote": "On May 6, 2022, the patient underwent SPECT examination that revealed a few residual glandular shadows in the left lobe of the thyroid gland; the right lobe had unevenly reduced nuclear continuity, and multiple clustered nucleoid-concentrated shadows were seen in the left parietal lobe of the thyroid gland, upper thoracic vertebrae, sternum, and anterior upper chest wall"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "13 May 2022",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "On May 13, 2022, thyroidectomy of the right lobe, isthmus and left lobe residual thyroid was performed."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "June 2022",
+      "phase": "post-treatment",
+      "event": "The patient underwent the first I131 treatment after surgery.",
+      "src": {
+        "page": 4,
+        "quote": "patient underwent I131 treatment twice after surgery in June 2022 and March 2023"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "March 2023",
+      "phase": "post-treatment",
+      "event": "The patient underwent the second I131 treatment.",
+      "src": {
+        "page": 4,
+        "quote": "patient underwent I131 treatment twice after surgery in June 2022 and March 2023"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Right fourth anterior rib and left arch of the T5 vertebra",
+      "findings": "Bone destruction of the right fourth anterior rib and the left arch of the T5 vertebra with a soft-tissue mass shadow and increased metabolic activity, suggesting bone metastasis; slightly increased bone density of the T5, T11, and L3 vertebral bodies with slightly increased metabolic activity, suggesting metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "PET-CT examination on October 14, 2021, revealed bone destruction of the right 4th anterior rib and the left arch of the T5 vertebra with soft tissue mass shadow, increased metabolic activity, suggesting MT"
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Right fourth rib and T5 vertebra",
+      "findings": "Bone destruction of the right 4th anterior rib and T5 left arch with soft tissue mass shadow and increased metabolic activity.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Imaging examination. (A) CT (axial view): Bone destruction of the 4th rib on the right side with a soft tissue mass shadow; (B) PET-CT: bone destruction of the right 4th anterior rib and T5 left arch with soft tissue mass shadow with increased metabolic activity, consider MT;"
+      }
+    },
+    {
+      "modality": "SPECT",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Residual thyroid tissue and multiple skeletal sites",
+      "findings": "A few residual glandular shadows in the left thyroid lobe; unevenly reduced nuclear continuity in the right lobe; multiple clustered nucleoid-concentrated shadows in the left parietal lobe of the thyroid gland, upper thoracic vertebrae, sternum, and anterior upper chest wall.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "SPECT examination that revealed a few residual glandular shadows in the left lobe of the thyroid gland; the right lobe had unevenly reduced nuclear continuity, and multiple clustered nucleoid-concentrated shadows were seen in the left parietal lobe of the thyroid gland, upper thoracic vertebrae, sternum, and anterior upper chest wall"
+      }
+    },
+    {
+      "modality": "SPECT",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Field of view",
+      "findings": "Multiple nucleoid-concentrated shadows were detected in the field of view and were considered uptake of thyroid cancer bone metastases.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Imaging examination. ... (C) SPECT: Detection of multiple nucleoid-concentrated shadows in the field of view is considered for uptake of TC bone metastases."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "A hypoechoic nodule next to the larger nodule in the middle of the right lateral lobe, measuring 2.8 × 3.0 mm, with unclear margin and irregular longitudinal shape.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound showed a hypoechoic nodule next to the larger nodule in the middle of the right lateral lobe of the thyroid gland, with a size of 2.8*3.0 mm, unclear margin, and irregular longitudinal shape"
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "A nodule in the right lobe of the thyroid; C-TIRADS 4A.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Imaging examination. ... (D) Thyroid ultrasound: A nodule in the right lobe of the thyroid: C-TIRADS: Class 4A."
+      }
+    },
+    {
+      "specimen": "Right rib bone biopsy",
+      "method": "Puncture biopsy",
+      "examination_category": "Pathology",
+      "findings": "Metastasis of follicular thyroid carcinoma was given priority.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In November, 2021, a further right rib biopsy was performed, and priority was given to metastasis of follicular thyroid carcinoma"
+      }
+    },
+    {
+      "specimen": "Bone tissue",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicular glands were present in bone tissue as infiltrative growth, with crowded nuclei, some overlapping hairy glassy nuclei, and visible nucleoli.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 Pathology. (A) Follicular glands are seen in bone tissue as infiltrative growth, with crowded nuclei, some overlapping hairy glassy nuclei, and visible nucleoli. (HE stain, ×200)"
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe and isthmus, with residual left-lobe tissue",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Micro-papillary carcinomas were identified in the right lobe and isthmus; the residual tissue in the left lobe was benign thyroid tissue.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology suggested micropapillary carcinomas in the right lobe and isthmus and left lobe residual benign thyroid tissue."
+      }
+    },
+    {
+      "marker": "Thyroglobulin (TG)",
+      "examination_category": "Pathology",
+      "result": "Positively expressed in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "TG is positively expressed in tumor cells. (×200, Envision two-step method)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.005",
+      "unit": "μIU/ml",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid stimulating hormone (TSH), <0.005 μIU/ml (reference value 0.27-4.20 μIU/L)"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "29.99",
+      "unit": "pmol/L",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine (FT4), 29.99 pmol/L (reference value 12.00-22.00 pmol/L)"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "15.27",
+      "unit": "pmol/L",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine (FT3), 15.27 pmol/L (reference value 3.10-6.80 pmol/L)"
+      }
+    },
+    {
+      "test": "Thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": ">500.0",
+      "unit": "ng/ml",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin (TG), >500.0 ng/ml (reference value 3.50-77.00 ng/ml)"
+      }
+    },
+    {
+      "test": "2-hour iodine uptake rate",
+      "examination_category": "Laboratory Testing",
+      "value": "5",
+      "unit": "%",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the 2-hour iodine uptake rate was 5%"
+      }
+    },
+    {
+      "test": "6-hour iodine uptake rate",
+      "examination_category": "Laboratory Testing",
+      "value": "5.9",
+      "unit": "%",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the 6-hour iodine uptake rate was 5.9%"
+      }
+    },
+    {
+      "test": "24-hour iodine uptake rate",
+      "examination_category": "Laboratory Testing",
+      "value": "6.3",
+      "unit": "%",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the 24-hour iodine uptake rate was 6.3%"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.005",
+      "unit": "μIU/ml",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid indicators (May 10, 2022) were as follows: TSH, <0.005μIU/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": ">500.0",
+      "unit": "ng/ml",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TG, >500.0 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "521.80",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TgAb, 521.80 IU/ml"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "11.76",
+      "unit": "pmol/L",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT3, 11.76 pmol/L"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.005",
+      "unit": "μIU/ml",
+      "interpretation": "Low",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the results of thyroid indicator testing (May 17, 2022) were as follows: thyroid hormones TSH, <0.005 μIU/ml"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "55.18",
+      "unit": "pmol/L",
+      "interpretation": "High",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT4, 55.18pmol/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "19.68",
+      "unit": "pmol/L",
+      "interpretation": "High",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT3, 19.68pmol/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Antithyroid treatment",
+      "detail": "Antithyroid drug treatment was given after endocrinological evaluation, but its effect was poor. I131 treatment was proposed but was not performed at that time because the iodine uptake rate was low.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Drug treatment had a poor effect; I131 treatment was proposed for hyperthyroidism but could not be performed because the 2-hour, 6-hour, and 24-hour iodine uptake rates were low.",
+      "src": {
+        "page": 3,
+        "quote": "For this patient, drug treatment was carried out, but the effect was poor"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, including the right lobe, isthmus, and residual left-lobe thyroid tissue.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The surgery was performed to clarify the nature of the right-lobe nodule, search for the primary focus of bone metastasis, and facilitate subsequent treatment of the metastases with I131.",
+      "src": {
+        "page": 3,
+        "quote": "For this patient, drug treatment was carried out, but the effect was poor, and then surgical treatment was chosen with three main purposes: first, clarification of the nature of the nodule in the right lobe; second, to search for the primary foci of bone metastasis; and last, surgical resection of the thyroid tissue to facilitate subsequent treatment of the metastases with I131."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "I131 treatment after total thyroidectomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "2",
+      "rationale": "The authors reported that the treatment effect was satisfactory after two I131 treatments.",
+      "src": {
+        "page": 3,
+        "quote": "the patient has undergone puncture biopsy to clarify the nature of the metastases and I131 treatment. ... fortunately the patient's treatment effect was satisfactory after two I131 treatments"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Bone metastases after two I131 treatments",
+        "result": "Substantially reduced on imaging.",
+        "src": {
+          "page": 4,
+          "quote": "after treatment, the patient's bone metastases were substantially reduced by imaging"
+        }
+      },
+      {
+        "assessment": "Serum thyroid hormone levels after two I131 treatments",
+        "result": "Reduced.",
+        "src": {
+          "page": 4,
+          "quote": "serum thyroid hormones were reduced"
+        }
+      },
+      {
+        "assessment": "Hyperthyroidism after two I131 treatments",
+        "result": "Effectively controlled.",
+        "src": {
+          "page": 4,
+          "quote": "and hyperthyroid symptoms were effectively controlled"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "Treatment effect was satisfactory after two I131 treatments.",
+      "src": {
+        "page": 3,
+        "quote": "fortunately the patient's treatment effect was satisfactory after two I131 treatments"
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "case_id": "257",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": 60,
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "11 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Transsphenoidal surgery was performed for a non-functional pituitary macroadenoma, with complete resolution of symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "His past medical history was significant for a non-functional pituitary macroadenoma which culminated in a transsphenoidal surgery (TSS) and complete resolution of symptoms, 11 years ago"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "3 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy was performed for medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "he received a total thyroidectomy because of MTC, 3 years ago"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2 months before presentation",
+      "phase": "unspecified",
+      "event": "Headache began.",
+      "src": {
+        "page": 1,
+        "quote": "presented to the clinic with a chief complaint of headache for the last 2 months"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The patient had progressive bitemporal hemianopia and left cervical-chain lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "He also suffered from progressive bitemporal hemianopia... A physical examination was not significant, except for lymphadenopathy in left cervical chain."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Brain MRI demonstrated a sellar and suprasellar mass, and neck ultrasonography demonstrated a suspicious left cervical lymph node and a left thyroid-bed nodule.",
+      "src": {
+        "page": 2,
+        "quote": "With the impression of PA, the patient underwent brain magnetic resonance imaging (MRI)... A neck ultrasonography was done due to the detected lymphadenopathy"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After diagnostic workup",
+      "phase": "intra-operative",
+      "event": "The recurrent pituitary adenoma was resected through non-complicated transsphenoidal surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The adenoma was resected through a non-complicated TSS."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After pituitary surgery",
+      "phase": "post-treatment",
+      "event": "Cervical lymph node dissection and surgical removal of the left thyroid-bed nodule were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, our patient underwent cervical lymph node dissection and surgical removal of the nodule."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Brain magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Pituitary and sellar/suprasellar region",
+      "findings": "Isointense and high-intensity heterogeneous 34 × 27 mm solid mass in T1 and T2 sequences, respectively, enhanced after contrast administration; cystic and hemorrhagic centers, involvement of the sella turcica and suprasellar cistern, mild mass effect on the adjacent optic chiasm, and bilateral involvement of the cavernous sinuses.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "It demonstrated an isointense and high intense heterogeneous 34 × 27 mm solid mass, in T1 and T2 sequences, respectively, which was enhanced after contrast media administration. The lesion consisted of cystic and hemorrhagic centers with involvement of sella turcica and suprasellar cistern, and it caused a mild mass effect on adjacent optic chiasm and bilateral involvement of cavernous sinuses."
+      }
+    },
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left cervical chain and left thyroid bed",
+      "findings": "A 15 × 7 mm bizarre-shaped lymph node in the left cervical chain suggestive of a metastatic lymph node, and a 6 mm hypoechoic nodule in the left thyroid bed possibly representing thyroid remnant or local recurrence of medullary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasonography was done due to the detected lymphadenopathy in the physical examination, which revealed a 15 × 7 mm lymph node with a bizarre shape in the left cervical chain suggestive of a metastatic lymph node. Furthermore, a 6 mm hypoechoic nodule in the left thyroid bed was detected that might be attributed to the thyroid gland remnant or local recurrence of MTC."
+      }
+    },
+    {
+      "modality": "Post-operative MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Sellar region",
+      "findings": "A non-enhancing center rimmed by solid enhancing tissue, consistent with tumor remnant in the sella area.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Post-operation MRI showed a non-enhancing center rimmed by a solid enhancing tissue consistent with tumor remnant in the sella area."
+      }
+    },
+    {
+      "specimen": "Pituitary lesion",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Findings favored a gonadotroph cell adenoma with a Ki-67 index of 4%; staining was negative for luteinizing hormone and follicle-stimulating hormone, confirming the non-functional nature of the adenoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological and immunohistochemical (IHC) findings of the lesion were in favor of gonadotroph cell adenoma with a Ki-67 index of 4%; however, staining of the specimen was negative for luteinizing hormone and follicle-stimulating hormone, which confirmed the non-functional nature of the adenoma."
+      }
+    },
+    {
+      "specimen": "Left cervical-chain lymph node",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The specimen was identified as a medullary thyroid carcinoma metastatic lymph node.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Consequently, histopathologic examinations delineated the nature of the lymph node and nodule as MTC metastatic lymph node and recurrence of MTC, respectively."
+      }
+    },
+    {
+      "specimen": "Left thyroid-bed nodule",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The specimen was identified as recurrent medullary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Consequently, histopathologic examinations delineated the nature of the lymph node and nodule as MTC metastatic lymph node and recurrence of MTC, respectively."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Index of 4% in the pituitary lesion.",
+      "src": {
+        "page": 2,
+        "quote": "gonadotroph cell adenoma with a Ki-67 index of 4%"
+      }
+    },
+    {
+      "marker": "Luteinizing hormone",
+      "examination_category": "Pathology",
+      "result": "Negative staining in the pituitary lesion.",
+      "src": {
+        "page": 2,
+        "quote": "staining of the specimen was negative for luteinizing hormone"
+      }
+    },
+    {
+      "marker": "Follicle-stimulating hormone",
+      "examination_category": "Pathology",
+      "result": "Negative staining in the pituitary lesion.",
+      "src": {
+        "page": 2,
+        "quote": "staining of the specimen was negative for ... follicle-stimulating hormone"
+      }
+    },
+    {
+      "test": "RET proto-oncogene mutation testing of exons 10, 11, 13, 14, 15, and 16",
+      "examination_category": "Other",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "genetic testing for mutation of exons 10, 11, 13, 14, 15, and 16 of RET proto-oncogene was negative"
+      }
+    },
+    {
+      "test": "Pituitary hormones in plasma",
+      "examination_category": "Laboratory Testing",
+      "value": "not coupled with stimulation tests",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory measurements failed to detect pituitary hormones in plasma; however, they had not been coupled with stimulation tests."
+      }
+    },
+    {
+      "test": "Prolactin",
+      "examination_category": "Laboratory Testing",
+      "value": "normal after dilution study",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Furthermore, level of serum prolactin was normal even after a dilution study."
+      }
+    },
+    {
+      "test": "Metanephrine, normetanephrine, and vanillylmandelic acid in 24-hour urine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal range",
+      "unit": "not reported",
+      "interpretation": "Excluded pheochromocytoma according to the report.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Metabolites of catecholamines including metanephrine, normetanephrine, and vanillylmandelic acid in 24-hour urine collections were in normal range, excluding pheochromocytoma."
+      }
+    },
+    {
+      "test": "Plasma calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Plasma calcium and parathyroid hormone levels were normal"
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Plasma calcium and parathyroid hormone levels were normal"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Transsphenoidal surgery",
+      "detail": "Initial surgery for non-functional pituitary macroadenoma.",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Treatment of the non-functional pituitary macroadenoma.",
+      "src": {
+        "page": 2,
+        "quote": "His past medical history was significant for a non-functional pituitary macroadenoma which culminated in a transsphenoidal surgery (TSS) and complete resolution of symptoms, 11 years ago"
+      }
+    },
+    {
+      "type": "Total thyroidectomy",
+      "detail": "Total thyroidectomy for medullary thyroid carcinoma.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Treatment of medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "he received a total thyroidectomy because of MTC, 3 years ago"
+      }
+    },
+    {
+      "type": "Transsphenoidal surgery",
+      "detail": "Resection of the recurrent pituitary adenoma.",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Treatment of the recurrent pituitary adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "The adenoma was resected through a non-complicated TSS."
+      }
+    },
+    {
+      "type": "Cervical lymph node dissection",
+      "detail": "Dissection of the left cervical lymph node.",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Evaluation and treatment of the suspicious cervical lymph node.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, our patient underwent cervical lymph node dissection and surgical removal of the nodule."
+      }
+    },
+    {
+      "type": "Surgical excision",
+      "detail": "Removal of the left thyroid-bed nodule.",
+      "dose_or_extent": "6 mm nodule",
+      "sessions": "1",
+      "rationale": "Treatment of the suspected local recurrence of medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "a 6 mm hypoechoic nodule in the left thyroid bed was detected that might be attributed to the thyroid gland remnant or local recurrence of MTC. Therefore, our patient underwent ... surgical removal of the nodule."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-operative symptoms",
+        "result": "Headache and impaired visual field resolved remarkably after surgery.",
+        "src": {
+          "page": 2,
+          "quote": "Our patient’s symptoms, including headache and impaired visual field, were resolved remarkably after the surgery."
+        }
+      },
+      {
+        "assessment": "Pituitary lesion pathology",
+        "result": "The lesion was confirmed as a non-functional gonadotroph cell adenoma.",
+        "src": {
+          "page": 2,
+          "quote": "Histopathological and immunohistochemical (IHC) findings of the lesion were in favor of gonadotroph cell adenoma ... which confirmed the non-functional nature of the adenoma."
+        }
+      },
+      {
+        "assessment": "Cervical lymph node and thyroid-bed nodule pathology",
+        "result": "The lymph node was metastatic medullary thyroid carcinoma and the nodule was recurrent medullary thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "histopathologic examinations delineated the nature of the lymph node and nodule as MTC metastatic lymph node and recurrence of MTC, respectively."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

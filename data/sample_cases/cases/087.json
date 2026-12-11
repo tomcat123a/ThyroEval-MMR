@@ -1,0 +1,329 @@
+{
+  "case_id": "087",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "59 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CCBY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "June 2023",
+      "phase": "pre-treatment",
+      "event": "A thyroid nodule was identified during a routine physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "A 59-year-old female was initially present with a thyroid nodule during a routine physical examination in June 2023"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "July 17, 2023",
+      "phase": "pre-treatment",
+      "event": "The patient sought medical advice.",
+      "src": {
+        "page": 2,
+        "quote": "On July 17, 2023, the patient sought for medical advice."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "July 28, 2023",
+      "phase": "intra-operative",
+      "event": "The patient underwent microwave ablation of thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was underwent on microwave ablation of thyroid carcinoma on July 28, 2023."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After microwave ablation",
+      "phase": "post-treatment",
+      "event": "The patient received anti-infection treatment, cold saline external application of bilateral thyroid swelling, and supportive treatment.",
+      "src": {
+        "page": 1,
+        "quote": "After the surgery, the patient was treated on anti-infection, cold saline external application of bilateral thyroid swelling supportive treatment."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2 months after treatment",
+      "phase": "post-treatment",
+      "event": "The patient was followed for 2 months without recurrence or metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "This patient had been followed up for 2 months, and remained free of recurrence or metastasis to date"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Bilateral thyroid glands",
+      "findings": "Both thyroid lobes contained 1 hypoechoic nodule; the nodule was graded as 3 according to the elastic score, the right lobe had small calcification, and the nodules were classified as C-TIRADS 4c.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography revealed that the bilateral thyroid nodules of the patients both presented 1 hypoechoic nodule, which was graded as 3 of the elastic score, and the small calcification in the right lobe"
+      }
+    },
+    {
+      "specimen": "Puncture specimen from the right thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The puncture pathology showed a malignant thyroid lesion with phenotypes of papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Further puncture pathology showed that the patient had a malignant thyroid lesion with the phenotypes of papillary carcinoma"
+      }
+    },
+    {
+      "specimen": "Bilateral thyroid glands",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Interstitial collagen change and focal follicular epithelial papillary hyperplasia with atypical hyperplasia of the bilateral thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Pathological diagnosis showed the interstitial collagen change and focal follicular epithelial papillary hyperplasia with atypical hyperplasia of the bilateral thyroid"
+      }
+    },
+    {
+      "test": "Illumina sequencing of freshly punctured tumor tissue",
+      "examination_category": "Other",
+      "result": "A novel 6-base genomic variant, AGACAG, was inserted between c.1798 and c.1799 in exon 15 of BRAF. This resulted in insertion of 2 extra amino acids, R and Q, between codons 599 and 600 and formation of abnormal proteins.",
+      "src": {
+        "page": 3,
+        "quote": "The bioinformatics analysis detected a 6-based fragment of AGACAG was inserted between the c.1798 and c.1799 at the exon 15 of the BRAF, which was checked and visualized by Integrative Genomics Viewer (IGV). AGA encodes arginine. CAG encodes glutamine. Thus, the genomic variant resulted in the insertion of 2 extra amino acids (R and Q) between the codon 599 (599T) and 600 (600V) of exon 15, and the formation of abnormal proteins."
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "4.9",
+      "unit": "×10^9/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The initial blood parameters were as follows: white blood cell count, 4.9 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Neutrophil count",
+      "examination_category": "Laboratory Testing",
+      "value": "2.22",
+      "unit": "×10^9/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "neutrophil count, 2.22 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": "294",
+      "unit": "×10^9/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "platelet count, 294 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "142",
+      "unit": "g/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "hemoglobin, 142 g/L"
+      }
+    },
+    {
+      "test": "Thrombocytocrit",
+      "examination_category": "Laboratory Testing",
+      "value": "0.285",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thrombocytocrit, 0.285"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "1.620",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid-stimulating hormone, 1.620 mIU/L"
+      }
+    },
+    {
+      "test": "Triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "1.63",
+      "unit": "nmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "triiodothyronine, 1.63 nmol/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "4.26",
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine, 4.26 pmol/L"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "15.22",
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine, 15.22 pmol/L"
+      }
+    },
+    {
+      "test": "Thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "102.38",
+      "unit": "nmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroxine, 102.38 nmol/L"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.90",
+      "unit": "KIU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin antibody < 0.90 KIU/L"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.25",
+      "unit": "kU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroid peroxidase antibody < 0.25 kU/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Microwave ablation",
+      "detail": "Microwave ablation of thyroid carcinoma",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient was underwent on microwave ablation of thyroid carcinoma on July 28, 2023."
+      }
+    },
+    {
+      "type": "Anti-infection treatment",
+      "detail": "Anti-infection treatment after the procedure",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "After the surgery, the patient was treated on anti-infection"
+      }
+    },
+    {
+      "type": "Cold saline external application",
+      "detail": "Cold saline external application to bilateral thyroid swelling",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Supportive treatment",
+      "src": {
+        "page": 1,
+        "quote": "cold saline external application of bilateral thyroid swelling supportive treatment"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Recurrence and metastasis during follow-up",
+        "result": "No recurrence or metastasis was found during 2 months of follow-up.",
+        "src": {
+          "page": 3,
+          "quote": "This patient had been followed up for 2 months, and remained free of recurrence or metastasis to date"
+        }
+      },
+      {
+        "assessment": "Postoperative complications",
+        "result": "No postoperative complications were found.",
+        "src": {
+          "page": 1,
+          "quote": "No postoperative complications or recurrence and metastasis were found."
+        }
+      },
+      {
+        "assessment": "Patient-reported treatment status",
+        "result": "The patient remained free of recurrence to date and was satisfied with the treatment.",
+        "src": {
+          "page": 3,
+          "quote": "This patient had been followed up for 3 months, and remained free of recurrence to date, she was satisfied with the treatment."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 months",
+      "src": {
+        "page": 3,
+        "quote": "This patient had been followed up for 2 months"
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative complications reported",
+      "src": {
+        "page": 1,
+        "quote": "No postoperative complications or recurrence and metastasis were found."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

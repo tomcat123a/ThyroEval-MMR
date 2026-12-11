@@ -1,0 +1,268 @@
+{
+  "case_id": "170",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2021",
+    "country": "Japan",
+    "age": "80 years",
+    "sex": "Female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "unspecified",
+      "event": "The patient noted swelling of the right submandibular region and underwent examination at a local hospital.",
+      "src": {
+        "page": 2,
+        "quote": "An 80-year-old Japanese female noted swelling of the right side of the submandibular region and underwent a detailed examination at a local hospital."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography and MRI demonstrated a solid right submandibular-region tumor, and a salivary gland tumor was suspected.",
+      "src": {
+        "page": 1,
+        "quote": "Magnetic resonance imaging and ultrasonography revealed a solid tumor with inhomogeneous content continuous with the submandibular gland. Therefore, the clinical diagnosis was salivary gland tumor."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Two days after hospitalization",
+      "phase": "intra-operative",
+      "event": "Tumor resection was performed under general anesthesia, with intraoperative frozen-section biopsy.",
+      "src": {
+        "page": 2,
+        "quote": "Two days later, tumor resection was carried out under general anesthesia. ... an intraoperative frozen-section biopsy was performed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "The tumor was separated from surrounding tissue, part of the submandibular gland was resected, and two adjacent lymph nodes were excised.",
+      "src": {
+        "page": 2,
+        "quote": "The tumor was not contiguous with the submandibular gland, part of it was resected, and intraoperative frozen-section biopsy was performed. ... Two lymph nodes that were 12 × 8 mm and 10 × 6 mm in size adjacent to the underside of the tumor were also excised."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative pathological examination",
+      "phase": "post-treatment",
+      "event": "Final histology demonstrated lymph node metastasis of papillary thyroid carcinoma with positive thyroglobulin immunostaining; no metastasis was observed in the other excised lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "The final histological diagnosis demonstrated lymph node metastasis of PTC, with a positive reaction for thyroglobulin (Tg) on immunostaining. No metastasis was observed to the other excised lymph nodes."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "CT and ultrasonography of the thyroid showed no abnormalities; thyroid fine-needle aspiration biopsy was performed twice over 2 months without detecting carcinoma components.",
+      "src": {
+        "page": 2,
+        "quote": "The thyroid gland showed no abnormalities on CT and ultrasonography. ... ultrasound-guided fine-needle aspiration biopsy was performed twice in 2 months; however, carcinomatous components were not detected in the thyroid gland."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Approximately 8 years after surgery",
+      "phase": "post-treatment",
+      "event": "Close observational follow-up continued without recurrence of the neck tumor, change in thyroid carcinoma size, or metastasis to other sites.",
+      "src": {
+        "page": 5,
+        "quote": "As of 8 years postoperation, no recurrence of the submandibular lymph node, change in the thyroid carcinoma, or lymph node metastasis to other sites has been observed."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right submandibular region",
+      "findings": "Solid tumor with inhomogeneous content, described as continuous with the submandibular gland.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Magnetic resonance imaging and ultrasonography revealed a solid tumor with inhomogeneous content continuous with the submandibular gland."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right submandibular region",
+      "findings": "Round mass with relatively clear borders measuring 29 × 24 × 40 mm; the anterior edge bordered the right submandibular gland, the posterior deep portion compressed the right internal jugular vein, the margins were smooth, and the mass had a high-intensity area with an accompanying low-intensity signal area in the interior. No infiltration into surrounding tissue or other significant lymph node enlargement was observed.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 MRI findings. a Axial cross section. b Coronal section. As shown in a and b, a tumor measuring 29 × 24 × 40 mm was found exhibiting clear borders between the edges and surrounding tissue. The anterior part of the tumor borders the right submandibular gland, whereas the posterior part was depressing the right internal jugular vein (a). In general, the lesion exhibited high-density signal with a low-density area"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid gland",
+      "findings": "Normal size, shape, and density; no abnormalities were observed.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 4 CT findings. The thyroid gland showed normal size, shape, and density"
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Thyroid gland",
+      "findings": "No abnormalities were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The thyroid gland showed no abnormalities on CT and ultrasonography."
+      }
+    },
+    {
+      "modality": "Positron emission tomography–computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Thyroid gland and other sites",
+      "findings": "PET-CT was performed; the report states that no other thyroid abnormalities were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After surgical treatment, blood test for thyroid gland function yielded normal results except for increased thyroglobulin levels. Further positron emission tomography–computed tomography (PET-CT) and ultrasonography were performed, in addition to fine-needle aspiration biopsy of the thyroid gland and other tests; however, no other thyroid abnormalities were observed."
+      }
+    },
+    {
+      "specimen": "Thyroid gland",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Ultrasound-guided fine-needle aspiration biopsy was performed twice over 2 months; carcinomatous components were not detected.",
+      "src": {
+        "page": 2,
+        "quote": "ultrasound-guided fine-needle aspiration biopsy was performed twice in 2 months; however, carcinomatous components were not detected in the thyroid gland."
+      }
+    },
+    {
+      "specimen": "Submandibular tumor and adjacent lymph nodes",
+      "method": "Intraoperative frozen-section biopsy",
+      "examination_category": "Pathology",
+      "findings": "Cells were suspected to have metastasized from thyroid carcinoma; the tumor was separated from surrounding tissue and excised.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Intraoperative biopsy revealed cells that were suspected to have metastasized from the thyroid carcinoma. Based on this diagnosis, the tumor was separated from the surrounding tissue and excised."
+      }
+    },
+    {
+      "specimen": "Submandibular lymph node metastasis",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Tumor cells had basophilic, polygonal, or cubic cytoplasm and papillary proliferation. Uniform structures with slightly basophilic mucin were observed; some tumor cells formed follicular patterns. Follicles contained uniform basophilic material resembling mucous material. There was little mitosis or atypia.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 5 Histopathological examination by hematoxylin and eosin staining. a Solid tumor cells have oval nuclei and vacuoles in basophilic, polygonal, or cubic cytoplasm. Tumor cells exhibit papillary proliferation. Slightly basophilic, uniform structures are present in the interstitial tissue and cytoplasm. b Some of the tumor cells have a follicular pattern. One or two layers of tumor cells surround the follicles and proliferate in a follicular shape. The follicles are composed of uniform and basophilic material that resembles mucous material"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive in most nuclei of tumor cells",
+      "src": {
+        "page": 5,
+        "quote": "Positive reactions for TTF-1 were detected in the most of nuclei of tumor cells."
+      }
+    },
+    {
+      "marker": "Thyroglobulin (Tg)",
+      "examination_category": "Pathology",
+      "result": "Positive in the cytoplasm of tumor cells and in intrafollicles",
+      "src": {
+        "page": 5,
+        "quote": "Positive reactions for Tg were observed in the cytoplasm of tumor cells, and in intrafollicles"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "97.2",
+      "unit": "ng/ml",
+      "interpretation": "High",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum Tg level was high at 97.2 ng/ml, but no other abnormalities were observed."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Resection of the submandibular tumor with resection of part of the submandibular gland and excision of two adjacent lymph nodes",
+      "dose_or_extent": "Tumor resection; part of the submandibular gland and two adjacent lymph nodes excised",
+      "sessions": "1",
+      "rationale": "The preoperative diagnosis was a salivary gland tumor; intraoperative frozen-section examination led to suspicion of thyroid carcinoma metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Two days later, tumor resection was carried out under general anesthesia. ... The tumor was not contiguous with the submandibular gland, part of it was resected, and intraoperative frozen-section biopsy was performed. ... Two lymph nodes that were 12 × 8 mm and 10 × 6 mm in size adjacent to the underside of the tumor were also excised."
+      }
+    },
+    {
+      "type": "Observation",
+      "detail": "Close observational follow-up without thyroid gland treatment",
+      "dose_or_extent": "No thyroid gland treatment",
+      "sessions": "not reported",
+      "rationale": "Considering the patient's age, past history, diabetes mellitus, asthma, and overall physical condition, the doctors could not get informed consent of the patient; therefore, close observational follow-up was selected.",
+      "src": {
+        "page": 2,
+        "quote": "In general, cases of cervical lymph node metastasis of occult thyroid carcinoma require total thyroidectomy. In this case, however, considering the slow progression of PTC, the patient’s age, past history of chronic cardiac insufficiency, hypertension, diabetes mellitus, and asthma, and overall physical condition, doctors at Endocrine Surgery could not get informed consent of the patient; therefore, close observational follow-up was selected."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neck tumor recurrence at approximately 8 years after surgery",
+        "result": "No recurrence of the submandibular lymph node tumor",
+        "src": {
+          "page": 5,
+          "quote": "As of 8 years postoperation, no recurrence of the submandibular lymph node"
+        }
+      },
+      {
+        "assessment": "Thyroid carcinoma status at approximately 8 years after surgery",
+        "result": "No change in the thyroid carcinoma",
+        "src": {
+          "page": 5,
+          "quote": "As of 8 years postoperation, no recurrence of the submandibular lymph node, change in the thyroid carcinoma"
+        }
+      },
+      {
+        "assessment": "Metastatic disease at approximately 8 years after surgery",
+        "result": "No lymph node metastasis to other sites was observed",
+        "src": {
+          "page": 5,
+          "quote": "or lymph node metastasis to other sites has been observed."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Approximately 8 years after surgery",
+      "src": {
+        "page": 5,
+        "quote": "As of 8 years postoperation"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

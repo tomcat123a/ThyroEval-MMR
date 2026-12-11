@@ -1,0 +1,759 @@
+{
+  "case_id": "096",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "65 years",
+    "sex": "not reported",
+    "licence": "Creative Commons Non Commercial CC BY-NC 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "4 months before presentation",
+        "src": {
+          "page": 1,
+          "quote": "A 65-year-old patient presented to our service with a left-sided basi-cervical swelling that had been evolving for 4 months."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Left-sided basi-cervical swelling began and progressively enlarged.",
+        "src": {
+          "page": 1,
+          "quote": "A 65-year-old patient presented to our service with a left-sided basi-cervical swelling that had been evolving for 4 months."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Initial evaluation",
+        "src": {
+          "page": 1,
+          "quote": "Initial imaging showed a necrotic mass in the left lobe of the thyroid"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Initial imaging showed a necrotic left thyroid-lobe mass communicating with a necrotic subcutaneous cervical mass.",
+        "src": {
+          "page": 1,
+          "quote": "Initial imaging showed a necrotic mass in the left lobe of the thyroid, communicating with a second necrotic mass in the subcutaneous tissue that was fistulized to the skin and suggesting cervical tuberculosis."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Initial tissue sampling",
+        "src": {
+          "page": 2,
+          "quote": "Biopsies of the fistula margins and the abscess wall concluded a nonspecific granulomatous lesion."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "The subcutaneous mass was punctured and incised; biopsies of the fistula margins and abscess wall showed a nonspecific granulomatous lesion, and AFB PCR was negative.",
+        "src": {
+          "page": 2,
+          "quote": "When the subcutaneous mass was punctured and incised, pus and whitish material that resemble caseous tuberculosis was discovered. Biopsies of the fistula margins and the abscess wall concluded a nonspecific granulomatous lesion. Acid-fast bacilli (AFB) PCR was negative."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "15 days",
+        "src": {
+          "page": 2,
+          "quote": "For 15 days, the patient received antibiotics intravenously."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Intravenous antibiotics were administered for 15 days.",
+        "src": {
+          "page": 2,
+          "quote": "For 15 days, the patient received antibiotics intravenously."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After antibiotic treatment",
+        "src": {
+          "page": 2,
+          "quote": "However, the mass increased in size, softened, and a friable tumor tissue appeared in the permeation orifice."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The mass enlarged and softened, with viable friable tumor tissue appearing in the permeation orifice.",
+        "src": {
+          "page": 2,
+          "quote": "However, the mass increased in size, softened, and a friable tumor tissue appeared in the permeation orifice."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Second biopsy",
+        "src": {
+          "page": 2,
+          "quote": "A second biopsy of this tissue revealed an anaplastic thyroid carcinoma."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "A second biopsy revealed anaplastic thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "A second biopsy of this tissue revealed an anaplastic thyroid carcinoma."
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "Subsequent imaging",
+        "src": {
+          "page": 3,
+          "quote": "A second computed tomography showed tumor growth in the left thyroid mass"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Second CT demonstrated locally progressive tumor, while PET and thoracoabdominopelvic CT showed no distant hypermetabolic foci.",
+        "src": {
+          "page": 3,
+          "quote": "A second computed tomography showed tumor growth in the left thyroid mass that invades the esophageal wall, the prevertebral plane, and covers more than half the circumference of the left internal carotid artery. Suspect bilateral jugulo-carotid lymph nodes also appeared. Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "After multidisciplinary consultation",
+        "src": {
+          "page": 3,
+          "quote": "Following a multidisciplinary consultation meeting, the patient was referred for radiochemotherapy due to the inoperability of the tumor."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "The patient was referred for radiochemotherapy because the tumor was considered inoperable.",
+        "src": {
+          "page": 3,
+          "quote": "Following a multidisciplinary consultation meeting, the patient was referred for radiochemotherapy due to the inoperability of the tumor."
+        }
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "After starting chemotherapy",
+        "src": {
+          "page": 3,
+          "quote": "Unfortunately, the patient died after 1 month of starting chemotherapy due to deteriorating general condition."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient died after 1 month of chemotherapy because of deteriorating general condition.",
+        "src": {
+          "page": 3,
+          "quote": "Unfortunately, the patient died after 1 month of starting chemotherapy due to deteriorating general condition."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Axial cervical CT with contrast injection",
+        "src": {
+          "page": 2,
+          "quote": "Figure 1. Axial cervical CT with contrast injection"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": {
+        "value": "Left thyroid and adjacent cervical subcutaneous tissues",
+        "src": {
+          "page": 2,
+          "quote": "Left-sided cervical mass (blue arrow) in contact with the eroded thyroid cartilage, displacing the airway to the contralateral side. It is associated with a homolateral necrotic subcutaneous mass (red arrow), communicating with the first mass at some points and extending to the left sternocleidomastoid muscle."
+        }
+      },
+      "findings": {
+        "value": "Left-sided cervical mass in contact with eroded thyroid cartilage, displacing the airway contralaterally, associated with a homolateral necrotic subcutaneous mass communicating at some points and extending to the left sternocleidomastoid muscle.",
+        "src": {
+          "page": 2,
+          "quote": "Left-sided cervical mass (blue arrow) in contact with the eroded thyroid cartilage, displacing the airway to the contralateral side. It is associated with a homolateral necrotic subcutaneous mass (red arrow), communicating with the first mass at some points and extending to the left sternocleidomastoid muscle."
+        }
+      },
+      "from_figure": true
+    },
+    {
+      "modality": {
+        "value": "Computed tomography",
+        "src": {
+          "page": 3,
+          "quote": "A second computed tomography showed tumor growth in the left thyroid mass"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": {
+        "value": "Left thyroid and cervical structures",
+        "src": {
+          "page": 3,
+          "quote": "Important increase in the size of the left thyroid mass, with areas of necrosis, displacing and compressing the trachea and esophagus with signs of involvement of the subcutaneous tissue and prevertebral plane."
+        }
+      },
+      "findings": {
+        "value": "Important increase in the size of the left thyroid mass with areas of necrosis, displacement and compression of the trachea and esophagus, involvement of subcutaneous tissue and prevertebral plane, encasement of the left common carotid artery over more than half its circumference, compression of the left jugular vein, and suspected bilateral jugulo-carotid lymph nodes.",
+        "src": {
+          "page": 3,
+          "quote": "Important increase in the size of the left thyroid mass, with areas of necrosis, displacing and compressing the trachea and esophagus with signs of involvement of the subcutaneous tissue and prevertebral plane. Encasement of the left common carotid artery over more than half of its circumference and compression of the left jugular vein."
+        }
+      },
+      "from_figure": true
+    },
+    {
+      "modality": {
+        "value": "Positron Emission Tomography (PET)",
+        "src": {
+          "page": 3,
+          "quote": "Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      },
+      "examination_category": "PET",
+      "phase": "unspecified",
+      "site": {
+        "value": "Whole-body evaluation",
+        "src": {
+          "page": 3,
+          "quote": "Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      },
+      "findings": {
+        "value": "No distant hypermetabolic foci were identified.",
+        "src": {
+          "page": 3,
+          "quote": "Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      },
+      "from_figure": false
+    },
+    {
+      "modality": {
+        "value": "Thoracoabdominopelvic computed tomography",
+        "src": {
+          "page": 3,
+          "quote": "Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": {
+        "value": "Thoracoabdominopelvic region",
+        "src": {
+          "page": 3,
+          "quote": "Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      },
+      "findings": {
+        "value": "No distant hypermetabolic foci were identified.",
+        "src": {
+          "page": 3,
+          "quote": "Both a Positron Emission Tomography (PET) scan and the thoracoabdominopelvic region did not reveal any distant hypermetabolic foci."
+        }
+      },
+      "from_figure": false
+    },
+    {
+      "specimen": {
+        "value": "Biopsies of fistula margins and abscess wall",
+        "src": {
+          "page": 2,
+          "quote": "Biopsies of the fistula margins and the abscess wall concluded a nonspecific granulomatous lesion."
+        }
+      },
+      "method": {
+        "value": "Biopsy",
+        "src": {
+          "page": 2,
+          "quote": "Biopsies of the fistula margins and the abscess wall concluded a nonspecific granulomatous lesion."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Nonspecific granulomatous lesion.",
+        "src": {
+          "page": 2,
+          "quote": "Biopsies of the fistula margins and the abscess wall concluded a nonspecific granulomatous lesion."
+        }
+      },
+      "from_figure": false
+    },
+    {
+      "specimen": {
+        "value": "Second biopsy of viable tumor tissue",
+        "src": {
+          "page": 2,
+          "quote": "A second biopsy of this tissue revealed an anaplastic thyroid carcinoma."
+        }
+      },
+      "method": {
+        "value": "Biopsy",
+        "src": {
+          "page": 2,
+          "quote": "A second biopsy of this tissue revealed an anaplastic thyroid carcinoma."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Diffuse proliferation of dyscohesive atypical tumor cells admixed with inflammatory cells; tumor cells had basophilic cytoplasm, irregularly enlarged nuclei, prominent nucleoli, and numerous mitoses. The second biopsy revealed an anaplastic thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "Figure 2. Histological findings. (A) Diffuse proliferation of dyscohesive atypical tumor cells admixed with inflammatory cells. The tumor cells have basophilic cytoplasm and irregularly enlarged nuclei, often with prominent nucleolus. The mitoses are numerous. (HE ×200). A second biopsy of this tissue revealed an anaplastic thyroid carcinoma."
+        }
+      },
+      "from_figure": true
+    },
+    {
+      "marker": {
+        "value": "Keratin",
+        "src": {
+          "page": 2,
+          "quote": "Immunohistochemical analysis showed tumor cells that express keratin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Expressed by tumor cells",
+        "src": {
+          "page": 2,
+          "quote": "Immunohistochemical analysis showed tumor cells that express keratin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Epithelial membrane antigen (EMA)",
+        "src": {
+          "page": 2,
+          "quote": "Immunohistochemical analysis showed tumor cells that express keratin, Epithelial membrane antigen (EMA)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Expressed by tumor cells",
+        "src": {
+          "page": 2,
+          "quote": "Immunohistochemical analysis showed tumor cells that express keratin, Epithelial membrane antigen (EMA)"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Paired-box gene 8 (PAX8)",
+        "src": {
+          "page": 2,
+          "quote": "and Paired-box gene 8 (PAX8) diffusely and intensely."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Diffuse and intense expression",
+        "src": {
+          "page": 2,
+          "quote": "and Paired-box gene 8 (PAX8) diffusely and intensely."
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroid Transcription Factor-1 (TTF1)",
+        "src": {
+          "page": 2,
+          "quote": "Tumor cells were focally positive for Thyroid Transcription Factor-1 (TTF1)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Focally positive",
+        "src": {
+          "page": 2,
+          "quote": "Tumor cells were focally positive for Thyroid Transcription Factor-1 (TTF1) (Figure 2)."
+        }
+      }
+    },
+    {
+      "test": {
+        "value": "White blood cell count",
+        "src": {
+          "page": 2,
+          "quote": "The blood count showed hyperleukocytosis of 13,600 cells/mm³"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "13,600",
+      "unit": {
+        "value": "cells/mm³",
+        "src": {
+          "page": 2,
+          "quote": "hyperleukocytosis of 13,600 cells/mm³"
+        }
+      },
+      "interpretation": {
+        "value": "Hyperleukocytosis",
+        "src": {
+          "page": 2,
+          "quote": "The blood count showed hyperleukocytosis of 13,600 cells/mm³"
+        }
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The blood count showed hyperleukocytosis of 13,600 cells/mm³"
+      }
+    },
+    {
+      "test": {
+        "value": "Neutrophils",
+        "src": {
+          "page": 2,
+          "quote": "85% neutrophils"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "85%",
+      "unit": {
+        "value": "percent",
+        "src": {
+          "page": 2,
+          "quote": "85% neutrophils"
+        }
+      },
+      "interpretation": {
+        "value": "not reported"
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "85% neutrophils"
+      }
+    },
+    {
+      "test": {
+        "value": "Lymphocytes",
+        "src": {
+          "page": 2,
+          "quote": "lymphopenia: 8.5% lymphocytes, i.e., 1,200/mm³"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "8.5% (1,200/mm³)",
+      "unit": {
+        "value": "percent; cells/mm³",
+        "src": {
+          "page": 2,
+          "quote": "8.5% lymphocytes, i.e., 1,200/mm³"
+        }
+      },
+      "interpretation": {
+        "value": "Lymphopenia",
+        "src": {
+          "page": 2,
+          "quote": "lymphopenia: 8.5% lymphocytes, i.e., 1,200/mm³"
+        }
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "lymphopenia: 8.5% lymphocytes, i.e., 1,200/mm³"
+      }
+    },
+    {
+      "test": {
+        "value": "Hemoglobin",
+        "src": {
+          "page": 2,
+          "quote": "normocytic normochromic anemia with a hemoglobin level of 9.3 g/dL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "9.3",
+      "unit": {
+        "value": "g/dL",
+        "src": {
+          "page": 2,
+          "quote": "hemoglobin level of 9.3 g/dL"
+        }
+      },
+      "interpretation": {
+        "value": "Normocytic normochromic anemia",
+        "src": {
+          "page": 2,
+          "quote": "normocytic normochromic anemia with a hemoglobin level of 9.3 g/dL"
+        }
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "normocytic normochromic anemia with a hemoglobin level of 9.3 g/dL"
+      }
+    },
+    {
+      "test": {
+        "value": "Platelet count",
+        "src": {
+          "page": 2,
+          "quote": "platelets of 307,000/mm³"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "307,000",
+      "unit": {
+        "value": "cells/mm³",
+        "src": {
+          "page": 2,
+          "quote": "platelets of 307,000/mm³"
+        }
+      },
+      "interpretation": {
+        "value": "not reported"
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "platelets of 307,000/mm³"
+      }
+    },
+    {
+      "test": {
+        "value": "C-reactive protein (CRP)",
+        "src": {
+          "page": 2,
+          "quote": "CRP was high at 69 mg/L"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "69",
+      "unit": {
+        "value": "mg/L",
+        "src": {
+          "page": 2,
+          "quote": "CRP was high at 69 mg/L"
+        }
+      },
+      "interpretation": {
+        "value": "High",
+        "src": {
+          "page": 2,
+          "quote": "CRP was high at 69 mg/L"
+        }
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "CRP was high at 69 mg/L"
+      }
+    },
+    {
+      "test": {
+        "value": "Acid-fast bacilli polymerase chain reaction (AFB PCR)",
+        "src": {
+          "page": 2,
+          "quote": "Acid-fast bacilli (AFB) PCR was negative."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": {
+        "value": "not applicable"
+      },
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 2,
+          "quote": "Acid-fast bacilli (AFB) PCR was negative."
+        }
+      },
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Acid-fast bacilli (AFB) PCR was negative."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Incision and drainage",
+        "src": {
+          "page": 2,
+          "quote": "When the subcutaneous mass was punctured and incised, pus and whitish material that resemble caseous tuberculosis was discovered."
+        }
+      },
+      "detail": {
+        "value": "Puncture and incision of the subcutaneous mass",
+        "src": {
+          "page": 2,
+          "quote": "When the subcutaneous mass was punctured and incised, pus and whitish material that resemble caseous tuberculosis was discovered."
+        }
+      },
+      "dose_or_extent": {
+        "value": "not reported"
+      },
+      "sessions": {
+        "value": "not reported"
+      },
+      "rationale": {
+        "value": "not reported"
+      },
+      "src": {
+        "page": 2,
+        "quote": "When the subcutaneous mass was punctured and incised, pus and whitish material that resemble caseous tuberculosis was discovered."
+      }
+    },
+    {
+      "type": {
+        "value": "Antibiotic therapy",
+        "src": {
+          "page": 2,
+          "quote": "For 15 days, the patient received antibiotics intravenously."
+        }
+      },
+      "detail": {
+        "value": "Intravenous antibiotics",
+        "src": {
+          "page": 2,
+          "quote": "For 15 days, the patient received antibiotics intravenously."
+        }
+      },
+      "dose_or_extent": {
+        "value": "not reported"
+      },
+      "sessions": {
+        "value": "15 days",
+        "src": {
+          "page": 2,
+          "quote": "For 15 days, the patient received antibiotics intravenously."
+        }
+      },
+      "rationale": {
+        "value": "not reported"
+      },
+      "src": {
+        "page": 2,
+        "quote": "For 15 days, the patient received antibiotics intravenously."
+      }
+    },
+    {
+      "type": {
+        "value": "Chemotherapy",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent the initial course of chemotherapy treatment."
+        }
+      },
+      "detail": {
+        "value": "Initial course of chemotherapy",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent the initial course of chemotherapy treatment."
+        }
+      },
+      "dose_or_extent": {
+        "value": "not reported"
+      },
+      "sessions": {
+        "value": "not reported"
+      },
+      "rationale": {
+        "value": "The tumor was considered inoperable; the patient was referred for radiochemotherapy.",
+        "src": {
+          "page": 3,
+          "quote": "Following a multidisciplinary consultation meeting, the patient was referred for radiochemotherapy due to the inoperability of the tumor."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent the initial course of chemotherapy treatment."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Response to antibiotics",
+          "src": {
+            "page": 2,
+            "quote": "A regression of local inflammatory signs and biological inflammatory syndrome was noted. However, the mass increased in size"
+          }
+        },
+        "result": {
+          "value": "Local inflammatory signs and biological inflammatory syndrome regressed, but the mass enlarged, softened, and viable tumor tissue appeared.",
+          "src": {
+            "page": 2,
+            "quote": "A regression of local inflammatory signs and biological inflammatory syndrome was noted. However, the mass increased in size, softened, and a friable tumor tissue appeared in the permeation orifice."
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Disease progression during initial chemotherapy",
+          "src": {
+            "page": 3,
+            "quote": "Progression was characterized by an increase in tumor size, worsening dysphagia, and a decrease in overall health."
+          }
+        },
+        "result": {
+          "value": "Tumor size increased, dysphagia worsened, and overall health deteriorated.",
+          "src": {
+            "page": 3,
+            "quote": "Progression was characterized by an increase in tumor size, worsening dysphagia, and a decrease in overall health."
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Survival outcome",
+          "src": {
+            "page": 3,
+            "quote": "Unfortunately, the patient died after 1 month of starting chemotherapy due to deteriorating general condition."
+          }
+        },
+        "result": {
+          "value": "Death after 1 month of starting chemotherapy due to deteriorating general condition.",
+          "src": {
+            "page": 3,
+            "quote": "Unfortunately, the patient died after 1 month of starting chemotherapy due to deteriorating general condition."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 month after starting chemotherapy",
+      "src": {
+        "page": 3,
+        "quote": "The patient died after 1 month of starting chemotherapy"
+      }
+    },
+    "adverse_events": {
+      "value": "not reported"
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

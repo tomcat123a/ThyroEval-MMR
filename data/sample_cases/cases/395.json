@@ -1,0 +1,333 @@
+{
+  "case_id": "395",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2009",
+    "country": "not reported",
+    "age": "35 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "10 years before the reported operation",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy was performed for medullary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] She underwent total thyroidectomy for medullary thyroid cancer 10 years earlier"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "1 year before the reported operation",
+      "phase": "pre-treatment",
+      "event": "Right neck lymph-node dissection was performed; recurrent right lymph-node disease was subsequently detected and another right lymph-node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] She underwent right neck lymph-node dissection at another hospital 1 year earlier; during follow-up, recurrence was found again in the right lymph nodes and she underwent right lymph-node dissection."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "The patient was scheduled for surgery for medullary thyroid cancer and had hypercalcitonemia.",
+      "src": {
+        "page": 1,
+        "quote": "A 35 year old woman with hypercalcitonemia was scheduled for an operation to treat her medullary thyroid cancer (MTC)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During induction of anesthesia",
+      "phase": "intra-operative",
+      "event": "Approximately 3 minutes after starting propofol and remifentanil, heart rate increased abruptly to 180/min and systolic blood pressure decreased to nearly 50 mmHg.",
+      "src": {
+        "page": 1,
+        "quote": "about 3 minutes after the infusion of anesthetics, her heart rate was suddenly elevated to 180/min and the systolic blood pressure was lowered to nearly 50 mmHg."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During induction of anesthesia",
+      "phase": "intra-operative",
+      "event": "During ventilation, heart rate increased to 180/min; esmolol 20 mg was administered and endotracheal intubation was performed. Blood pressure then decreased to 58/26 mmHg and was treated in the head-down position with rapid infusion of 700 ml Hartmann's solution and phenylephrine 50 μg followed by another 50 μg.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] When the pulse increased to 180/min during ventilation, esmolol 20 mg was injected and endotracheal intubation was performed. The blood pressure then decreased to 58/26 mmHg; in the head-down position, 700 ml of Hartmann's solution was rapidly infused and phenylephrine 50 μg was injected, followed by another 50 μg."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Approximately 10 minutes after completion of anesthesia induction",
+      "phase": "intra-operative",
+      "event": "Surgery began after hemodynamic stabilization; blood pressure was 120/60 mmHg and pulse was 90/min.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Ten minutes after completion of anesthesia induction, the operation began with blood pressure 120/60 mmHg and pulse 90/min."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Twenty-four-hour urine testing and an MIBG scan were performed; bilateral pheochromocytoma was diagnosed, and genetic testing diagnosed MEN-2A.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] On postoperative examination, 24-hour urine examination and an MIBG scan were performed. Bilateral pheochromocytoma was diagnosed, and genetic testing diagnosed MEN-2A."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Abdominal computed tomography (CT)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Bilateral adrenal glands",
+      "findings": "Follow-up abdominal CT detected masses in both adrenal glands.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "[English translation] On follow-up examination after discharge, abdominal computed tomography showed masses in both adrenal glands."
+      }
+    },
+    {
+      "modality": "MIBG scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Bilateral adrenal glands",
+      "findings": "Uptake was observed in both adrenal glands, supporting bilateral pheochromocytoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "[English translation] An MIBG scan was performed to confirm pheochromocytoma, and uptake was found in both adrenal glands."
+      }
+    },
+    {
+      "test": "RET proto-oncogene genetic testing",
+      "examination_category": "Other",
+      "result": "A RET proto-oncogene mutation was detected; the patient was diagnosed with MEN-2A.",
+      "src": {
+        "page": 3,
+        "quote": "[English translation] Genetic testing found a mutation of the RET proto-oncogene, and the patient was diagnosed with MEN-2A associated with a genetic mutation."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "567.45",
+      "unit": "pg/ml",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] The calcitonin level was 567.45 pg/ml (reference: 0–10)."
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "9.3",
+      "unit": "mg/dl",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Calcium was 9.3 mg/dl (reference: 8.8–10.5)."
+      }
+    },
+    {
+      "test": "Free thyroxine (fT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.53",
+      "unit": "ng/dl",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] fT4 was 1.53 ng/dl (reference: 0.8–1.7)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.05",
+      "unit": "μIU/ml",
+      "interpretation": "Below the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] TSH was <0.05 μIU/ml (reference: 0.86–4.69)."
+      }
+    },
+    {
+      "test": "Urinary vanillylmandelic acid, 24-hour collection",
+      "examination_category": "Laboratory Testing",
+      "value": "3.9",
+      "unit": "mg/day",
+      "interpretation": "Within the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] In the 24-hour urine examination, vanillylmandelic acid was 3.9 mg/day (reference: 0.0–8.0)."
+      }
+    },
+    {
+      "test": "Urinary metanephrine, 24-hour collection",
+      "examination_category": "Laboratory Testing",
+      "value": "1.1",
+      "unit": "mg/day",
+      "interpretation": "Elevated above the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Metanephrine was 1.1 mg/day (reference: 0–0.8)."
+      }
+    },
+    {
+      "test": "Urinary epinephrine, 24-hour collection",
+      "examination_category": "Laboratory Testing",
+      "value": "21.4",
+      "unit": "μg/day",
+      "interpretation": "Slightly elevated above the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Epinephrine was 21.4 μg/day (reference: 0–20)."
+      }
+    },
+    {
+      "test": "Urinary norepinephrine, 24-hour collection",
+      "examination_category": "Laboratory Testing",
+      "value": "34.5",
+      "unit": "μg/day",
+      "interpretation": "Within the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Norepinephrine was 34.5 μg/day (reference: 15–80)."
+      }
+    },
+    {
+      "test": "Plasma epinephrine",
+      "examination_category": "Laboratory Testing",
+      "value": "45",
+      "unit": "pg/ml",
+      "interpretation": "Within the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Blood epinephrine was 45 pg/ml (reference: 0–110)."
+      }
+    },
+    {
+      "test": "Plasma norepinephrine",
+      "examination_category": "Laboratory Testing",
+      "value": "214.6",
+      "unit": "pg/ml",
+      "interpretation": "Within the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Norepinephrine was 214.6 pg/ml (reference: supine 70–750, standing 200–1,700)."
+      }
+    },
+    {
+      "test": "Urinary creatinine, 24-hour collection",
+      "examination_category": "Laboratory Testing",
+      "value": "0.8",
+      "unit": "g/day",
+      "interpretation": "The reported creatinine clearance was 0.84 g/day, with a ratio of 0.9–1.1 included in the calculation.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] The creatinine was 0.8 g/day, and the 24-hour creatinine clearance calculated by the Cockcroft-Gault formula was 0.84 g/day, with a ratio of 0.9–1.1 included."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Scheduled right lymph-node dissection for suspected recurrent right lymph-node disease.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To treat medullary thyroid cancer.",
+      "src": {
+        "page": 1,
+        "quote": "A 35 year old woman with hypercalcitonemia was scheduled for an operation to treat her medullary thyroid cancer (MTC)."
+      }
+    },
+    {
+      "type": "General anesthesia",
+      "detail": "Total intravenous anesthesia with propofol and remifentanil was planned.",
+      "dose_or_extent": "Propofol target effect-site concentration 4.0 μg/ml; remifentanil target effect-site concentration 4.0 ng/ml",
+      "sessions": "1",
+      "rationale": "The authors report that TIVA with propofol and remifentanil was planned for the operation.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] Total intravenous anesthesia was planned using propofol and remifentanil. The target effect-site concentration of propofol was set at 4.0 μg/ml and remifentanil at 4.0 ng/ml."
+      }
+    },
+    {
+      "type": "Intraoperative hemodynamic treatment",
+      "detail": "During ventilation, esmolol was administered for tachycardia; after endotracheal intubation, severe hypotension was treated in the head-down position with rapid infusion of Hartmann's solution and two phenylephrine injections.",
+      "dose_or_extent": "Esmolol 20 mg; 700 ml Hartmann's solution; phenylephrine 50 μg followed by 50 μg, total 100 μg",
+      "sessions": "During one operation",
+      "rationale": "Treatment of abrupt intraoperative tachycardia and hypotension during anesthesia induction.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] When the pulse increased to 180/min during ventilation, esmolol 20 mg was injected and endotracheal intubation was performed. The blood pressure then decreased to 58/26 mmHg; in the head-down position, 700 ml of Hartmann's solution was rapidly infused and phenylephrine 50 μg was injected, followed by another 50 μg as the blood pressure gradually increased."
+      }
+    },
+    {
+      "type": "Intraoperative medication",
+      "detail": "Glycopyrrolate was administered at the end of surgery, followed by esmolol for postoperative tachycardia.",
+      "dose_or_extent": "Glycopyrrolate 0.4 mg; esmolol 20 mg",
+      "sessions": "Once during the operation",
+      "rationale": "To treat increased heart rate after reversal of anesthesia.",
+      "src": {
+        "page": 2,
+        "quote": "[English translation] At the end of surgery, glycopyrrolate 0.4 mg was injected and blood pressure and pulse increased to 150/70 mmHg and 130/min, respectively, so esmolol 20 mg was administered."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Intraoperative hemodynamic course",
+        "result": "After treatment, blood pressure and pulse were maintained at approximately 110–135/70 mmHg and 83–100/min until the end of surgery; there was almost no surgical bleeding.",
+        "src": {
+          "page": 2,
+          "quote": "[English translation] Thereafter, blood pressure was maintained at 110–135/70 mmHg and pulse at 83–100/min until the end of the operation. There was almost no bleeding during surgery."
+        }
+      },
+      {
+        "assessment": "Immediate postoperative recovery",
+        "result": "The patient was conscious in the recovery room and had no headache, dizziness, nausea, or vomiting.",
+        "src": {
+          "page": 2,
+          "quote": "[English translation] The patient was conscious in the recovery room, and headache, dizziness, nausea, and vomiting were not observed."
+        }
+      },
+      {
+        "assessment": "Postoperative biochemical and imaging evaluation",
+        "result": "Twenty-four-hour urine testing and MIBG scanning led to the diagnosis of bilateral pheochromocytoma; genetic testing identified MEN-2A.",
+        "src": {
+          "page": 2,
+          "quote": "[English translation] On postoperative examination, 24-hour urine examination and an MIBG scan were performed. Bilateral pheochromocytoma was diagnosed... genetic testing diagnosed MEN-2A."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Abrupt intraoperative tachycardia and severe hypotension during anesthesia induction",
+      "src": {
+        "page": 1,
+        "quote": "about 3 minutes after the infusion of anesthetics, her heart rate was suddenly elevated to 180/min and the systolic blood pressure was lowered to nearly 50 mmHg."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "case_id": "020",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "28 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution Non-Commercial License (http://creativecommons.org/licenses/by-nc/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "A 28-year-old man presented because of an impacted right mandibular tooth and had no neurologic symptoms such as paresthesia.",
+      "src": {
+        "page": 4,
+        "quote": "A 28-year-old male patient presented with a chief complaint of an impacted right mandibular tooth and had no neurologic symptoms such as paresthesia."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial visit",
+      "phase": "pre-treatment",
+      "event": "Panoramic radiography showed a mixed radiolucent and radiopaque lesion with indistinct margins in the right mandibular ramus and right retromolar trigone area.",
+      "src": {
+        "page": 4,
+        "quote": "A panoramic radiograph at the time of the initial visit showed a mixed radiolucent and radiopaque lesion with indistinct margins in the right mandibular ramus and the right retromolar trigone area."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic evaluation",
+      "phase": "unspecified",
+      "event": "Mandibular specimens showed papillary epithelial structures and psammoma bodies, with pseudo-inclusions and nuclear grooves in some epithelial cells.",
+      "src": {
+        "page": 4,
+        "quote": "The mandibular specimens showed a proliferative lesion with papillary epithelial structures and psammoma bodies in the connective tissue. In addition, some epithelial cells showed pseudo-inclusions, and nuclear grooves were noted."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Diagnostic evaluation",
+      "phase": "unspecified",
+      "event": "Immunohistochemical staining showed tumor cells positive for cytokeratin in the cytoplasm and TTF-1 in the nucleus, confirming metastatic thyroid carcinoma in the mandible.",
+      "src": {
+        "page": 4,
+        "quote": "Further immunohistochemical staining revealed tumor cells positive for cytokeratin in the cytoplasm and positive for TTF-1 in the nucleus, confirming the diagnosis of metastatic thyroid carcinoma in the mandible."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Definitive surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy, central neck lymph node dissection, bilateral modified radical neck dissection, segmental resection of the metastatic mandibular lesion, simultaneous implant placement, and free fibular flap reconstruction were performed.",
+      "src": {
+        "page": 4,
+        "quote": "Therefore, a total thyroidectomy with central neck lymph node dissection and bilateral modified radical neck dissection was performed for the pT4aN1bM1, stage IVB thyroid lesion. In addition, segmental resection of the metastatic mandibular lesion was performed with simultaneous implant placement and free fibular flap reconstruction (jaw-in-a-day technique)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative histopathologic assessment",
+      "phase": "post-treatment",
+      "event": "H&E staining of thyroid, lymph node, and mandibular specimens showed conventional papillary thyroid carcinoma in both thyroid lobes, with infiltration into surrounding tissues and multicentric growth; mandibular tumor showed papillary epithelial structures and bone marrow infiltration.",
+      "src": {
+        "page": 4,
+        "quote": "In both thyroid lobes, findings consistent with conventional PTC were observed, with infiltration into surrounding tissues and a multicentric growth pattern. The tumor size in the mandibular lesion was 3.4 cm, and the lesion showed a proliferative papillary epithelial structure, confirming it as a papillary carcinoma of thyroid origin. Infiltration into the bone marrow spaces was noted."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Approximately 3 months after surgery",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was administered.",
+      "src": {
+        "page": 4,
+        "quote": "Approximately 3 months after surgery, RAI was administered."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One year postoperatively",
+      "phase": "post-treatment",
+      "event": "There was no evidence of distant metastasis or recurrence, and the fibula flap was functioning well with the implant in place.",
+      "src": {
+        "page": 4,
+        "quote": "One year postoperatively, there was no evidence of distant metastasis or recurrence, and the fibula flap was functioning well with the implant in place."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Panoramic radiograph",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Right mandibular ramus and right retromolar trigone area",
+      "findings": "Mixed radiolucent and radiopaque lesion with indistinct margins.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 2. Radiographic image of the right mandible. Panoramic radiograph showing a mixed radiolucent-radiopaque lesion with indistinct margins in the ascending ramus of the mandible (indicated by yellow arrow)."
+      }
+    },
+    {
+      "specimen": "Mandibular specimen",
+      "method": "H&E staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary mass consisting of hyalinized or fibrovascular cores with inflammatory cell infiltrate; psammoma bodies were observed within the lesion. Papillary epithelial structures, pseudo-inclusions, and nuclear grooves were described.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3. Histopathologic examination of the incised mandibular specimen, with H&E staining and immunohistochemical staining. A papillary mass consisting of hyalinized or fibrovascular cores with inflammatory cell infiltrate (×12.5 original magnification). Psammoma bodies were observed within the lesion (inset, ×200 original magnification)."
+      }
+    },
+    {
+      "specimen": "Thyroid specimens",
+      "method": "H&E staining",
+      "examination_category": "Pathology",
+      "findings": "Infiltrative papillary thyroid carcinoma with severe desmoplasia, heavy lymphoid infiltrates, and destruction of adjacent normal thyroid tissues; findings were present in both thyroid lobes with multicentric growth.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Fig. 5. Histopathologic examination of excised thyroid specimens (H&E). Infiltrative papillary thyroid carcinoma exhibited severe desmoplasia, heavy lymphoid infiltrates, and destruction of adjacent normal thyroid tissues (×12.5 original magnification)."
+      }
+    },
+    {
+      "specimen": "Lymph nodes",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Metastases of thyroid carcinoma were confirmed in 18 of 88 removed lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Of the 88 lymph nodes removed, metastases of thyroid carcinoma were confirmed in 18."
+      }
+    },
+    {
+      "marker": "Cytokeratin",
+      "examination_category": "Pathology",
+      "result": "Positive in the cytoplasm of tumor cells.",
+      "src": {
+        "page": 4,
+        "quote": "tumor cells positive for cytokeratin in the cytoplasm"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in the nucleus of tumor cells.",
+      "src": {
+        "page": 4,
+        "quote": "positive for TTF-1 in the nucleus"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The patient had a primary thyroid carcinoma with suspected multiple lymph node metastases; the authors stated that the primary tumor was larger than 1 cm and had extrathyroidal extension.",
+      "src": {
+        "page": 4,
+        "quote": "Therefore, a total thyroidectomy with central neck lymph node dissection and bilateral modified radical neck dissection was performed"
+      }
+    },
+    {
+      "type": "Neck lymph node surgery",
+      "detail": "Central neck lymph node dissection and bilateral modified radical neck dissection.",
+      "dose_or_extent": "Central and bilateral lateral neck dissection",
+      "sessions": "1",
+      "rationale": "Multiple lymph node metastasis was suspected and was subsequently identified.",
+      "src": {
+        "page": 5,
+        "quote": "As expected, multiple lymph node metastasis was found. Consequently, central lymph node dissection and lateral cervical lymph node dissection were performed."
+      }
+    },
+    {
+      "type": "Mandibular surgery and reconstruction",
+      "detail": "Segmental resection of the metastatic mandibular lesion with simultaneous implant placement and free fibular flap reconstruction using the jaw-in-a-day technique.",
+      "dose_or_extent": "Segmental mandibulectomy with free fibular flap reconstruction and implant placement",
+      "sessions": "1",
+      "rationale": "The metastatic mandibular lesion was surgically resected as part of treatment of the mandibular metastasis.",
+      "src": {
+        "page": 4,
+        "quote": "segmental resection of the metastatic mandibular lesion was performed with simultaneous implant placement and free fibular flap reconstruction (jaw-in-a-day technique)"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "High-dose radioactive iodine was administered approximately 3 months after surgery.",
+      "dose_or_extent": "200 mCi",
+      "sessions": "not reported",
+      "rationale": "Adjuvant treatment after surgery for thyroid carcinoma.",
+      "src": {
+        "page": 5,
+        "quote": "High-dose RAI (200 mCi) was administered at approximately"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease status at one year postoperatively",
+        "result": "No evidence of distant metastasis or recurrence.",
+        "src": {
+          "page": 4,
+          "quote": "One year postoperatively, there was no evidence of distant metastasis or recurrence"
+        }
+      },
+      {
+        "assessment": "Reconstruction and implant function at one year postoperatively",
+        "result": "The fibula flap was functioning well with the implant in place.",
+        "src": {
+          "page": 4,
+          "quote": "the fibula flap was functioning well with the implant in place"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year postoperatively",
+      "src": {
+        "page": 4,
+        "quote": "One year postoperatively"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

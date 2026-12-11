@@ -1,0 +1,309 @@
+{
+  "case_id": "403",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2008",
+    "country": "not reported",
+    "age": "56 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "About 1 year before presentation",
+      "phase": "pre-treatment",
+      "event": "A slowly growing mass in the left lobe of the lung was noted.",
+      "src": {
+        "page": 1,
+        "quote": "A slowly growing mass in the left lobe of the lung had been noted for about 1 year."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "More than 4 years before presentation",
+      "phase": "pre-treatment",
+      "event": "The patient noticed a slowly growing mass over the left side of the neck.",
+      "src": {
+        "page": 2,
+        "quote": "A mass was noted over the left side of his neck and he stated that this had been present for more than 4 years."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with cough with blood-tinged sputum and intermittent chest tightness.",
+      "src": {
+        "page": 2,
+        "quote": "presented to our hospital complaining of intermittent chest tightness for a month. The chest tightness... was located in the left precordial area, and was persistent in character and induced by exercise."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Chest radiography, CT, fiberoptic bronchoscopy, CT-guided biopsy, whole-body bone scan, and FDG-PET were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Chest X-ray revealed a mass in the left lower lung field... Computed tomography (CT) revealed a nodule... Fiberoptic bronchoscopy was negative for any intraluminal lesions. An adenocarcinoma of the lung was confirmed by CT-guided biopsy. A whole body bone scan was negative for skeletal metastasis. A fluorodeoxyglucose-positron emission tomography revealed a hypermetabolic focus in the left lower lobe of the lung and in the left lobe of the thyroid."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial thoracic operation",
+      "phase": "intra-operative",
+      "event": "Underwent left lower lobectomy and mediastinal lymph node dissection through video-assisted thoracic surgery with a minithoracotomy.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a left lower lobectomy to remove the pulmonary mass and mediastinal lymph node dissection through video-assisted thoracic surgery with a minithoracotomy."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Nine days after thoracic operation",
+      "phase": "post-treatment",
+      "event": "Postoperative course was uneventful and the patient was discharged.",
+      "src": {
+        "page": 2,
+        "quote": "The patient's postoperative course was uneventful and he was discharged 9 days after the operation."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Subsequent admission",
+      "phase": "intra-operative",
+      "event": "Underwent left thyroid lobectomy for an apparent nodular goiter.",
+      "src": {
+        "page": 2,
+        "quote": "He was later readmitted and underwent a left thyroid lobectomy for what appeared to be a nodular goiter."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After thyroid lobectomy",
+      "phase": "intra-operative",
+      "event": "Residual radical thyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a residual radical thyroidectomy."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Subsequent treatment",
+      "phase": "post-treatment",
+      "event": "Underwent subsequent adjuvant chemotherapy.",
+      "src": {
+        "page": 1,
+        "quote": "He underwent subsequent adjuvant chemotherapy."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Follow-up after radical thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Hypothyroidism and hypoparathyroidism were noted and symptoms were controlled with thyroid hormone and calcium supplements.",
+      "src": {
+        "page": 2,
+        "quote": "During follow-up, his thyroglobulin level remained low. Hypothyroidism and hypoparathyroidism were noted after the radical thyroidectomy and these symptoms were controlled by thyroid hormone and calcium supplements."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left lower lung field",
+      "findings": "A mass shadow was present over the left lower lung field.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Chest X-ray showing a mass shadow over the left lower lung field (arrow)."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left lower lobe of lung and left lobe of thyroid",
+      "findings": "A 3.5 cm nodule in the left lower lobe of the lung with pleural retraction and a 5 cm mass within the left lobe of the thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Computed tomography (CT) showing a nodule, 3.5 cm in diameter, within the left lower lobe of the lung with pleural retraction (A), and a mass 5 cm in diameter within the left lobe of the thyroid (B)."
+      }
+    },
+    {
+      "modality": "Fiberoptic bronchoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Bronchial lumen",
+      "findings": "No intraluminal lesions were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Fiberoptic bronchoscopy was negative for any intraluminal lesions."
+      }
+    },
+    {
+      "modality": "Whole-body bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Skeleton",
+      "findings": "Negative for skeletal metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A whole body bone scan was negative for skeletal metastasis."
+      }
+    },
+    {
+      "modality": "Fluorodeoxyglucose-positron emission tomography",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left lower lobe of lung and left lobe of thyroid",
+      "findings": "Hypermetabolic foci were present in the left lower lobe of the lung and the left lobe of the thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A fluorodeoxyglucose-positron emission tomography revealed a hypermetabolic focus in the left lower lobe of the lung and in the left lobe of the thyroid."
+      }
+    },
+    {
+      "specimen": "Resected left lower-lobe lung tumor and mediastinal lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Well-differentiated adenocarcinoma arranged in a glandular structure, composed of neoplastic cells with irregularly enlarged and hyperchromatic nuclei; papillary configuration and fused glands were present. The tumor showed lymphocytic infiltration without pleural penetration. All nine dissected mediastinal lymph nodes were negative for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Grossly, the localized lung tumor was a well-differentiated adenocarcinoma which was shown pushed against the pleura with lymphocytic infiltration, but not penetrating it. Microscopically, the tumor was arranged in a glandular structure, composed of neoplastic cells with irregularly enlarged and hyperchromatic nuclei. Some papillary configuration and fused glands were present... All of the nine dissected mediastinal lymph nodes were negative."
+      }
+    },
+    {
+      "specimen": "Resected thyroid tumor",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary structure with a ground-glass appearance of tumor cell nuclei; some colloid within neoplastic follicles was evident.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Histopathology of the thyroid tumor reveals papillary structure with ground glass appearance of tumor cell nuclei (B). Some colloid within neoplastic follicles is evident. (H & E stain, 200×)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid, parathyroids, and cervical lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "No residual tumor was found in the resected thyroid, parathyroids, or cervical lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "No residual tumor was found in the resected thyroid, parathyroids or cervical lymph nodes."
+      }
+    },
+    {
+      "marker": "Surfactant protein A",
+      "examination_category": "Pathology",
+      "result": "Positive for tumor cells as well as normal alveolar cells.",
+      "src": {
+        "page": 2,
+        "quote": "The lung adenocarcinoma revealed on immunohistochemistry surfactant protein A positivity for tumor cells as well as normal alveolar cells."
+      }
+    },
+    {
+      "marker": "not reported",
+      "examination_category": "Pathology",
+      "result": "Positive for tumor cells in the thyroid tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining was positive for tumor cells."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left lower lobectomy with mediastinal lymph node dissection through video-assisted thoracic surgery with a minithoracotomy.",
+      "dose_or_extent": "Left lower lobe resection and mediastinal lymph node dissection",
+      "sessions": "1 operation",
+      "rationale": "Removal of the pulmonary mass and mediastinal lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a left lower lobectomy to remove the pulmonary mass and mediastinal lymph node dissection through video-assisted thoracic surgery with a minithoracotomy."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy.",
+      "dose_or_extent": "Left thyroid lobe resection",
+      "sessions": "1 operation",
+      "rationale": "Treatment of the apparent nodular goiter.",
+      "src": {
+        "page": 2,
+        "quote": "He was later readmitted and underwent a left thyroid lobectomy for what appeared to be a nodular goiter."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Residual radical thyroidectomy.",
+      "dose_or_extent": "Residual thyroid resection",
+      "sessions": "1 operation",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a residual radical thyroidectomy."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Adjuvant chemotherapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "He underwent subsequent adjuvant chemotherapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery after thoracic surgery",
+        "result": "Uneventful; discharged 9 days after the operation.",
+        "src": {
+          "page": 2,
+          "quote": "The patient's postoperative course was uneventful and he was discharged 9 days after the operation."
+        }
+      },
+      {
+        "assessment": "Pathology after resection of both lesions",
+        "result": "Findings confirmed double primary pulmonary adenocarcinoma and thyroid papillary carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "The pathology findings confirmed the diagnosis of a double primary pulmonary adenocarcinoma and thyroid papillary carcinoma."
+        }
+      },
+      {
+        "assessment": "Post-thyroidectomy follow-up",
+        "result": "Thyroglobulin level remained low; hypothyroidism and hypoparathyroidism were controlled with thyroid hormone and calcium supplements.",
+        "src": {
+          "page": 2,
+          "quote": "During follow-up, his thyroglobulin level remained low. Hypothyroidism and hypoparathyroidism were noted after the radical thyroidectomy and these symptoms were controlled by thyroid hormone and calcium supplements."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Hypothyroidism and hypoparathyroidism after radical thyroidectomy",
+      "src": {
+        "page": 2,
+        "quote": "Hypothyroidism and hypoparathyroidism were noted after the radical thyroidectomy"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

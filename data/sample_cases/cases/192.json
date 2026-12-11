@@ -1,0 +1,287 @@
+{
+  "case_id": "192",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "62 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Five years before November 2018",
+      "phase": "pre-treatment",
+      "event": "Right hemithyroidectomy with routine ipsilateral level VI lymph node dissection was performed for thyroid nodules; histopathology revealed follicular variant of papillary thyroid cancer.",
+      "src": {
+        "page": 1,
+        "quote": "Five years ago, in addition to the right hemithyroidectomy, she was treated in a local hospital for thyroid nodules with routine ipsilateral stage VI lymph node dissection. The subsequent histopathological analysis revealed papillary thyroid cancer follicular variant (FVPTC)."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After the initial operation",
+      "phase": "post-treatment",
+      "event": "Daily levothyroxine 100 μg was prescribed.",
+      "src": {
+        "page": 1,
+        "quote": "After the operation, the patient took a daily dose of levothyroxine tablets (100 μg)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "November 2018",
+      "phase": "unspecified",
+      "event": "The patient discovered multiple palpable masses in the right neck near the previous surgical scar and presented for further examination.",
+      "src": {
+        "page": 2,
+        "quote": "In November 2018, the patient discovered multiple palpable masses in the right neck near the scar from the first operation and came to our hospital for further examination."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "November 2018 workup",
+      "phase": "pre-treatment",
+      "event": "Physical examination, neck ultrasonography, fine-needle aspiration biopsy, enhanced computed tomography, thyroglobulin testing, and thyroid autoantibody testing were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Physical examination revealed several palpable nodules... Neck ultrasonography revealed the presence of three hypoechoic nodules... We performed a fine-needle aspiration biopsy... A preoperative enhanced computed tomography scan showed... However, the thyroglobulin was normal, and the thyroid autoantibody tests were negative."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After completion of the preoperative examination",
+      "phase": "intra-operative",
+      "event": "Right lateral neck dissection at levels III/IV with wide excision of subcutaneous tumor tissue and residual thyroidectomy was performed under general anesthesia.",
+      "src": {
+        "page": 2,
+        "quote": "Following the completion of the preoperative examination and removal of the contraindications, right lateral (levels III/IV) neck dissection with wide excision of subcutaneous tumor tissue in addition to residual thyroidectomy was performed under general anesthesia."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "The superficial layer and nodules of the subcutaneous cervical fascia, thyroid cartilage, superior margin of the clavicle, bilateral layer of the sternocleidomastoid muscle, and anterior cervical fascia were removed.",
+      "src": {
+        "page": 2,
+        "quote": "During the operation, we completely removed the superficial layer and nodules of the subcutaneous cervical fascia, the thyroid cartilage, the superior margin of the clavicle, the bilateral layer of the sternocleidomastoid muscle, and the anterior cervical fascia."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient received radioactive iodine therapy and was regularly monitored; levothyroxine was continued at 200 μg daily.",
+      "src": {
+        "page": 2,
+        "quote": "After surgery, the patient received radioactive iodine therapy and was regularly monitored. She continued with the daily levothyroxine tablets (200 μg) dose"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "More than 1 year after treatment",
+      "phase": "post-treatment",
+      "event": "The patient's condition remained stable without signs of disease progression or recurrence.",
+      "src": {
+        "page": 1,
+        "quote": "She has reportedly lived for more than 1 year, without signs of disease progression or recurrence."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right anterior neck and right supraclavicular region",
+      "findings": "Three hypoechoic subcutaneous nodules, maximum size 9*7*9 mm, with irregular edges, irregular internal echoes, and intranodular blood flow.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Neck ultrasonography revealed the presence of three hypoechoic nodules with a maximum size of 9*7*9 mm subcutaneously, at the right anterior neck and the right supraclavicular, characterized by irregular edges, irregular internal echoes, and intranodular blood flow (Figures 1B–D)."
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right neck and bilateral neck lymph node regions",
+      "findings": "Increased subcutaneous soft-tissue mass in the right neck and multiple enlarged lymph nodes on both sides of the neck.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A preoperative enhanced computed tomography scan showed increased subcutaneous soft tissue mass in the right neck and multiple enlarged lymph nodes on both sides of the neck (Figures 2A–D)."
+      }
+    },
+    {
+      "modality": "Pre-operative computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "The neck enhanced computed tomography scans showed a general image of the neck and three nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Pre-operative computed tomography findings. The neck enhanced computed tomography scans we observed (A) a general image of the neck, and (B–D) features of three nodules."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration biopsy specimens from the nodules",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The histologic findings suggested thyroid cancer infiltration or metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "We performed a fine-needle aspiration biopsy of one of the nodules to explain the histopathology of the nodules. The histologic findings suggested thyroid cancer infiltration or metastasis"
+      }
+    },
+    {
+      "specimen": "Previously resected thyroid tissue",
+      "method": "Histopathological analysis",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid cancer, follicular variant.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The subsequent histopathological analysis revealed papillary thyroid cancer follicular variant (FVPTC)."
+      }
+    },
+    {
+      "specimen": "Subcutaneous nodules and resected cervical tissue",
+      "method": "Postoperative histopathological examination and microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Thyroid tissue was present in the latissimus muscle, while the subcutaneous nodules were considered infiltration or metastasis of FVPTC. Microscopic examination revealed atypical irregular follicular cells with ovoid nuclei, nuclear overlap, and nuclear grooves without papillary structures, with surrounding fibrous tissue reaction. No metastatic lymph node was observed.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology revealed the presence of thyroid tissue in the latissimus muscle, while the subcutaneous nodules were considered as infiltration or metastasis of FVPTC. Microscopic examination revealed atypical irregular follicular cells with ovoid nuclei, nuclear overlap, and nuclear grooves without papillary structures, as well as surrounding fibrous tissue reaction. However, no metastatic lymph node was observed."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the thyroglobulin was normal"
+      }
+    },
+    {
+      "test": "Thyroid autoantibody tests",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the thyroid autoantibody tests were negative"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right hemithyroidectomy with routine ipsilateral level VI lymph node dissection for thyroid nodules",
+      "dose_or_extent": "Right hemithyroidectomy and ipsilateral level VI lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment for thyroid nodules",
+      "src": {
+        "page": 1,
+        "quote": "Five years ago, in addition to the right hemithyroidectomy, she was treated in a local hospital for thyroid nodules with routine ipsilateral stage VI lymph node dissection."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine after the initial operation",
+      "dose_or_extent": "100 μg daily",
+      "sessions": "daily",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "After the operation, the patient took a daily dose of levothyroxine tablets (100 μg)."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right lateral neck dissection with wide excision of subcutaneous tumor tissue and residual thyroidectomy",
+      "dose_or_extent": "Right lateral levels III/IV neck dissection; excision of superficial subcutaneous cervical fascia and nodules, thyroid cartilage, superior margin of clavicle, bilateral sternocleidomastoid muscle layer, and anterior cervical fascia; residual thyroidectomy",
+      "sessions": "1",
+      "rationale": "Treatment of the subcutaneous tumor tissue and residual thyroid tissue after the preoperative workup suggested thyroid cancer infiltration or metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "right lateral (levels III/IV) neck dissection with wide excision of subcutaneous tumor tissue in addition to residual thyroidectomy was performed under general anesthesia."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine therapy after surgery",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "After surgery, the patient received radioactive iodine therapy and was regularly monitored."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine after recurrence surgery",
+      "dose_or_extent": "200 μg daily",
+      "sessions": "daily",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She continued with the daily levothyroxine tablets (200 μg) dose"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "The surgical operations were successfully performed, and the patient recovered well.",
+        "src": {
+          "page": 2,
+          "quote": "The surgical operations were successfully performed, and the patient recovered well."
+        }
+      },
+      {
+        "assessment": "Follow-up for more than 1 year",
+        "result": "No signs of disease progression or recurrence were reported.",
+        "src": {
+          "page": 1,
+          "quote": "She has reportedly lived for more than 1 year, without signs of disease progression or recurrence."
+        }
+      },
+      {
+        "assessment": "Current condition",
+        "result": "Condition was stable with no signs of disease progression.",
+        "src": {
+          "page": 2,
+          "quote": "her condition is currently stable, with no signs of disease progression."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "More than 1 year",
+      "src": {
+        "page": 1,
+        "quote": "She has reportedly lived for more than 1 year, without signs of disease progression or recurrence."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "The patient continued daily levothyroxine; tolerability was not otherwise reported.",
+      "src": {
+        "page": 2,
+        "quote": "She continued with the daily levothyroxine tablets (200 μg) dose and her condition is currently stable"
+      }
+    }
+  }
+}

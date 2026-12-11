@@ -1,0 +1,396 @@
+{
+  "case_id": "176",
+  "metadata": {
+    "subtype": "MTC,PTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "60 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Cervical ultrasound identified thyroid nodules, leading to endocrinology referral.",
+      "src": {
+        "page": 1,
+        "quote": "referred to an endocrinology consultation after the diagnosis of thyroid nodules during a cervical ultrasound scan"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound showed a left thyroid nodule and a suspicious supraclavicular lymph node; FNA cytology at another hospital suggested MTC with supraclavicular lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound examination of the neck showed a 22 mm (the largest dimension) solid nodule on the left thyroid lobe... Furthermore, a supraclavicular suspicious lymph node was also noticed. The patient underwent fine-needle aspiration (FNA) cytology in another hospital, which suggested the possibility of a MTC with supraclavicular lymph node metastasis."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative laboratory assessment",
+      "phase": "pre-treatment",
+      "event": "Serum calcitonin was elevated, with normal urinary normetanephrines and metanephrines; TSH, free T4, calcium, phosphorus, and parathyroid hormone were normal.",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcitonin was elevated (428.5 pg/mL; NL: <14.3 pg/mL), with normal urinary normetanephrines and metanephrines. Preoperative levels of TSH (1.90 mU/L) and free T4 (0.963 ng/dL) were normal... The patient also had a normal serum level of calcium, phosphorus, and parathyroid hormone."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with bilateral cervical lymph node dissection of levels II to VII was performed.",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy with bilateral cervical lymph node dissection (Levels II to VII) was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "The tumor was identified as mixed medullary-papillary carcinoma, with metastases from both components in cervical lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "A final diagnosis identified a mixed medullary-papillary carcinoma of the thyroid"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative adjuvant treatment",
+      "phase": "post-treatment",
+      "event": "The patient underwent ablative treatment with I131 because of the papillary component.",
+      "src": {
+        "page": 3,
+        "quote": "The patient accordingly underwent ablative treatment with I131."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative genetic assessment",
+      "phase": "post-treatment",
+      "event": "RET germline mutation analysis was performed to investigate MEN 2 and was negative.",
+      "src": {
+        "page": 3,
+        "quote": "a mutational analysis was performed to investigate the presence of RET germline mutations, which was negative."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One year after surgery",
+      "phase": "post-treatment",
+      "event": "Serum calcitonin remained normal and the patient was clinically well on thyroid hormone substitution therapy.",
+      "src": {
+        "page": 3,
+        "quote": "Serum levels of calcitonin returned back to normal after the surgical procedure and are currently (1 year and 2 months after) stable (calcitonin: 0.800 pg/mL; undetectable levels of thyroglobulin and of antithyroglobulin antibodies, with normal thyroid function). The patient is currently undergoing substitution therapy and is clinically well 1 year after surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound examination of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and supraclavicular region",
+      "findings": "A 22 mm solid nodule in the left thyroid lobe within a multinodular thyroid gland, with irregular margins and microcalcifications; a suspicious supraclavicular lymph node was also noticed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound examination of the neck showed a 22 mm (the largest dimension) solid nodule on the left thyroid lobe (on a multinodular thyroid gland), with irregular margins and microcalcifications. Furthermore, a supraclavicular suspicious lymph node was also noticed."
+      }
+    },
+    {
+      "modality": "Neck scan",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck and right lower cervical region",
+      "findings": "Lateral cervical emptying was observed, with some cervical lymph nodes having no pathological morpho-dimensional criteria. The largest node was 8 mm in the one-third lower-right carotid jugular chain, with evidence of an eccentric adipose hilum and Doppler flow.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "During a subsequent scan of the neck, signs of lateral cervical emptying were observed, with some cervical lymph nodes having no pathological morpho-dimensional criteria. The largest was 8 mm wide and was situated in the 1/3 lower-right carotid jugular chain, with evidence of an eccentric adipose hilum with Doppler flow"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule and supraclavicular lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suggested the possibility of medullary thyroid carcinoma with supraclavicular lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent fine-needle aspiration (FNA) cytology in another hospital, which suggested the possibility of a MTC with supraclavicular lymph node metastasis."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "The tumor measured 23 mm in greatest dimension and was composed of two intimately intermingled components. One component had papillary thyroid carcinoma characteristics, and the other had characteristics consistent with medullary thyroid carcinoma. Limited extrathyroidal extension was observed without involvement of striated muscle tissue. A 1 mm papillary microcarcinoma was present in the right lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "On microscopic examination, the tumor was determined to have the largest dimension of 23 mm and to be composed of two components which were intimately intermingled. The cells had PTC characteristics in one of these components... The other component showed characteristics which are consistent with MTC... Limited extrathyroidal extension was also observed, but with no involvement of striated muscle tissue. A 1 mm papillary microcarcinoma was concurrently observed in the right lobe."
+      }
+    },
+    {
+      "specimen": "Cervical lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Eight of ten isolated central lymph nodes and 12 of 38 left lymph nodes had metastases from both papillary and medullary components; the largest metastasis measured 20 mm. Vascular and lymphatic invasion were observed. Infiltrative pattern was present.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Lymph nodes: Metastases (from the medullary and papillary components) are observed in 12 of the 38 lymph nodes isolated on the left and 8 of the 10 in the central region; Size of the largest metastasis: 20 mm"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Strongly and uniformly positive in the papillary thyroid carcinoma component and negative in the medullary thyroid carcinoma component.",
+      "src": {
+        "page": 3,
+        "quote": "The cells had PTC characteristics in one of these components, with strongly and uniformly positive staining for thyroglobulin, while being negative for calcitonin."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Strong immunoreactivity in the medullary thyroid carcinoma component and negative in the papillary thyroid carcinoma component.",
+      "src": {
+        "page": 3,
+        "quote": "The other component showed characteristics which are consistent with MTC, namely a strong immunoreactivity to calcitonin, synaptophysin, chromogranin A, while being negative for thyroglobulin"
+      }
+    },
+    {
+      "marker": "Synaptophysin",
+      "examination_category": "Pathology",
+      "result": "Strong immunoreactivity in the medullary thyroid carcinoma component.",
+      "src": {
+        "page": 3,
+        "quote": "a strong immunoreactivity to calcitonin, synaptophysin, chromogranin A"
+      }
+    },
+    {
+      "marker": "Chromogranin A",
+      "examination_category": "Pathology",
+      "result": "Strong immunoreactivity in the medullary thyroid carcinoma component.",
+      "src": {
+        "page": 3,
+        "quote": "a strong immunoreactivity to calcitonin, synaptophysin, chromogranin A"
+      }
+    },
+    {
+      "test": "RET germline mutation analysis",
+      "examination_category": "Other",
+      "result": "Negative.",
+      "src": {
+        "page": 3,
+        "quote": "a mutational analysis was performed to investigate the presence of RET germline mutations, which was negative."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "428.5",
+      "unit": "pg/mL",
+      "interpretation": "Elevated; reference value <14.3 pg/mL.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcitonin was elevated (428.5 pg/mL; NL: <14.3 pg/mL)"
+      }
+    },
+    {
+      "test": "Urinary normetanephrines and metanephrines",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with normal urinary normetanephrines and metanephrines"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.90",
+      "unit": "mU/L",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative levels of TSH (1.90 mU/L) ... were normal"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.963",
+      "unit": "ng/dL",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative levels of TSH (1.90 mU/L) and free T4 (0.963 ng/dL) were normal"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient also had a normal serum level of calcium, phosphorus, and parathyroid hormone."
+      }
+    },
+    {
+      "test": "Serum phosphorus",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient also had a normal serum level of calcium, phosphorus, and parathyroid hormone."
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient also had a normal serum level of calcium, phosphorus, and parathyroid hormone."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Returned to normal after surgery; reported as stable 1 year and 2 months after surgery, with calcitonin 0.800 pg/mL.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Serum levels of calcitonin returned back to normal after the surgical procedure and are currently (1 year and 2 months after) stable (calcitonin: 0.800 pg/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "Undetectable during follow-up.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "stable (calcitonin: 0.800 pg/mL; undetectable levels of thyroglobulin and of antithyroglobulin antibodies"
+      }
+    },
+    {
+      "test": "Antithyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "Undetectable during follow-up.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "undetectable levels of thyroglobulin and of antithyroglobulin antibodies"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral cervical lymph node dissection.",
+      "dose_or_extent": "Bilateral cervical lymph node dissection, levels II to VII.",
+      "sessions": "1",
+      "rationale": "Surgery, including removal of the tumor and areas of lymphatic drainage, was described as the first-choice option for this tumor type.",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy with bilateral cervical lymph node dissection (Levels II to VII) was performed."
+      }
+    },
+    {
+      "type": "Radioactive iodine",
+      "detail": "Ablative treatment with I131.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Due to the papillary component.",
+      "src": {
+        "page": 3,
+        "quote": "The patient accordingly underwent ablative treatment with I131."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Thyroid hormone substitution therapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "ongoing",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient is currently undergoing substitution therapy"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Serum calcitonin",
+        "result": "Returned to normal after surgery and was stable 1 year and 2 months after surgery; calcitonin was 0.800 pg/mL.",
+        "src": {
+          "page": 3,
+          "quote": "Serum levels of calcitonin returned back to normal after the surgical procedure and are currently (1 year and 2 months after) stable (calcitonin: 0.800 pg/mL"
+        }
+      },
+      {
+        "assessment": "Thyroglobulin and antithyroglobulin antibodies",
+        "result": "Undetectable.",
+        "src": {
+          "page": 3,
+          "quote": "undetectable levels of thyroglobulin and of antithyroglobulin antibodies"
+        }
+      },
+      {
+        "assessment": "Clinical status",
+        "result": "Clinically well 1 year after surgery and receiving thyroid hormone substitution therapy.",
+        "src": {
+          "page": 3,
+          "quote": "The patient is currently undergoing substitution therapy and is clinically well 1 year after surgery."
+        }
+      },
+      {
+        "assessment": "Post-treatment neck scan",
+        "result": "No pathological morpho-dimensional criteria in some cervical lymph nodes; largest node 8 mm with an eccentric adipose hilum and Doppler flow.",
+        "src": {
+          "page": 3,
+          "quote": "some cervical lymph nodes having no pathological morpho-dimensional criteria. The largest was 8 mm wide ... with evidence of an eccentric adipose hilum with Doppler flow"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year and 2 months after surgery for reported laboratory stability; clinically well 1 year after surgery.",
+      "src": {
+        "page": 3,
+        "quote": "Serum levels of calcitonin returned back to normal after the surgical procedure and are currently (1 year and 2 months after) stable ... The patient is currently undergoing substitution therapy and is clinically well 1 year after surgery."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

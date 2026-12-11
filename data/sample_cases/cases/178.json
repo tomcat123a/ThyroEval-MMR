@@ -1,0 +1,315 @@
+{
+  "case_id": "178",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "72 years",
+    "sex": "male",
+    "licence": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY)."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "CT was performed for initial tumor staging and showed uptake in the left axilla and focal uptake in the left thyroid lobe; subsequent thyroid ultrasound identified a suspicious left thyroid nodule.",
+      "src": {
+        "page": 2,
+        "quote": "A 18F-fluoro-2-deoxy-D-glucose Positron Emission Tomography (18FDG-PET)/Computed Tomography (CT) scan was performed for initial tumor staging and revealed an uptake in the left axilla (site of the known lymph node lesion) and a focal uptake in the left thyroid lobe. The subsequent thyroid ultrasound (US) showed, in the medial third of the left thyroid lobe, an 8x8x7 mm markedly hypoechoic, solid, subcapsular nodule with irregular margins and microcalcifications"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial thyroid workup",
+      "phase": "pre-treatment",
+      "event": "FNAC of the thyroid nodule was consistent with papillary thyroid carcinoma, classified as TIR 5 under the Italian SIAPEC/IAP classification and category VI under Bethesda.",
+      "src": {
+        "page": 2,
+        "quote": "Given the suspicious US features and the 18FDG-PET uptake, a US-guided fine needle aspiration cytology (FNAC) was performed, being consistent with PTC (Tir 5 according to the Italian SIAPEC/IAP classification of thyroid cytology) and category VI according to the Bethesda System"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During follow-up before ablation",
+      "phase": "pre-treatment",
+      "event": "The malignant thyroid nodule showed a slight dimensional increase.",
+      "src": {
+        "page": 3,
+        "quote": "During the US follow-up exams, the malignant thyroid nodule showed a slight dimensional increase, reaching the size of 11x9x8 mm of maximum diameter."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After detection of slight nodule growth",
+      "phase": "pre-treatment",
+      "event": "Radiofrequency ablation was proposed and accepted because of the patient's age, performance status, overall clinical situation, and surgical risk.",
+      "src": {
+        "page": 3,
+        "quote": "Taking into consideration patient’s age, performance status, the overall clinical situation and surgical risk, a less invasive treatment approach was preferred, and after obtaining patient’s informed consent, a procedure of RFA of the malignant thyroid nodule was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Day of procedure",
+      "phase": "intra-operative",
+      "event": "Ultrasound-guided radiofrequency ablation of the malignant thyroid nodule was performed using a trans-isthmic approach and a 50 W maximum power setting.",
+      "src": {
+        "page": 3,
+        "quote": "The needle used RFA (needle used RFT-0710N RF, Medical Co.Ltd) was then inserted, using a trans-isthmic approach... For the RFA procedure, a maximum power of 50 Watts was used."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Immediately after the procedure",
+      "phase": "post-treatment",
+      "event": "Contrast-enhanced ultrasound showed that the ablated area was clearly wider than the edge of the previously assessed neoplasm; the patient was observed for approximately 6 hours and discharged home after cervical ultrasound showed no complications.",
+      "src": {
+        "page": 3,
+        "quote": "At the end of the procedure, before removing the needle, another CEUS examination was performed to assess the extension of the ablated area and compare it to the pre-treatment situation: the ablation proved ample and the ablated area was clearly wider than the edge of the previously assessed neoplasm... After the procedure, the observation period lasted about 6 hours... A last US exam of the anterior cervical region was performed to assess the absence of complications and then the patient was discharged home."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "1 month after RFA",
+      "phase": "post-treatment",
+      "event": "Ultrasound showed an oblong nodule measuring approximately 13 x 22 x 9 mm with a solid, slightly hypoechoic, slightly inhomogeneous echostructure and regular margins.",
+      "src": {
+        "page": 4,
+        "quote": "At the examination performed after 1 month, the nodule had an oblong shape, measured approximately 13 x 22 x 9 mm (respectively, transverse, lateral and antero-posterior diameters) (T x L x AP) and had a solid, hypoechoic, slightly inhomogeneous echostructure, with regular margins."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "3 months after RFA",
+      "phase": "post-treatment",
+      "event": "Ultrasound showed a slightly oblong nodule with substantially unchanged volume and dimensions of approximately 12 x 18 x 8 mm; CEUS showed a clearly avascular area.",
+      "src": {
+        "page": 4,
+        "quote": "In the control performed after 3 months, the nodule had a slightly oblong shape, with a substantially unchanged volume from the previous exam, with measurements of approximately 12 x 18 x 8 mm (T x L x AP). The nodule had a solid, slightly irregular and hypoechoic structure. CEUS assessed, the described area appeared clearly avascular."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "6 months after RFA",
+      "phase": "post-treatment",
+      "event": "The treated area was totally avascular and smaller, measuring approximately 8 x 12 x 6 mm; FNAC was repeated.",
+      "src": {
+        "page": 4,
+        "quote": "In the control performed after 6 months, the nodule had clearly reduced dimensions, always oblong in shape with dimensions of approximately 8 x 12 x 6 mm (T x L x AP)... When investigated by CEUS, the nodular area appeared to be totally avascular... During this evaluation, FNAC with thin needle (22 Gauge) was performed."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "12 months after RFA",
+      "phase": "post-treatment",
+      "event": "Only a small nodular area remained at the treatment site, approximately 4 mm, hypoechoic and homogeneous, without significant vascularization; no pathological cervical lymph nodes were found.",
+      "src": {
+        "page": 4,
+        "quote": "After 12 months, only a small nodular area in the site of the previous treatment was appreciable, with a maximum size of about 4 mm, hypoechoic, homogeneous, without significant neovascularization under ECD investigation. The nodule was in contact with the thyroid capsule that appeared slightly retracted, but seemed confined within the thyroid parenchyma, with no sign of extra-thyroidal extension. No pathological cervical lymph-nodes were found."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "2 years after diagnosis",
+      "phase": "post-treatment",
+      "event": "The patient was alive and well and substantially free of disease.",
+      "src": {
+        "page": 4,
+        "quote": "Nowadays, two years after the diagnosis of MCC and thyroid cancer, the patient is alive and well, substantially free of disease."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "18F-FDG-PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left axilla and left thyroid lobe",
+      "findings": "Uptake in the left axilla at the known lymph node lesion and focal uptake in the left thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A 18F-fluoro-2-deoxy-D-glucose Positron Emission Tomography (18FDG-PET)/Computed Tomography (CT) scan was performed for initial tumor staging and revealed an uptake in the left axilla (site of the known lymph node lesion) and a focal uptake in the left thyroid lobe."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe, medial third, para-isthmic region",
+      "findings": "8 x 8 x 7 mm markedly hypoechoic, solid, subcapsular nodule with irregular margins and microcalcifications; high-risk category according to the 2016 AACE/ACE/AME US classification system.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The subsequent thyroid ultrasound (US) showed, in the medial third of the left thyroid lobe, an 8x8x7 mm markedly hypoechoic, solid, subcapsular nodule with irregular margins and microcalcifications (high-risk category according to the 2016 AACE/ACE/AME US classification system)."
+      }
+    },
+    {
+      "modality": "Ultrasound with Echo Color Doppler and strain elastography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid nodule",
+      "findings": "Mainly endonodular vascularity with a scarcely vascularized central nucleus; the lesion appeared mainly rigid on strain elastography.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "At the Echo Color Doppler (ECD) investigation, vascularity was mainly endonodular; on strain elastosonography it appeared mainly rigid."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced ultrasound (CEUS)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid nodule",
+      "findings": "The nodule vascular micro-network appeared mainly endonodular, with a scarcely vascularized central nucleus.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The investigation was completed with the contrast-enhanced US (CEUS) (SonoVue Bracco, Milan) which allowed the complete visualization of the nodule vascular micro-network: it appeared mainly endonodular but irregular, with a scarcely vascularized central nucleus."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Left thyroid lobe treatment site",
+      "findings": "At 12 months, a small residual nodular area approximately 4 mm was hypoechoic and homogeneous without significant vascularization; it remained in contact with the thyroid capsule, which appeared slightly retracted, but was confined within the thyroid parenchyma without signs of extra-thyroidal extension.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 | Ultrasound features of the nodule before and after RFA. Before RFA (A), the nodule has a solid, irregular, hypoechoic structure, with slightly spiculated margins and microcalcifications. At control 12 months after RFA only a small nodule, hypoechoic and homogeneous area is appreciable (B); it is in contact with the thyroid capsule that appears slightly retracted but with no signs of extra-thyroidal extension."
+      }
+    },
+    {
+      "specimen": "Fine needle aspiration cytology of the left thyroid nodule before RFA",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Highly cellular sample with typical papillary architecture; thyrocytes showed irregular, large and clear nuclei. Diagnosis of papillary thyroid carcinoma, TIR5 according to the Italian SIAPEC-IAP classification of thyroid cytology.",
+      "src": {
+        "page": 2,
+        "quote": "FNAC before RFA, 4 μm-thick H&E stained sections from the cell-block show a highly cellular sample, with a typical papillary architecture; thyrocytes show irregular, large and clear nuclei. A diagnosis of Papillary Thyroid Carcinoma (TIR5 according to the Italian SIAPEC-IAP classification of thyroid cytology) was formulated."
+      }
+    },
+    {
+      "specimen": "Fine needle aspiration cytology of the treated thyroid nodule at 6 months",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Poorly cellular sample containing inflammatory cells, histiocytes and multinucleated cells, necrotic debris, fibrotic tissue, thick colloid, and scattered thyrocytes without significant nuclear atypia; compared with pre-RFA FNAC, cellularity was considerably reduced and typical signs of papillary carcinoma were absent.",
+      "src": {
+        "page": 4,
+        "quote": "The FNAC (both smears and cell-block) yielded a poorly cellular sample containing inflammatory cells (histiocytes and multinucleated cells), necrotic debris, fibrotic tissue, thick colloid and scattered thyrocytes, the latter showing no significant nuclear atypia (regular nuclear margins without groovings or pseudoinclusions). If compared with the pre-RFA procedure FNAC, cellularity was considerably reduced and the typical signs of papillary carcinoma were totally absent."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH and calcitonin levels were normal."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH and calcitonin levels were normal."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Radiofrequency thermal ablation",
+      "detail": "Ultrasound-guided RFA of the malignant left thyroid nodule using a trans-isthmic approach and the moving-shot technique.",
+      "dose_or_extent": "Maximum power 50 W; ablated area was clearly wider than the edge of the previously assessed neoplasm.",
+      "sessions": "1",
+      "rationale": "A less invasive treatment approach was preferred because of the patient's age, performance status, overall clinical situation, and surgical risk after slight dimensional growth of the nodule.",
+      "src": {
+        "page": 3,
+        "quote": "Taking into consideration patient’s age, performance status, the overall clinical situation and surgical risk, a less invasive treatment approach was preferred... For the RFA procedure, a maximum power of 50 Watts was used."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Ultrasound follow-up at 1 month",
+        "result": "Nodule measured approximately 13 x 22 x 9 mm, with a solid, slightly hypoechoic, slightly inhomogeneous echostructure and regular margins.",
+        "src": {
+          "page": 4,
+          "quote": "At the examination performed after 1 month, the nodule had an oblong shape, measured approximately 13 x 22 x 9 mm... and had a solid, hypoechoic, slightly inhomogeneous echostructure, with regular margins."
+        }
+      },
+      {
+        "assessment": "Ultrasound and CEUS follow-up at 3 months",
+        "result": "Nodule dimensions were approximately 12 x 18 x 8 mm with a substantially unchanged volume; the area appeared clearly avascular on CEUS.",
+        "src": {
+          "page": 4,
+          "quote": "In the control performed after 3 months, the nodule had a slightly oblong shape, with a substantially unchanged volume... CEUS assessed, the described area appeared clearly avascular."
+        }
+      },
+      {
+        "assessment": "Ultrasound and CEUS follow-up at 6 months",
+        "result": "Nodule dimensions decreased to approximately 8 x 12 x 6 mm; the nodular area was totally avascular on CEUS.",
+        "src": {
+          "page": 4,
+          "quote": "In the control performed after 6 months, the nodule had clearly reduced dimensions... approximately 8 x 12 x 6 mm... the nodular area appeared to be totally avascular"
+        }
+      },
+      {
+        "assessment": "FNAC at 6 months",
+        "result": "Poorly cellular sample with inflammatory and post-treatment changes; no significant nuclear atypia and no typical signs of papillary carcinoma.",
+        "src": {
+          "page": 4,
+          "quote": "The FNAC (both smears and cell-block) yielded a poorly cellular sample... showing no significant nuclear atypia... the typical signs of papillary carcinoma were totally absent."
+        }
+      },
+      {
+        "assessment": "Ultrasound follow-up at 12 months",
+        "result": "Only a small approximately 4 mm hypoechoic, homogeneous nodular area remained, without significant vascularization; no pathological cervical lymph nodes were found.",
+        "src": {
+          "page": 4,
+          "quote": "After 12 months, only a small nodular area... with a maximum size of about 4 mm, hypoechoic, homogeneous, without significant neovascularization... No pathological cervical lymph-nodes were found."
+        }
+      },
+      {
+        "assessment": "Clinical status at 2 years",
+        "result": "Patient was alive and well and substantially free of disease.",
+        "src": {
+          "page": 4,
+          "quote": "Nowadays, two years after the diagnosis of MCC and thyroid cancer, the patient is alive and well, substantially free of disease."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 years after diagnosis",
+      "src": {
+        "page": 4,
+        "quote": "Nowadays, two years after the diagnosis of MCC and thyroid cancer, the patient is alive and well, substantially free of disease."
+      }
+    },
+    "adverse_events": {
+      "value": "No complications were detected on the post-procedure cervical ultrasound.",
+      "src": {
+        "page": 3,
+        "quote": "A last US exam of the anterior cervical region was performed to assess the absence of complications and then the patient was discharged home."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The procedure was safely and effectively carried out; the patient was discharged home after approximately 6 hours of observation.",
+      "src": {
+        "page": 1,
+        "quote": "The procedure was safely and effectively carried out."
+      }
+    }
+  }
+}

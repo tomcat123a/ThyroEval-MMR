@@ -1,0 +1,242 @@
+{
+  "case_id": "250",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 45,
+    "sex": "male",
+    "licence": "not reported"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial consultation",
+      "phase": "pre-treatment",
+      "event": "Consulted for sinusitis; multiple palpable thyroid nodules were found on examination.",
+      "src": {
+        "page": 1,
+        "quote": "A 45-year-old male initially consulted because of sinusitis with multiple palpable thyroid nodules on examination."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial thyroid evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasound showed a 0.58 cm right solid mass, a 3.08 x 2.82 x 2.11 cm right ovoid cystic mass, and a 0.21 cm left ovoid cyst; thyroid function tests were normal.",
+      "src": {
+        "page": 1,
+        "quote": "On the right thyroid was a small 0.58 cm ovoid solid mass and a big 3.08 x 2.82 x 2.11 cm ovoid cystic mass ... On the left thyroid was a small 0.21 cm ovoid cyst. Thyroid function tests were normal"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Follow-up at 19 months",
+      "phase": "pre-treatment",
+      "event": "The right cystic mass initially decreased in size, then increased in size at 19 months and appeared as a well-defined cyst without vascularity or calcifications.",
+      "src": {
+        "page": 1,
+        "quote": "On follow up, the cystic mass decreased in size until 19 months when the ovoid cyst seen on the right thyroid increased in size by about 2% and now appeared as a well-defined cyst with no vascularity or calcifications."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At 19 months",
+      "phase": "pre-treatment",
+      "event": "Fine needle aspiration biopsy revealed blood and colloid; right thyroidectomy was then performed, and the surgical specimens were sent for frozen and permanent sections.",
+      "src": {
+        "page": 1,
+        "quote": "At this time, fine needle aspiration biopsy was done revealing blood and colloid. He underwent right thyroidectomy and the specimens were sent for both frozen and permanent sections."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Thyroidectomy was performed; histopathology demonstrated papillary thyroid carcinoma in a cystic lesion.",
+      "src": {
+        "page": 1,
+        "quote": "We report a case of a PTC presenting with a purely cystic appearance, diagnosed only after surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After right thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Completion thyroidectomy was performed; histopathology of the left thyroid showed nodular goiter with interstitial fibrosis.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent completion thyroidectomy, and the histopathology results of the left thyroid showed nodular goiter with interstitial fibrosis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "One week after radioactive iodine therapy",
+      "phase": "post-treatment",
+      "event": "Whole-body scan showed no evidence of radioavid foci aside from the thyroid bed.",
+      "src": {
+        "page": 3,
+        "quote": "Whole body scan taken 1 week after radiation therapy revealed no evidence of radioavid foci aside from the thyroid bed"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right and left thyroid",
+      "findings": "A 0.58 cm solid mass in the right thyroid; a 3.08 x 2.82 x 2.11 cm ovoid cystic mass in the right thyroid; and a 0.21 cm ovoid cyst in the left thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (A) Ultrasound shows a 0.58 cm solid mass (red arrow); (B) shows a 3.08 x 2.82 x 2.11 cm ovoid cystic mass (yellow arrow) both located at the right thyroid lobe; (C) shows a 0.21 cm ovoid cyst (black arrow) at left thyroid lobe."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid cyst",
+      "findings": "At follow-up, the cyst appeared well-defined, with no vascularity or calcifications.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The ovoid cyst seen on the right thyroid increased in size by about 2% and now appeared as a well-defined cyst with no vascularity or calcifications."
+      }
+    },
+    {
+      "specimen": "Right thyroid nodule/cystic lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bloody and colloid material.",
+      "src": {
+        "page": 1,
+        "quote": "Fine needle aspiration biopsy was done revealing bloody and colloid."
+      }
+    },
+    {
+      "specimen": "0.5 cm solid thyroid nodule",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillae with fibrovascular cores; cuboidal cells with finely dispersed optically clear chromatin, occasional overlapping nuclei, nuclear grooves, and occasional pseudoinclusions.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. 0.5 cm solid nodule seen on ultrasound. (A) Black arrows show papillae with fibrovascular cores (H&E, 40x); (B) Red arrows show cuboidal cells with overlapping nuclei (H&E, 100x)."
+      }
+    },
+    {
+      "specimen": "Cystic thyroid mass",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The cystic cavity was surrounded by variable-sized dilated follicles flattened to hyperplastic epithelium forming papillae projecting into the lumen. The nuclei showed occasional optical clearing, with no extensive infiltration by lymphocytes or macrophages; the follicles had abundant colloid material.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. 3.08 x 2.82 x 2.11 cm ovoid cystic mass on ultrasound. (A) Black arrows show papillae formation (H&E, 40x); (B) On higher magnification (H&E, 400x), yellow arrows show clear or empty nucleus commonly termed as 'Orphan Annie Eye.'"
+      }
+    },
+    {
+      "specimen": "Cystic thyroid lesion",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma in a cystic lesion, with architectural and nuclear features favoring classic PTC over follicular variant PTC.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "It was eventually diagnosed to be classic PTC appearing in a cystic lesion. Moreover, because the architectural characteristics of the cystic lesions had papillae, classic PTC was favored more than FVPTC."
+      }
+    },
+    {
+      "specimen": "Left thyroid",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Nodular goiter with interstitial fibrosis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathology results of the left thyroid showed nodular goiter with interstitial fibrosis."
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Diffuse membranous staining of tumor cells; positive staining was seen within the plasma membrane.",
+      "src": {
+        "page": 2,
+        "quote": "The HBME-1 immunostain showed a diffuse membranous staining of the tumor cells"
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal thyroid function.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid function tests were normal"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Thyroidectomy followed by completion thyroidectomy.",
+      "dose_or_extent": "Right thyroidectomy.",
+      "sessions": "not reported",
+      "rationale": "The lesion was diagnosed as papillary thyroid carcinoma after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent completion thyroidectomy"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "High-dose radioactive iodine therapy.",
+      "dose_or_extent": "High dose; numerical dose not reported.",
+      "sessions": "not reported",
+      "rationale": "Postoperative radioactive iodine therapy was administered as part of management.",
+      "src": {
+        "page": 3,
+        "quote": "post operation, the patient received high dose radioactive iodine therapy."
+      }
+    },
+    {
+      "type": "Hormone therapy",
+      "detail": "Levothyroxine suppression therapy was started at baseline and continued as lifelong therapy.",
+      "dose_or_extent": "Dose not reported.",
+      "sessions": "not reported",
+      "rationale": "Levothyroxine suppression therapy was started at baseline and lifelong suppression therapy was included in subsequent management.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid function tests were normal, and patient was started on levothyroxine suppression therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Whole-body scan one week after radioactive iodine therapy",
+        "result": "No evidence of radioavid foci aside from the thyroid bed.",
+        "src": {
+          "page": 3,
+          "quote": "Whole body scan taken 1 week after radiation therapy revealed no evidence of radioavid foci aside from the thyroid bed"
+        }
+      },
+      {
+        "assessment": "Disease categorization after postoperative evaluation",
+        "result": "Categorized as Stage 2 (T2N0M0).",
+        "src": {
+          "page": 3,
+          "quote": "patient was categorized as Stage 2 (T2N0M0)."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "case_id": "314",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2016",
+    "country": "Ukraine",
+    "age": 46,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial ultrasound evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasound follow-up of multinodular goiter identified a suspicious 7 mm thyroid nodule.",
+      "src": {
+        "page": 2,
+        "quote": "On an ultrasound done for follow-up of her multinodular goiter, there was a suspicious nodule of 7 mm"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic evaluation",
+      "phase": "pre-treatment",
+      "event": "Biopsy of the suspicious thyroid nodule was consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "with biopsy consistent with papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial surgery",
+      "phase": "pre-treatment",
+      "event": "Left thyroid lobectomy was performed; the tumor had positive margins and no lymphatic or vascular invasion.",
+      "src": {
+        "page": 2,
+        "quote": "Left thyroid lobectomy showed that her tumor had positive margins with no lymphatic or vascular invasion."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "8 months after left lobectomy",
+      "phase": "pre-treatment",
+      "event": "Completion thyroidectomy showed two additional foci of 2 and 1 mm of papillary carcinoma in the right lobe with clear margins.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent completion thyroidectomy 8 months later, which showed two additional foci of 2 and 1 mm of papillary carcinoma in the right lobe, with clear margins."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After completion thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Thyroglobulin began rising without stimulation to 6 and 8 from previous values of 1 on both prior measurements.",
+      "src": {
+        "page": 2,
+        "quote": "She initially did not have any RAI therapy, but her Tg started to rise without stimulation to 6 and 8 from previous values of 1 for both cases"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Subsequent biopsy of the left thyroid bed nodule",
+      "phase": "pre-treatment",
+      "event": "A biopsy of a left thyroid-bed nodule returned positive, and modified neck dissection showed metastases in 4 of 12 lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "A subsequent biopsy of a left thyroid bed nodule returned positive. Modified neck dissection was performed and histology showed metastases in 4 of 12 lymph nodes."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After modified neck dissection",
+      "phase": "post-treatment",
+      "event": "The patient received 100 mCi radioiodine; the 7-day post-treatment whole-body scan showed thyroid-bed activity without distant metastases.",
+      "src": {
+        "page": 2,
+        "quote": "She was then treated with 100 mCi of radioactive iodine (RAI) followed by a whole body scan 7 days later. The 7-day posttreatment whole body scan showed some activity in the thyroid bed but no evidence of distant metastases."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One year after neck exploration",
+      "phase": "post-treatment",
+      "event": "Ultrasound showed two hypoechoic nodules measuring 10 mm and 4 mm in the left thyroid bed; biopsy of both was positive for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "One year after her third surgery (the neck exploration), ultrasound in the left thyroid bed showed two hypoechoic nodules of 10 mm and 4 mm. Biopsy of both nodules was again positive for papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "One month before second biopsy",
+      "phase": "pre-treatment",
+      "event": "TSH was 11.2 and thyroglobulin was 0.9 ng/mL; thyroxine was increased.",
+      "src": {
+        "page": 2,
+        "quote": "One month before biopsy TSH was 11.2 and Tg was 0.9 ng/mL, at which point her thyroxine was increased."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "At the time of second biopsy",
+      "phase": "intra-operative",
+      "event": "Thyroglobulin was ordered around the biopsy and was 39 ng/mL three days afterward.",
+      "src": {
+        "page": 2,
+        "quote": "Another Tg was ordered around the time of biopsy and by chance was done after biopsy by the patient. To our surprise her thyroglobulin increased to 39 ng/mL, 3 days after biopsy"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "6 days after second biopsy",
+      "phase": "post-treatment",
+      "event": "Thyroglobulin was 10.3 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Tg was repeated six days later and had been almost 10.3 ng/mL"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "3 weeks after second biopsy",
+      "phase": "post-treatment",
+      "event": "Second neck exploration showed four nodes positive for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Her second neck exploration occurred 3 weeks after second biopsy that also showed four nodes positive for papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "After second neck exploration",
+      "phase": "post-treatment",
+      "event": "The patient received 150 mCi radioiodine, followed one week later by a whole-body scan showing no residual thyroid-bed activity or functioning thyroid metastases.",
+      "src": {
+        "page": 2,
+        "quote": "She then had 150 mCi MBq of RAI followed by a whole body scan a week later, which showed neither residual activity in the thyroid bed nor evidence of functioning thyroid metastases."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "One year after second neck exploration",
+      "phase": "post-treatment",
+      "event": "The first two follow-up neck ultrasounds after the second neck excision did not show suspicious findings.",
+      "src": {
+        "page": 2,
+        "quote": "Her last two thyroid ultrasounds were after second neck node excision, both of which did not demonstrate any suspicious findings."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "Two years after second biopsy",
+      "phase": "post-treatment",
+      "event": "Thyroglobulin became undetectable, thyroglobulin antibody remained undetectable, recent thyroglobulin was less than 0.1 ng/mL, and TSH was 0.03.",
+      "src": {
+        "page": 2,
+        "quote": "One year after her second neck exploration, for the first time she had undetectable Tg and Tg antibody. Her most recent Tg was <0.1 ng/mL and TSH was 0.03 two years after biopsy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Suspicious 7 mm thyroid nodule identified during follow-up of multinodular goiter.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On an ultrasound done for follow-up of her multinodular goiter, there was a suspicious nodule of 7 mm"
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid bed",
+      "findings": "Two hypoechoic nodules measuring 10 mm and 4 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "ultrasound in the left thyroid bed showed two hypoechoic nodules of 10 mm and 4 mm."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck and thyroid bed",
+      "findings": "The last two follow-up ultrasounds after second neck node excision did not demonstrate any suspicious findings.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Her last two thyroid ultrasounds were after second neck node excision, both of which did not demonstrate any suspicious findings."
+      }
+    },
+    {
+      "modality": "Whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed and distant sites",
+      "findings": "Seven days after 100 mCi radioiodine, there was some activity in the thyroid bed but no evidence of distant metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The 7-day posttreatment whole body scan showed some activity in the thyroid bed but no evidence of distant metastases."
+      }
+    },
+    {
+      "modality": "Whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed and metastatic sites",
+      "findings": "One week after 150 mCi radioiodine, there was neither residual activity in the thyroid bed nor evidence of functioning thyroid metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a whole body scan a week later, which showed neither residual activity in the thyroid bed nor evidence of functioning thyroid metastases."
+      }
+    },
+    {
+      "specimen": "Suspicious 7 mm thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Biopsy consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "there was a suspicious nodule of 7 mm, with biopsy consistent with papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Left thyroid-bed nodules",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Biopsy of both nodules was positive for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Biopsy of both nodules was again positive for papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobectomy",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Tumor had positive margins with no lymphatic or vascular invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Left thyroid lobectomy showed that her tumor had positive margins with no lymphatic or vascular invasion."
+      }
+    },
+    {
+      "specimen": "Completion thyroidectomy",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Two additional foci of 2 and 1 mm of conventional papillary carcinoma in the right lobe with clear margins and enlarged nuclei.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The subsequent completion thyroidectomy 8 months later, which showed two additional foci of 2 and 1 mm of papillary carcinoma in the right lobe, with clear margins. Histology report revealed conventional papillary carcinoma with enlarged nuclei."
+      }
+    },
+    {
+      "specimen": "Modified neck dissection",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Metastases in 4 of 12 lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "histology showed metastases in 4 of 12 lymph nodes."
+      }
+    },
+    {
+      "specimen": "Second neck exploration",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Four nodes positive for papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "second neck exploration occurred 3 weeks after second biopsy that also showed four nodes positive for papillary thyroid carcinoma."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 1,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TABLE 1: Summary of thyroglobulin levels and thyroglobulin antibodies in patient discussed (day zero is biopsy date). Tg: thyroglobulin in ng/mL; Tg-Ab: thyroglobulin antibody. After total thyroidectomy: 4 yr 1; Tg 1"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 6,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "After total thyroidectomy: 3 yr; Tg 6"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 7,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "After total thyroidectomy: 3 yr; Tg 7"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 8,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "After total thyroidectomy: 3 yr; Tg 8"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 6,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "After neck dissection: 1 yr; Tg 6"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 0.9,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "After RAI: 30 days; Tg 0.9 (one year after RAI ablation)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 39,
+      "unit": "ng/mL",
+      "interpretation": "Marked increase after biopsy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Day 3; Tg 39"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 10.3,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Day 6; Tg 10.3"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 0.9,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Day 42; Tg 0.9"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "ng/mL",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Day 365; Tg <0.1"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "ng/mL",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Day 730; Tg <0.1"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<10",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Tg-Ab <10"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 11.2,
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "One month before biopsy TSH was 11.2"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.03,
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH was 0.03 two years after biopsy."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy",
+      "dose_or_extent": "Left thyroid lobectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Left thyroid lobectomy showed that her tumor had positive margins"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Completion thyroidectomy",
+      "dose_or_extent": "Completion thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She underwent completion thyroidectomy 8 months later"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Modified neck dissection",
+      "dose_or_extent": "Modified neck dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Modified neck dissection was performed"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioactive iodine treatment",
+      "dose_or_extent": "100 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She was then treated with 100 mCi of radioactive iodine (RAI)"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Second neck exploration",
+      "dose_or_extent": "Neck exploration",
+      "sessions": "1",
+      "rationale": "Four nodes were positive for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Her second neck exploration occurred 3 weeks after second biopsy that also showed four nodes positive for papillary thyroid carcinoma."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Second radioactive iodine treatment",
+      "dose_or_extent": "150 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She then had 150 mCi MBq of RAI"
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Thyroxine replacement and dose increase",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "TSH was 11.2 one month before biopsy.",
+      "src": {
+        "page": 2,
+        "quote": "at which point her thyroxine was increased."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Thyroglobulin after biopsy",
+        "result": "Thyroglobulin increased to 39 ng/mL three days after biopsy, decreased to 10.3 ng/mL six days later, and returned to 0.9 ng/mL six weeks after the biopsy.",
+        "src": {
+          "page": 2,
+          "quote": "her thyroglobulin increased to 39 ng/mL, 3 days after biopsy... Tg was repeated six days later and had been almost 10.3 ng/mL and rapidly came back down to 0.9 ng/mL six weeks after"
+        }
+      },
+      {
+        "assessment": "Follow-up neck ultrasound",
+        "result": "The last two thyroid ultrasounds after second neck node excision did not demonstrate any suspicious findings.",
+        "src": {
+          "page": 2,
+          "quote": "Her last two thyroid ultrasounds were after second neck node excision, both of which did not demonstrate any suspicious findings."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin and thyroglobulin antibody at follow-up",
+        "result": "Both thyroglobulin and thyroglobulin antibody became undetectable; most recent thyroglobulin was less than 0.1 ng/mL.",
+        "src": {
+          "page": 2,
+          "quote": "for the first time she had undetectable Tg and Tg antibody. Her most recent Tg was <0.1 ng/mL"
+        }
+      },
+      {
+        "assessment": "Disease imaging after second radioiodine treatment",
+        "result": "No residual thyroid-bed activity or functioning thyroid metastases were seen.",
+        "src": {
+          "page": 2,
+          "quote": "showed neither residual activity in the thyroid bed nor evidence of functioning thyroid metastases."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Two years after biopsy",
+      "src": {
+        "page": 2,
+        "quote": "TSH was 0.03 two years after biopsy."
+      }
+    },
+    "adverse_events": {
+      "value": "Transient marked increase in thyroglobulin after biopsy",
+      "src": {
+        "page": 2,
+        "quote": "her thyroglobulin increased to 39 ng/mL, 3 days after biopsy"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

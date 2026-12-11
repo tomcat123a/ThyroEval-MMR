@@ -1,0 +1,285 @@
+{
+  "case_id": "091",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "64 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "10 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Long-standing thyroid swelling was present.",
+      "src": {
+        "page": 1,
+        "quote": "with a complaint of long-standing thyroid swelling for 10 years."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "1 month before presentation",
+      "phase": "pre-treatment",
+      "event": "The thyroid swelling rapidly increased in size and the patient developed a change in voice.",
+      "src": {
+        "page": 1,
+        "quote": "There was a history of the rapid increase in size and change in voice in 1 month."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before presentation",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology performed at another tertiary hospital was reported as atypia of undetermined significance, Bethesda category III.",
+      "src": {
+        "page": 2,
+        "quote": "She already had a fine needle aspiration cytology report from another tertiary hospital where it was reported as Atypia of Undetermined Significance (AUS- Bethesda category III)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "High-resolution ultrasonography of the neck showed a large solid mass in the left lobe of the thyroid without calcification or lymph node involvement.",
+      "src": {
+        "page": 2,
+        "quote": "High-resolution Ultrasonography of the neck was done which findings were of a large solid mass in the left lobe of the thyroid. No calcifications or lymph node involvement was seen."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After initial workup",
+      "phase": "pre-treatment",
+      "event": "Left hemithyroidectomy was planned.",
+      "src": {
+        "page": 2,
+        "quote": "Based on these findings left hemithyroidectomy was planned."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After left hemithyroidectomy",
+      "phase": "post-treatment",
+      "event": "A left hemithyroidectomy specimen was received for histopathological examination.",
+      "src": {
+        "page": 2,
+        "quote": "Grossly, the left hemithyroidectomy specimen was received in the histopathology section"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "1 month after surgery",
+      "phase": "post-treatment",
+      "event": "The patient developed multiple left cervical swellings ranging from 1 to 3 cm, and FNAC of one enlarged cervical swelling was performed.",
+      "src": {
+        "page": 2,
+        "quote": "One month after surgery the patient presented with multiple swellings on the left side of the neck ranging in size from 1 to 3 cm. FNAC was done from one of the enlarged cervical swellings"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After FNAC and immunohistochemistry",
+      "phase": "post-treatment",
+      "event": "A final diagnosis of spindle cell variant of papillary thyroid carcinoma with lymph node metastasis was made, and the patient was referred to a higher oncology center.",
+      "src": {
+        "page": 2,
+        "quote": "Thus, a final diagnosis of a spindle cell variant of Papillary carcinoma thyroid with lymph node metastasis was made. The patient was referred to a higher Oncology center for further management and follow-up."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "High-resolution ultrasonography of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "Large solid mass in the left lobe of the thyroid; no calcifications or lymph node involvement were seen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "High-resolution Ultrasonography of the neck was done which findings were of a large solid mass in the left lobe of the thyroid. No calcifications or lymph node involvement was seen."
+      }
+    },
+    {
+      "specimen": "Thyroid swelling",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypia of undetermined significance, Bethesda category III.",
+      "src": {
+        "page": 2,
+        "quote": "She already had a fine needle aspiration cytology report from another tertiary hospital where it was reported as Atypia of Undetermined Significance (AUS- Bethesda category III)."
+      }
+    },
+    {
+      "specimen": "Enlarged cervical swelling",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Moderately cellular smears comprising spindle cells in fascicles, loosely cohesive aggregates and isolated singly lying cells; elongated nuclei with mildly irregular margins, granular chromatin and scant cytoplasm; a few cells showed characteristic intranuclear inclusions.",
+      "src": {
+        "page": 2,
+        "quote": "FNAC was done from one of the enlarged cervical swellings which revealed moderately cellular smears comprising spindle cells in fascicles, loosely cohesive aggregates and isolated singly lying cells. These cells showed elongated nuclei with mildly irregular margins, granular chromatin, and scant cytoplasm. Few cells showed characteristic intranuclear inclusions"
+      }
+    },
+    {
+      "specimen": "Left hemithyroidectomy specimen",
+      "method": "Gross and microscopic histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Specimen measured 10 × 7 × 6 cm. The external surface was irregular and lobulated. The cut surface showed a large, solid, grey-white, circumscribed area measuring 5.5 × 5.5 × 3.5 cm. The tumor was a well-circumscribed spindle cell lesion with areas of infiltration and entrapment of colloid-filled thyroid follicles. It was composed of spindle cells in fascicles with irregular eosinophilic acellular areas, minimal pleomorphism, elongated nuclei, indistinct nucleoli and scanty cytoplasm. Few spindle cells showed intranuclear vacuoles/inclusions, and occasional atypical mitotic figures were noted. Focal calcification, cholesterol clefts, variable-sized colloid-filled follicles, colloid lakes and mild to moderate nonspecific inflammation were present.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopically, multiple sections taken from the thyroid showed a well-circumscribed spindle cell lesion with areas of infiltration and entrapment of colloid-filled thyroid follicles. The circumscribed tumor was composed of spindle cells in fascicles with irregular eosinophilic acellular areas. The tumor cells showed minimal pleomorphism with elongated nuclei, indistinct nucleoli, and scanty cytoplasm. Few spindle cells showed intranuclear vacuoles/inclusions. Occasionally atypical mitotic figures were noted"
+      }
+    },
+    {
+      "specimen": "Thyroid specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A well-circumscribed solid grey-white lesion with thyroid tissue and a few cysts at the periphery; spindle cell proliferation with few thyroid follicles.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1: (a) Gross image of thyroid specimen showing well circumscribed solid, gray white lesion with thyroid tissue and few cysts seen at the periphery (b) Photomicrograph showing proliferation of spindle cells with few thyroid follicles"
+      }
+    },
+    {
+      "specimen": "Thyroid specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Spindle cells arranged in fascicles with a single entrapped thyroid follicle filled with colloid; mild pleomorphism with an atypical mitotic figure.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1: (c) High power view showing interlacing fascicles of spindle cells with single entrapped thyroid follicle in the centre filled with colloid (H and E × 400) (d) Spindle cells showing mild pleomorphism with atypical mitotic figure (arrow)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "IHC evaluation of histopathology slides showed thyroglobulin positivity"
+      }
+    },
+    {
+      "marker": "Keratin",
+      "examination_category": "Pathology",
+      "result": "Focally positive",
+      "src": {
+        "page": 2,
+        "quote": "focal keratin positivity"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Diffuse positive",
+      "src": {
+        "page": 2,
+        "quote": "and diffuse CK19 positivity"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "whereas negative for calcitonin"
+      }
+    },
+    {
+      "marker": "SMA",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "SMA, and CD34"
+      }
+    },
+    {
+      "marker": "CD34",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "whereas negative for calcitonin, SMA, and CD34"
+      }
+    },
+    {
+      "test": "Hematological parameters",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Her hematological parameters and thyroid profile were within normal limits."
+      }
+    },
+    {
+      "test": "Thyroid profile",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Her hematological parameters and thyroid profile were within normal limits."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left hemithyroidectomy",
+      "dose_or_extent": "Left hemithyroidectomy",
+      "sessions": "not reported",
+      "rationale": "Based on the ultrasound findings of a large solid mass in the left thyroid lobe without calcification or lymph node involvement.",
+      "src": {
+        "page": 2,
+        "quote": "Based on these findings left hemithyroidectomy was planned."
+      }
+    },
+    {
+      "type": "Referral",
+      "detail": "Referral to a higher oncology center for further management and follow-up",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was referred to a higher Oncology center for further management and follow-up."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative cervical swellings",
+        "result": "One month after surgery, multiple left-sided cervical swellings measuring 1 to 3 cm were reported; FNAC and immunohistochemistry supported spindle cell variant of papillary thyroid carcinoma with lymph node metastasis.",
+        "src": {
+          "page": 2,
+          "quote": "One month after surgery the patient presented with multiple swellings on the left side of the neck ranging in size from 1 to 3 cm... Thus, a final diagnosis of a spindle cell variant of Papillary carcinoma thyroid with lymph node metastasis was made."
+        }
+      },
+      {
+        "assessment": "Subsequent management",
+        "result": "Referred to a higher oncology center for further management and follow-up.",
+        "src": {
+          "page": 2,
+          "quote": "The patient was referred to a higher Oncology center for further management and follow-up."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

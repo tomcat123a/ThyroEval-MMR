@@ -1,0 +1,297 @@
+{
+  "case_id": "294",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": 52,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC BY 3.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Admission",
+      "phase": "pre-treatment",
+      "event": "Presented to the emergency department with progressive neurological symptoms, back pain, paresthesias, and urinary incontinence.",
+      "src": {
+        "page": 1,
+        "quote": "A 52-year-old woman with history of hypertension presented to the emergency department with a two-month history of ataxia, mid-thoracic back pain, and paresthesias in the distal lower extremities bilaterally. She reported that her symptoms had become progressively worse over the past two weeks, and she began experiencing urinary incontinence one week prior to admission."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "CT and MRI of the thoracic and lumbar spine identified a 4 cm lytic T7 lesion with spinal cord mass effect; a nuclear bone scan displayed lesions of the T6 and T7 vertebral bodies, with no other lesions in the spine or other parts of the skeletal system.",
+      "src": {
+        "page": 1,
+        "quote": "Computed tomography (CT) and magnetic resonance imaging (MRI) scans of the thoracic and lumbar spine showed a 4 cm lytic lesion of the T7 vertebral body producing a mass effect on the spinal cord. Imaging of the lumbar spine did not show any evidence of metastatic disease."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative period",
+      "phase": "pre-treatment",
+      "event": "Received intravenous corticosteroids for spinal cord edema.",
+      "src": {
+        "page": 5,
+        "quote": "Given the acute neurological decline, the patient was placed on intravenous (IV) corticosteroids to reduce edema of the spinal cord."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": "Underwent decompression and stabilization with a right lateral extracavitary approach, T6-T7 laminectomies, resection of a highly vascular mass, right T7 nerve-root removal, expandable interbody cage placement, allograft, and posterior instrumentation.",
+      "src": {
+        "page": 5,
+        "quote": "A lateral extracavitary approach from the right side was used, and stereotactic guidance aided the placement of pedicle screws from T4 through T10, excluding T7. Laminectomies of T6 and T7 revealed a highly vascular mass displacing the spinal cord posteriorly and to the left. The mass was resected in a piecemeal fashion, and complete vertebrectomies were achieved. The right T7 nerve root was removed to facilitate placement of an expandable interbody cage filled with allograft from T6 to T8."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Neurological examination improved, lower-extremity strength returned to 5/5 bilaterally, back pain decreased, and the Foley catheter was removed on postoperative day 2.",
+      "src": {
+        "page": 6,
+        "quote": "Postoperatively, the patient’s neurological exam results showed improvement with motor strength improving to 5/5 in the bilateral lower extremities, and she reported a reduction in back pain. The Foley catheter was removed on postoperative day 2"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative diagnostic confirmation",
+      "phase": "post-treatment",
+      "event": "Pathology confirmed papillary thyroid carcinoma; otolaryngology and radiation oncology consultations confirmed a thyroid neoplasm on CT soft tissue of the neck.",
+      "src": {
+        "page": 6,
+        "quote": "Once the pathology consultant confirmed the diagnosis as PTC, an otolaryngologist and radiation oncologist were consulted for further treatment of the thyroid neoplasm, which was confirmed on CT soft tissue of the neck."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After hospital discharge",
+      "phase": "post-treatment",
+      "event": "Was discharged from the hospital but did not follow up with the neurosurgery clinic because the patient had a health care plan outside the hospital's network.",
+      "src": {
+        "page": 6,
+        "quote": "The patient was discharged from the hospital. After the patient was discharged from the hospital, the patient did not follow up with the neurosurgery clinic due to having a health care plan that was outside of the hospital’s network."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT) of the thoracic spine",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thoracic spine, primarily T7",
+      "findings": "A lytic bone lesion primarily involving the T7 vertebra with some extension cranially into T6 and mild caudal extension into the superior endplate of T8.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Sagittal CT of the thoracic spine. Sagittal computed tomography (CT) of the thoracic spine demonstrating a lytic bone lesion primarily involving T7 vertebra with some extension cranially into T6 and mild caudal extension into the superior endplate of T8."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) of the thoracic spine",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "T7 vertebra",
+      "findings": "Lytic bone lesion at the level of T7.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: Axial CT of T7. Axial thoracic spine computed tomography (CT) demonstrating a lytic bone lesion at the level of T7."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) of the thoracic and lumbar spine",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "T7 vertebral body and lumbar spine",
+      "findings": "A 4 cm lytic lesion of the T7 vertebral body producing mass effect on the spinal cord; lumbar spine imaging showed no evidence of metastatic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Computed tomography (CT) and magnetic resonance imaging (MRI) scans of the thoracic and lumbar spine showed a 4 cm lytic lesion of the T7 vertebral body producing a mass effect on the spinal cord. Imaging of the lumbar spine did not show any evidence of metastatic disease."
+      }
+    },
+    {
+      "modality": "Nuclear bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "T6 and T7 vertebral bodies and skeletal system",
+      "findings": "Lesions of the T6 and T7 vertebral bodies; no other lesions were present in the spine or other parts of the skeletal system.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A nuclear bone scan displayed lesions of T6 and T7 vertebral bodies and no other lesions were present in the spine or other parts of the skeletal system."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI), sagittal T1-weighted with contrast",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "T7 vertebral body and thoracic spine",
+      "findings": "Homogeneously enhancing mass lesion in the T7 vertebral body invading superiorly and inferiorly into the intervertebral discs.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3: Sagittal T1 weighted MRI of thoracic spine with contrast. Sagittal T1 weighted magnetic resonance imaging (MRI) of the thoracic spine with contrast demonstrating a homogeneously enhancing mass lesion in the T7 vertebral body invading superiorly and inferiorly into the intervertebral discs."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI), axial T1-weighted with contrast",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "T7 vertebral body and spinal canal",
+      "findings": "Mass extending into the right pedicle, invading the spinal canal, and displacing the spinal cord to the left.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 4: Axial T1 weighted MRI of the thoracic spine with contrast. Axial T1 weighted magnetic resonance imaging (MRI) of the thoracic spine with contrast at the level of T7 vertebral body shows the mass extending into the right pedicle, invading into the spinal canal, and displacing the spinal cord to the left."
+      }
+    },
+    {
+      "modality": "CT of the chest, abdomen, and pelvis",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest, abdomen, and pelvis",
+      "findings": "No other lesions were identified; CT scans of the chest, abdomen, and pelvis were negative for other metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "CT scans of chest, abdomen, and pelvis were negative for other metastases"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) of the neck soft tissue",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Thyroid neoplasm confirmed on CT soft tissue of the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "the thyroid neoplasm, which was confirmed on CT soft tissue of the neck"
+      }
+    },
+    {
+      "modality": "Postoperative upright lateral thoracic spine x-ray",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thoracic spine",
+      "findings": "Screws from T4 through T10, skipping T7, with an expandable cage and a single cross-link at T7; maintenance of the patient's anatomical kyphotic curve.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "FIGURE 5: Postoperative upright lateral thoracic x-ray. Screws T4 through T10, skipping T7. Expandable cage and a single cross-link at T7. Maintenance of the patient's anatomical kyphotic curve is demonstrated."
+      }
+    },
+    {
+      "specimen": "Resected vertebral mass",
+      "method": "Pathology consultation",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma (PTC).",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "Once the pathology consultant confirmed the diagnosis as PTC"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.4,
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 5,
+        "quote": "thyroid panel (thyroid stimulating hormone: 0.4, free thyroxine: 0.8)"
+      }
+    },
+    {
+      "test": "Free thyroxine (free T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.8,
+      "unit": "not reported",
+      "interpretation": "low-to-normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 5,
+        "quote": "free thyroxine: 0.8) which was low-to-normal"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Corticosteroid therapy",
+      "detail": "Intravenous corticosteroids",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To reduce edema of the spinal cord.",
+      "src": {
+        "page": 5,
+        "quote": "the patient was placed on intravenous (IV) corticosteroids to reduce edema of the spinal cord"
+      }
+    },
+    {
+      "type": "Spinal decompression and stabilization surgery",
+      "detail": "Right lateral extracavitary approach; T6 and T7 laminectomies; piecemeal resection and complete vertebrectomies of the mass; right T7 nerve-root removal; expandable interbody cage with allograft from T6 to T8; pedicle screws from T4 through T10 excluding T7.",
+      "dose_or_extent": "T4-T10 instrumentation; T6-T8 interbody reconstruction; T6-T7 laminectomies",
+      "sessions": "1 operation",
+      "rationale": "The therapeutic goal was spinal cord decompression and stabilization in the setting of acute neurological decline.",
+      "src": {
+        "page": 5,
+        "quote": "Given the acute neurological decline, the patient was placed on intravenous (IV) corticosteroids to reduce edema of the spinal cord. Moreover, the therapeutic goal for this patient was spinal cord decompression and stabilization."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative neurological examination",
+        "result": "Motor strength improved to 5/5 in both lower extremities.",
+        "src": {
+          "page": 6,
+          "quote": "the patient’s neurological exam results showed improvement with motor strength improving to 5/5 in the bilateral lower extremities"
+        }
+      },
+      {
+        "assessment": "Back pain",
+        "result": "Reduction in back pain reported postoperatively.",
+        "src": {
+          "page": 6,
+          "quote": "she reported a reduction in back pain"
+        }
+      },
+      {
+        "assessment": "Urinary retention after Foley removal",
+        "result": "Foley catheter removed on postoperative day 2; ultrasound of the bladder showed no urinary retention.",
+        "src": {
+          "page": 6,
+          "quote": "The Foley catheter was removed on postoperative day 2, and an ultrasound of the bladder showed no urinary retention."
+        }
+      },
+      {
+        "assessment": "Post-discharge follow-up",
+        "result": "Did not follow up with the neurosurgery clinic because the health care plan was outside the hospital’s network.",
+        "src": {
+          "page": 6,
+          "quote": "the patient did not follow up with the neurosurgery clinic due to having a health care plan that was outside of the hospital’s network"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "Post-discharge neurosurgical follow-up was not completed because of insurance/network issues.",
+      "src": {
+        "page": 6,
+        "quote": "the patient did not follow up with the neurosurgery clinic due to having a health care plan that was outside of the hospital’s network"
+      }
+    }
+  }
+}

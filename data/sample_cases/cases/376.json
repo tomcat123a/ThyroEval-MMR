@@ -1,0 +1,449 @@
+{
+  "case_id": "376",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2012",
+    "country": "not reported",
+    "age": "54 years",
+    "sex": "male",
+    "licence": "CC BY-NC-ND license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "February 2008",
+      "phase": "pre-treatment",
+      "event": "Presented to the local hospital with a right-sided thyroid mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 54 year old man presented to his local hospital in February 2008 with a right sided thyroid mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "February 2008",
+      "phase": "pre-treatment",
+      "event": "Ultrasound scan and fine needle aspiration cytology were inconclusive.",
+      "src": {
+        "page": 1,
+        "quote": "An ultrasound scan and fine needle aspiration cytology (FNAC) were inconclusive."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "March 2008",
+      "phase": "intra-operative",
+      "event": "Underwent diagnostic right thyroid lobectomy; histology showed a 2 cm medullary thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "In March 2008 he underwent a diagnostic right thyroid lobectomy from which he made a good recovery. Histological analysis of this specimen revealed a 2 cm MTC."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative period in 2008",
+      "phase": "post-treatment",
+      "event": "Postoperative calcitonin and CEA levels were 35 ng/L and 7 ug/L, respectively.",
+      "src": {
+        "page": 1,
+        "quote": "The post-operative calcitonin and carcinoembryonic antigen (CEA) levels were 35 ng/L (normal range <11.8 ng/L) and 7 ug/L (normal range 0–5 ug/L), respectively."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "April 2008",
+      "phase": "intra-operative",
+      "event": "Underwent completion thyroidectomy with bilateral prophylactic neck dissection; no medullary carcinoma was found in the remnant left thyroid lobe, none of the 45 central or left-lateral cervical lymph nodes contained malignant deposits, and 4 of 43 lymph nodes from the right central and right lateral neck were positive for medullary carcinoma, including 1 right central node and 3 cervical nodes from levels 2–4.",
+      "src": {
+        "page": 1,
+        "quote": "The patient proceeded to a completion thyroidectomy with bilateral prophylactic neck dissection in April 2008. There was no evidence of medullary carcinoma in the remnant left thyroid lobe and none of the 45 central or left-lateral cervical lymph nodes removed contained malignant deposits. However 4 of the 43 lymph nodes removed from the right central and right lateral neck were positive for medullary carcinoma (1 lymph node from the right central compartment and 3 cervical nodes from levels 2–4)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "May 2009",
+      "phase": "pre-treatment",
+      "event": "MRI and ultrasound of the neck showed a small reactive lymph node.",
+      "src": {
+        "page": 1,
+        "quote": "A magnetic resonance (MRI) scan and USS of the neck were performed in May 2009 revealing only cytologically proven small reactive lymph node."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "July 2009",
+      "phase": "pre-treatment",
+      "event": "Whole-body pentavalent dimercaptosuccinic acid (DMSA) scan showed no evidence of disease.",
+      "src": {
+        "page": 3,
+        "quote": "A (whole body) pentavalent dimercaptosuccinic acid (DMSA) scan was performed (July 2009) which showed no evidence of disease."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "February 2010 and October 2010",
+      "phase": "pre-treatment",
+      "event": "FDG-PET scan performed in February 2010 showed no metabolically active disease; by October 2010, calcitonin and CEA had risen to 274 ng/L and 10 ug/L, examination showed right level 2 fullness, and neck ultrasound identified a 10 mm well-defined pedunculated mass within the right internal jugular vein.",
+      "src": {
+        "page": 3,
+        "quote": "A tomography (FDG-PET) scan of the entire body, performed in February 2010, revealed no evidence of metabolically active disease. The patient remained asymptomatic but October 2010, the calcitonin and CEA levels had risen to 274 ng/L and 10 ug/L, respectively. At this time examination of the neck revealed a fullness at level 2 on the right. An USS of the neck revealed a 10 mm well defined pedunculated mass lying within the right internal jugular vein (RIJV) and possessing an independent blood supply"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "February 2011",
+      "phase": "intra-operative",
+      "event": "Underwent repeat uncomplicated right selective neck dissection of levels 2–4 with sacrifice of the right internal jugular vein.",
+      "src": {
+        "page": 3,
+        "quote": "In view of these findings the patient underwent a repeat uncomplicated right selective neck dissection (levels 2–4) with sacrifice of the right IJV in February 2011"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "February 2011",
+      "phase": "post-treatment",
+      "event": "Histology showed a 10 mm × 10 mm × 10 mm polypoid metastatic medullary carcinoma with a 0.3 cm stalk; the tumour reached the endothelial surface of the vein, margins were free of tumour, and one of 19 dissected lymph nodes contained metastatic medullary carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Histological analysis demonstrated a 10 mm × 10 mm × 10 mm polypoid lesion, showing features consistent with metastatic medullary carcinoma of the thyroid, and with a stalk measuring 0.3 cm in length. The tumour reached the endothelial surface of the vein. Resection margins of the vein were free of tumour. In addition, metastatic medullary carcinoma was found in just 1 of the 19 dissected lymph nodes."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "March 2011",
+      "phase": "post-treatment",
+      "event": "At follow-up, the patient remained asymptomatic; calcitonin and CEA were 274 ng/L and 11 ug/L, respectively, and later increased to 437 ng/L and 13 ug/L.",
+      "src": {
+        "page": 3,
+        "quote": "The patient attended clinic in March 2011 and remains asymptomatic, with normal haemoglobin, calcium, urea and creatinine levels. However the calcitonin and CEA levels remain significantly raised at 274 ng/L and 11 ug/L, respectively and have further increased to 437 ng/L and 13 ug/L, respectively in May 2011"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound scan",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Initial ultrasound scan; the report states that it was inconclusive.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "An ultrasound scan and fine needle aspiration cytology (FNAC) were inconclusive."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Showed only a cytologically proven small reactive lymph node.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A magnetic resonance (MRI) scan and USS of the neck were performed in May 2009 revealing only cytologically proven small reactive lymph node."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and right internal jugular vein",
+      "findings": "A 10 mm well-defined pedunculated mass lay within the right internal jugular vein and possessed an independent blood supply.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 3. (A) Ultrasound image of the 10 mm pedicled spherical lesion within the RIJV. (B) Ultrasound image showing pedicled lesion obtaining blood supply from adjacent tissues."
+      }
+    },
+    {
+      "modality": "FDG-PET",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Entire body",
+      "findings": "No evidence of metabolically active disease.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A tomography (FDG-PET) scan of the entire body, performed in February 2010, revealed no evidence of metabolically active disease."
+      }
+    },
+    {
+      "modality": "Whole-body pentavalent dimercaptosuccinic acid (DMSA) scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Entire body",
+      "findings": "No evidence of disease.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A (whole body) pentavalent dimercaptosuccinic acid (DMSA) scan was performed (July 2009) which showed no evidence of disease."
+      }
+    },
+    {
+      "specimen": "Fine needle aspiration of the initial thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Inconclusive.",
+      "src": {
+        "page": 1,
+        "quote": "An ultrasound scan and fine needle aspiration cytology (FNAC) were inconclusive."
+      }
+    },
+    {
+      "specimen": "FNAC of a neck node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Dispersed nests of intermediate-sized epithelial-like cells with granular chromatin and occasional nucleoli, with dense moderately abundant cytoplasm.",
+      "src": {
+        "page": 3,
+        "quote": "One of these underwent FNAC which revealed dispersed nests of intermediate sized epithelial-like cells with granular chromatin and occasional nucleoli with dense moderately abundant cytoplasm"
+      }
+    },
+    {
+      "specimen": "Right thyroid lobectomy specimen",
+      "method": "Histological analysis",
+      "examination_category": "Pathology",
+      "findings": "Medullary thyroid carcinoma measuring 2 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Histological analysis of this specimen revealed a 2 cm MTC."
+      }
+    },
+    {
+      "specimen": "Completion thyroidectomy and bilateral prophylactic neck dissection specimens",
+      "method": "Histological analysis",
+      "examination_category": "Pathology",
+      "findings": "No medullary carcinoma was identified in the remnant left thyroid lobe; none of the 45 central or left-lateral cervical lymph nodes contained malignant deposits, whereas 4 of 43 lymph nodes from the right central and right lateral neck were positive for medullary carcinoma, including 1 right central node and 3 cervical nodes from levels 2–4.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "There was no evidence of medullary carcinoma in the remnant left thyroid lobe and none of the 45 central or left-lateral cervical lymph nodes removed contained malignant deposits. However 4 of the 43 lymph nodes removed from the right central and right lateral neck were positive for medullary carcinoma (1 lymph node from the right central compartment and 3 cervical nodes from levels 2–4)."
+      }
+    },
+    {
+      "specimen": "Pedunculated right internal jugular vein lesion and dissected lymph nodes",
+      "method": "Histological analysis with H&E staining",
+      "examination_category": "Pathology",
+      "findings": "A 10 mm × 10 mm × 10 mm polypoid metastatic medullary carcinoma with a 0.3 cm stalk; the tumour reached the endothelial surface of the vein, vein resection margins were free of tumour, and 1 of 19 dissected lymph nodes contained metastatic medullary carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 7. (A and B) H&E stained histological images showing the pedunculated metastatic deposit ... showing uniform polygonal tumour cells arranged in sheets and rosettes (indicative of neuroendocrine differentiation) consistent with medullary carcinoma. Amyloid is also present between tumour islands."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Expression demonstrated in the tumour sample.",
+      "src": {
+        "page": 3,
+        "quote": "Immunocytochemistry on the thinprep sample revealed expression of calcitonin and nuclear expression of TTF-1 in keeping with metastatic medullary carcinoma."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Nuclear expression demonstrated in the tumour sample.",
+      "src": {
+        "page": 3,
+        "quote": "Immunocytochemistry on the thinprep sample revealed expression of calcitonin and nuclear expression of TTF-1 in keeping with metastatic medullary carcinoma."
+      }
+    },
+    {
+      "test": "Genetic screen for MEN2 syndrome",
+      "examination_category": "Other",
+      "result": "Negative.",
+      "src": {
+        "page": 1,
+        "quote": "Following normal urinary catecholamine and metanephrine estimation and a negative genetic screen for MEN2 syndrome"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "35",
+      "unit": "ng/L",
+      "interpretation": "Above the reported normal range of <11.8 ng/L.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The post-operative calcitonin ... levels were 35 ng/L (normal range <11.8 ng/L)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "7",
+      "unit": "ug/L",
+      "interpretation": "Above the reported normal range of 0–5 ug/L.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The post-operative ... CEA levels were ... 7 ug/L (normal range 0–5 ug/L)"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "274",
+      "unit": "ng/L",
+      "interpretation": "Significantly raised.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the calcitonin and CEA levels had risen to 274 ng/L and 10 ug/L, respectively"
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "10",
+      "unit": "ug/L",
+      "interpretation": "Raised.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the calcitonin and CEA levels had risen to 274 ng/L and 10 ug/L, respectively"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "274",
+      "unit": "ng/L",
+      "interpretation": "Significantly raised.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the calcitonin and CEA levels remain significantly raised at 274 ng/L and 11 ug/L, respectively"
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "11",
+      "unit": "ug/L",
+      "interpretation": "Significantly raised.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the calcitonin and CEA levels remain significantly raised at 274 ng/L and 11 ug/L, respectively"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "437",
+      "unit": "ng/L",
+      "interpretation": "Further increased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "have further increased to 437 ng/L and 13 ug/L, respectively in May 2011"
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "13",
+      "unit": "ug/L",
+      "interpretation": "Further increased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "have further increased to 437 ng/L and 13 ug/L, respectively in May 2011"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Diagnostic right thyroid lobectomy.",
+      "dose_or_extent": "Right thyroid lobectomy",
+      "sessions": "1",
+      "rationale": "Diagnostic procedure after inconclusive ultrasound and FNAC.",
+      "src": {
+        "page": 1,
+        "quote": "In March 2008 he underwent a diagnostic right thyroid lobectomy"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Completion thyroidectomy with bilateral prophylactic neck dissection.",
+      "dose_or_extent": "Completion thyroidectomy with bilateral prophylactic neck dissection",
+      "sessions": "1",
+      "rationale": "Performed after histological identification of medullary thyroid carcinoma and negative MEN2 genetic screening.",
+      "src": {
+        "page": 1,
+        "quote": "Following ... a negative genetic screen for MEN2 syndrome the patient proceeded to a completion thyroidectomy with bilateral prophylactic neck dissection in April 2008."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Repeat right selective neck dissection with excision of the internal jugular vein lesion and sacrifice of the right internal jugular vein.",
+      "dose_or_extent": "Right selective neck dissection, levels 2–4, with sacrifice of the right internal jugular vein",
+      "sessions": "1",
+      "rationale": "Performed after ultrasound identified the pedunculated mass within the right internal jugular vein.",
+      "src": {
+        "page": 3,
+        "quote": "In view of these findings the patient underwent a repeat uncomplicated right selective neck dissection (levels 2–4) with sacrifice of the right IJV in February 2011."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery after initial surgery",
+        "result": "Good recovery.",
+        "src": {
+          "page": 1,
+          "quote": "from which he made a good recovery"
+        }
+      },
+      {
+        "assessment": "Postoperative recovery after completion thyroidectomy and bilateral neck dissection",
+        "result": "Good recovery; normal serum calcium at 2-week follow-up.",
+        "src": {
+          "page": 1,
+          "quote": "The patient made a good recovery with a normal serum calcium on two weeks post follow up."
+        }
+      },
+      {
+        "assessment": "Recovery after repeat neck dissection",
+        "result": "Good recovery and discharge 3 days following surgery.",
+        "src": {
+          "page": 3,
+          "quote": "He made a good recovery and was discharged 3 days following surgery."
+        }
+      },
+      {
+        "assessment": "March 2011 clinical follow-up",
+        "result": "Patient remained asymptomatic with normal haemoglobin, calcium, urea and creatinine levels.",
+        "src": {
+          "page": 3,
+          "quote": "The patient attended clinic in March 2011 and remains asymptomatic, with normal haemoglobin, calcium, urea and creatinine levels."
+        }
+      },
+      {
+        "assessment": "Biochemical follow-up",
+        "result": "Calcitonin and CEA remained significantly raised at 274 ng/L and 11 ug/L and later increased to 437 ng/L and 13 ug/L, respectively, consistent with as-yet-unidentified distant metastasis as reported by the authors.",
+        "src": {
+          "page": 3,
+          "quote": "However the calcitonin and CEA levels remain significantly raised at 274 ng/L and 11 ug/L, respectively and have further increased to 437 ng/L and 13 ug/L, respectively in May 2011 in keeping with as yet unidentified distant metastasis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Through May 2011; approximately 3 years after the initial surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. Graph showing serum calcitonin levels from March 2008 to March 2011."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

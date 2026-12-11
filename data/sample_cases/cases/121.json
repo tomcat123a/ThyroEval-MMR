@@ -1,0 +1,390 @@
+{
+  "case_id": "121",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "48 years",
+    "sex": "man",
+    "licence": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Computed tomography revealed a calcified mass in the left thyroid lobe and lymph nodes in the left cervical region; the patient was referred to hospital.",
+      "src": {
+        "page": 1,
+        "quote": "After the CT revealed a calcified mass in the left lobe of the thyroid and lymph nodes in the left cervical region, he was referred to our hospital."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified palpable masses in the left thyroid, left cervical lymph nodes, and right cervical region.",
+      "src": {
+        "page": 1,
+        "quote": "A solid mass was palpated in the left lobe of the thyroid and the left cervical lymph nodes. However, a soft mass was palpated in the right cervical region."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Blood examination showed normal thyroglobulin, negative thyroglobulin antibody, and mildly elevated soluble interleukin-2 receptor.",
+      "src": {
+        "page": 1,
+        "quote": "Blood examination revealed that the patient was euthyroid, with a normal thyroglobulin level (17.4 ng/ml), a negative thyroglobulin antibody and a slightly high level of soluble interleukin-2 receptor (360 U/ml)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed a hypoechoic thyroid mass with microcalcification, a similar left cervical lymph node mass with microcalcification, and an enlarged right cervical lymph node mass without microcalcification.",
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography revealed a hypoechoic mass (18 × 14 mm) with microcalcification in the left lobe of the thyroid and a similar mass in the left cervical lymph node (#VI, 18 × 11 mm). The right cervical lymph node was enlarged (#Vb, 24 × 12 mm), although it was hypoechoic internally and had no microcalcification."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration of the left thyroid mass was cytologically diagnosed as papillary thyroid carcinoma; the right cervical lymph node was class II.",
+      "src": {
+        "page": 1,
+        "quote": "Fine needle aspiration was conducted, and the mass in the left lobe of the thyroid was cytologically diagnosed as PTC. However, the right cervical lymph node mass remained class II."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "The patient was provisionally diagnosed with PTC, cT1b N1b M0, cStage I, and the right cervical lymph node mass was suspected to have enlarged because of unknown inflammation or malignant lymphoma.",
+      "src": {
+        "page": 1,
+        "quote": "Thus, we preoperatively diagnosed PTC, cT1b N1b M0 cStage I and speculated that the right cervical lymph node mass expanded due to an unknown inflammation or malignant lymphoma."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy, left modified neck dissection, and biopsy of the right cervical lymph node were performed.",
+      "src": {
+        "page": 1,
+        "quote": "Total thyroidectomy, left modified neck dissection and biopsy of the right cervical lymph node were performed."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Pathology diagnosed papillary thyroid carcinoma in the thyroid and nodular lymphocyte-predominant Hodgkin lymphoma in the right cervical lymph node.",
+      "src": {
+        "page": 1,
+        "quote": "The pathological diagnosis was PTC, 13 mm, T1b (Fig. 3), with the right cervical lymph node diagnosed as NLPHL."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative staging",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology diagnosed papillary thyroid carcinoma, 13 mm, T1b N1b, with the right cervical lymph node diagnosed as nodular lymphocyte-predominant Hodgkin lymphoma; FDG-PET/CT showed no accumulation except in the right cervical lymph node, and NLPHL was diagnosed as Ann Arbor stage IA.",
+      "src": {
+        "page": 1,
+        "quote": "The pathological diagnosis was PTC, 13 mm, T1b N1b (Fig. 3), with the right cervical lymph node diagnosed as NLPHL. A postoperative fluorodeoxyglucose (FDG)-positron emission tomography (PET)/CT revealed no other accumulation except for the right cervical lymph node. The patient was diagnosed with Stage IA NLPHL, according to the Ann Arbor classification."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "External radiation was applied to the right neck, and radioiodine therapy was administered for PTC.",
+      "src": {
+        "page": 1,
+        "quote": "Postoperatively, NLPHL treatment was prioritized, and external radiation (30.6 Gy) was applied to the right neck. PTC was considered a high-risk category for recurrence due to extranodal invasion of lymph node metastasis, and radioactive iodine therapy (ablation dose, 1110 MBq) was administered."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "18 months after surgery",
+      "phase": "post-treatment",
+      "event": "Both papillary thyroid carcinoma and nodular lymphocyte-predominant Hodgkin lymphoma showed no recurrence.",
+      "src": {
+        "page": 1,
+        "quote": "Both PTC and NLPHL showed no recurrence 18 months after surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe, left cervical lymph nodes, and right cervical lymph node",
+      "findings": "Hypoechoic mass measuring 18 × 14 mm with microcalcification in the left thyroid lobe; similar mass measuring 18 × 11 mm with microcalcification in the left cervical lymph node (#VI); mass in the left cervical lymph node (#Va) measuring 5 × 5 mm; enlarged right cervical lymph node (#Vb) measuring 24 × 12 mm, hypoechoic internally and without microcalcification.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Ultrasonography (A) hypoechoic mass (18 × 14 mm) with microcalcification in the left lobe of the thyroid, (B) mass in the left cervical lymph node (#VI, 18 × 11 mm), (C) mass in the left cervical lymph node (#Va, 5 × 5 mm) and (D) the right cervical lymph node (#Vb, 24 × 12 mm), hypoechoic internally with no microcalcification."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and cervical lymph nodes",
+      "findings": "Calcified nodules in the left thyroid lobe and left cervical lymph nodes; right cervical lymph node mass without calcification or contrast effect.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Computed tomography (A) calcified nodules in the left lobe of the thyroid and the left cervical lymph nodes (arrow), (B) the right cervical lymph node mass with no calcification or no contrast effect (arrowhead)."
+      }
+    },
+    {
+      "modality": "FDG-positron emission tomography/computed tomography",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body and right cervical lymph node",
+      "findings": "No accumulation other than in the right cervical lymph node.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A postoperative fluorodeoxyglucose (FDG)-positron emission tomography (PET)/CT revealed no other accumulation except for the right cervical lymph node."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration specimen from the left thyroid lobe mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cytologically diagnosed as papillary thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "Fine needle aspiration was conducted, and the mass in the left lobe of the thyroid was cytologically diagnosed as PTC."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration specimen from the right cervical lymph node mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Class II.",
+      "src": {
+        "page": 1,
+        "quote": "However, the right cervical lymph node mass remained class II."
+      }
+    },
+    {
+      "specimen": "Left thyroid tumor",
+      "method": "Histological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, 13 mm, T1b N1b, with extranodal invasion of lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The pathological diagnosis was PTC, 13 mm, T1b N1b (Fig. 3) ... PTC was considered a high-risk category for recurrence due to extranodal invasion of lymph node metastasis."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "method": "Histological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Lymphocyte-predominant cells termed “popcorn cells” were observed against a background of B-cell-rich lymphoid follicles; the NLPHL was classified as pattern A (classic B-cell-rich nodular pattern).",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. (B) Lymphocyte-predominant cells termed “popcorn cells” (arrowhead) were observed against a background of B-cell-rich lymphoid follicles. Hematoxylin and eosin staining, 200×."
+      }
+    },
+    {
+      "marker": "CD3",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "CD10",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "CD15",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "CD20",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "CD30",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "CD79a",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "BCL6",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "marker": "EBER",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 1,
+        "quote": "Immunostaining revealed that LP cells were CD3 (−), CD5 (−), CD10 (−), CD15 (−), CD20 (+), CD30 (−), CD79a (+), BCL6 (+) and EBER (−)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "17.4",
+      "unit": "ng/ml",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "with a normal thyroglobulin level (17.4 ng/ml)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "a negative thyroglobulin antibody"
+      }
+    },
+    {
+      "test": "Soluble interleukin-2 receptor",
+      "examination_category": "Laboratory Testing",
+      "value": "360",
+      "unit": "U/ml",
+      "interpretation": "Slightly high",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "a slightly high level of soluble interleukin-2 receptor (360 U/ml)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, left modified neck dissection, and biopsy of the right cervical lymph node",
+      "dose_or_extent": "not reported",
+      "sessions": "one operation",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "Total thyroidectomy, left modified neck dissection and biopsy of the right cervical lymph node were performed."
+      }
+    },
+    {
+      "type": "External radiation therapy",
+      "detail": "External radiation applied to the right neck for NLPHL",
+      "dose_or_extent": "30.6 Gy",
+      "sessions": "not reported",
+      "rationale": "Postoperatively, NLPHL treatment was prioritized.",
+      "src": {
+        "page": 1,
+        "quote": "Postoperatively, NLPHL treatment was prioritized, and external radiation (30.6 Gy) was applied to the right neck."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioactive iodine therapy for PTC",
+      "dose_or_extent": "Ablation dose, 1110 MBq",
+      "sessions": "not reported",
+      "rationale": "PTC was considered a high-risk category for recurrence due to extranodal invasion of lymph node metastasis.",
+      "src": {
+        "page": 1,
+        "quote": "PTC was considered a high-risk category for recurrence due to extranodal invasion of lymph node metastasis, and radioactive iodine therapy (ablation dose, 1110 MBq) was administered."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Recurrence status at 18 months after surgery",
+        "result": "No recurrence of either papillary thyroid carcinoma or nodular lymphocyte-predominant Hodgkin lymphoma.",
+        "src": {
+          "page": 1,
+          "quote": "Both PTC and NLPHL showed no recurrence 18 months after surgery."
+        }
+      },
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Recovered without postoperative complications.",
+        "src": {
+          "page": 4,
+          "quote": "Our patient recovered without any postoperative complications"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "18 months after surgery",
+      "src": {
+        "page": 1,
+        "quote": "Both PTC and NLPHL showed no recurrence 18 months after surgery."
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative complications",
+      "src": {
+        "page": 4,
+        "quote": "Our patient recovered without any postoperative complications"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

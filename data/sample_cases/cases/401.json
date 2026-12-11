@@ -1,0 +1,407 @@
+{
+  "case_id": "401",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2009",
+    "country": "Greek",
+    "age": "78 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with voice hoarseness, dyspnoea, a large cervical mass, anorexia, weight loss and malaise.",
+      "src": {
+        "page": 2,
+        "quote": "We report the case of a 78-year old Greek man who presented with voice hoarseness, dyspnoea and a large mass on the anterior surface of the cervical region as well as constitutional symptoms such as anorexia, weight loss and malaise."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial examination",
+      "phase": "pre-treatment",
+      "event": "The thyroid was hard and tender on palpation, and a liver mass was palpable.",
+      "src": {
+        "page": 2,
+        "quote": "On physical examination, the thyroid was hard and tender on palpation and a liver mass was palpable."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial laboratory evaluation",
+      "phase": "pre-treatment",
+      "event": "Routine biochemistry was normal except for increased C-reactive protein, alkaline phosphatase and γ-glutaryl transferase; other biochemical tests were negative or normal as reported.",
+      "src": {
+        "page": 2,
+        "quote": "Routine biochemistry yielded normal results except increased C-reactive protein, alkaline phosphatase and γ-glutaryl transferase. Other biochemical tests including tumor markers, thyroid hormones, antithyroid antibodies, hepatitis B (anti-HBV) and hepatitis C (anti-HCV) antibodies were negative."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial imaging",
+      "phase": "pre-treatment",
+      "event": "Chest X-ray showed enlargement of the superior mediastinum, deviation of the trachea to the left and bilateral pulmonary metastatic lesions; CT showed enlargement of the left thyroid lobe extending to the anterior mediastinum and compressing the trachea, bilateral pulmonary lesions and a large nodular contrast-enhanced mass in the right hepatic lobe.",
+      "src": {
+        "page": 2,
+        "quote": "Chest X-ray showed enlargement of the superior mediastinum, deviation of the trachea to the left and bilateral pulmonary metastatic lesions. Computed tomography scan of the neck, thorax and abdomen revealed enlargement of the left thyroid lobe extending to the anterior mediastinum and compressing the trachea, metastatic bilateral pulmonary lesions and a large, nodular, contrast-enhanced mass-occupying lesion in the right hepatic lobe"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Fine-needle aspiration biopsy",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration biopsy of the thyroid was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration biopsy of the thyroid was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Histopathological assessment",
+      "phase": "pre-treatment",
+      "event": "The thyroid aspirate was consistent with anaplastic carcinoma; liver biopsy showed poorly differentiated anaplastic cells morphologically similar to the thyroid aspirate, supporting hepatic metastasis from the primary anaplastic thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The diagnosis of anaplastic thyroid carcinoma was reached. Liver biopsy showed infiltrations with poorly differentiated anaplastic cells. These anaplastic cells were morphologically similar with the cells of the fine-needle aspiration specimen."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Hospitalization",
+      "phase": "intra-operative",
+      "event": "The tumor was considered unresectable because of its advanced stage and the presence of extrathyroid metastatic lesions.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor was considered unresectable due to its advanced stage, as well as the presence of extrathyroid metastatic lesions."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Hospitalization",
+      "phase": "post-treatment",
+      "event": "The cervical region and upper mediastinum were irradiated with 300 cGy daily for 10 days, resulting in mild improvement of obstructive phenomena.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was irradiated on cervical region and upper mediastinum with a daily dose of 300 cGy for 10 days which resulted in mild improvement of obstructive phenomena."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Within a few days after radiotherapy",
+      "phase": "post-treatment",
+      "event": "The patient's clinical condition deteriorated rapidly; he developed thrombocytopenia, elevated D-dimers, prolonged prothrombin time, anemia and transaminasaemia due to disseminated intravascular coagulation, and died within a few days.",
+      "src": {
+        "page": 3,
+        "quote": "However, the patient soon deteriorated with thrombocytopenia, elevated d-dimers, prolonged prothrombin time, anemia and transaminasaemia due to disseminated intravascular coagulation and he died within a few days."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Enlargement of the superior mediastinum, deviation of the trachea to the left and bilateral pulmonary metastatic lesions.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest X-ray showed enlargement of the superior mediastinum, deviation of the trachea to the left and bilateral pulmonary metastatic lesions."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Enlargement of the left thyroid lobe extending to the anterior mediastinum and compressing the trachea.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Computed tomography scan of the cervical neck."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thorax",
+      "findings": "Bilateral pulmonary metastatic lesions.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Computed tomography scan of the thorax."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Liver",
+      "findings": "A large, nodular, contrast-enhanced mass-occupying lesion in the right hepatic lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. Computed tomography scan of the liver."
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Very cellular smear with extremely pleomorphic cells in size-small to giant forms and in shape-round, oval and spindle; cells were isolated and in tissue fragments with large irregular nuclei, clumped chromatin with parachromatin clearing, and occasional large, multiple and irregular nucleoli.",
+      "src": {
+        "page": 2,
+        "quote": "The smear was very cellular with extremely pleomorphic cells in size-small to giant forms and in shape-round, oval and spindle. These cells were isolated and in tissue fragments with large irregular nuclei, which showed clumped chromatin with parachromatin clearing and occasional large, multiple and irregular nucleoli"
+      }
+    },
+    {
+      "specimen": "Liver biopsy",
+      "method": "Biopsy histology",
+      "examination_category": "Pathology",
+      "findings": "Infiltrations with poorly differentiated anaplastic cells morphologically similar to the cells of the thyroid fine-needle aspiration specimen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Liver biopsy showed infiltrations with poorly differentiated anaplastic cells. These anaplastic cells were morphologically similar with the cells of the fine-needle aspiration specimen."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "The immunocytochemical staining revealed that the neoplastic cells were negative for calcitonin"
+      }
+    },
+    {
+      "marker": "Neuron-specific enolase",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "and neuron specific enolase"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "A few cells were slightly positive",
+      "src": {
+        "page": 2,
+        "quote": "and a few of them were slightly positive for thyroglobulin."
+      }
+    },
+    {
+      "marker": "Cytokeratin-7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "immunocytochemistry staining revealed that a small number of these anaplastic cells were slightly positive for thyroglobulin. Furthermore, immunocytochemistry yielded neoplastic cells positive for cytokeratin-7"
+      }
+    },
+    {
+      "marker": "Cytokeratin-20",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and negative for cytokeratin-20"
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "carcinoembryogenic antigen (CEA)"
+      }
+    },
+    {
+      "marker": "Carbohydrate antigen 19-9 (CA 19-9)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "carbohydrate antigen 19-9 (CA 19-9)"
+      }
+    },
+    {
+      "marker": "Hepatocyte paraffin-1 (HepPar-1)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and hepatocyte paraffin-1 (HepPar-1)."
+      }
+    },
+    {
+      "marker": "Thyroglobulin in liver biopsy",
+      "examination_category": "Pathology",
+      "result": "Positive staining in a small number of anaplastic cells",
+      "src": {
+        "page": 3,
+        "quote": "Figure 5. Liver biopsy stained with thyroglobulin."
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "Reported as increased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Routine biochemistry yielded normal results except increased C-reactive protein"
+      }
+    },
+    {
+      "test": "Alkaline phosphatase",
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "Reported as increased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "alkaline phosphatase"
+      }
+    },
+    {
+      "test": "γ-glutaryl transferase",
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "Reported as increased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and γ-glutaryl transferase."
+      }
+    },
+    {
+      "test": "Tumor markers",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Reported as negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Other biochemical tests including tumor markers ... were negative."
+      }
+    },
+    {
+      "test": "Thyroid hormones",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Reported as negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Other biochemical tests including tumor markers, thyroid hormones ... were negative."
+      }
+    },
+    {
+      "test": "Antithyroid antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Reported as negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "antithyroid antibodies ... were negative."
+      }
+    },
+    {
+      "test": "Hepatitis B antibodies (anti-HBV)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Reported as negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "hepatitis B (anti-HBV) ... antibodies were negative."
+      }
+    },
+    {
+      "test": "Hepatitis C antibodies (anti-HCV)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Reported as negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "hepatitis C (anti-HCV) antibodies were negative."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Radiotherapy",
+      "detail": "Irradiation of the cervical region and upper mediastinum.",
+      "dose_or_extent": "300 cGy daily",
+      "sessions": "10 days",
+      "rationale": "The tumor was considered unresectable because of its advanced stage and extrathyroid metastatic lesions; radiotherapy was given for obstructive phenomena.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor was considered unresectable due to its advanced stage, as well as the presence of extrathyroid metastatic lesions. The patient was irradiated on cervical region and upper mediastinum with a daily dose of 300 cGy for 10 days which resulted in mild improvement of obstructive phenomena."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Obstructive phenomena after radiotherapy",
+        "result": "Mild improvement",
+        "src": {
+          "page": 3,
+          "quote": "which resulted in mild improvement of obstructive phenomena."
+        }
+      },
+      {
+        "assessment": "Clinical condition",
+        "result": "Deteriorated rapidly after radiotherapy.",
+        "src": {
+          "page": 3,
+          "quote": "However, the patient soon deteriorated"
+        }
+      },
+      {
+        "assessment": "Survival",
+        "result": "The patient died within a few days.",
+        "src": {
+          "page": 3,
+          "quote": "and he died within a few days."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "within a few days",
+      "src": {
+        "page": 3,
+        "quote": "and he died within a few days."
+      }
+    },
+    "adverse_events": {
+      "value": "Thrombocytopenia, elevated D-dimers, prolonged prothrombin time, anemia and transaminasaemia due to disseminated intravascular coagulation.",
+      "src": {
+        "page": 3,
+        "quote": "the patient soon deteriorated with thrombocytopenia, elevated d-dimers, prolonged prothrombin time, anemia and transaminasaemia due to disseminated intravascular coagulation"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

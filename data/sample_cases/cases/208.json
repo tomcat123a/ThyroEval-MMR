@@ -1,0 +1,407 @@
+{
+  "case_id": "208",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 61,
+    "sex": "female",
+    "licence": "CC BY license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "Presented to the endocrinology clinic with generalized aches, bone pain, polyuria, and a right neck mass present for several months.",
+      "src": {
+        "page": 2,
+        "quote": "A 61-year-old woman presented to the endocrinology clinic with generalized aches, bone pain, polyuria and right neck mass for the last few months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative investigations",
+      "phase": "pre-treatment",
+      "event": "Blood testing, neck ultrasound, parathyroid sestamibi scan, and ultrasound-guided fine-needle aspiration were performed.",
+      "src": {
+        "page": 2,
+        "quote": "3. Investigations"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative multidisciplinary discussion",
+      "phase": "pre-treatment",
+      "event": "The case was discussed at the thyroid multidisciplinary meeting and right hemithyroidectomy with removal of the right inferior parathyroid adenoma was decided; under general anesthesia, conventional neck exploration did not reveal the parathyroid adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "The case was discussed at the thyroid multi-disciplinary meeting and it was decided to conduct right hemithyroidectomy with removal of the right inferior PA."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intraoperative",
+      "phase": "intra-operative",
+      "event": "Right hemithyroidectomy was performed; intraoperative rapid PTH dropped from 94.3% of the pre-incision serum baseline, confirming excision of the intrathyroid parathyroid adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "The surgery proceeded with right hemithyroidectomy as planned, which was followed by a sudden drop of intraoperative rapid PTH (94.3% drop from pre-incision serum baseline, confirming excision of ITPA)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative day 2",
+      "phase": "post-treatment",
+      "event": "The patient had no perioperative complications and was discharged after 2 days.",
+      "src": {
+        "page": 4,
+        "quote": "The patient had no peri-operative complications and was discharged after 2 days."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "6 months",
+      "phase": "post-treatment",
+      "event": "Neck ultrasound showed heterogeneous remaining left thyroid lobe with multiple small hypoechoic nodules; FNAC revealed a colloid nodule with cystic degeneration.",
+      "src": {
+        "page": 4,
+        "quote": "At 6 months revealed that the left lobe was heterogeneous with multiple small hypoechoic nodules... FNAC revealed colloid nodule with cystic degeneration."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "12 months",
+      "phase": "post-treatment",
+      "event": "At 12 months, the patient was asymptomatic with normal calcium and PTH levels; neck ultrasound and CT of the neck and thorax showed no metastatic disease, lymphadenopathy, or lung metastasis.",
+      "src": {
+        "page": 4,
+        "quote": "At 12 months she was completely asymptomatic, with no bone pain, normal calcium and PTH levels, and neck ultrasound and CT scan neck and thorax revealed no metastatic disease or mass, lymphadenopathy or lung metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and cervical lymph nodes",
+      "findings": "Large complex nodule in the right thyroid lobe measuring 4.6 × 2.4 cm with a cystic component, focal dense area of calcification, and peripheral vascularity. The left thyroid lobe had a few small hypoechoic nodules, the largest measuring 3.5 mm. The isthmus was unremarkable. Small non-significant lymph nodes were seen along the left upper jugular and both upper cervical regions; no mass was observed in the bilateral parathyroid regions.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Large complex nodule in right thyroid lobe (4.6 × 2.4 cm) with cystic component, focal dense area of calcification, and peripheral vascularity. Left thyroid lobe showed few small hypoechoic nodules, the largest was 3.5 mm. Isthmus was unremarkable. There were small non-significant lymph nodes along left upper jugular and both upper cervical regions. No mass was observed in bilateral parathyroid regions."
+      }
+    },
+    {
+      "modality": "99mTc-MIBI parathyroid sestamibi scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Neck and mediastinum",
+      "findings": "Normal early thyroid uptake and late physiological washout were observed, with focal uptake and retained focal activity related to the lower pole of the right thyroid lobe, suggestive of a right inferior parathyroid adenoma. A cold nodule was also seen in the lateral border of the right thyroid lobe, suggestive of a thyroid nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Normal early thyroid tissue uptake and late physiological washout were observed with features of high uptake and retained focal activity related to the lower pole of the right thyroid lobe, suggestive of right inferior PA. There was also a big cold nodule projecting from the lateral border of the right thyroid lobe, suggestive of a thyroid nodule."
+      }
+    },
+    {
+      "modality": "Follow-up neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Remaining left thyroid lobe",
+      "findings": "Heterogeneous left thyroid lobe with multiple small hypoechoic nodules; the largest measured 2.4 × 1.7 mm, with no suspicious lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "At 6 months revealed that the left lobe was heterogeneous with multiple small hypoechoic nodules, the largest measuring 2.4 × 1.7 mm, and no suspicious lymph nodes."
+      }
+    },
+    {
+      "modality": "CT scan of the neck and thorax",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck and thorax",
+      "findings": "No metastatic disease or mass, lymphadenopathy, or lung metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "neck ultrasound and CT scan neck and thorax revealed no metastatic disease or mass, lymphadenopathy or lung metastasis."
+      }
+    },
+    {
+      "specimen": "Ultrasound-guided fine-needle aspiration of the complex right thyroid lobe nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Approximately 10 mL of straw-colored fluid was aspirated from the cystic part. The calcified solid part was also aspirated. Cytology showed Hürthle cell clusters with abnormal features, few follicular cells, macrophages, minimal colloid, and atypical follicular lesion of undetermined significance (FLUS).",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine-needle aspiration of the complex nodule in right lobe was done. About 10 mL of straw-colored fluid was aspirated from the cystic part. The calcified solid part was also aspirated... there were some Hurthle cells clusters with abnormal features, few follicular cells, macrophages, minimal colloid, and blood, consistent with atypical follicular lesion of undetermined significance (FLUS)."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe surgical specimen",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Encapsulated non-invasive hobnail papillary thyroid carcinoma measuring 2 cm with all margins uninvolved by carcinoma; no lymphovascular, perineural, or extrathyroidal invasion was seen. An intrathyroid parathyroid adenoma measuring 2 cm, completely surrounded by thyroid tissue, was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "H&E sections revealed the coexistence of encapsulated non-invasive HPTC measuring 2 cm with all margins uninvolved by carcinoma. No lymphovascular, perineural invasion or extrathyroidal extension were seen. Also, an ITPA measuring 2 cm completely surrounded by thyroid tissue was identified."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe tumor",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary structures with hyalinized stalks lined by epithelial cells exhibiting hobnailing into cystic spaces; psammomatous calcification was also present. High-power view showed nuclear enlargement, overlapping nuclei, irregular nuclear membranes, and eosinophilic cytoplasm with oncocytic-like appearance.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "A photomicrograph depicting papillary structures with hyalinized stalks lined by epithelial cells exhibiting hobnailing into cystic spaces. A psammomatous calcification is also present... The high-power view shows the characteristic of the epithelial cells which have the nuclear features of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Intrathyroid parathyroid lesion",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Well-circumscribed parathyroid adenoma with a thin capsule surrounded by thyroid tissue.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Histological section shows a well-circumscribed parathyroid adenoma with a thin capsule surrounded by thyroid tissue."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Decreased staining in the hobnail papillary thyroid carcinoma; positive staining in adjacent thyroid tissue. Negative staining in the intrathyroid parathyroid adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "In the HPTC, the carcinoma demonstrated decreased staining with thyroglobulin... The parathyroid adenoma was positive for chromogranin but negative for TTF-1 and thyroglobulin, which highlighted only the thyroid tissue."
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Positive staining in the hobnail papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "In the HPTC, the carcinoma demonstrated decreased staining with thyroglobulin and positive staining with HBME-1, galectin-3, and CK19"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Positive staining in the hobnail papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "positive staining with HBME-1, galectin-3, and CK19"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive staining in the hobnail papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "positive staining with HBME-1, galectin-3, and CK19"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative in the intrathyroid parathyroid adenoma and positive in adjacent thyroid tissue.",
+      "src": {
+        "page": 2,
+        "quote": "The parathyroid adenoma was positive for chromogranin but negative for TTF-1 and thyroglobulin, which highlighted only the thyroid tissue."
+      }
+    },
+    {
+      "marker": "Chromogranin",
+      "examination_category": "Pathology",
+      "result": "Positive in the intrathyroid parathyroid adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "The parathyroid adenoma was positive for chromogranin"
+      }
+    },
+    {
+      "test": "Sanger sequencing of amplified target DNA",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation detected: a thymine-to-adenine change in codon 600 of exon 15 of the BRAF gene, resulting in a Valine-to-Glutamic acid substitution.",
+      "src": {
+        "page": 2,
+        "quote": "It revealed a nucleotide change from Thymine (T) to Adenine (A) in codon number 600 in exon 15 of the BRAF V600E gene. This change in nucleotide results in amino acid change from Valine (V) to Glutamic acid (E). This confirmed the BRAF V600E mutation in our case."
+      }
+    },
+    {
+      "test": "Corrected serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 2.74,
+      "unit": "mmol/L",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Revealed high corrected calcium (2.74 mmol/L)"
+      }
+    },
+    {
+      "test": "Intact parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 111,
+      "unit": "pg/mL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "high intact PTH (111 pg/mL)"
+      }
+    },
+    {
+      "test": "Vitamin D",
+      "examination_category": "Laboratory Testing",
+      "value": 44,
+      "unit": "ng/mL",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Vitamin D was 44 ng/mL and T4 were normal."
+      }
+    },
+    {
+      "test": "T4",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Vitamin D was 44 ng/mL and T4 were normal."
+      }
+    },
+    {
+      "test": "Complete blood count",
+      "examination_category": "Laboratory Testing",
+      "value": "unremarkable",
+      "unit": "not reported",
+      "interpretation": "Unremarkable",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CBC, liver and kidney functions were unremarkable."
+      }
+    },
+    {
+      "test": "Liver function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "unremarkable",
+      "unit": "not reported",
+      "interpretation": "Unremarkable",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CBC, liver and kidney functions were unremarkable."
+      }
+    },
+    {
+      "test": "Kidney function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "unremarkable",
+      "unit": "not reported",
+      "interpretation": "Unremarkable",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CBC, liver and kidney functions were unremarkable."
+      }
+    },
+    {
+      "test": "Intraoperative rapid PTH",
+      "examination_category": "Laboratory Testing",
+      "value": "13 pg/mL after excision, compared with 228 pg/mL before excision",
+      "unit": "pg/mL",
+      "interpretation": "94.3% drop, confirming excision of the intrathyroid parathyroid adenoma",
+      "phase": "intra-operative",
+      "src": {
+        "page": 11,
+        "quote": "We confirmed ITPA excision, dropping suddenly from 228 to 17 pg/mL (92.5% drop at 15 min) to 13 pg/mL (94.3% drop at 10 min) after ITPA excision."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right hemithyroidectomy with removal of the right inferior intrathyroid parathyroid adenoma and conventional neck exploration.",
+      "dose_or_extent": "Right thyroid lobe removed; right inferior parathyroid adenoma excised.",
+      "sessions": "1",
+      "rationale": "The thyroid multidisciplinary team decided on right hemithyroidectomy with removal of the right inferior parathyroid adenoma; intraoperative rapid PTH was used to confirm excision.",
+      "src": {
+        "page": 2,
+        "quote": "it was decided to conduct right hemithyroidectomy with removal of the right inferior PA... surgery proceeded with right hemithyroidectomy as planned, which was followed by a sudden drop of intraoperative rapid PTH... confirming excision of ITPA."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative complications",
+        "result": "No perioperative complications; discharged after 2 days.",
+        "src": {
+          "page": 4,
+          "quote": "The patient had no peri-operative complications and was discharged after 2 days."
+        }
+      },
+      {
+        "assessment": "Serum calcium and PTH at 12 months",
+        "result": "Normal calcium and PTH levels; patient was completely asymptomatic.",
+        "src": {
+          "page": 4,
+          "quote": "At 12 months she was completely asymptomatic... normal calcium and PTH levels"
+        }
+      },
+      {
+        "assessment": "Neck ultrasound at 12 months",
+        "result": "Multiple small, non-suspicious nodules in the remaining left thyroid lobe; no suspicious lymph nodes.",
+        "src": {
+          "page": 4,
+          "quote": "Neck ultrasound of the remaining thyroid lobe found very small non-suspicious nodules."
+        }
+      },
+      {
+        "assessment": "CT of neck and thorax at 12 months",
+        "result": "No metastatic disease, mass, lymphadenopathy, or lung metastasis.",
+        "src": {
+          "page": 4,
+          "quote": "neck ultrasound and CT scan neck and thorax revealed no metastatic disease or mass, lymphadenopathy or lung metastasis."
+        }
+      },
+      {
+        "assessment": "Patient satisfaction",
+        "result": "The patient was satisfied.",
+        "src": {
+          "page": 4,
+          "quote": "The patient was satisfied."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months",
+      "src": {
+        "page": 4,
+        "quote": "At 12 months she was completely asymptomatic"
+      }
+    },
+    "adverse_events": {
+      "value": "No perioperative complications; no reported postoperative hypocalcemia or other adverse events.",
+      "src": {
+        "page": 4,
+        "quote": "The patient had no peri-operative complications... At 12 months she was completely asymptomatic, with no bone pain, normal calcium and PTH levels"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

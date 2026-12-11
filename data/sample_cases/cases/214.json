@@ -1,0 +1,813 @@
+{
+  "case_id": "214",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "66 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "1 year before presentation",
+        "src": {
+          "page": 2,
+          "quote": "She had noticed swelling of the right upper neck 1 year previously"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Right upper-neck swelling was first noticed.",
+        "src": {
+          "page": 2,
+          "quote": "She had noticed swelling of the right upper neck 1 year previously"
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Initial presentation",
+        "src": {
+          "page": 2,
+          "quote": "Therefore, the patient was referred to our hospital for examination and treatment."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Clinical examination identified a palpable 45-mm mass below the right parotid.",
+        "src": {
+          "page": 2,
+          "quote": "There was a palpable 45-mm mass just below the right parotid."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Preoperative workup",
+        "src": {
+          "page": 3,
+          "quote": "Fine-needle aspiration cytology of the mass below the right parotid"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Fine-needle aspiration cytology, imaging, and needle biopsy were performed.",
+        "src": {
+          "page": 3,
+          "quote": "Fine-needle aspiration cytology of the mass below the right parotid... Therefore, to make a definitive diagnosis, we performed histological examination of the tumor below the right parotid via needle biopsy."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Preoperative diagnosis",
+        "src": {
+          "page": 3,
+          "quote": "Thus, the preoperative diagnosis indicated that the tumor belonged to a high-risk group of papillary thyroid carcinomas (cT0N1bM0) or ectopic papillary thyroid carcinoma."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "The mass was considered either papillary thyroid carcinoma with cervical nodal metastasis or ectopic papillary thyroid carcinoma.",
+        "src": {
+          "page": 3,
+          "quote": "the tumor belonged to a high-risk group of papillary thyroid carcinomas (cT0N1bM0) or ectopic papillary thyroid carcinoma"
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "Surgery",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent total thyroidectomy, central lymph node dissection, right lateral neck dissection, and resection of the tumor in the right upper neck and the superficial lobe of the parotid gland."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Total thyroidectomy, central lymph node dissection, right lateral neck dissection, resection of the right upper-neck tumor, and resection of the superficial lobe of the right parotid gland were performed.",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent total thyroidectomy, central lymph node dissection, right lateral neck dissection, and resection of the tumor in the right upper neck and the superficial lobe of the parotid gland."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Postoperative pathological examination",
+        "src": {
+          "page": 4,
+          "quote": "Postoperative pathological examination revealed the largest mass to be 35 × 30 × 28 mm in size"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The largest mass was a fusion of two superior internal jugular lymph nodes; 2 of 23 dissected lymph nodes contained papillary thyroid carcinoma metastasis.",
+        "src": {
+          "page": 4,
+          "quote": "this mass was a fusion of two superior internal jugular lymph nodes. A total of 23 lymph nodes were observed on neck dissection. On histological examination, metastasis of papillary thyroid carcinoma to the fused lymph nodes was observed"
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "After surgery",
+        "src": {
+          "page": 5,
+          "quote": "we performed ablation with 30 mCi iodine-131 after surgery"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Radioiodine ablation with 30 mCi iodine-131 was performed.",
+        "src": {
+          "page": 5,
+          "quote": "we performed ablation with 30 mCi iodine-131 after surgery"
+        }
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "6 months after ablation",
+        "src": {
+          "page": 5,
+          "quote": "Scintigraphy performed 6 months after ablation confirmed the complete disappearance of the tumor."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Scintigraphy confirmed complete disappearance of the tumor.",
+        "src": {
+          "page": 5,
+          "quote": "Scintigraphy performed 6 months after ablation confirmed the complete disappearance of the tumor."
+        }
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "24 months after the first surgery",
+        "src": {
+          "page": 5,
+          "quote": "There has been no recurrence or metastasis for the past 24 months after the first surgery."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "No recurrence or metastasis was reported.",
+        "src": {
+          "page": 5,
+          "quote": "There has been no recurrence or metastasis for the past 24 months after the first surgery."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Cervical contrast-enhanced computed tomography (CT)",
+        "src": {
+          "page": 2,
+          "quote": "Cervical contrast-enhanced computed tomography (CT) revealed a lobular mass with a relatively clear boundary in the inferior pole of the right parotid."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Inferior pole of the right parotid",
+        "src": {
+          "page": 2,
+          "quote": "a lobular mass with a relatively clear boundary in the inferior pole of the right parotid"
+        }
+      },
+      "findings": {
+        "value": "Lobular mass with a relatively clear boundary; accompanied by calcification. No primary tumor was observed in the head and neck region, including the thyroid.",
+        "src": {
+          "page": 2,
+          "quote": "The mass was accompanied by calcification, but no primary tumor was observed in the head and neck region including the thyroid."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A cervical contrast-enhanced computed tomography (CT) scan (axial section) showing a lobular mass with a relatively clear boundary (blue arrow) in the inferior pole of the right parotid."
+      }
+    },
+    {
+      "modality": {
+        "value": "Cervical T1-weighted magnetic resonance imaging (MRI)",
+        "src": {
+          "page": 3,
+          "quote": "A cervical T1-weighted magnetic resonance imaging (MRI) scan (axial section) showing a lobular mass with a relatively clear boundary (blue arrow), with equal signal intensity on T1-weighted imaging, below the right parotid."
+        }
+      },
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Below the right parotid",
+        "src": {
+          "page": 3,
+          "quote": "below the right parotid"
+        }
+      },
+      "findings": {
+        "value": "A 31-mm lobular mass with a relatively clear boundary and equal signal intensity on T1-weighted imaging; no primary tumor was observed in the head and neck region, including the thyroid.",
+        "src": {
+          "page": 2,
+          "quote": "Cervical magnetic resonance imaging (MRI) revealed a 31-mm lobular mass with a relatively clear boundary and with equal signal intensity on T1- and T2-weighted images. ... No primary tumor was observed on MRI of the head and neck region including the thyroid."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A cervical T1-weighted magnetic resonance imaging (MRI) scan (axial section) showing a lobular mass with a relatively clear boundary (blue arrow), with equal signal intensity on T1-weighted imaging, below the right parotid."
+      }
+    },
+    {
+      "modality": {
+        "value": "Cervical T2-weighted magnetic resonance imaging (MRI)",
+        "src": {
+          "page": 3,
+          "quote": "A cervical T2-weighted MRI scan (axial section) showing a lobular mass with a relatively clear boundary (blue arrow), with equal signal intensity on T2-weighted imaging, below the right parotid."
+        }
+      },
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Below the right parotid",
+        "src": {
+          "page": 3,
+          "quote": "below the right parotid"
+        }
+      },
+      "findings": {
+        "value": "A 31-mm lobular mass with a relatively clear boundary and equal signal intensity on T2-weighted imaging; no primary tumor was observed in the head and neck region, including the thyroid.",
+        "src": {
+          "page": 2,
+          "quote": "Cervical magnetic resonance imaging (MRI) revealed a 31-mm lobular mass with a relatively clear boundary and with equal signal intensity on T1- and T2-weighted images. ... No primary tumor was observed on MRI of the head and neck region including the thyroid."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A cervical T2-weighted MRI scan (axial section) showing a lobular mass with a relatively clear boundary (blue arrow), with equal signal intensity on T2-weighted imaging, below the right parotid."
+      }
+    },
+    {
+      "modality": {
+        "value": "Gadolinium-enhanced T1-weighted MRI",
+        "src": {
+          "page": 2,
+          "quote": "Gadolinium-enhanced T1-weighted MRI (Fig. 1d, e) revealed contrast enhancement within the tumor below the right parotid."
+        }
+      },
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Tumor below the right parotid",
+        "src": {
+          "page": 2,
+          "quote": "contrast enhancement within the tumor below the right parotid"
+        }
+      },
+      "findings": {
+        "value": "Contrast enhancement within the tumor; the boundary between the tumor and parotid was shown.",
+        "src": {
+          "page": 3,
+          "quote": "A gadolinium-enhanced T1-weighted MRI scan (coronal section) showing the boundary between the tumor (blue arrow) located below the right parotid and the parotid."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A gadolinium-enhanced T1-weighted MRI scan (coronal section) showing the boundary between the tumor (blue arrow) located below the right parotid and the parotid."
+      }
+    },
+    {
+      "modality": {
+        "value": "Thyroid and neck ultrasonography",
+        "src": {
+          "page": 3,
+          "quote": "However, no tumor was observed on thyroid and neck ultrasonography."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Thyroid and neck",
+        "src": {
+          "page": 3,
+          "quote": "no tumor was observed on thyroid and neck ultrasonography"
+        }
+      },
+      "findings": {
+        "value": "No tumor was observed.",
+        "src": {
+          "page": 3,
+          "quote": "no tumor was observed on thyroid and neck ultrasonography"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "However, no tumor was observed on thyroid and neck ultrasonography."
+      }
+    },
+    {
+      "modality": {
+        "value": "Fluorodeoxyglucose positron emission tomography/computed tomography (FDG-PET/CT)",
+        "src": {
+          "page": 2,
+          "quote": "Fluorodeoxyglucose (FDG)-positron emission tomography (PET)/CT (Fig. 1f) revealed strong accumulation of FDG (maximum standardized uptake value of 25.9) in the tumor below the right parotid."
+        }
+      },
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Tumor below the right parotid",
+        "src": {
+          "page": 2,
+          "quote": "strong accumulation of FDG (maximum standardized uptake value of 25.9) in the tumor below the right parotid"
+        }
+      },
+      "findings": {
+        "value": "Strong FDG accumulation with a maximum standardized uptake value of 25.9; no other findings indicated a primary lesion or metastasis.",
+        "src": {
+          "page": 2,
+          "quote": "FDG-PET/CT (Fig. 1f) revealed strong accumulation of FDG (maximum standardized uptake value of 25.9) in the tumor below the right parotid. No other findings indicated a primary lesion or metastasis."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A fluorodeoxyglucose (FDG)-positron emission tomography (PET)/CT scan showing strong accumulation of FDG, with the maximum standardized uptake value of 25.9 (blue arrow) in the tumor below the right parotid."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Mass below the right parotid",
+        "src": {
+          "page": 3,
+          "quote": "Fine-needle aspiration cytology of the mass below the right parotid"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Papillary agglomerate comprising columnar epithelial cells with intranuclear cytoplasmic inclusions, indicating that the mass might be a metastasis from papillary thyroid carcinoma.",
+        "src": {
+          "page": 3,
+          "quote": "revealed a papillary agglomerate comprising columnar epithelial cells with intranuclear cytoplasmic inclusions, indicating that the mass might be a metastasis from a papillary thyroid carcinoma"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Fine-needle aspiration cytology (×400) revealed columnar epithelial cells (red arrow) with clear intranuclear cytoplasmic inclusions in a papillary agglomerate, suggesting the possibility of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Needle biopsy specimen from the tumor below the right parotid",
+        "src": {
+          "page": 3,
+          "quote": "we performed histological examination of the tumor below the right parotid via needle biopsy"
+        }
+      },
+      "method": {
+        "value": "Histological examination with hematoxylin and eosin staining",
+        "src": {
+          "page": 4,
+          "quote": "Histological examination on hematoxylin and eosin (H-E) staining (×200) revealed papillary tissue"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Papillary tissue; a diagnosis of papillary thyroid carcinoma was made.",
+        "src": {
+          "page": 4,
+          "quote": "revealed papillary tissue, and a diagnosis of papillary thyroid carcinoma was made"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Histological examination on hematoxylin and eosin (H-E) staining (×200) revealed papillary tissue, and a diagnosis of papillary thyroid carcinoma was made."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Postoperative thyroid specimen",
+        "src": {
+          "page": 4,
+          "quote": "Although an adenomatous goiter was observed in the thyroid, examination of the 5-mm slices of the specimen did not reveal papillary carcinoma in the thyroid."
+        }
+      },
+      "method": {
+        "value": "Histological examination of 5-mm slices",
+        "src": {
+          "page": 4,
+          "quote": "examination of the 5-mm slices of the specimen did not reveal papillary carcinoma in the thyroid"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Adenomatous goiter was observed, but no papillary carcinoma was identified in the thyroid; a hyalinized image and a 2 × 2-mm tumor-like lesion on the dorsal and lateral edges of the middle lobe of the right thyroid suggested possible spontaneous disappearance of papillary thyroid microcarcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "Macroscopically, a 2 × 2-mm tumor-like lesion was observed on the dorsal and lateral edges of the middle lobe of the right thyroid."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "A thyroid section stained with H-E (×20): Histologically, the mass-like lesion (blue arrow) resembles scars with fibrous connective tissues with hyaline."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Dissected cervical lymph nodes",
+        "src": {
+          "page": 4,
+          "quote": "A total of 23 lymph nodes were observed on neck dissection. On histological examination, metastasis of papillary thyroid carcinoma to the fused lymph nodes was observed"
+        }
+      },
+      "method": {
+        "value": "Postoperative histological examination",
+        "src": {
+          "page": 4,
+          "quote": "On histological examination, metastasis of papillary thyroid carcinoma to the fused lymph nodes was observed"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Metastasis of papillary thyroid carcinoma to two fused superior internal jugular lymph nodes; 2 of 23 dissected lymph nodes were metastatic.",
+        "src": {
+          "page": 4,
+          "quote": "A total of 23 lymph nodes were observed on neck dissection. On histological examination, metastasis of papillary thyroid carcinoma to the fused lymph nodes was observed, including two superior internal jugular lymph nodes."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "On histological examination, metastasis of papillary thyroid carcinoma to the fused lymph nodes was observed, including two superior internal jugular lymph nodes."
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF-1",
+        "src": {
+          "page": 3,
+          "quote": "Immunostaining revealed positive results for TTF-1 and thyroglobulin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 4,
+          "quote": "Histological examination after staining for TTF-1 (×200) revealed that the nuclei were stained"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Histological examination after staining for TTF-1 (×200) revealed that the nuclei were stained, and the cells were positive for TTF-1."
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 3,
+          "quote": "Immunostaining revealed positive results for TTF-1 and thyroglobulin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 4,
+          "quote": "the cells were positive for thyroglobulin"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Histological examination after staining for thyroglobulin (×200) revealed that the cytoplasm was stained, and the cells were positive for thyroglobulin."
+      }
+    },
+    {
+      "test": {
+        "value": "Free triiodothyronine (fT3)",
+        "src": {
+          "page": 2,
+          "quote": "fT3: 3.25 pg/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "3.25",
+      "unit": {
+        "value": "pg/mL",
+        "src": {
+          "page": 2,
+          "quote": "fT3: 3.25 pg/mL"
+        }
+      },
+      "interpretation": {
+        "value": "No abnormality reported",
+        "src": {
+          "page": 2,
+          "quote": "A blood test revealed no abnormalities in thyroid function"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A blood test revealed no abnormalities in thyroid function (fT3: 3.25 pg/mL, fT4: 1.11 ng/mL, TSH: 0.53 μU/mL)."
+      }
+    },
+    {
+      "test": {
+        "value": "Free thyroxine (fT4)",
+        "src": {
+          "page": 2,
+          "quote": "fT4: 1.11 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "1.11",
+      "unit": {
+        "value": "ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "fT4: 1.11 ng/mL"
+        }
+      },
+      "interpretation": {
+        "value": "No abnormality reported",
+        "src": {
+          "page": 2,
+          "quote": "A blood test revealed no abnormalities in thyroid function"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A blood test revealed no abnormalities in thyroid function (fT3: 3.25 pg/mL, fT4: 1.11 ng/mL, TSH: 0.53 μU/mL)."
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroid-stimulating hormone (TSH)",
+        "src": {
+          "page": 2,
+          "quote": "TSH: 0.53 μU/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.53",
+      "unit": {
+        "value": "μU/mL",
+        "src": {
+          "page": 2,
+          "quote": "TSH: 0.53 μU/mL"
+        }
+      },
+      "interpretation": {
+        "value": "No abnormality reported",
+        "src": {
+          "page": 2,
+          "quote": "A blood test revealed no abnormalities in thyroid function"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A blood test revealed no abnormalities in thyroid function (fT3: 3.25 pg/mL, fT4: 1.11 ng/mL, TSH: 0.53 μU/mL)."
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 2,
+          "quote": "The thyroglobulin levels were slightly elevated (46.40 ng/mL)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "46.40",
+      "unit": {
+        "value": "ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "46.40 ng/mL"
+        }
+      },
+      "interpretation": {
+        "value": "Slightly elevated",
+        "src": {
+          "page": 2,
+          "quote": "The thyroglobulin levels were slightly elevated (46.40 ng/mL)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The thyroglobulin levels were slightly elevated (46.40 ng/mL)."
+      }
+    },
+    {
+      "test": {
+        "value": "Squamous cell carcinoma-associated antigen (SCC)",
+        "src": {
+          "page": 2,
+          "quote": "The squamous cell carcinoma-associated antigen (SCC) level was 0.3 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "0.3",
+      "unit": {
+        "value": "ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "0.3 ng/mL (≤1.5 ng/mL)"
+        }
+      },
+      "interpretation": {
+        "value": "Within the reported reference range",
+        "src": {
+          "page": 2,
+          "quote": "0.3 ng/mL (≤1.5 ng/mL)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The squamous cell carcinoma-associated antigen (SCC) level was 0.3 ng/mL (≤1.5 ng/mL)"
+      }
+    },
+    {
+      "test": {
+        "value": "Carcinoembryonic antigen (CEA)",
+        "src": {
+          "page": 2,
+          "quote": "the carcinoembryonic antigen (CEA) level was 3.2 ng/mL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "3.2",
+      "unit": {
+        "value": "ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "3.2 ng/mL (≤5.0 ng/mL)"
+        }
+      },
+      "interpretation": {
+        "value": "Within the reported reference range",
+        "src": {
+          "page": 2,
+          "quote": "3.2 ng/mL (≤5.0 ng/mL)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and the carcinoembryonic antigen (CEA) level was 3.2 ng/mL (≤5.0 ng/mL)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent total thyroidectomy, central lymph node dissection, right lateral neck dissection, and resection of the tumor in the right upper neck and the superficial lobe of the parotid gland."
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy, central lymph node dissection, right lateral neck dissection, resection of the right upper-neck tumor, and resection of the superficial lobe of the right parotid gland.",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent total thyroidectomy, central lymph node dissection, right lateral neck dissection, and resection of the tumor in the right upper neck and the superficial lobe of the parotid gland."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy; central and right lateral neck dissection; right upper-neck tumor and superficial right parotid lobe resection.",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent total thyroidectomy, central lymph node dissection, right lateral neck dissection, and resection of the tumor in the right upper neck and the superficial lobe of the parotid gland."
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "To obtain a definitive diagnosis and treat the suspected papillary thyroid carcinoma or ectopic papillary thyroid carcinoma.",
+        "src": {
+          "page": 3,
+          "quote": "Therefore, after consulting the patient and her family, we decided to perform total thyroidectomy in addition to excision of the parotid mass."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent total thyroidectomy, central lymph node dissection, right lateral neck dissection, and resection of the tumor in the right upper neck and the superficial lobe of the parotid gland."
+      }
+    },
+    {
+      "type": {
+        "value": "Radioiodine ablation",
+        "src": {
+          "page": 5,
+          "quote": "we performed ablation with 30 mCi iodine-131 after surgery"
+        }
+      },
+      "detail": {
+        "value": "Iodine-131 ablation after surgery",
+        "src": {
+          "page": 5,
+          "quote": "we performed ablation with 30 mCi iodine-131 after surgery"
+        }
+      },
+      "dose_or_extent": {
+        "value": "30 mCi iodine-131",
+        "src": {
+          "page": 5,
+          "quote": "ablation with 30 mCi iodine-131"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "To prevent recurrence and metastasis because the tumor was classified as high-risk papillary thyroid carcinoma and poor-prognosis symptomatic papillary thyroid microcarcinoma.",
+        "src": {
+          "page": 7,
+          "quote": "As the tumor was classified into a high-risk group of papillary thyroid carcinoma and a poor-prognosis group of symptomatic papillary thyroid microcarcinoma, we performed ablation with 30 mCi iodine-131 after surgery to prevent recurrence and metastasis."
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "we performed ablation with 30 mCi iodine-131 after surgery to prevent recurrence and metastasis"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Scintigraphy 6 months after ablation",
+          "src": {
+            "page": 5,
+            "quote": "Scintigraphy performed 6 months after ablation"
+          }
+        },
+        "result": {
+          "value": "Complete disappearance of the tumor",
+          "src": {
+            "page": 5,
+            "quote": "confirmed the complete disappearance of the tumor"
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "Scintigraphy performed 6 months after ablation confirmed the complete disappearance of the tumor."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Clinical follow-up 24 months after the first surgery",
+          "src": {
+            "page": 5,
+            "quote": "for the past 24 months after the first surgery"
+          }
+        },
+        "result": {
+          "value": "No recurrence or metastasis",
+          "src": {
+            "page": 5,
+            "quote": "There has been no recurrence or metastasis for the past 24 months after the first surgery."
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "There has been no recurrence or metastasis for the past 24 months after the first surgery."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "24 months after the first surgery",
+      "src": {
+        "page": 5,
+        "quote": "There has been no recurrence or metastasis for the past 24 months after the first surgery."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

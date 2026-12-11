@@ -1,0 +1,295 @@
+{
+  "case_id": "123",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 39,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "November 2021",
+      "phase": "pre-treatment",
+      "event": "Presented with painful extensive oral ulcerated lesions; diagnosed with oral lichenoid lesion (OLL); treated with oral thalidomide and topical tacrolimus mouthwashes.",
+      "src": {
+        "page": 5,
+        "quote": "Nov. 2021 Symptom: Painful extensive oral ulcerated lesions Diagnosis: OLL Treatment: Oral thalidomide and topical tacrolimus mouthwashes"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "January 2022",
+      "phase": "pre-treatment",
+      "event": "Developed a goiter in the neck with painful unhealed oral ulceration; contrast-enhanced computed tomography identified thyroid and mediastinal masses; diagnoses recorded as OLL, papillary thyroid carcinoma (PTC), and Castleman’s disease (CD); underwent surgical excision and was scheduled for oral levothyroxine and topical tacrolimus mouthwashes.",
+      "src": {
+        "page": 5,
+        "quote": "Jan. 2022 Symptom: Painful unhealed oral ulceration and a goiter in the neck Diagnosis: OLL, PTC and CD Treatment: Surgical excision, oral levothyroxine and topical tacrolimus mouthwashes"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "March 2022",
+      "phase": "post-treatment",
+      "event": "Oral lesions were alleviated but not completely healed; diagnosis of OLL associated with CD and PTC was made; treated with intralesional corticosteroid injection, systemic thalidomide, topical triamcinolone acetonide ointment, and topical tacrolimus mouthwashes.",
+      "src": {
+        "page": 5,
+        "quote": "Mar. 2022 Symptom: Alleviated oral lesions Diagnosis: OLL associated with CD and PTC Treatment: Intralesional injection of corticosteroids and systematic thalidomide, triamcinolone acetonide ointment and tacrolimus mouthwashes topically"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "April 2022",
+      "phase": "post-treatment",
+      "event": "Follow-up showed healed mucosal lesions and no recurrence or metastasis of CD and PTC.",
+      "src": {
+        "page": 5,
+        "quote": "Apr. 2022 Follow up: Healed mucosal lesions and no recurrence/metastasis of CD and PTC"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography (CECT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Right low-density thyroid mass",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 Contrast-enhanced computed tomography (CECT) and histopathological features of the thyroid and mediastinal masses. A CECT revealed a right low-density thyroid mass."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography (CECT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Mediastinum",
+      "findings": "Homogeneous soft-tissue mediastinal mass",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "C CECT revealed a homogeneous soft-tissue mediastinal mass."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography (PET/CT)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Thyroid and mediastinum",
+      "findings": "No recurrence or metastasis of CD and PTC",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Positron emission tomography/computed tomography confirmed that there was no recurrence/metastasis of CD and PTC."
+      }
+    },
+    {
+      "specimen": "Oral mucosa biopsy",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Dyskeratosis of spinous cells, liquefaction and degeneration of basal cells, indistinct basement membrane, and numerous lymphocytic infiltrates in all epidermal layers instead of band-like infiltrates; findings were consistent with pathological changes of oral lichenoid lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A biopsy from the left tongue showed dyskeratosis of spinous cells, liquefaction and degeneration of basal cells, indistinct basement membrane, and a large number of lymphocytic infiltrates in all epidermal layers instead of band-like infiltrates, which are consistent with pathological changes of OLL."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Histopathology from the right lobe of the thyroid confirmed papillary carcinoma."
+      }
+    },
+    {
+      "specimen": "Anterior mediastinal mass",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Castleman disease, unicentric hyaline vascular type",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Histopathology from the mediastinal mass confirmed Castleman disease (unicentric, hyaline vascular type)."
+      }
+    },
+    {
+      "marker": "CD3, CD5, CD20, CD45, Bcl-2, and Ki-67",
+      "examination_category": "Pathology",
+      "result": "Immunohistochemical staining was performed on the mediastinal mass; individual marker results were not reported in the text.",
+      "src": {
+        "page": 3,
+        "quote": "E–J Immunohistochemical staining of the mediastinal mass for CD3 (E), CD5 (F), CD20 (G), CD45 (H), Bcl-2 (I), Ki67 (J)."
+      }
+    },
+    {
+      "test": "Procalcitonin (PCT)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.104,
+      "unit": "ng/mL",
+      "interpretation": "Above the reported normal value (<0.06 ng/mL)",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "procalcitonin (PCT), 0.104 ng/mL, normal: <0.06 ng/mL"
+      }
+    },
+    {
+      "test": "C-reactive protein (CRP)",
+      "examination_category": "Laboratory Testing",
+      "value": 14.7,
+      "unit": "mg/L",
+      "interpretation": "Above the reported normal range (0–8.00 mg/L)",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "C-reactive protein (CRP): 14.70 mg/L, normal: 0–8.00 mg/L"
+      }
+    },
+    {
+      "test": "Erythrocyte sedimentation rate (ESR)",
+      "examination_category": "Laboratory Testing",
+      "value": 46.0,
+      "unit": "mm/h",
+      "interpretation": "Above the reported normal range (0–26.00 mm/h)",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "erythrocyte sedimentation rate (ESR): 46.00 mm/h, normal: 0–26.00 mm/h"
+      }
+    },
+    {
+      "test": "Interleukin-1β (IL-1β)",
+      "examination_category": "Laboratory Testing",
+      "value": 7.11,
+      "unit": "pg/mL",
+      "interpretation": "Above the reported normal value (<5 pg/mL)",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "IL-1β: 7.11 pg/mL, normal: <5 pg/mL"
+      }
+    },
+    {
+      "test": "Cancer antigen 125 (CA125)",
+      "examination_category": "Laboratory Testing",
+      "value": 76.6,
+      "unit": "U/mL",
+      "interpretation": "Above the reported normal range (0–35 U/mL)",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CA125: 76.6 U/mL, normal: 0–35 U/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Systemic corticosteroid",
+      "detail": "Received before presentation for the oral condition",
+      "dose_or_extent": "More than one month",
+      "sessions": "not reported",
+      "rationale": "Treatment of the oral condition",
+      "src": {
+        "page": 2,
+        "quote": "She had received treatment for this condition with a systemic administration of corticosteroids for more than one month in other hospital without efficacy."
+      }
+    },
+    {
+      "type": "Oral medication and topical mouthwash",
+      "detail": "Oral thalidomide and topical tacrolimus mouthwashes",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To control the OLL",
+      "src": {
+        "page": 2,
+        "quote": "Oral thalidomide and topical tacrolimus mouthwashes were scheduled to control the OLL"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Complete excision of the thyroid and mediastinal neoplasms",
+      "dose_or_extent": "Complete excision",
+      "sessions": "not reported",
+      "rationale": "Removal of the thyroid and mediastinal neoplasms",
+      "src": {
+        "page": 3,
+        "quote": "The neck and mediastinal masses were surgically removed"
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Oral levothyroxine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Scheduled after thyroid cancer surgery",
+      "src": {
+        "page": 3,
+        "quote": "After thyroid cancer surgery, oral levothyroxine was scheduled"
+      }
+    },
+    {
+      "type": "Intralesional corticosteroid",
+      "detail": "Intralesional injection of corticosteroids",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of persistent oral lesions",
+      "src": {
+        "page": 3,
+        "quote": "We subsequently gave the patient intralesional injection of corticosteroids"
+      }
+    },
+    {
+      "type": "Oral medication",
+      "detail": "Systemic thalidomide",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of persistent oral lesions",
+      "src": {
+        "page": 5,
+        "quote": "Treatment: Intralesional injection of corticosteroids and systematic thalidomide"
+      }
+    },
+    {
+      "type": "Topical medication",
+      "detail": "Triamcinolone acetonide ointment and tacrolimus mouthwashes applied topically",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of persistent oral lesions",
+      "src": {
+        "page": 3,
+        "quote": "systematic thalidomide, and applied triamcinolone acetonide ointment and tacrolimus mouthwashes topically"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Oral mucosal lesions",
+        "result": "Significant alleviation after excision of the neoplasms, with residual unhealed bilateral tongue ulceration in March 2022; lesions gradually healed after subsequent treatment.",
+        "src": {
+          "page": 3,
+          "quote": "The mucosal involvement showed significant alleviation, but there remained unhealed ulceration on the bilateral tongue... After one month, the tongue mucosa lesions gradually healed"
+        }
+      },
+      {
+        "assessment": "Clinical follow-up in April 2022",
+        "result": "Healed mucosal lesions and no recurrence or metastasis of Castleman’s disease and papillary thyroid carcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "Apr. 2022 Follow up: Healed mucosal lesions and no recurrence/metastasis of CD and PTC"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

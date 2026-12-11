@@ -1,0 +1,393 @@
+{
+  "case_id": "021",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "43 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "Presentation",
+        "src": {
+          "page": 1,
+          "quote": "She presented with weight loss, palpitations, neck pain, and neck swelling worse on the right side for five to six months associated with dysphagia."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Presented with weight loss, palpitations, neck pain, right-sided neck swelling, and dysphagia.",
+        "src": {
+          "page": 1,
+          "quote": "She presented with weight loss, palpitations, neck pain, and neck swelling worse on the right side for five to six months associated with dysphagia."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "She presented with weight loss, palpitations, neck pain, and neck swelling worse on the right side for five to six months associated with dysphagia."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Initial thyroid function workup",
+        "src": {
+          "page": 2,
+          "quote": "The patient’s thyroid function laboratory workup is summarized in Table 2."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Thyroid function testing showed low TSH and elevated free T4 and free T3.",
+        "src": {
+          "page": 2,
+          "quote": "TSH 0.013 L; Free T4 37.56 H; Free T3 17.1 H"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "TSH 0.013 L; Free T4 37.56 H; Free T3 17.1 H"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "After thyroid function testing",
+        "src": {
+          "page": 2,
+          "quote": "Technetium-99m (Tc-99m) thyroid scintigraphy was requested"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Technetium-99m thyroid scintigraphy demonstrated asymmetric enlargement and increased uptake of the right thyroid lobe with near-total suppression of the left lobe.",
+        "src": {
+          "page": 2,
+          "quote": "Technetium-99m (Tc-99m) thyroid scintigraphy was requested and revealed an asymmetrically enlarged right thyroid lobe with diffuse hyperemia, relatively homogeneous dense radiotracer uptake, and a smooth outline. The left thyroid lobe was normal in size with homogeneous near-total suppression of radiotracer uptake."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Technetium-99m (Tc-99m) thyroid scintigraphy was requested and revealed an asymmetrically enlarged right thyroid lobe with diffuse hyperemia, relatively homogeneous dense radiotracer uptake, and a smooth outline. The left thyroid lobe was normal in size with homogeneous near-total suppression of radiotracer uptake."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Same day as scintigraphy",
+        "src": {
+          "page": 4,
+          "quote": "A complementary thyroid ultrasound was done on the same day"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Thyroid ultrasound identified an ill-defined hypoechoic area in the right thyroid lobe.",
+        "src": {
+          "page": 4,
+          "quote": "A complementary thyroid ultrasound was done on the same day to clarify the right thyroid lobe, which revealed an enlarged right thyroid lobe with increased vascularity with a small ill-defined hypoechoic area measuring around 0.6 x 0.5 cm"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "A complementary thyroid ultrasound was done on the same day to clarify the right thyroid lobe, which revealed an enlarged right thyroid lobe with increased vascularity with a small ill-defined hypoechoic area measuring around 0.6 x 0.5 cm"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After ultrasound",
+        "src": {
+          "page": 5,
+          "quote": "Then, the patient was initiated on anti-thyroid medication (carbimazole 15 mg twice a day). However, the patient and clinician were worried about the thyroid ultrasound findings, and fine needle aspiration (FNA) was requested."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Started carbimazole 15 mg twice daily; FNA was requested because of concern about the thyroid ultrasound findings.",
+        "src": {
+          "page": 5,
+          "quote": "Then, the patient was initiated on anti-thyroid medication (carbimazole 15 mg twice a day). However, the patient and clinician were worried about the thyroid ultrasound findings, and fine needle aspiration (FNA) was requested."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "Then, the patient was initiated on anti-thyroid medication (carbimazole 15 mg twice a day). However, the patient and clinician were worried about the thyroid ultrasound findings, and fine needle aspiration (FNA) was requested."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "After FNA",
+        "src": {
+          "page": 5,
+          "quote": "The histopathological results showed papillary thyroid carcinoma (PTC)."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "FNA histopathological results showed papillary thyroid carcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "The histopathological results showed papillary thyroid carcinoma (PTC)."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "The histopathological results showed papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "After diagnostic workup and control of thyroid hormone status",
+        "src": {
+          "page": 6,
+          "quote": "Then, the patient underwent total thyroidectomy after controlling the thyroid hormone status."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Underwent total thyroidectomy.",
+        "src": {
+          "page": 6,
+          "quote": "Then, the patient underwent total thyroidectomy after controlling the thyroid hormone status."
+        }
+      },
+      "src": {
+        "page": 6,
+        "quote": "Then, the patient underwent total thyroidectomy after controlling the thyroid hormone status."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "Post-thyroidectomy",
+        "src": {
+          "page": 7,
+          "quote": "Currently, the patient is on daily levothyroxine and referred to the oncology center for follow-up and further management."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Started daily levothyroxine and was referred to the oncology center for follow-up and further management.",
+        "src": {
+          "page": 7,
+          "quote": "Currently, the patient is on daily levothyroxine and referred to the oncology center for follow-up and further management."
+        }
+      },
+      "src": {
+        "page": 7,
+        "quote": "Currently, the patient is on daily levothyroxine and referred to the oncology center for follow-up and further management."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Technetium-99m thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Thyroid",
+      "findings": "Asymmetrically enlarged right thyroid lobe with relatively homogeneous dense radiotracer uptake and smooth outline; left lobe normal in size with homogeneous near-total suppression of radiotracer uptake. Total uptake was 8.3%, with right lobe uptake 7.1% and left lobe uptake 1.3%.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 1: A 20-minute delayed anterior planar image of technetium-99m pertechnetate thyroid scintigraphy demonstrates an asymmetrically enlarged right thyroid lobe with relatively homogeneous dense radiotracer uptake and smooth outline. The left thyroid lobe is normal in size with homogeneous near-total suppression of radiotracer uptake."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Right thyroid lobe",
+      "findings": "Enlarged right thyroid lobe with increased vascularity and a small ill-defined hypoechoic area measuring approximately 0.6 x 0.5 cm; categorized as ACR TI-RADS 4, moderately suspicious.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "A complementary thyroid ultrasound was done on the same day to clarify the right thyroid lobe, which revealed an enlarged right thyroid lobe with increased vascularity with a small ill-defined hypoechoic area measuring around 0.6 x 0.5 cm; morphologically based on the American College of Radiology Thyroid Imaging Reporting and Data System (ACR TI-RADS), it had summed points of four to six points rendering it moderately suspicious (Figure 3)."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Right thyroid lobe",
+      "findings": "Long-axis view demonstrated a central ill-defined hypoechoic area.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3: A long-axis ultrasonographic view of the right thyroid lobe demonstrates a central ill-defined hypoechoic area"
+      }
+    },
+    {
+      "modality": "CT scan of the neck",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Neck and thyroid",
+      "findings": "Slightly heterogeneous hypoenhancing area in the right thyroid lobe with no definite nodule based on CT appearance; no suspicious enlarged cervical lymphadenopathy.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "A CT scan of the neck was requested for staging workup, which revealed a slightly heterogeneously hypo-enhancing area in the right thyroid lobe with no definite nodule based on the CT scan appearance. No suspicious enlarged cervical lymphadenopathy was noted."
+      }
+    },
+    {
+      "modality": "CT scan of the neck",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Right thyroid lobe",
+      "findings": "Diffuse right thyroid lobe enlargement with heterogeneously reduced enhancement compared with the normal contralateral thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "FIGURE 5: The selected coronal image of the neck demonstrates diffuse right thyroid lobe enlargement with heterogeneously reduced enhancement as compared to the normal contralateral thyroid lobe."
+      }
+    },
+    {
+      "modality": "Thyroid uptake measurement",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Thyroid",
+      "findings": "Asymmetric increased right thyroid lobe uptake value; total uptake 8.3%, right lobe 7.1%, left lobe 1.3%.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 2: Post-processing automatic calculation of the thyroid uptake value demonstrates asymmetric increased right thyroid lobe uptake value."
+      }
+    },
+    {
+      "specimen": "Three-pass ultrasound-guided FNA from the ill-defined heterogeneously hypoechoic area in the right thyroid lobe using a 23-gauge needle",
+      "examination_category": "Cytology",
+      "phase": "unspecified",
+      "findings": "Papillary thyroid carcinoma.",
+      "src": {
+        "page": 5,
+        "quote": "The FNA was done under sterile conditions and ultrasound guidance, and three passes of FNA were made from the ill-defined heterogeneously hypoechoic area within the right thyroid lobe utilizing a 23-gauge needle. The histopathological results showed papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Unifocal papillary carcinoma in the right lobe, 1.1 cm in greatest dimension, with tall-cell features; fewer than 3 mitoses per 2 mm²; tumor necrosis, angioinvasion, lymphatic invasion, and extrathyroidal extension not identified; all margins negative for carcinoma; pathologic stage pT1b.",
+      "from_figure": false,
+      "src": {
+        "page": 8,
+        "quote": "Procedure: Total thyroidectomy; Tumor focality: Unifocal; Tumor site: Right lobe; Tumor size: 1.1 cm in greatest dimension; Histologic type: Papillary carcinoma, with tall-cell features; Tumor proliferative activity: Less than 3 mitoses per 2 mm²; Tumor necrosis: Not identified; Angioinvasion: Not identified; Lymphatic invasion: Not identified; Extrathyroidal extension: Not identified; Margin status: All margins negative for carcinoma; Pathologic stage: pT1b"
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histology with hematoxylin and eosin stain",
+      "examination_category": "Pathology",
+      "findings": "Fibrovascular cores of papillary thyroid carcinoma demonstrating nuclear enlargement, overlapping, irregular nuclear contour, frequent grooves, chromatin clearing, and psammoma bodies; features of Graves’ disease including hyperplastic follicles with occasional papillary infoldings; peripheral scalloping of colloid in the left lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "FIGURE 6: Histology from the total thyroidectomy showing the focus of the papillary thyroid carcinoma. A. Fibrovascular cores of papillary thyroid carcinoma demonstrating nuclear enlargement, overlapping, irregular nuclear contour, frequent grooves, chromatin clearing (hematoxylin & eosin stain, 200X magnification). B. Concentric laminated psammomatous calcification (hematoxylin & eosin stain, 200X magnification). C. Features of Graves' disease, including hyperplastic follicles with occasional papillary infoldings into the lumen in the right lobe (hematoxylin & eosin stain, 200X magnification). D. Peripheral scalloping of colloid in the left lobe (hematoxylin & eosin stain, 200X magnification)."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.013 L",
+      "unit": "uIU/mL",
+      "interpretation": "low",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "TSH 0.013 L 0.5-5.0 uIU/mL"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "37.56 H",
+      "unit": "pmol/L",
+      "interpretation": "high",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Free T4 37.56 H 10.3-25.0 pmol/L"
+      }
+    },
+    {
+      "test": "Free T3",
+      "examination_category": "Laboratory Testing",
+      "value": "17.1 H",
+      "unit": "pmol/L",
+      "interpretation": "high",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Free T3 17.1 H 2.8-7.1 pmol/L"
+      }
+    },
+    {
+      "test": "Anti-TSH receptor antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Anti-TSH receptor antibodies were not done."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Antithyroid medication",
+      "detail": "Carbimazole",
+      "dose_or_extent": "15 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "Initiated before further diagnostic evaluation; the article later states thyroid hormone status was controlled before surgery.",
+      "src": {
+        "page": 5,
+        "quote": "Then, the patient was initiated on anti-thyroid medication (carbimazole 15 mg twice a day)."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "Performed after controlling thyroid hormone status.",
+      "src": {
+        "page": 6,
+        "quote": "Then, the patient underwent total thyroidectomy after controlling the thyroid hormone status."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "Daily; dose not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 7,
+        "quote": "Currently, the patient is on daily levothyroxine and referred to the oncology center for follow-up and further management."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-thyroidectomy medication and referral",
+        "result": "The patient was taking daily levothyroxine and was referred to the oncology center for follow-up and further management.",
+        "src": {
+          "page": 7,
+          "quote": "Currently, the patient is on daily levothyroxine and referred to the oncology center for follow-up and further management."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

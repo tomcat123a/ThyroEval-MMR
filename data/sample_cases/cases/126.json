@@ -1,0 +1,192 @@
+{
+  "case_id": "126",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "middle-aged",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 License (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "11 days before presentation",
+      "phase": "pre-treatment",
+      "event": "The patient unintentionally discovered a neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "which was found unintentionally 11 days ago"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a left thyroid mass and multiple enlarged left cervical lymph nodes. Imaging and ultrasound-guided fine needle aspiration biopsy were performed.",
+      "src": {
+        "page": 1,
+        "quote": "Physical examination showed that the neck was soft... Multiple enlarged lymph nodes were touched in the left neck"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After examination and exclusion of contraindications",
+      "phase": "intra-operative",
+      "event": "The patient underwent total thyroidectomy, left central lymph node dissection, left neck lymph node dissection of levels II, III, IV, and V, and left retropharyngeal mass resection under general anesthesia.",
+      "src": {
+        "page": 2,
+        "quote": "After completing the examination and exclusion of contraindications, the surgery with total thyroidectomy + left central lymph node dissection + left neck lymph node"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology indicated papillary thyroid carcinoma with lateral cervical lymph node metastasis and retropharyngeal lymph node metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "Postoperative pathology indicated PTC (Figure 4ABC) with lateral cervical lymph node metastasis (Figure 4E) and RLNM (Figure 4F)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Approximately 3 months after surgery",
+      "phase": "post-treatment",
+      "event": "Swallowing discomfort disappeared.",
+      "src": {
+        "page": 3,
+        "quote": "The patient developed swallowing discomfort after surgery, which disappeared 3 months later."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "One-year follow-up",
+      "phase": "post-treatment",
+      "event": "No recurrence or metastasis was observed.",
+      "src": {
+        "page": 3,
+        "quote": "There was no recurrence or metastasis observed during one-year follow-up."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid and left cervical lymph nodes",
+      "findings": "Doppler ultrasound showed an approximately 6 cm diameter mass in the left lobe of the thyroid (Ti-RADS grade 5) and enlarged lymph nodes in levels II, III, IV, and VI with calcification and structural abnormalities.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Doppler ultrasound was performed, showing an approximately 6 cm diameter mass in the left lobe of the thyroid (Ti-RADS was grade 5), and enlarged lymph nodes in level II, III, IV, and VI with calcification and structural abnormalities."
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, left thyroid lobe, cervical lymph nodes, retropharyngeal space",
+      "findings": "CT showed a mass in the left lobe of the thyroid and extensive lymphadenopathy with partial fusion in levels II, III, IV, and V of the left neck; an isolated enlarged lymph node was present in the retropharyngeal space near the subhyoid level.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Enhanced computed tomography (CT) of the neck showed a mass in the left lobe of thyroid and extensive lymphadenopathy with partial fusion in level II, III, IV, and V of the left neck, and isolated enlarged lymph node was seen in the retropharyngeal space near the subhyoid level"
+      }
+    },
+    {
+      "modality": "Enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Retropharyngeal lymph node",
+      "findings": "Retropharyngeal lymph node enlargement.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Enhanced CT showing retropharyngeal lymph node enlargement."
+      }
+    },
+    {
+      "modality": "Enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Central region and lateral neck",
+      "findings": "Extensive lymph node enlargement in the central region and lateral neck.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Enhanced CT showing extensive lymph node enlargement in the central region and lateral neck."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodules and level II left cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine needle aspiration biopsy showed atypical follicular epithelial cell changes in the left thyroid nodules; level II lymph nodes contained a small number of lymph node cells and a very small number of stained and enlarged bare nuclear cells.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine needle aspiration biopsy pointed an atypical follicular epithelial cell changes in the left thyroid nodules, the lymph nodes in level II of the left neck showed a small number of lymph node cells and a very small number of stained and enlarged bare nuclear cells."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen, lateral cervical lymph nodes, and retropharyngeal lymph node",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary carcinoma in the primary thyroid specimen, lateral cervical lymph node metastasis of papillary carcinoma, and papillary carcinoma with retropharyngeal lymph node metastasis.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. (A, B, C) papillary carcinoma. (D) pathological specimen of primary thyroid carcinoma. (E) lateral cervical lymph node metastasis of papillary carcinoma. (F) papillary carcinoma with retropharyngeal lymph node metastasis."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, left central lymph node dissection, left neck lymph node dissection of levels II, III, IV, and V, and left retropharyngeal mass resection under general anesthesia.",
+      "dose_or_extent": "Total thyroidectomy; left central lymph node dissection; left neck dissection levels II, III, IV, and V; left retropharyngeal mass resection.",
+      "sessions": "not reported",
+      "rationale": "The authors state that surgery was performed after completing the examination and excluding contraindications.",
+      "src": {
+        "page": 2,
+        "quote": "After completing the examination and exclusion of contraindications, the surgery with total thyroidectomy + left central lymph node dissection + left neck lymph node dissection (II III IV V) + left retropharyngeal mass resection was performed under general anesthesia"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative swallowing function",
+        "result": "Swallowing discomfort developed after surgery and disappeared after approximately 3 months.",
+        "src": {
+          "page": 3,
+          "quote": "The patient developed swallowing discomfort after surgery, which disappeared 3 months later."
+        }
+      },
+      {
+        "assessment": "One-year follow-up for recurrence and metastasis",
+        "result": "No recurrence or metastasis was observed during one-year follow-up.",
+        "src": {
+          "page": 3,
+          "quote": "There was no recurrence or metastasis observed during one-year follow-up."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "one year",
+      "src": {
+        "page": 3,
+        "quote": "There was no recurrence or metastasis observed during one-year follow-up."
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative swallowing discomfort, which disappeared after approximately 3 months.",
+      "src": {
+        "page": 3,
+        "quote": "The patient developed swallowing discomfort after surgery, which disappeared 3 months later."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

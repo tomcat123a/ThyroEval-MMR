@@ -1,0 +1,602 @@
+{
+  "case_id": "074",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "45 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At referral/admission",
+      "phase": "pre-treatment",
+      "event": "The 45-year-year-old woman presented with fatigue, hypertension, refractory hypokalemia, tremor, thyroid enlargement, multiple thyroid nodules, and a palpable upper-left abdominal mass.",
+      "src": {
+        "page": 2,
+        "quote": "A 45-year-old female was referred to our department with complaints of fatigue and high blood pressure (158/90mmHg)... Physical examination revealed 135/80 mmHg blood pressure, tremor, grade II thyroid enlargement, and multiple thyroid nodules. A mass was palpable in the upper left quadrant of the abdomen."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing showed elevated aldosterone-renin ratio, abnormal thyroid function with positive TRAb, and negative metanephrine testing; imaging identified an adrenal mass and thyroid nodules.",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests demonstrated consistent hypokalemia and an elevated aldosterone-renin ratio (ARR = 3.2, see Table 1)... Thyroid function test revealed elevated FT3 and FT4, decreased TSH and positive TRAb... Thyroid ultrasound showed abundant blood flow, three solid hypoechoic nodules... Contrast-enhanced computed tomography (CECT) of the upper abdomen revealed a mass with clear margins in the left adrenal area... FDG-PET/CT revealed intense FDG uptake in the left adrenal and right lobes thyroid gland."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before surgery",
+      "phase": "pre-treatment",
+      "event": "Mineralocorticoid receptor antagonists and methimazole were administered to normalize serum potassium and thyroid function.",
+      "src": {
+        "page": 2,
+        "quote": "Mineralocorticoid receptor antagonists (MRAs) and methimazole (MMZ) were given to the patient for normalization of serum potassium and thyroid function before surgery."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Adrenal surgery",
+      "phase": "intra-operative",
+      "event": "Left adrenalectomy was performed; the well-encapsulated mass was completely resected, with no liver surface metastases or direct invasion observed.",
+      "src": {
+        "page": 2,
+        "quote": "Adrenalectomy was performed using the Da Vinci Surgical System... The left adrenal gland, mostly occupied by a well-encapsulated tumor of 95 × 80 × 47 mm with no surrounding invasion, was completely resected. No liver surface metastases or direct invasion were observed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After adrenalectomy",
+      "phase": "post-treatment",
+      "event": "Blood pressure and potassium levels returned to normal; mitotane was prescribed to prevent tumor recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "Blood pressure and potassium levels returned to normal postoperatively. Mitotane, prescribed to prevent tumor recurrence."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Three months after adrenalectomy",
+      "phase": "post-treatment",
+      "event": "CT revealed multiple lung metastases, and biopsy confirmed adrenocortical carcinoma metastasis with Ki67 approximately 40%.",
+      "src": {
+        "page": 2,
+        "quote": "Three months later, a lung CT indicated multiple metastases and biopsy confirmed ACC metastasis, with Ki67 detectable in approximately 40% of the tissue."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After detection of lung metastases",
+      "phase": "post-treatment",
+      "event": "Severe hypokalemia recurred; planned papillary thyroid carcinoma surgery was cancelled, and chemotherapy for metastases was not administered because the patient's condition worsened progressively.",
+      "src": {
+        "page": 2,
+        "quote": "The patient developed severe hypokalemia again simultaneously. As her condition weakened progressively due to the deterioration of the ACC, the initially planned PTC surgery was cancelled, as well as chemotherapy for the metastases."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Three months after detection of lung metastases",
+      "phase": "post-treatment",
+      "event": "The patient developed symptomatic thyroid eye disease due to withdrawal of anti-hyperthyroidism drugs.",
+      "src": {
+        "page": 2,
+        "quote": "Three months later she also developed symptomatic thyroid eye disease due to withdrawal of anti-hyperthyroidism drugs."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Approximately one year after adrenal surgery",
+      "phase": "post-treatment",
+      "event": "The patient died from severe electrolyte disturbance and complications of cancer.",
+      "src": {
+        "page": 2,
+        "quote": "The patient finally died of severe electrolyte disturbance and complications of the cancer one year after her first surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Abundant blood flow, three solid hypoechoic nodules with a maximum size of 11 × 12 × 17 mm, and two predominantly cystic nodules in the right lobe with a maximum size of 5.9 × 4.9 mm; no nodules were observed in the left lobe and isthmus.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound showed abundant blood flow, three solid hypoechoic nodules (maximum size: 11×12×17 mm) and two predominantly cystic nodules in the right lobe (maximum size: 5.9×4.9mm), left lobe and isthmus were negative for nodules."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography (CECT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Upper abdomen and left adrenal region",
+      "findings": "Mass with clear margins in the left adrenal area, measuring 67 × 70 mm, with a CT value of 37 HU on plain scan.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced computed tomography (CECT) of the upper abdomen revealed a mass with clear margins in the left adrenal area, 67 mm x 70 mm in size (CT value: 37 HU on plain scan)."
+      }
+    },
+    {
+      "modality": "Fluorodeoxyglucose positron emission tomography/computed tomography (FDG-PET/CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left adrenal gland and thyroid",
+      "findings": "Intense FDG uptake in the left adrenal gland and right thyroid lobe; maximum-intensity-projection PET and PET-CT showed a left bulky retroperitoneal mass with heterogeneous intense FDG uptake and focal intense FDG uptake in the right thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Maximum Intensity Projection-MIP-PET and PET-CT fused images in coronal and transaxial projections showed left bulky retroperitoneal mass with heterogeneous intense FDG uptake and focal intense FDG uptake in the right thyroid lobe."
+      }
+    },
+    {
+      "modality": "Lung CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Lungs",
+      "findings": "Multiple metastatic nodules in the lungs.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Metastasizing nodules of the lung (Cross and Coronal section, with a white arrow to locate the foci)."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration biopsy of the biggest solid thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma; BRAF-V600E mutation was positive.",
+      "src": {
+        "page": 2,
+        "quote": "The fine needle aspiration biopsy (FNAB) of the biggest solid thyroid nodule was papillary thyroid carcinoma and was positive for BRAF-V600E mutation."
+      }
+    },
+    {
+      "specimen": "Resected left adrenal mass",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Adrenocortical carcinoma; the specimen was well circumscribed, grayish-white and brown in color, with hemorrhage, calcification, and cyst vacuolation.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The gross specimen showed a coated surface, grayish-white and brown in color with hemorrhage, calcification, and cyst vacuolation. Histopathological examination revealed ACC."
+      }
+    },
+    {
+      "specimen": "Lung nodule biopsy",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Biopsy confirmed metastatic adrenocortical carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Three months later, a lung CT indicated multiple metastases and biopsy confirmed ACC metastasis."
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "90% in resected adrenal tissue",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical tests confirmed ACC with 90% Ki67 in the resected tissue."
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "Approximately 40% in lung metastasis tissue",
+      "src": {
+        "page": 2,
+        "quote": "biopsy confirmed ACC metastasis, with Ki67 detectable in approximately 40% of the tissue."
+      }
+    },
+    {
+      "test": "BRAF-V600E mutation testing",
+      "examination_category": "Other",
+      "result": "Positive in the thyroid fine-needle aspiration specimen",
+      "src": {
+        "page": 2,
+        "quote": "The fine needle aspiration biopsy (FNAB) of the biggest solid thyroid nodule was papillary thyroid carcinoma and was positive for BRAF-V600E mutation."
+      }
+    },
+    {
+      "test": "Whole exome sequencing of blood and tissue samples",
+      "examination_category": "Other",
+      "result": "Heterozygous TP53 mutation c.1051A>G and MEN-1 mutation c.1003C>A were identified; neither was reported pathogenic.",
+      "src": {
+        "page": 2,
+        "quote": "However, gene mutation analysis revealed a heterozygous mutation of TP53 (c.1051A>G) and MEN-1 (c.1003C>A), but neither were reported pathogenic so far."
+      }
+    },
+    {
+      "test": "Serum potassium (K+)",
+      "examination_category": "Laboratory Testing",
+      "value": "2.38",
+      "unit": "mmol/L",
+      "interpretation": "Below the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1 Biochemical evaluation of the patient. Serum K+ (mmol/L) 2.38; normal range 3.5-5.3 mmol/L."
+      }
+    },
+    {
+      "test": "Serum sodium (Na+)",
+      "examination_category": "Laboratory Testing",
+      "value": "140.5",
+      "unit": "mmol/L",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum Na+ (mmol/L) 140.5; normal range 137-147 mmol/L."
+      }
+    },
+    {
+      "test": "Plasma aldosterone concentration (PAC)",
+      "examination_category": "Laboratory Testing",
+      "value": "52",
+      "unit": "ng/dl",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PAC (ng/dl) 52; normal range 7-30 ng/dL."
+      }
+    },
+    {
+      "test": "Plasma renin concentration (PRC)",
+      "examination_category": "Laboratory Testing",
+      "value": "16.2",
+      "unit": "mU/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PRC (mU/L) 16.2; normal range 4.2-45.6 mU/L."
+      }
+    },
+    {
+      "test": "PAC/PRC",
+      "examination_category": "Laboratory Testing",
+      "value": "3.2",
+      "unit": "not reported",
+      "interpretation": "Above the reported cutoff of <2.0",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PAC/PRC 3.2; normal range <2.0."
+      }
+    },
+    {
+      "test": "24-hour urine potassium",
+      "examination_category": "Laboratory Testing",
+      "value": "98.54",
+      "unit": "mmol/h",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "24 hours urine K+ (mmol/h) 98.54; normal range 25-100 mmol/h."
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "6.2",
+      "unit": "pmol/L",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT3 (pmol/L) 6.2; normal range 2.43-6.01 pmol/L."
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "21.66",
+      "unit": "pmol/L",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT4 (pmol/L) 21.66; normal range 9.01-19.05 pmol/L."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.0027",
+      "unit": "mIU/L",
+      "interpretation": "Below the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH (mIU/L) 0.0027; normal range 0.35-4.94 mIU/L."
+      }
+    },
+    {
+      "test": "Thyrotropin receptor antibody (TRAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "32.25",
+      "unit": "IU/L",
+      "interpretation": "Above the reported cutoff of ≤1.75",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TRAb (IU/L) 32.25; normal range ≤1.75 IU/L."
+      }
+    },
+    {
+      "test": "Metanephrine",
+      "examination_category": "Laboratory Testing",
+      "value": "0.32",
+      "unit": "nmol/L",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Metanephrine (nmol/L) 0.32; normal range ≤0.50 nmol/L."
+      }
+    },
+    {
+      "test": "Normetanephrine",
+      "examination_category": "Laboratory Testing",
+      "value": "0.54",
+      "unit": "nmol/L",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Normetanephrine (nmol/L) 0.54; normal range ≤0.90 nmol/L."
+      }
+    },
+    {
+      "test": "3-Methoxytyramine",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.08",
+      "unit": "nmol/L",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "3-Methoxy tyramine (nmol/L) <0.08; normal range <0.18 nmol/L."
+      }
+    },
+    {
+      "test": "24-hour free urinary cortisol",
+      "examination_category": "Laboratory Testing",
+      "value": "20.6",
+      "unit": "μg/24h",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "24 hours free urinary cortisol (μg/24h) 20.6; normal range 3.5-45.0 μg/24h."
+      }
+    },
+    {
+      "test": "Aldosterone, before captopril",
+      "examination_category": "Laboratory Testing",
+      "value": "703",
+      "unit": "ng/dl",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TABLE 2 Results of Captopril-challenge Test. Aldosterone (ng/dl), Before Captopril: 703."
+      }
+    },
+    {
+      "test": "Aldosterone, 1 hour after captopril",
+      "examination_category": "Laboratory Testing",
+      "value": "744",
+      "unit": "ng/dl",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Aldosterone (ng/dl), 1hr after Captopril: 744."
+      }
+    },
+    {
+      "test": "Aldosterone, 2 hours after captopril",
+      "examination_category": "Laboratory Testing",
+      "value": "738",
+      "unit": "ng/dl",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Aldosterone (ng/dl), 2hrs after Captopril: 738."
+      }
+    },
+    {
+      "test": "Cortisol, before captopril",
+      "examination_category": "Laboratory Testing",
+      "value": "203",
+      "unit": "nmol/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Cortisol (nmol/L), Before Captopril: 203."
+      }
+    },
+    {
+      "test": "Cortisol, 1 hour after captopril",
+      "examination_category": "Laboratory Testing",
+      "value": "205",
+      "unit": "nmol/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Cortisol (nmol/L), 1hr after Captopril: 205."
+      }
+    },
+    {
+      "test": "Cortisol, 2 hours after captopril",
+      "examination_category": "Laboratory Testing",
+      "value": "181",
+      "unit": "nmol/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Cortisol (nmol/L), 2hrs after Captopril: 181."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Medical therapy",
+      "detail": "Mineralocorticoid receptor antagonists and methimazole were administered before surgery.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "For normalization of serum potassium and thyroid function before surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Mineralocorticoid receptor antagonists (MRAs) and methimazole (MMZ) were given to the patient for normalization of serum potassium and thyroid function before surgery."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Robot-assisted left adrenalectomy using the Da Vinci Surgical System; the left adrenal mass was completely resected.",
+      "dose_or_extent": "Tumor measured 95 × 80 × 47 mm; surgical clearance of R0 was pursued.",
+      "sessions": "1",
+      "rationale": "To achieve surgical clearance of R0.",
+      "src": {
+        "page": 2,
+        "quote": "Adrenalectomy was performed using the Da Vinci Surgical System... The left adrenal gland... was completely resected... The periadrenal adipose tissue and lymph nodes were excised to ensure surgical clearance of R0."
+      }
+    },
+    {
+      "type": "Adjuvant medical therapy",
+      "detail": "Mitotane was prescribed after adrenalectomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To prevent tumor recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "Mitotane, prescribed to prevent tumor recurrence."
+      }
+    },
+    {
+      "type": "Medical therapy discontinuation",
+      "detail": "The patient discontinued methimazole and subsequently discontinued mitotane because of difficulty tolerating the medications.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "She experienced severe nausea and vomiting while administering mitotane and reported no obvious discomfort from hyperthyroidism before discontinuing the hyperthyroidism medication.",
+      "src": {
+        "page": 2,
+        "quote": "She found it very difficult to eat anything after administering the mitotane... Moreover, as she was not feeling any obvious discomfort stemming from her hyperthyroidism, she chose to discontinue the medication for her hyperthyroidism, as well as mitotane soon afterward."
+      }
+    },
+    {
+      "type": "Planned surgery",
+      "detail": "Planned papillary thyroid carcinoma surgery was cancelled.",
+      "dose_or_extent": "not reported",
+      "sessions": "0",
+      "rationale": "The patient's condition weakened progressively because of deterioration of the adrenocortical carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "As her condition weakened progressively due to the deterioration of the ACC, the initially planned PTC surgery was cancelled."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Chemotherapy for the metastases was not administered.",
+      "dose_or_extent": "not reported",
+      "sessions": "0",
+      "rationale": "The patient's condition weakened progressively because of deterioration of the adrenocortical carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "the initially planned PTC surgery was cancelled, as well as chemotherapy for the metastases."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Blood pressure and serum potassium after adrenalectomy",
+        "result": "Returned to normal postoperatively.",
+        "src": {
+          "page": 2,
+          "quote": "Blood pressure and potassium levels returned to normal postoperatively."
+        }
+      },
+      {
+        "assessment": "Lung CT three months after adrenalectomy",
+        "result": "Multiple lung metastases were identified.",
+        "src": {
+          "page": 2,
+          "quote": "Three months later, a lung CT indicated multiple metastases"
+        }
+      },
+      {
+        "assessment": "Lung nodule biopsy",
+        "result": "Confirmed adrenocortical carcinoma metastasis, with Ki67 detectable in approximately 40% of the tissue.",
+        "src": {
+          "page": 2,
+          "quote": "biopsy confirmed ACC metastasis, with Ki67 detectable in approximately 40% of the tissue."
+        }
+      },
+      {
+        "assessment": "Subsequent electrolyte status",
+        "result": "Severe hypokalemia recurred.",
+        "src": {
+          "page": 2,
+          "quote": "The patient developed severe hypokalemia again simultaneously."
+        }
+      },
+      {
+        "assessment": "Three months after detection of lung metastases",
+        "result": "Symptomatic thyroid eye disease developed after withdrawal of anti-hyperthyroidism drugs.",
+        "src": {
+          "page": 2,
+          "quote": "Three months later she also developed symptomatic thyroid eye disease due to withdrawal of anti-hyperthyroidism drugs."
+        }
+      },
+      {
+        "assessment": "Final outcome",
+        "result": "The patient died of severe electrolyte disturbance and complications of cancer approximately one year after her first surgery.",
+        "src": {
+          "page": 2,
+          "quote": "The patient finally died of severe electrolyte disturbance and complications of the cancer one year after her first surgery."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Approximately one year after the first surgery",
+      "src": {
+        "page": 2,
+        "quote": "The patient finally died of severe electrolyte disturbance and complications of the cancer one year after her first surgery."
+      }
+    },
+    "adverse_events": {
+      "value": "Severe nausea and vomiting while taking mitotane; recurrent severe hypokalemia; severe electrolyte disturbance.",
+      "src": {
+        "page": 2,
+        "quote": "She found it very difficult to eat anything after administering the mitotane... The patient developed severe hypokalemia again simultaneously... The patient finally died of severe electrolyte disturbance"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Mitotane was poorly tolerated and was discontinued; medication for hyperthyroidism was also discontinued by the patient.",
+      "src": {
+        "page": 2,
+        "quote": "she chose to discontinue the medication for her hyperthyroidism, as well as mitotane soon afterward."
+      }
+    }
+  }
+}

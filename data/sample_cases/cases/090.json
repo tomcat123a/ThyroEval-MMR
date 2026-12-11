@@ -1,0 +1,277 @@
+{
+  "case_id": "090",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "Saudi Arabia",
+    "age": "early 50s",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before the reported emergency presentation",
+      "phase": "pre-treatment",
+      "event": "Initial diagnosis of papillary thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "with a past medical history of papillary thyroid carcinoma"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before the reported emergency presentation",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy followed by LENVIMA chemotherapy administered daily for 4 weeks",
+      "src": {
+        "page": 3,
+        "quote": "The past medical and surgical history also demonstrated total thyroidectomy and an administration of the LENVIMA chemotherapy on a daily basis for 4 weeks."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "30 months after the initial diagnosis of papillary thyroid carcinoma",
+      "phase": "post-treatment",
+      "event": "Metastatic malignant pleural effusion was detected",
+      "src": {
+        "page": 5,
+        "quote": "The detection of malignant pleural effusion was made 30 months after the initial diagnosis of PTC."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At emergency department presentation",
+      "phase": "unspecified",
+      "event": "Presented with severe shortness of breath and chest pain",
+      "src": {
+        "page": 3,
+        "quote": "presented to the emergency department complaining of severe shortness of breath and chest pain"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "At emergency department presentation",
+      "phase": "unspecified",
+      "event": "Chest X-ray and chest ultrasonography demonstrated a large left pleural effusion",
+      "src": {
+        "page": 3,
+        "quote": "This finding is consistent with a large left-side pleural effusion, while the right lung is clear, as shown in Fig. 1: X-ray and ultrasonography of the chest."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During diagnostic workup",
+      "phase": "unspecified",
+      "event": "Thoracentesis was performed and 150 ml of bloody pleural fluid was aspirated for biochemical and cytopathological evaluation",
+      "src": {
+        "page": 3,
+        "quote": "the patient underwent thoracentesis ... and around 150 ml of bloody fluid was aspirated from the pleural space for biochemical analysis and cytopathology evaluation"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "During diagnostic workup",
+      "phase": "unspecified",
+      "event": "Cytology, immunohistochemistry, and molecular testing established metastatic papillary thyroid carcinoma in pleural effusion",
+      "src": {
+        "page": 3,
+        "quote": "Cytologic examination together with immuno-histochemical staining and molecular studies of pleural effusion aspiration concluded the definitive diagnosis of metastatic papillary thyroid carcinoma in the pleural space."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "10 months after discovery of the metastasis",
+      "phase": "post-treatment",
+      "event": "The patient's medical condition progressed and he passed away",
+      "src": {
+        "page": 5,
+        "quote": "Ten months later, after discovering the metastasis, the patient’s medical condition progressed and he passed away"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Chest",
+      "findings": "Left-sided hemithorax opacity with mediastinal shifting to the right; the right lung was clear, consistent with a large left-sided pleural effusion.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Chest X-ray showing left side pleural effusion with the mediastinum shifting to the right, the right lung is clear."
+      }
+    },
+    {
+      "modality": "Chest ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Left pleural space",
+      "findings": "Left-sided collection of pleural effusion presenting as a crescent-shaped hypoechoic area measuring 8 × 1.9 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Ultrasonography of the lungs shows a left-sided collection of pleural effusion presenting as a crescent-shaped hypoechoic area measured as 8 × 1.9 cm."
+      }
+    },
+    {
+      "specimen": "Pleural effusion aspiration",
+      "examination_category": "Cytology",
+      "phase": "unspecified",
+      "findings": "Highly proliferative malignant cells in papillary clusters with pleomorphic nuclei, cytoplasmic vacuolization, intranuclear inclusion features, and powdery chromatin in a background of few polymorphous and reactive mesothelial cells.",
+      "src": {
+        "page": 4,
+        "quote": "Cellblock technique was performed ... one slide was stained with hematoxylin and eosin (H&E); malignant cells were very cellular and showed predominant malignant cells in the papillary cluster, pleomorphic nuclei, cytoplasmic vacuolization, intranuclear inclusion, and powdery chromatin in a background of few polymorphous and reactive mesothelial cells."
+      }
+    },
+    {
+      "specimen": "Pleural effusion cellblock",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Highly cellular specimen showing predominant malignant cells in papillary clusters with pleomorphic nuclei, cytoplasmic vacuolization, intranuclear inclusions, and powdery chromatin, with few polymorphous and reactive mesothelial cells.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Cellblock technique was performed ... one slide was stained with hematoxylin and eosin (H&E); malignant cells were very cellular and showed predominant malignant cells in the papillary cluster, pleomorphic nuclei, cytoplasmic vacuolization, intranuclear inclusion, and powdery chromatin in a background of few polymorphous and reactive mesothelial cells."
+      }
+    },
+    {
+      "marker": "Ber-EP4",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 5,
+        "quote": "The neoplastic cells showed positive staining for Ber-EP4"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 5,
+        "quote": "The neoplastic cells showed positive staining for ... thyroid transcription factor-1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "CK-7",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 5,
+        "quote": "The neoplastic cells showed positive staining for ... CK-7"
+      }
+    },
+    {
+      "marker": "Pax-8",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 5,
+        "quote": "The neoplastic cells showed positive staining for ... Pax-8"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 5,
+        "quote": "The neoplastic cells showed positive staining for ... thyroglobulin"
+      }
+    },
+    {
+      "marker": "CK-20",
+      "examination_category": "Pathology",
+      "result": "Negative staining",
+      "src": {
+        "page": 5,
+        "quote": "Neoplastic cells showed negative staining for CK-20"
+      }
+    },
+    {
+      "marker": "Clathrin",
+      "examination_category": "Pathology",
+      "result": "Negative staining",
+      "src": {
+        "page": 5,
+        "quote": "Neoplastic cells showed negative staining for ... clathrin"
+      }
+    },
+    {
+      "test": "BRAF V600E mutation analysis",
+      "examination_category": "Other",
+      "result": "Positive in the tumor samples",
+      "src": {
+        "page": 4,
+        "quote": "BRAF V600E mutation was positive in the tumor samples"
+      }
+    },
+    {
+      "test": "NRAS gene mutation analysis",
+      "examination_category": "Other",
+      "result": "No alteration observed",
+      "src": {
+        "page": 4,
+        "quote": "while no alteration in the NRAS gene was observed."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The past medical and surgical history also demonstrated total thyroidectomy"
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "LENVIMA chemotherapy administered daily",
+      "dose_or_extent": "Daily administration for 4 weeks",
+      "sessions": "4 weeks",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "an administration of the LENVIMA chemotherapy on a daily basis for 4 weeks"
+      }
+    },
+    {
+      "type": "Procedure",
+      "detail": "Thoracentesis with aspiration of bloody pleural fluid for biochemical and cytopathological evaluation",
+      "dose_or_extent": "150 ml aspirated",
+      "sessions": "not reported",
+      "rationale": "To obtain fluid from the space surrounding the lungs and achieve a conclusive diagnosis",
+      "src": {
+        "page": 3,
+        "quote": "To achieve a conclusive diagnosis, the patient underwent thoracentesis ... and around 150 ml of bloody fluid was aspirated from the pleural space for biochemical analysis and cytopathology evaluation."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease progression and survival after metastatic pleural effusion",
+        "result": "The patient's medical condition progressed and he passed away 10 months after discovery of the metastasis.",
+        "src": {
+          "page": 5,
+          "quote": "Ten months later, after discovering the metastasis, the patient’s medical condition progressed and he passed away"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "10 months after discovery of metastasis",
+      "src": {
+        "page": 5,
+        "quote": "Ten months later, after discovering the metastasis"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

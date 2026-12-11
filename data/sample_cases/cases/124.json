@@ -1,0 +1,661 @@
+{
+  "case_id": "124",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "64 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "2001.09",
+        "src": {
+          "page": 2,
+          "quote": "2001.09"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Total thyroidectomy with central lymph node dissection",
+        "src": {
+          "page": 2,
+          "quote": "The patient underwent total thyroidectomy with central lymph node dissection."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Treatment timeline ... 2001.09 Total thyroidectomy with central lymph node dissection"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "After surgery",
+        "src": {
+          "page": 2,
+          "quote": "The patient also received 2 cycles of radioactive iodine therapy after surgery."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Two cycles of radioactive iodine therapy",
+        "src": {
+          "page": 2,
+          "quote": "The patient also received 2 cycles of radioactive iodine therapy after surgery."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The patient also received 2 cycles of radioactive iodine therapy after surgery."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "2008.08",
+        "src": {
+          "page": 2,
+          "quote": "2008.08"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Recurrence in the lungs and mediastinal lymph nodes; another cycle of radioactive iodine therapy was performed",
+        "src": {
+          "page": 2,
+          "quote": "After 7 years from surgery, the patient experienced progression of disease (lungs and mediastinal lymph nodes); therefore, another cycle of radioactive iodine therapy was performed."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Treatment timeline ... 2008.08 Recurrence (Lungs, mediastinal LNs) radioactive iodine therapy"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "2011.07",
+        "src": {
+          "page": 2,
+          "quote": "2011.07"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Progression in the lungs; lung lesions confirmed metastatic thyroid cancer; two cycles of pemetrexed, carboplatin, and Rh-Endostatin were administered",
+        "src": {
+          "page": 2,
+          "quote": "Three years after, the patient experienced progression of disease again (lungs) in 2011. Tissue obtained from lung lesions confirmed metastatic thyroid cancer. Two cycles of pemetrexed (500mg/m2, day 1), carboplatin (AUC=5, day1), and Rh-Endostatin (15mg days 1 to 14) were administered."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Treatment timeline ... 2011.07 PD (Lungs) Pemetrexed, carboplatin and Rh-Endostatin × 2 cycles"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After 5 years of treatment",
+        "src": {
+          "page": 2,
+          "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs)."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Progression in the lungs confirmed by computed tomography; cough and hemoptysis occurred",
+        "src": {
+          "page": 2,
+          "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs). She also experienced cough and hemoptysis."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs). She also experienced cough and hemoptysis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "2016.02",
+        "src": {
+          "page": 2,
+          "quote": "2016.02"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Thoracic radiotherapy, 45 Gy in 15 fractions",
+        "src": {
+          "page": 2,
+          "quote": "Thoracic radiotherapy was carried out with stabilization of the lung metastases and absence of hemoptysis symptoms."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Treatment timeline ... 2016.02 Lung RT 45Gy/15F"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "Approximately 5 years after thoracic radiotherapy",
+        "src": {
+          "page": 2,
+          "quote": "Disease remained stable for about 5 years until brain metastasis appeared."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Brain metastasis appeared; brain magnetic resonance imaging revealed a right frontal lobe metastasis; fractionated stereotactic radiotherapy was performed",
+        "src": {
+          "page": 2,
+          "quote": "Brain magnetic resonance imaging revealed brain metastasis (right frontal lobe). The patient experienced headache. Fractionate stereotactic radiotherapy (FSRT) was performed with brain metastasis."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Brain magnetic resonance imaging revealed brain metastasis (right frontal lobe). ... FSRT was performed with brain metastasis."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "After brain FSRT",
+        "src": {
+          "page": 2,
+          "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Computed tomography revealed progression of disease in the lungs and cervical lymph nodes",
+        "src": {
+          "page": 2,
+          "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "After CT progression",
+        "src": {
+          "page": 2,
+          "quote": "Tissue obtained from left cervical lymph node confirmed metastatic papillary thyroid cancer"
+        }
+      },
+      "phase": "diagnostic_workup",
+      "event": {
+        "value": "Re-biopsy of the left cervical lymph node confirmed metastatic papillary thyroid cancer",
+        "src": {
+          "page": 2,
+          "quote": "Tissue obtained from left cervical lymph node confirmed metastatic papillary thyroid cancer"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Tissue obtained from left cervical lymph node confirmed metastatic papillary thyroid cancer"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": {
+        "value": "After left cervical lymph node re-biopsy",
+        "src": {
+          "page": 2,
+          "quote": "The STRN-ALK fusion rearrangement (S3:A20) with variant allele fraction (VAF) 33.72% and NRAS (1p13.2) copy number loss were identified by targeted NGS of the biopsy sample."
+        }
+      },
+      "phase": "diagnostic_workup",
+      "event": {
+        "value": "Targeted next-generation sequencing of the biopsy sample identified an STRN-ALK fusion rearrangement (S3:A20) with VAF 33.72% and NRAS copy number loss",
+        "src": {
+          "page": 2,
+          "quote": "The STRN-ALK fusion rearrangement (S3:A20) with variant allele fraction (VAF) 33.72% and NRAS (1p13.2) copy number loss were identified by targeted NGS of the biopsy sample."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The STRN-ALK fusion rearrangement (S3:A20) with variant allele fraction (VAF) 33.72% and NRAS (1p13.2) copy number loss were identified by targeted NGS of the biopsy sample."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": {
+        "value": "2021.08",
+        "src": {
+          "page": 2,
+          "quote": "2021.08 Brain SBRT and alectinib"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Brain SBRT and alectinib were initiated; the prose describes fractionated stereotactic radiotherapy (FSRT), whereas Figure 1 labels the treatment brain SBRT",
+        "src": {
+          "page": 2,
+          "quote": "2021.08 Brain SBRT and alectinib"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Treatment timeline ... 2021.08 Brain SBRT and alectinib"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Computed tomography scan",
+        "src": {
+          "page": 2,
+          "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs)."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Lungs",
+        "src": {
+          "page": 2,
+          "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs)."
+        }
+      },
+      "findings": {
+        "value": "Progression of disease in the lungs; lung mass near the bronchus",
+        "src": {
+          "page": 2,
+          "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs). She also experienced cough and hemoptysis. Imaging showed lung mass near the bronchus, responsible for hemoptysis."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After 5 years of treatment, progression was confirmed by computed tomography scan (lungs)."
+      }
+    },
+    {
+      "modality": {
+        "value": "Brain magnetic resonance imaging",
+        "src": {
+          "page": 2,
+          "quote": "Brain magnetic resonance imaging revealed brain metastasis (right frontal lobe)."
+        }
+      },
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Brain, right frontal lobe",
+        "src": {
+          "page": 2,
+          "quote": "Brain magnetic resonance imaging revealed brain metastasis (right frontal lobe)."
+        }
+      },
+      "findings": {
+        "value": "Brain metastasis in the right frontal lobe",
+        "src": {
+          "page": 2,
+          "quote": "Brain magnetic resonance imaging revealed brain metastasis (right frontal lobe)."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Brain magnetic resonance imaging revealed brain metastasis (right frontal lobe)."
+      }
+    },
+    {
+      "modality": {
+        "value": "Computed tomography scan",
+        "src": {
+          "page": 2,
+          "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Lungs and cervical lymph nodes",
+        "src": {
+          "page": 2,
+          "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+        }
+      },
+      "findings": {
+        "value": "Progression of disease in the lungs and cervical lymph nodes",
+        "src": {
+          "page": 2,
+          "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography scan revealed progression of disease in lungs and cervical lymph nodes."
+      }
+    },
+    {
+      "modality": {
+        "value": "Radiological evaluation",
+        "src": {
+          "page": 3,
+          "quote": "Radiological evaluation at baseline (A1 and B1), 1 (A2 and B2), and 3 (A3 and B3) months from start of alectinib therapy demonstrating an ongoing partial response in the pulmonary and brain metastases."
+        }
+      },
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Pulmonary and brain metastases",
+        "src": {
+          "page": 3,
+          "quote": "Radiological evaluation at baseline (A1 and B1), 1 (A2 and B2), and 3 (A3 and B3) months from start of alectinib therapy demonstrating an ongoing partial response in the pulmonary and brain metastases."
+        }
+      },
+      "findings": {
+        "value": "Ongoing partial response in the pulmonary and brain metastases at baseline, 1 month, and 3 months from start of alectinib therapy",
+        "src": {
+          "page": 3,
+          "quote": "Radiological evaluation at baseline (A1 and B1), 1 (A2 and B2), and 3 (A3 and B3) months from start of alectinib therapy demonstrating an ongoing partial response in the pulmonary and brain metastases."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 Radiological evaluation at baseline (A1 and B1), 1 (A2 and B2), and 3 (A3 and B3) months from start of alectinib therapy demonstrating an ongoing partial response in the pulmonary and brain metastases."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Tissue obtained from lung lesions",
+        "src": {
+          "page": 2,
+          "quote": "Three years after, tissue obtained from lung lesions confirmed metastatic thyroid cancer."
+        }
+      },
+      "method": "not reported",
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Metastatic thyroid cancer",
+        "src": {
+          "page": 2,
+          "quote": "Three years after, tissue obtained from lung lesions confirmed metastatic thyroid cancer."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Three years after, the patient experienced progression of disease again (lungs) in 2011. Tissue obtained from lung lesions confirmed metastatic thyroid cancer."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Left cervical lymph node",
+        "src": {
+          "page": 2,
+          "quote": "Tissue obtained from left cervical lymph node confirmed metastatic papillary thyroid cancer"
+        }
+      },
+      "method": "not reported",
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Metastatic papillary thyroid cancer",
+        "src": {
+          "page": 2,
+          "quote": "Tissue obtained from left cervical lymph node confirmed metastatic papillary thyroid cancer"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Tissue obtained from left cervical lymph node confirmed metastatic papillary thyroid cancer"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK",
+        "src": {
+          "page": 2,
+          "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 2,
+          "quote": "CK (+)"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF-1",
+        "src": {
+          "page": 2,
+          "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 2,
+          "quote": "TTF-1 (+)"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "CEA",
+        "src": {
+          "page": 2,
+          "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 2,
+          "quote": "CEA (-)"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+      }
+    },
+    {
+      "marker": {
+        "value": "Tg",
+        "src": {
+          "page": 2,
+          "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 2,
+          "quote": "Tg (+)"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "with the immunohistochemistry results of CK (+), TTF-1 (+), CEA (-), and Tg (+)"
+      }
+    },
+    {
+      "test": {
+        "value": "Capture-based targeted DNA sequencing panel",
+        "src": {
+          "page": 2,
+          "quote": "The DNA of re-biopsy tissue was profiled with a capture-based targeted DNA sequencing panel (Burning Rock Biotech, Guangzhou, China) that targets 18 genes"
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "STRN-ALK fusion rearrangement (S3:A20) with variant allele fraction (VAF) 33.72%; NRAS (1p13.2) copy number loss",
+        "src": {
+          "page": 2,
+          "quote": "The STRN-ALK fusion rearrangement (S3:A20) with variant allele fraction (VAF) 33.72% and NRAS (1p13.2) copy number loss were identified by targeted NGS of the biopsy sample."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The STRN-ALK fusion rearrangement (S3:A20) with variant allele fraction (VAF) 33.72% and NRAS (1p13.2) copy number loss were identified by targeted NGS of the biopsy sample."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy with central lymph node dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy with central lymph node dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine therapy after surgery and another cycle after progression involving the lungs and mediastinal lymph nodes",
+      "dose_or_extent": "not reported",
+      "sessions": "3 cycles total",
+      "rationale": "Another cycle was performed because the patient experienced progression of disease in the lungs and mediastinal lymph nodes",
+      "src": {
+        "page": 2,
+        "quote": "The patient also received 2 cycles of radioactive iodine therapy after surgery. After 7 years from surgery, the patient experienced progression of disease (lungs and mediastinal lymph nodes); therefore, another cycle of radioactive iodine therapy was performed."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Pemetrexed, carboplatin, and Rh-Endostatin",
+      "dose_or_extent": "Pemetrexed 500 mg/m2 on day 1; carboplatin AUC=5 on day 1; Rh-Endostatin 15 mg on days 1 to 14",
+      "sessions": "2 cycles",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Two cycles of pemetrexed (500mg/m2, day 1), carboplatin (AUC=5, day1), and Rh-Endostatin (15mg days 1 to 14) were administered."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Lung radiotherapy",
+      "dose_or_extent": "45 Gy in 15 fractions",
+      "sessions": "15 fractions",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Thoracic radiotherapy was carried out with stabilization of the lung metastases and absence of hemoptysis symptoms."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Fractionated stereotactic radiotherapy for brain metastasis",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Fractionate stereotactic radiotherapy (FSRT) was performed with brain metastasis. Headache was relief after FSRT."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Alectinib",
+      "dose_or_extent": "600 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "After multidisciplinary discussion and consent to treatment by the patient",
+      "src": {
+        "page": 2,
+        "quote": "After multidisciplinary discussion and consent to treatment by the patient, alectinib (600mg twice daily) was administered to the patient. CT and MR scans showed radiological partial response at 1 and 3 months on treatment (Figure 2)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Radiological assessment at 1 and 3 months after starting alectinib",
+        "result": "Partial response in the pulmonary and brain metastases",
+        "src": {
+          "page": 2,
+          "quote": "CT and MR scans showed radiological partial response at 1 and 3 months on treatment."
+        }
+      },
+      {
+        "assessment": "Radiological evaluation at baseline, 1 month, and 3 months after starting alectinib",
+        "result": "Ongoing partial response in the pulmonary and brain metastases",
+        "src": {
+          "page": 3,
+          "quote": "Radiological evaluation at baseline (A1 and B1), 1 (A2 and B2), and 3 (A3 and B3) months from start of alectinib therapy demonstrating an ongoing partial response in the pulmonary and brain metastases."
+        }
+      },
+      {
+        "assessment": "Response and tolerability after pemetrexed, carboplatin, and Rh-Endostatin chemotherapy",
+        "result": "Partial response of the disease without grade 3 to 4 adverse events",
+        "src": {
+          "page": 2,
+          "quote": "The patient showed a partial response of the disease, without grade 3 to 4 adverse events."
+        }
+      },
+      {
+        "assessment": "Prior treatment response statuses shown in Figure 1",
+        "result": "Complete response after total thyroidectomy; stable disease after radioactive iodine therapy; progression in the lungs; partial response during pemetrexed, carboplatin, and Rh-Endostatin treatment; progression in the lungs and mediastinal lymph nodes; partial response during thoracic radiotherapy; progression in the brain and lungs; partial response during brain SBRT and alectinib",
+        "src": {
+          "page": 2,
+          "quote": "FIGURE 1 Treatment timeline. CR, complete response; SD, stable disease; PD, progression disease; PR, partial response; LNs, lymph nodes; RT, radiotherapy; SBRT, stereotactic body radiotherapy."
+        }
+      },
+      {
+        "assessment": "Duration of response",
+        "result": "More than 8 months",
+        "src": {
+          "page": 2,
+          "quote": "To date, the duration of response is more than 8 months."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "More than 8 months",
+      "src": {
+        "page": 2,
+        "quote": "To date, the duration of response is more than 8 months. She continues on alectinib."
+      }
+    },
+    "adverse_events": {
+      "value": "Grade 1 diarrhea",
+      "src": {
+        "page": 2,
+        "quote": "The treatment was well tolerated, except for grade 1 diarrhea."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Treatment was well tolerated; the patient continued alectinib",
+      "src": {
+        "page": 2,
+        "quote": "The treatment was well tolerated, except for grade 1 diarrhea. To date, the duration of response is more than 8 months. She continues on alectinib."
+      }
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "case_id": "289",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": "40 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-ShareAlike License 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "5 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Polyuria and polydipsia began.",
+      "src": {
+        "page": 1,
+        "quote": "A 40-year-old Han Chinese man presented with polyuria and polydipsia for 5 years."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "More than 4 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Symptoms were treated with hydrochlorothiazide and carbamazepine and were relieved.",
+      "src": {
+        "page": 1,
+        "quote": "The symptoms had been relieved well by hydrochlorothiazide and carbamazepine for >4 years"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The medications no longer controlled the symptoms, and an extensively enlarged thyroid gland was noticed.",
+      "src": {
+        "page": 1,
+        "quote": "until the drugs could not control the symptoms anymore and an extensively enlarged thyroid gland was noticed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During initial workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound, CT, MRI, whole-body bone imaging, and PET/CT were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound showed... Chest and abdomen computer tomography (CT) showed... Cephalic magnetic resonance imaging showed... The patient underwent positron emission tomography/CT"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Palate biopsy confirmed Langerhans cell histiocytosis; ultrasound-guided thyroid fine-needle aspiration biopsy revealed papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The systemic symptoms and test results could be attributed to LCH, which was confirmed pathologically by palate biopsy. However, the lesion in the thyroid could be either LCH or PTC... the pathological result revealed PTC."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Subsequently",
+      "phase": "intra-operative",
+      "event": "Right lobectomy of the thyroid and cervical lymph node biopsy were performed; frozen section of the lymph node showed LCH involvement.",
+      "src": {
+        "page": 2,
+        "quote": "Thereafter, right lobectomy of the thyroid and cervical lymph node biopsy were performed. Frozen section of the lymph node showed LCH involvement."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "5 days after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was discharged without complications.",
+      "src": {
+        "page": 2,
+        "quote": "No complications was observed and the patient was discharged 5 days after surgery."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Postoperative pathological examination confirmed Langerhans cell histiocytosis of the thyroid complicated by papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Finally, the postoperative pathological examination confirmed the diagnosis, ‘LCH of the thyroid complicated by PTC.’"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient received adjuvant chemotherapy containing methotrexate and cytosine arabinoside.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was transferred to the hematology department and received chemotherapy containing methotrexate and cytosine arabinoside."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After 5 cycles of adjuvant chemotherapy",
+      "phase": "post-treatment",
+      "event": "The patient had been followed for 2 years; thyroid ultrasound, CT, and blood tests were performed.",
+      "src": {
+        "page": 2,
+        "quote": "After 5 cycles of adjuvant chemotherapy, the patient had been followed up for 2 years. Thyroid ultrasound, CT, and blood tests were performed to evaluate the disease condition."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Upper right thyroid lobe and right cervical lymph nodes",
+      "findings": "A 2.9 × 3.6 × 1.8 cm nodule with microcalcification in the upper right lobe and abnormally thickened cervical lymph nodes on the right side.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound showed a 2.9 × 3.6 × 1.8 cm nodule with microcalcification in the upper right lobe and abnormally thickened cervical lymph nodes on the right side."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest, abdomen, lungs, and liver",
+      "findings": "Numerous miliary nodules in the right and left lungs and uneven low-density lesions in the liver.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest and abdomen computer tomography (CT) showed numerous miliary nodules in the right and left lungs and uneven low-density lesions in the liver."
+      }
+    },
+    {
+      "modality": "Cephalic magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Hypothalamus",
+      "findings": "A 1.3 cm lesion in the hypothalamus.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Cephalic magnetic resonance imaging showed a 1.3 cm lesion in the hypothalamus."
+      }
+    },
+    {
+      "modality": "Radionuclide whole-body bone imaging",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Whole body",
+      "findings": "Normal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Radionuclide whole-body bone imaging and thyroid functional test were normal."
+      }
+    },
+    {
+      "modality": "Thyroid functional test",
+      "examination_category": "Laboratory Testing",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Normal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Radionuclide whole-body bone imaging and thyroid functional test were normal."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography (PET/CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Saddle area, lungs, palate, thyroid, and cervical lymph nodes",
+      "findings": "Extensively abnormal hypermetabolism.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent positron emission tomography/CT, which showed abnormal hypermetabolism in the saddle area, lungs, palate, thyroid, and cervical lymph nodes (Fig. 1)."
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The pathological result revealed papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine needle aspiration (FNA) biopsy of the thyroid was performed; the pathological result revealed PTC."
+      }
+    },
+    {
+      "specimen": "Palate biopsy",
+      "method": "Biopsy with pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Langerhans cell histiocytosis was confirmed pathologically.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "LCH, which was confirmed pathologically by palate biopsy."
+      }
+    },
+    {
+      "specimen": "Cervical lymph node",
+      "method": "Frozen section",
+      "examination_category": "Pathology",
+      "findings": "Langerhans cell histiocytosis involvement was observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Frozen section of the lymph node showed LCH involvement."
+      }
+    },
+    {
+      "specimen": "Thyroid and cervical lymph node",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Langerhans cell histiocytosis of the thyroid complicated by papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Slide description. (A) Hematoxylin and eosin image of the lymph nodes (×20) revealed LCH. (B) Hematoxylin and eosin image of the thyroid (×20) revealed LCH complicated by PTC."
+      }
+    },
+    {
+      "marker": "CD1a",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "(C–F) Immunohistochemistry of CD1a (C, ×20), CD68 (D, ×20), S100 (E, ×20), and Thy (F, ×20) showed positive results that revealed LCH complicated by PTC."
+      }
+    },
+    {
+      "marker": "CD68",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "(C–F) Immunohistochemistry of CD1a (C, ×20), CD68 (D, ×20), S100 (E, ×20), and Thy (F, ×20) showed positive results that revealed LCH complicated by PTC."
+      }
+    },
+    {
+      "marker": "S100",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "(C–F) Immunohistochemistry of CD1a (C, ×20), CD68 (D, ×20), S100 (E, ×20), and Thy (F, ×20) showed positive results that revealed LCH complicated by PTC."
+      }
+    },
+    {
+      "marker": "Thy",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "(C–F) Immunohistochemistry of CD1a (C, ×20), CD68 (D, ×20), S100 (E, ×20), and Thy (F, ×20) showed positive results that revealed LCH complicated by PTC."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Medication",
+      "detail": "Hydrochlorothiazide and carbamazepine",
+      "dose_or_extent": "not reported",
+      "sessions": "more than 4 years",
+      "rationale": "To relieve polyuria and polydipsia.",
+      "src": {
+        "page": 1,
+        "quote": "The symptoms had been relieved well by hydrochlorothiazide and carbamazepine for >4 years"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy and cervical lymph node biopsy",
+      "dose_or_extent": "Right lobectomy; cervical lymph node biopsy",
+      "sessions": "1",
+      "rationale": "The ultrasound-guided fine-needle aspiration biopsy revealed papillary thyroid carcinoma; the authors reported that right lobectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine needle aspiration (FNA) biopsy of the thyroid was performed; the pathological result revealed PTC. Thereafter, right lobectomy of the thyroid and cervical lymph node biopsy were performed."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Adjuvant chemotherapy containing methotrexate and cytosine arabinoside",
+      "dose_or_extent": "not reported",
+      "sessions": "5 cycles",
+      "rationale": "The report states that chemotherapy was given after surgery and that it produced a satisfactory effect; the conclusion states that chemotherapy for Langerhans cell histiocytosis may be suitable after surgery for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was transferred to the hematology department and received chemotherapy containing methotrexate and cytosine arabinoside... After 5 cycles of adjuvant chemotherapy... LCH was controlled satisfactorily"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "No complications were observed; the patient was discharged 5 days after surgery.",
+        "src": {
+          "page": 2,
+          "quote": "No complications was observed and the patient was discharged 5 days after surgery."
+        }
+      },
+      {
+        "assessment": "Langerhans cell histiocytosis after 5 cycles of adjuvant chemotherapy",
+        "result": "Langerhans cell histiocytosis was controlled satisfactorily.",
+        "src": {
+          "page": 2,
+          "quote": "After 5 cycles of adjuvant chemotherapy... LCH was controlled satisfactorily"
+        }
+      },
+      {
+        "assessment": "Papillary thyroid carcinoma during 2-year follow-up",
+        "result": "There was no significant sign of recurrence or metastasis of papillary thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "there was no significant sign of recurrence or metastasis of PTC."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 years",
+      "src": {
+        "page": 2,
+        "quote": "After 5 cycles of adjuvant chemotherapy, the patient had been followed up for 2 years."
+      }
+    },
+    "adverse_events": {
+      "value": "Diarrhea occurred as a side effect of chemotherapy; the patient was able to recover from it.",
+      "src": {
+        "page": 2,
+        "quote": "The side effect was diarrhea, of which the patient was able to recover from."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "case_id": "094",
+  "metadata": {
+    "subtype": "DLBCL,PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "59 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "A few months before referral",
+      "phase": "pre-treatment",
+      "event": "Progressive enlargement of the thyroid gland developed.",
+      "src": {
+        "page": 2,
+        "quote": "A 59-year-old female patient was referred to our department for progressive enlargement of the thyroid gland over a few months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At referral",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified an enlarged thyroid with a larger right lobe, a palpable right-lobe mass, and a palpable isthmus nodule; no palpable cervical lymph nodes were found.",
+      "src": {
+        "page": 2,
+        "quote": "On physical examination, her thyroid gland was enlarged, with the right lobe being larger than the left; however, there was no pain or tenderness. There was an approximately 5 cm × 4 cm × 4 cm palpable mass in the right lobe and approximately a 1 cm × 1 cm palpable nodule in the isthmus lobe. There were no palpable cervical lymph nodes."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasonography showed diffuse enlargement with heterogeneous background parenchyma and two hypoechoic nodules; CT showed an uneven thyroid gland with a low-density mass in the isthmus and right lobe. The patient was admitted for surgery because the isthmus nodule was suspicious for malignancy and the right-lobe nodule was larger than 4 cm.",
+      "src": {
+        "page": 2,
+        "quote": "The result of an ultrasound (US) examination revealed that the nodule in the isthmus lobe was suspicious of malignancy and the nodule in the right lobe was greater than 4 cm. In view of these, the patient was admitted to our department for surgery."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "The patient refused ultrasound-guided fine needle aspiration biopsy and requested a surgical biopsy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient in our case refused to undergo ultrasound-guided fine needle aspiration biopsy and requested a surgical biopsy."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Intraoperative",
+      "phase": "intra-operative",
+      "event": "Intraoperative frozen pathology identified the isthmus nodule as papillary thyroid carcinoma and the right-lobe mass as a lymphoepithelial lesion; total thyroidectomy and bilateral central neck node dissection were performed.",
+      "src": {
+        "page": 3,
+        "quote": "Intraoperative frozen pathology detected that the isthmus nodule was papillary thyroid carcinoma (PTC) and the mass in the right lobe was a lymphoepithelial lesion, a total thyroidectomy and bilateral central neck node dissection was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "Histopathology and immunohistochemistry confirmed coexisting primary thyroid diffuse large B-cell lymphoma and papillary thyroid carcinoma; no metastatic lymph nodes were found.",
+      "src": {
+        "page": 3,
+        "quote": "The histopathological examination disclosed a 0.9 cm × 0.6 cm papillary carcinoma in the isthmus thyroid gland, combined with diffuse large B-cell lymphoma (DLBCL) in the right lobe. No metastatic lymph nodes were found."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative staging",
+      "phase": "post-treatment",
+      "event": "Postoperative staging procedures showed no evidence of systemic disease or metastases, and the DLBCL corresponded to Ann Arbor stage IE.",
+      "src": {
+        "page": 3,
+        "quote": "Postoperative staging procedures for DLBCL were performed, including total body CT, gastrointestinal endoscopy, and bone marrow biopsy. There was no evidence of a systemic disease or metastases, and there were no systemic B symptoms related to lymphoma, corresponding to stage 1E according to Ann Arbor classification."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "The patient received radiation therapy and six cycles of chemotherapy combined with targeted therapy for DLBCL, including rituximab, cyclophosphamide, doxorubicin, vindesine, and prednisone (R-CHOP), and took levothyroxine 75 μg per day.",
+      "src": {
+        "page": 3,
+        "quote": "The patient received radiation therapy and six cycles of chemotherapy combined with targeted therapy for DLBCL, including rituximab, cyclophosphamide, doxorubicin, vindesine, and prednisone (R-CHOP). Meanwhile, she is currently taking levothyroxine at 75 μg per day for TSH suppressive therapy."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Six months after surgery",
+      "phase": "post-treatment",
+      "event": "Follow-up thyroid function testing was performed; no tumor recurrence was reported during the 6-month follow-up period.",
+      "src": {
+        "page": 3,
+        "quote": "At 6 months after surgery, a thyroid function test was performed... The patient have good adherence to treatment and follow-up, and neither tumor has recurred during the 6-month period."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland",
+      "findings": "Diffuse enlargement of the thyroid gland with heterogeneous background parenchyma. Two hypoechoic nodules were detected: one in the right lobe measuring 65.4 mm × 34.1 mm × 57.5 mm, and another in the isthmus lobe measuring 8.5 mm × 5.2 mm × 5.7 mm. The isthmus nodule was suspicious for malignancy.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasonography revealed diffuse enlargement of a thyroid gland, with heterogeneous background parenchyma. In particular, two hypoechoic nodules were detected: one in the right lobe, measuring 65.4 mm × 34.1 mm × 57.5 mm, and the other in the isthmus lobe, measuring 8.5 mm × 5.2 mm × 5.7 mm."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid gland",
+      "findings": "An uneven thyroid gland with a slightly low-density mass in the isthmus and right lobe, measuring approximately 5.3 cm × 4.3 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A CT scan of the neck revealed an uneven thyroid gland with a slightly low-density mass in the isthmus and right lobe, ranging approximately 5.3 cm × 4.3 cm."
+      }
+    },
+    {
+      "modality": "Total body CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "No evidence of systemic disease or metastases was reported.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "There was no evidence of a systemic disease or metastases"
+      }
+    },
+    {
+      "modality": "Gastrointestinal endoscopy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Gastrointestinal tract",
+      "findings": "No evidence of systemic disease or metastases was reported.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Postoperative staging procedures for DLBCL were performed, including total body CT, gastrointestinal endoscopy, and bone marrow biopsy. There was no evidence of a systemic disease or metastases"
+      }
+    },
+    {
+      "modality": "Bone marrow biopsy",
+      "examination_category": "Pathology",
+      "phase": "post-treatment",
+      "site": "Bone marrow",
+      "findings": "No evidence of systemic disease or metastases was reported.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Postoperative staging procedures for DLBCL were performed, including total body CT, gastrointestinal endoscopy, and bone marrow biopsy. There was no evidence of a systemic disease or metastases"
+      }
+    },
+    {
+      "specimen": "Intraoperative thyroid nodule specimens",
+      "method": "Intraoperative frozen pathology",
+      "examination_category": "Pathology",
+      "findings": "The isthmus nodule was identified as papillary thyroid carcinoma, and the right-lobe mass was identified as a lymphoepithelial lesion.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Intraoperative frozen pathology detected that the isthmus nodule was papillary thyroid carcinoma (PTC) and the mass in the right lobe was a lymphoepithelial lesion"
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 0.9 cm × 0.6 cm papillary carcinoma was present in the isthmus thyroid gland, combined with diffuse large B-cell lymphoma in the right lobe. No metastatic lymph nodes were found.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The histopathological examination disclosed a 0.9 cm × 0.6 cm papillary carcinoma in the isthmus thyroid gland, combined with diffuse large B-cell lymphoma (DLBCL) in the right lobe. No metastatic lymph nodes were found."
+      }
+    },
+    {
+      "specimen": "Background thyroid tissue",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Diffuse lymphocytic infiltration with germinal center formation, follicles of various sizes with scanty colloid, and Hürthle cells, described as characteristic of Hashimoto’s thyroiditis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Microscopically, background thyroid tissue showed diffuse lymphocyte infiltration with germinal center formation, follicles of various sizes with scanty colloid, and the presence of Hürthle cells, which are all characteristics of HT."
+      }
+    },
+    {
+      "specimen": "Right lobectomy sample",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Much of the normal thyroid architecture was replaced by dense, diffuse infiltrates of large atypical lymphocytes with irregular nuclei, condensed chromatin, and small nucleoli.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The hematoxylin and eosin (H&E) staining of the right lobectomy sample revealed that much of the normal thyroid architecture was replaced by dense, diffuse infiltrates of large atypical lymphocytes with irregular nuclei, condensed chromatin, and small nucleoli."
+      }
+    },
+    {
+      "marker": "CD20, CD19, CD22, CD3, CD5, CD30, CD10, CD23, CD21, Bcl-6, Bcl-2, c-Myc, TdT, CyclinD1, PAX-5, PD-1, P53, Ki-67, Kappa, Lambda",
+      "examination_category": "Pathology",
+      "result": "CD20 positive, CD19 positive, CD22 positive, CD3 negative, CD5 negative, CD30 negative, CD10 negative, CD23 negative, CD21 negative, Bcl-6 positive, Bcl-2 negative, c-Myc positive in 5–10%, TdT negative, CyclinD1 negative, PAX-5 positive, PD-1 negative, P53 positive in 40–50%, Ki-67 positive in 60–70%, Kappa positive, and Lambda negative.",
+      "src": {
+        "page": 3,
+        "quote": "The immunohistochemical (IHC) showed CD20 (+), CD19 (+), CD22 (+), CD3 (-), CD5 (-), CD30 (-), CD10 (-), CD23 (-), CD21 (-), Bcl-6 (+), Bcl-2 (-), Myc (+, 5–10%), TdT (-), CyclinD1 (-), PAX-5(+), PD-1 (-), P53 (+, 40%–50%), Ki-67 (+, 60%–70%), Kappa (+), and Lambda (-)"
+      }
+    },
+    {
+      "marker": "CD20, CD19, CD22, Bcl-6, PAX-5, Ki-67, CD5, CD10, MUM-1, CyclinD1, Lambda",
+      "examination_category": "Pathology",
+      "result": "The case was positive for CD20, CD19, CD22, Bcl-6, PAX-5, Ki-67, and Kappa, and negative for CD5, CD10, MUM-1, CyclinD1, and Lambda.",
+      "src": {
+        "page": 4,
+        "quote": "The presented case was positive for CD20, CD19, CD22, Bcl-6, PAX-5, Ki-67, and Kappa and negative for CD5, CD10, MUM-1, CyclinD1, and Lambda, which confirmed the final diagnosis DLBCL"
+      }
+    },
+    {
+      "test": "EBER 1/2 in situ hybridization",
+      "examination_category": "Other",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "The in situ hybridization of EBER 1/2 was negative."
+      }
+    },
+    {
+      "test": "Fluorescence in situ hybridization",
+      "examination_category": "Other",
+      "result": "c-myc, bcl-2 and bcl-6 gene translocations, and 1p36 gene deletion were negative.",
+      "src": {
+        "page": 3,
+        "quote": "The fluorescence in situ hybridization detection indicated that c-myc, bcl-2 and bcl-6 gene translocations, and 1p36 gene deletion were negative."
+      }
+    },
+    {
+      "test": "Gene rearrangement assay",
+      "examination_category": "Other",
+      "result": "An IgK clonal amplification peak rather than an IgH clonal amplification peak was detected.",
+      "src": {
+        "page": 3,
+        "quote": "Additionally, the gene rearrangement assay (PCR+GENESCAN) suggested that an IgK clonal amplification peak rather than an IgH clonal amplification peak was detected."
+      }
+    },
+    {
+      "test": "Free thyroxine (free T4)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.19",
+      "unit": "ng/dL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free T4, 1.19 ng/dL (reference range, 0.90 to 1.76)"
+      }
+    },
+    {
+      "test": "Triiodothyronine (T3)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.33",
+      "unit": "ng/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "T3, 1.33 ng/mL (reference range, 0.58 to 1.82)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "3.074",
+      "unit": "mIU/L",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid stimulating hormone (TSH), 3.074 mIU/L (reference range, 0.550 to 4.780)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "20.50",
+      "unit": "ng/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin level, 20.50 ng/mL (reference range, 1.59 to 50.03)"
+      }
+    },
+    {
+      "test": "Antithyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<15.00",
+      "unit": "IU/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and antithyroglobulin antibody level, <15.00 IU/mL (reference range, 0 to 60)"
+      }
+    },
+    {
+      "test": "Antithyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": ">1,300",
+      "unit": "IU/mL",
+      "interpretation": "Significantly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the antithyroid peroxidase antibodies were significantly elevated (>1,300 IU/mL; reference range, 0 to 60)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal range",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The tumor marker such as CEA was reported in the normal range."
+      }
+    },
+    {
+      "test": "Parathyroid hormone (PTH)",
+      "examination_category": "Laboratory Testing",
+      "value": "29.30",
+      "unit": "pg/mL",
+      "interpretation": "Within reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The PTH level was 29.30 pg/ml (reference range, 12 to 88)"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "2.12",
+      "unit": "mmol/L",
+      "interpretation": "Within reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and the serum calcium level was 2.12 mmol/L (reference range, 2.00 to 2.70)"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.27",
+      "unit": "ng/dL",
+      "interpretation": "Within reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "free T4, 1.27 ng/dL (reference range, 0.90 to 1.76)"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "1.03",
+      "unit": "ng/mL",
+      "interpretation": "Within reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "T3, 1.03 ng/mL (reference range, 0.58 to 1.82)"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.340",
+      "unit": "mIU/L",
+      "interpretation": "Below reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TSH, 0.340 mIU/L (reference range, 0.550 to 4.780)"
+      }
+    },
+    {
+      "test": "Antithyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "5.4",
+      "unit": "IU/mL",
+      "interpretation": "Above reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "antithyroglobulin antibody, 5.4 IU/mL (reference range, 0 to 4.5)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.01",
+      "unit": "ng/mL",
+      "interpretation": "Below reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroglobulin, 0.01 ng/mL (reference range, 1.59 to 50.03)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and bilateral central neck node dissection",
+      "dose_or_extent": "Total thyroidectomy with bilateral central neck node dissection",
+      "sessions": "1 operation",
+      "rationale": "The isthmus nodule was suspicious for malignancy and the right-lobe nodule was greater than 4 cm; intraoperative frozen pathology was used after the patient refused fine needle aspiration biopsy.",
+      "src": {
+        "page": 3,
+        "quote": "Intraoperative frozen pathology detected that the isthmus nodule was papillary thyroid carcinoma (PTC) and the mass in the right lobe was a lymphoepithelial lesion, a total thyroidectomy and bilateral central neck node dissection was performed."
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Radiation therapy for DLBCL",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The article states that radiochemotherapy was selected because of the aggressive nature and propensity for systemic recurrence of DLBCL.",
+      "src": {
+        "page": 3,
+        "quote": "The patient received radiation therapy and six cycles of chemotherapy combined with targeted therapy for DLBCL"
+      }
+    },
+    {
+      "type": "Systemic chemotherapy and targeted therapy",
+      "detail": "R-CHOP comprising rituximab, cyclophosphamide, doxorubicin, vindesine, and prednisone",
+      "dose_or_extent": "not reported",
+      "sessions": "Six cycles",
+      "rationale": "Because of the aggressive nature and propensity for systemic recurrence of DLBCL, radiochemotherapy was described as the therapeutic strategy for this patient.",
+      "src": {
+        "page": 4,
+        "quote": "Because of the aggressive nature and the propensity for systemic recurrence, radiochemotherapy is the best choice for DLBCL, which is the therapeutic strategy for the patient in this report."
+      }
+    },
+    {
+      "type": "Hormone therapy",
+      "detail": "Levothyroxine for TSH suppressive therapy",
+      "dose_or_extent": "75 μg per day",
+      "sessions": "not reported",
+      "rationale": "TSH suppressive therapy",
+      "src": {
+        "page": 3,
+        "quote": "she is currently taking levothyroxine at 75 μg per day for TSH suppressive therapy"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor recurrence",
+        "result": "Neither tumor had recurred during the 6-month follow-up period.",
+        "src": {
+          "page": 3,
+          "quote": "neither tumor has recurred during the 6-month period."
+        }
+      },
+      {
+        "assessment": "Treatment and follow-up adherence",
+        "result": "Good adherence to treatment and follow-up was reported.",
+        "src": {
+          "page": 3,
+          "quote": "The patient have good adherence to treatment and follow-up"
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid function testing",
+        "result": "Free T4 1.27 ng/dL, T3 1.03 ng/mL, TSH 0.340 mIU/L, antithyroglobulin antibody 5.4 IU/mL, and thyroglobulin 0.01 ng/mL.",
+        "src": {
+          "page": 3,
+          "quote": "At 6 months after surgery, a thyroid function test was performed, and the antithyroglobulin antibody levels and thyroglobulin levels were measured [free T4, 1.27 ng/dL (reference range, 0.90 to 1.76); T3, 1.03 ng/mL (reference range, 0.58 to 1.82); TSH, 0.340 mIU/L (reference range, 0.550 to 4.780); antithyroglobulin antibody, 5.4 IU/mL (reference range, 0 to 4.5); thyroglobulin, 0.01 ng/mL (reference range, 1.59 to 50.03)]."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 3,
+        "quote": "neither tumor has recurred during the 6-month period."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "Good adherence to treatment and follow-up",
+      "src": {
+        "page": 3,
+        "quote": "The patient have good adherence to treatment and follow-up"
+      }
+    }
+  }
+}

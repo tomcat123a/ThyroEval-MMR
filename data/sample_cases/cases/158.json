@@ -1,0 +1,229 @@
+{
+  "case_id": "158",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2021",
+    "country": "Tabora, Tanzania",
+    "age": "57 years",
+    "sex": "female",
+    "licence": "CC BY license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "5 years before presentation",
+      "phase": "unspecified",
+      "event": "Anterior neck swelling began.",
+      "src": {
+        "page": 2,
+        "quote": "anterior neck swelling for 5 years"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2 years before presentation",
+      "phase": "unspecified",
+      "event": "Inability to walk using the left lower limb began.",
+      "src": {
+        "page": 2,
+        "quote": "inability to walk using the left lower limb for 2 years."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "unspecified",
+      "event": "Patient was referred from Kitete Regional Referral Hospital, Tabora for anterior neck swelling and inability to walk using the left lower limb.",
+      "src": {
+        "page": 2,
+        "quote": "57 year old female referred from Kitete Regional Referral Hospital, Tabora with main complains of anterior neck swelling for 5 years and inability to walk using the left lower limb for 2 years."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Pre-treatment",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound and pelvic X-ray were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. Thyroid ultrasound ... Fig. 2. X-ray of the pelvis demonstrated a large lytic bubbly lesion"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Pre-treatment",
+      "phase": "pre-treatment",
+      "event": "A preoperative diagnosis of thyroid carcinoma was made.",
+      "src": {
+        "page": 2,
+        "quote": "We had a preoperative diagnosis of thyroid carcinoma"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Treatment",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and modified neck dissection were performed, and the specimen was taken for histopathological analysis.",
+      "src": {
+        "page": 2,
+        "quote": "whereby total thyroidectomy and modified neck dissection was performed and the specimen taken for histopathological analysis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Post-treatment",
+      "phase": "post-treatment",
+      "event": "Histopathology confirmed follicular thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The histopathology results ... had a confirmatory diagnosis of follicular thyroid carcinoma."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Post-treatment",
+      "phase": "post-treatment",
+      "event": "Despite intra-operative hemorrhage, the patient was managed successfully by total thyroidectomy and modified neck dissection and later underwent radiochemotherapy treatment at the Oncology Department.",
+      "src": {
+        "page": 3,
+        "quote": "Despite intra-operative hemorrhage, the patient was managed successfully by total thyroidectomy and modified neck dissection and later underwent radiochemotherapy treatment at the Oncology Department."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After treatment",
+      "phase": "post-treatment",
+      "event": "Patient continued follow-up at the outpatient clinic after treatment.",
+      "src": {
+        "page": 3,
+        "quote": "Patient continued follow up at the out-patient clinic after treatment."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Enlarged right thyroid lobe with a heterogeneous nodular parenchymal echo relative to the left thyroid lobe, which had normal size and homogenous parenchymal echo.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. Thyroid ultrasound illustrated an enlarged right thyroid lobe (red arrows) with a heterogeneous nodular parenchymal echo relative to the left thyroid lobe (white arrows) which had a normal size and homogenous parenchymal echo."
+      }
+    },
+    {
+      "modality": "X-ray of the pelvis",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left iliac wing and left acetabulum",
+      "findings": "Large lytic bubbly lesion within the left iliac wing extending to involve the left acetabulum but sparing the left femur, with a lobulated sclerotic superior border and ill-defined inferior, medial and lateral borders.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2. X-ray of the pelvis demonstrated a large lytic bubbly lesion (solid white arrows) within the left iliac wing extending to involve the left acetabulum but sparing the left femur demonstrating a lobulated sclerotic superior border and ill defined inferior, medial and lateral borders"
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Gross thyroidectomy specimen with multiple nodules of variable sizes infiltrating the capsule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 3. Shows a gross thyroidectomy specimen (black solid arrow) with multiple nodules of variable sizes infiltrating the capsule."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Hematoxylin and eosin sections showed numerous microfollicles forming diffuse solid tumor infiltrates into the capsule.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 4. Shows hematoxylin and eosin sections (×4 hpf) of numerous microfollicles forming diffuse solid tumor infiltrates into the capsule (black solid arrows)."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Solid microfollicles with scanty colloid material formed a trabecular arrangement.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 5. Shows a hematoxylin and eosin section (×10 hpf) of the solid micro-follicles some with scanty colloid material formed a trabecular arrangement."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Vascular invasion was shown.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 6. Shows a hematoxylin and eosin section (×40 hpf) of the vascular invasion (black solid arrow)."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Histopathology provided a confirmatory diagnosis of follicular thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathology results (Figs. 3–6) had a confirmatory diagnosis of follicular thyroid carcinoma."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and modified neck dissection",
+      "dose_or_extent": "Total thyroidectomy; modified neck dissection",
+      "sessions": "not reported",
+      "rationale": "The authors report that the procedure was performed for the preoperative diagnosis of thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "We had a preoperative diagnosis of thyroid carcinoma whereby total thyroidectomy and modified neck dissection was performed"
+      }
+    },
+    {
+      "type": "Radiochemotherapy",
+      "detail": "Radiochemotherapy treatment at the Oncology Department",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "later underwent radiochemotherapy treatment at the Oncology Department."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-treatment clinical follow-up",
+        "result": "Patient continued follow-up at the outpatient clinic after treatment.",
+        "src": {
+          "page": 3,
+          "quote": "Patient continued follow up at the out-patient clinic after treatment."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Intra-operative hemorrhage",
+      "src": {
+        "page": 3,
+        "quote": "Despite intra-operative hemorrhage, the patient was managed successfully"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

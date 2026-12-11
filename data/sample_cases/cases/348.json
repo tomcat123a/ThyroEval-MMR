@@ -1,0 +1,832 @@
+{
+  "case_id": "348",
+  "metadata": {
+    "subtype": "PDTC",
+    "year": "2014",
+    "country": "not reported",
+    "age": "79 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-Noncommercial 3.0 Unported License (CC BY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with a 3-week history of right hip pain; hip X-ray demonstrated a lytic lesion in the right pubic ramus.",
+      "src": {
+        "page": 3,
+        "quote": "A 79-year-old Caucasian presented with a 3-week history of right hip pain. Hip X-ray demonstrated a lytic lesion within the right pubic ramus."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Biopsy of the pubic ramus lesion showed metastatic TTF1-positive adenocarcinoma of either lung or thyroid origin, and the patient was referred to the lung cancer team.",
+      "src": {
+        "page": 3,
+        "quote": "Biopsy of this lesion showed metastatic TTF1-positive adenocarcinoma of either lung or thyroid origin, therefore the patient was referred to the lung cancer team"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial staging workup",
+      "phase": "pre-treatment",
+      "event": "FDG-PET/CT demonstrated a strongly FDG-positive right inferior pubic ramus lesion, extensive thyroid uptake and multiple nodal abnormalities.",
+      "src": {
+        "page": 3,
+        "quote": "An FDG-PET CT scan showed a strongly FDG-positive (SUV 16.57) lesion in the right inferior pubic ramus, consistent with a metastatic deposit... There was high-grade irregular increased FDG uptake involving both lobes of the thyroid gland"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial treatment",
+      "phase": "pre-treatment",
+      "event": "Received zoledronic acid and palliative radiotherapy to the symptomatic right pubic ramus metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was initially treated with zoledronic acid and palliative radiotherapy (20 Gray in 5 fractions) to the symptomatic metastasis in the right pubic ramus."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Before planned thyroidectomy",
+      "phase": "pre-treatment",
+      "event": "Deep venous thrombosis and pulmonary emboli were found; therapeutic low-molecular-weight heparin was started and thyroidectomy was postponed.",
+      "src": {
+        "page": 4,
+        "quote": "Prior to the planned thyroidectomy, the patient was found to have a DVT and PEs and was commenced on therapeutic low-molecular-weight heparin. Thyroidectomy was postponed whilst anticoagulation was established."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Interim systemic treatment",
+      "phase": "pre-treatment",
+      "event": "Started systemic treatment with erlotinib 150 mg once daily because of the known EGFR mutation.",
+      "src": {
+        "page": 4,
+        "quote": "In the interim, in view of the known EGFR mutation, the patient was commenced on systemic treatment with the EGFR TKI erlotinib at a dose of 150 mg once a day."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Six weeks later",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy with right level 4/5 supraclavicular and level 3 neck dissection.",
+      "src": {
+        "page": 4,
+        "quote": "Six weeks later, he underwent total thyroidectomy with right level 4/5 (supraclavicular) and left level 3 neck dissection."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Histopathology demonstrated poorly differentiated carcinoma with sarcomatoid areas, staged as pT4a pN1b cM1.",
+      "src": {
+        "page": 4,
+        "quote": "Final histopathology demonstrated a poorly differentiated carcinoma with sarcomatoid areas, staged as pT4a pN1b cM1"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-operative period",
+      "phase": "post-treatment",
+      "event": "Continued erlotinib 150 mg once daily.",
+      "src": {
+        "page": 4,
+        "quote": "Post-operatively, the patient continued on 150 mg of erlotinib once a day."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Nine months after initial diagnosis",
+      "phase": "post-treatment",
+      "event": "Repeat FDG-PET demonstrated an ongoing good partial response.",
+      "src": {
+        "page": 4,
+        "quote": "A repeat FDG PET scan performed 9 months after initial diagnosis demonstrated an ongoing good partial response"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Eleven months after diagnosis",
+      "phase": "post-treatment",
+      "event": "Iodine uptake scan showed ongoing progression-free survival with no iodine-131 uptake in mediastinal nodal or bony disease.",
+      "src": {
+        "page": 4,
+        "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS, with no iodine-131 uptake in the mediastinal nodal or bony disease."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Twelve months after erlotinib therapy",
+      "phase": "post-treatment",
+      "event": "PET imaging suggested that the disease was beginning to progress; erlotinib was continued.",
+      "src": {
+        "page": 4,
+        "quote": "After 12 months of erlotinib therapy, PET imaging suggests that the patient’s disease is beginning to progress. However, he continues on erlotinib at present."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Hip X-ray",
+        "src": {
+          "page": 3,
+          "quote": "Hip X-ray demonstrated a lytic lesion within the right pubic ramus."
+        }
+      },
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Right pubic ramus",
+        "src": {
+          "page": 3,
+          "quote": "Hip X-ray demonstrated a lytic lesion within the right pubic ramus."
+        }
+      },
+      "findings": {
+        "value": "Lytic lesion",
+        "src": {
+          "page": 3,
+          "quote": "Hip X-ray demonstrated a lytic lesion within the right pubic ramus."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Hip X-ray demonstrated a lytic lesion within the right pubic ramus."
+      }
+    },
+    {
+      "modality": {
+        "value": "FDG-PET/CT",
+        "src": {
+          "page": 3,
+          "quote": "An FDG-PET CT scan showed a strongly FDG-positive (SUV 16.57) lesion in the right inferior pubic ramus"
+        }
+      },
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Thyroid, right inferior pubic ramus, lymph nodes and right lower lobe pleura",
+        "src": {
+          "page": 3,
+          "quote": "There was high-grade irregular increased FDG uptake involving both lobes of the thyroid gland... There were multiple FDG positive lymph nodes... There was some small pleural-based nodularity within the apical segment of the right lower lobe"
+        }
+      },
+      "findings": {
+        "value": "Strongly FDG-positive lesion in the right inferior pubic ramus with SUV 16.57, high-grade irregular increased FDG uptake in both thyroid lobes with SUV max 16.95, multiple FDG-positive mediastinal and right-sided cervical/hilar lymph nodes, and small right lower-lobe pleural-based nodularity without discrete pulmonary lesions.",
+        "src": {
+          "page": 3,
+          "quote": "An FDG-PET CT scan showed a strongly FDG-positive (SUV 16.57) lesion in the right inferior pubic ramus, consistent with a metastatic deposit... There was high-grade irregular increased FDG uptake involving both lobes of the thyroid gland (SUV max 16.95). There were multiple FDG positive lymph nodes involving the right supraclavicular, right thoracic inlet, paratracheal, subcarinal, right hilar, anterior mediastinal and posterior mediastinal regions... but no discrete pulmonary lesions were identified."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "An FDG-PET CT scan showed a strongly FDG-positive (SUV 16.57) lesion in the right inferior pubic ramus, consistent with a metastatic deposit."
+      }
+    },
+    {
+      "modality": {
+        "value": "FDG-PET/CT",
+        "src": {
+          "page": 8,
+          "quote": "The upper PET-CT image shows the cross-sectional appearances in January 2013, prior to initiation of erlotinib. The lower PET-CT image demonstrates the good partial response seen in September 2013, after 9 months of erlotinib treatment, with improvement in the mediastinal and hilar lymphadenopathy."
+        }
+      },
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Mediastinal and hilar lymphadenopathy",
+        "src": {
+          "page": 8,
+          "quote": "with improvement in the mediastinal and hilar lymphadenopathy"
+        }
+      },
+      "findings": {
+        "value": "Good partial response after 9 months of erlotinib, with improvement in mediastinal and hilar lymphadenopathy.",
+        "src": {
+          "page": 8,
+          "quote": "The lower PET-CT image demonstrates the good partial response seen in September 2013, after 9 months of erlotinib treatment, with improvement in the mediastinal and hilar lymphadenopathy."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 8,
+        "quote": "The lower PET-CT image demonstrates the good partial response seen in September 2013, after 9 months of erlotinib treatment, with improvement in the mediastinal and hilar lymphadenopathy."
+      }
+    },
+    {
+      "modality": {
+        "value": "Diagnostic iodine uptake scan",
+        "src": {
+          "page": 4,
+          "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS, with no iodine-131 uptake in the mediastinal nodal or bony disease."
+        }
+      },
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Mediastinal nodal and bony disease",
+        "src": {
+          "page": 4,
+          "quote": "with no iodine-131 uptake in the mediastinal nodal or bony disease"
+        }
+      },
+      "findings": {
+        "value": "No iodine-131 uptake in the mediastinal nodal or bony disease.",
+        "src": {
+          "page": 4,
+          "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS, with no iodine-131 uptake in the mediastinal nodal or bony disease."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS, with no iodine-131 uptake in the mediastinal nodal or bony disease."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroid",
+        "src": {
+          "page": 3,
+          "quote": "Fine-needle aspiration of the thyroid confirmed PDTC."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Fine-needle aspiration confirmed poorly differentiated thyroid carcinoma.",
+        "src": {
+          "page": 3,
+          "quote": "Fine-needle aspiration of the thyroid confirmed PDTC."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Fine-needle aspiration of the thyroid confirmed PDTC."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Right pubic ramus lesion",
+        "src": {
+          "page": 3,
+          "quote": "The Royal Marsden Hospital histopathology review of the pubic ramus biopsy showed adenocarcinoma"
+        }
+      },
+      "method": {
+        "value": "Biopsy with histopathology review",
+        "src": {
+          "page": 3,
+          "quote": "The Royal Marsden Hospital histopathology review of the pubic ramus biopsy showed adenocarcinoma"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Adenocarcinoma; the figure legend describes extensive tumour infiltrating and destroying bone, composed of nests and trabeculae of columnar cells with focally glandular formations.",
+        "src": {
+          "page": 7,
+          "quote": "This biopsy from the pubic ramus shows extensive tumour infiltrating and destroying the bone (centre). The tumour is composed of nests and trabeculae of columnar cells, focally with glandular formations"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "This biopsy from the pubic ramus shows extensive tumour infiltrating and destroying the bone (centre). The tumour is composed of nests and trabeculae of columnar cells, focally with glandular formations."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroidectomy specimen",
+        "src": {
+          "page": 4,
+          "quote": "Final histopathology demonstrated a poorly differentiated carcinoma with sarcomatoid areas"
+        }
+      },
+      "method": {
+        "value": "Histopathology",
+        "src": {
+          "page": 4,
+          "quote": "Final histopathology demonstrated a poorly differentiated carcinoma with sarcomatoid areas"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Extensive, infiltrative cellular tumour composed of discohesive, moderately to markedly pleomorphic, epithelioid and spindle cells, largely in a patternless distribution, with some entrapped glandular structures; features consistent with poorly differentiated adenocarcinoma with prominent sarcomatoid areas.",
+        "src": {
+          "page": 7,
+          "quote": "The thyroidectomy specimen shows extensive, infiltrative cellular tumour composed of discohesive, moderately to markedly pleomorphic, epithelioid and spindle cells, largely in a patternless distribution. There are some entrapped glandular structures (bottom right of field). The features are consistent with poorly differentiated adenocarcinoma with prominent sarcomatoid areas"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "The thyroidectomy specimen shows extensive, infiltrative cellular tumour composed of discohesive, moderately to markedly pleomorphic, epithelioid and spindle cells, largely in a patternless distribution."
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF1",
+        "src": {
+          "page": 3,
+          "quote": "The Royal Marsden Hospital histopathology review of the pubic ramus biopsy showed adenocarcinoma positive for TTF1 and CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 3,
+          "quote": "adenocarcinoma positive for TTF1 and CK7"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "adenocarcinoma positive for TTF1 and CK7"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK7",
+        "src": {
+          "page": 3,
+          "quote": "The Royal Marsden Hospital histopathology review of the pubic ramus biopsy showed adenocarcinoma positive for TTF1 and CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 3,
+          "quote": "adenocarcinoma positive for TTF1 and CK7"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "adenocarcinoma positive for TTF1 and CK7"
+      }
+    },
+    {
+      "marker": {
+        "value": "CK20",
+        "src": {
+          "page": 3,
+          "quote": "The Royal Marsden Hospital histopathology review of the pubic ramus biopsy showed adenocarcinoma positive for TTF1 and CK7, and negative for CK20 and PSA."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 3,
+          "quote": "negative for CK20 and PSA"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "negative for CK20 and PSA"
+      }
+    },
+    {
+      "marker": {
+        "value": "PSA",
+        "src": {
+          "page": 3,
+          "quote": "The Royal Marsden Hospital histopathology review of the pubic ramus biopsy showed adenocarcinoma positive for TTF1 and CK7, and negative for CK20 and PSA."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 3,
+          "quote": "negative for CK20 and PSA"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "negative for CK20 and PSA"
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 3,
+          "quote": "Thyroglobulin and calcitonin immunohistochemistry were negative."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 3,
+          "quote": "Thyroglobulin and calcitonin immunohistochemistry were negative."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Thyroglobulin and calcitonin immunohistochemistry were negative."
+      }
+    },
+    {
+      "marker": {
+        "value": "Calcitonin",
+        "src": {
+          "page": 3,
+          "quote": "Thyroglobulin and calcitonin immunohistochemistry were negative."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 3,
+          "quote": "Thyroglobulin and calcitonin immunohistochemistry were negative."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Thyroglobulin and calcitonin immunohistochemistry were negative."
+      }
+    },
+    {
+      "test": {
+        "value": "EGFR mutational analysis of pubic ramus biopsy",
+        "src": {
+          "page": 3,
+          "quote": "Mutational analysis revealed 2 mutations within the EGFR gene: c.2573T>G; p.L858R and EGFR exon 20 insertion."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "EGFR c.2573T>G; p.Leu858Arg (p.L858R) mutation and EGFR exon 20 insertion",
+        "src": {
+          "page": 3,
+          "quote": "Mutational analysis revealed 2 mutations within the EGFR gene: c.2573T>G; p.L858R and EGFR exon 20 insertion."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Mutational analysis revealed 2 mutations within the EGFR gene: c.2573T>G; p.L858R and EGFR exon 20 insertion."
+      }
+    },
+    {
+      "test": {
+        "value": "EGFR mutational analysis of thyroidectomy specimen",
+        "src": {
+          "page": 4,
+          "quote": "Mutational analysis of the thyroid specimen showed an EGFR mutation c.2573T>G; p.Leu858Arg (p.L858R) (a sensitising mutation) and did not demonstrate an EGFR exon 20 insertion or mutation."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "EGFR c.2573T>G; p.Leu858Arg (p.L858R) sensitising mutation; no EGFR exon 20 insertion or mutation; no mutations in BRAF, KRAS or ALK",
+        "src": {
+          "page": 4,
+          "quote": "Mutational analysis of the thyroid specimen showed an EGFR mutation c.2573T>G; p.Leu858Arg (p.L858R) (a sensitising mutation) and did not demonstrate an EGFR exon 20 insertion or mutation. There were no mutations in BRAF, KRAS or ALK."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Mutational analysis of the thyroid specimen showed an EGFR mutation c.2573T>G; p.Leu858Arg (p.L858R) (a sensitising mutation) and did not demonstrate an EGFR exon 20 insertion or mutation."
+      }
+    },
+    {
+      "test": {
+        "value": "Serum thyroglobulin",
+        "src": {
+          "page": 3,
+          "quote": "Serum thyroglobulin was 176."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "176",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "The low thyroglobulin value despite large-volume disease may reflect poorly differentiated disease that no longer expresses thyroglobulin.",
+        "src": {
+          "page": 3,
+          "quote": "The patient’s low thyroglobulin value despite the large-volume disease may reflect the patient’s poorly differentiated disease that no longer expresses thyroglobulin."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Serum thyroglobulin was 176."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Zoledronic acid",
+        "src": {
+          "page": 3,
+          "quote": "The patient was initially treated with zoledronic acid"
+        }
+      },
+      "detail": {
+        "value": "Initial treatment for metastatic disease",
+        "src": {
+          "page": 3,
+          "quote": "The patient was initially treated with zoledronic acid and palliative radiotherapy"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Initial treatment of metastatic disease",
+        "src": {
+          "page": 3,
+          "quote": "The patient was initially treated with zoledronic acid and palliative radiotherapy"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The patient was initially treated with zoledronic acid and palliative radiotherapy"
+      }
+    },
+    {
+      "type": {
+        "value": "Palliative radiotherapy",
+        "src": {
+          "page": 3,
+          "quote": "palliative radiotherapy (20 Gray in 5 fractions) to the symptomatic metastasis in the right pubic ramus"
+        }
+      },
+      "detail": {
+        "value": "Radiotherapy to the symptomatic right pubic ramus metastasis",
+        "src": {
+          "page": 3,
+          "quote": "palliative radiotherapy (20 Gray in 5 fractions) to the symptomatic metastasis in the right pubic ramus"
+        }
+      },
+      "dose_or_extent": {
+        "value": "20 Gy in 5 fractions",
+        "src": {
+          "page": 3,
+          "quote": "palliative radiotherapy (20 Gray in 5 fractions)"
+        }
+      },
+      "sessions": {
+        "value": "5 fractions",
+        "src": {
+          "page": 3,
+          "quote": "palliative radiotherapy (20 Gray in 5 fractions)"
+        }
+      },
+      "rationale": {
+        "value": "Treatment of the symptomatic metastasis in the right pubic ramus",
+        "src": {
+          "page": 3,
+          "quote": "to the symptomatic metastasis in the right pubic ramus"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The patient was initially treated with zoledronic acid and palliative radiotherapy (20 Gray in 5 fractions) to the symptomatic metastasis in the right pubic ramus."
+      }
+    },
+    {
+      "type": {
+        "value": "Therapeutic low-molecular-weight heparin",
+        "src": {
+          "page": 4,
+          "quote": "was commenced on therapeutic low-molecular-weight heparin"
+        }
+      },
+      "detail": {
+        "value": "Anticoagulation for deep venous thrombosis and pulmonary emboli",
+        "src": {
+          "page": 4,
+          "quote": "the patient was found to have a DVT and PEs and was commenced on therapeutic low-molecular-weight heparin"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Treatment of DVT and pulmonary emboli",
+        "src": {
+          "page": 4,
+          "quote": "the patient was found to have a DVT and PEs and was commenced on therapeutic low-molecular-weight heparin"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Prior to the planned thyroidectomy, the patient was found to have a DVT and PEs and was commenced on therapeutic low-molecular-weight heparin."
+      }
+    },
+    {
+      "type": {
+        "value": "Erlotinib",
+        "src": {
+          "page": 4,
+          "quote": "the patient was commenced on systemic treatment with the EGFR TKI erlotinib at a dose of 150 mg once a day"
+        }
+      },
+      "detail": {
+        "value": "EGFR tyrosine kinase inhibitor treatment",
+        "src": {
+          "page": 4,
+          "quote": "systemic treatment with the EGFR TKI erlotinib"
+        }
+      },
+      "dose_or_extent": {
+        "value": "150 mg once daily",
+        "src": {
+          "page": 4,
+          "quote": "erlotinib at a dose of 150 mg once a day"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Treatment selected because of the known EGFR mutation",
+        "src": {
+          "page": 4,
+          "quote": "In the interim, in view of the known EGFR mutation, the patient was commenced on systemic treatment with the EGFR TKI erlotinib"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "In the interim, in view of the known EGFR mutation, the patient was commenced on systemic treatment with the EGFR TKI erlotinib at a dose of 150 mg once a day."
+      }
+    },
+    {
+      "type": {
+        "value": "Total thyroidectomy",
+        "src": {
+          "page": 4,
+          "quote": "he underwent total thyroidectomy"
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy with right level 4/5 supraclavicular and left level 3 neck dissection",
+        "src": {
+          "page": 4,
+          "quote": "he underwent total thyroidectomy with right level 4/5 (supraclavicular) and left level 3 neck dissection"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy with right level 4/5 and left level 3 neck dissection",
+        "src": {
+          "page": 4,
+          "quote": "he underwent total thyroidectomy with right level 4/5 (supraclavicular) and left level 3 neck dissection"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Planned thyroidectomy as the proposed initial management",
+        "src": {
+          "page": 3,
+          "quote": "The proposed management was total thyroidectomy followed by radioiodine (RAI) therapy in the first instance."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Six weeks later, he underwent total thyroidectomy with right level 4/5 (supraclavicular) and left level 3 neck dissection."
+      }
+    },
+    {
+      "type": {
+        "value": "Radioiodine therapy",
+        "src": {
+          "page": 4,
+          "quote": "The patient has not been treated with RAI"
+        }
+      },
+      "detail": {
+        "value": "Not administered",
+        "src": {
+          "page": 4,
+          "quote": "The patient has not been treated with RAI in view of the response to erlotinib"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Not treated with RAI in view of response to erlotinib, tolerability of the full dose, minimal side effects and good quality of life.",
+        "src": {
+          "page": 4,
+          "quote": "The patient has not been treated with RAI in view of the response to erlotinib, the tolerability of the full dose (150 mg once a day), the minimal side effects from erlotinib and the patient’s good quality of life."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The patient has not been treated with RAI in view of the response to erlotinib"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "FDG-PET at 9 months after initial diagnosis",
+          "src": {
+            "page": 4,
+            "quote": "A repeat FDG PET scan performed 9 months after initial diagnosis demonstrated an ongoing good partial response"
+          }
+        },
+        "result": {
+          "value": "Ongoing good partial response",
+          "src": {
+            "page": 4,
+            "quote": "A repeat FDG PET scan performed 9 months after initial diagnosis demonstrated an ongoing good partial response"
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "A repeat FDG PET scan performed 9 months after initial diagnosis demonstrated an ongoing good partial response"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Iodine uptake scan at 11 months after diagnosis",
+          "src": {
+            "page": 4,
+            "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS"
+          }
+        },
+        "result": {
+          "value": "Ongoing progression-free survival; no iodine-131 uptake in mediastinal nodal or bony disease",
+          "src": {
+            "page": 4,
+            "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS, with no iodine-131 uptake in the mediastinal nodal or bony disease."
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "An iodine uptake scan performed 11 months after diagnosis showed ongoing PFS, with no iodine-131 uptake in the mediastinal nodal or bony disease."
+        }
+      },
+      {
+        "assessment": {
+          "value": "PET imaging after 12 months of erlotinib therapy",
+          "src": {
+            "page": 4,
+            "quote": "After 12 months of erlotinib therapy, PET imaging suggests that the patient’s disease is beginning to progress."
+          }
+        },
+        "result": {
+          "value": "Disease beginning to progress; erlotinib continued at present",
+          "src": {
+            "page": 4,
+            "quote": "After 12 months of erlotinib therapy, PET imaging suggests that the patient’s disease is beginning to progress. However, he continues on erlotinib at present."
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "After 12 months of erlotinib therapy, PET imaging suggests that the patient’s disease is beginning to progress. However, he continues on erlotinib at present."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Treatment response",
+          "src": {
+            "page": 5,
+            "quote": "He had a sustained response for 11 months, experienced minimal side effects from treatment, and maintained an excellent quality of life."
+          }
+        },
+        "result": {
+          "value": "Sustained response for 11 months",
+          "src": {
+            "page": 5,
+            "quote": "He had a sustained response for 11 months"
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "He had a sustained response for 11 months, experienced minimal side effects from treatment, and maintained an excellent quality of life."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 12 months of erlotinib therapy",
+      "src": {
+        "page": 4,
+        "quote": "After 12 months of erlotinib therapy, PET imaging suggests that the patient’s disease is beginning to progress."
+      }
+    },
+    "adverse_events": {
+      "value": "Minimal side effects from erlotinib",
+      "src": {
+        "page": 4,
+        "quote": "the minimal side effects from erlotinib"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Tolerated the full dose of erlotinib, 150 mg once daily; treatment continued",
+      "src": {
+        "page": 4,
+        "quote": "the tolerability of the full dose (150 mg once a day)... However, he continues on erlotinib at present."
+      }
+    }
+  }
+}

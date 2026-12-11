@@ -1,0 +1,271 @@
+{
+  "case_id": "352",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2014",
+    "country": "not reported",
+    "age": "75 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Three months before admission",
+      "phase": "unspecified",
+      "event": "The patient had dyspnea on exertion, weight loss and anorexia.",
+      "src": {
+        "page": 2,
+        "quote": "A 75-year-old woman with a three month history of dyspnea on exertion (DOE), weight loss and anorexia was referred to the clinic of pulmonary disease."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Admission",
+      "phase": "pre-treatment",
+      "event": "The patient was admitted with stable vital signs; right-sided cervical adenopathy and a suspected thyroid nodule were detected.",
+      "src": {
+        "page": 2,
+        "quote": "On admission temperature was 37° C, pulse rate was 85/min, respiratory rate 14/min and blood pressure was 140/90mm/Hg... A right-sided cervical adenopathy with suspected thyroid nodule was detected."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "One day after admission",
+      "phase": "pre-treatment",
+      "event": "The patient developed sudden dyspnea, hypotension, hypoxemia and decreased breath sounds; chest X-ray showed bilateral pleural effusion and CT pulmonary angiography showed bilateral pulmonary emboli, pleural effusion and lung collapse.",
+      "src": {
+        "page": 2,
+        "quote": "One day after admission, sudden dyspnea was occurred with PR: 125/min, RR: 30/min, BP: 85/50mm/Hg and o2 saturation: 70%... Chest X-ray showed a bilateral pleural effusion. Pleural tap was exudative, CT spiral showed bilateral pulmonary emboli, pleural effusion and lung collapse [Figure 1]."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After thrombolytic therapy",
+      "phase": "post-treatment",
+      "event": "Respiratory distress became better one day after thrombolytic therapy, and the emboli were considered thrombotic in nature.",
+      "src": {
+        "page": 2,
+        "quote": "The day after thrombolysis, her respiratory distress became better that showed thrombotic nature of emboli."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid FNA revealed papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid FNA revealed papillary thyroid carcinoma [Figure 3]."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Subsequent treatment",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy was performed; histopathological examination revealed papillary thyroid carcinoma with lymph node involvement.",
+      "src": {
+        "page": 2,
+        "quote": "Finally total thyroidectomy was performed, histopathological examination revealed papillary thyroid carcinoma with lymph node involvement."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient was treated for secondary internal jugular vein thrombosis due to papillary thyroid carcinoma with enoxaparin and warfarin; warfarin was continued after 5 days.",
+      "src": {
+        "page": 2,
+        "quote": "After total thyroidectomy, she was treated with the diagnosis of secondary IJVT due to PTC with enoxaparin and Warfarin, after 5 days warfarin continued."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Normal at admission; one day later, bilateral pleural effusion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest X-ray was normal... Chest X-ray showed a bilateral pleural effusion."
+      }
+    },
+    {
+      "modality": "Echocardiography",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Heart",
+      "findings": "Normal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Echocardiography was normal."
+      }
+    },
+    {
+      "modality": "Sonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right cervical region and thyroid",
+      "findings": "Cervical adenopathy on the right side and a thyroid nodule measuring 0.8 mm × 0.6 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Sonography revealed cervical adenopathy of the right side and thyroid nodule with the dimensions of 0.8 mm × 0.6 mm."
+      }
+    },
+    {
+      "modality": "CT spiral pulmonary angiography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Pulmonary vasculature and lungs",
+      "findings": "Bilateral pulmonary emboli, pleural effusion and lung collapse.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figures 1 A, B: Bilateral pulmonary emboli, pleural effusion and lung collapse"
+      }
+    },
+    {
+      "modality": "CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Right-sided cervical adenopathy, heterogeneous thyroid and internal jugular vein thrombosis concomitant with superior thyroid vein thrombosis.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figures 2 A, B: CT scan of the neck showed right sided cervical adenopathy, heterogeneous thyroid and internal jugular vein thrombosis concomitant with superior thyroid vein thrombosis (white arrow)"
+      }
+    },
+    {
+      "modality": "Doppler ultrasonographic examination",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Subclavian, axillary and brachiocephalic veins",
+      "findings": "Normal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Doppler ultrasonographic examination of the subclavian, axillary and brachycephalic vein was normal."
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid FNA revealed papillary thyroid carcinoma [Figure 3]."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histopathological examination and microscopy",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with lymph node involvement; neoplastic proliferation of epithelial cells with papillary appearance, round-to-oval nuclei with ground-glass foci.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Finally total thyroidectomy was performed, histopathological examination revealed papillary thyroid carcinoma with lymph node involvement. Microscopic examination showed neoplastic proliferation of epithelial cell with papillary appearance, the cells include round to oval nuclei with ground glass foci."
+      }
+    },
+    {
+      "test": "Erythrocyte sedimentation rate",
+      "examination_category": "Laboratory Testing",
+      "value": "70",
+      "unit": "per hour",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Chest X-ray was normal, erythrocyte sedimentation rate (ESR) was 70/hour, other routine laboratory tests were normal."
+      }
+    },
+    {
+      "test": "Routine laboratory tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "other routine laboratory tests were normal."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Pleural tap",
+      "detail": "Pleural fluid was tapped; the fluid was exudative.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Pleural tap was exudative"
+      }
+    },
+    {
+      "type": "Thrombolytic therapy",
+      "detail": "Streptokinase was administered.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She was treated with streptokinase."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Finally total thyroidectomy was performed"
+      }
+    },
+    {
+      "type": "Anticoagulation",
+      "detail": "Enoxaparin followed by warfarin.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment was for secondary internal jugular vein thrombosis due to papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "she was treated with the diagnosis of secondary IJVT due to PTC with enoxaparin and Warfarin, after 5 days warfarin continued."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Respiratory distress",
+        "result": "Improved one day after thrombolysis.",
+        "src": {
+          "page": 2,
+          "quote": "The day after thrombolysis, her respiratory distress became better"
+        }
+      },
+      {
+        "assessment": "Warfarin treatment",
+        "result": "Warfarin was continued after 5 days.",
+        "src": {
+          "page": 2,
+          "quote": "after 5 days warfarin continued."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

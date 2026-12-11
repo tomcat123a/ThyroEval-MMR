@@ -1,0 +1,5 @@
+﻿"model","n","medical_accuracy_mean","medical_accuracy_std","clinical_safety_mean","clinical_safety_std","completeness_mean","completeness_std","hallucination_mean","hallucination_std","relevance_actionability_mean","relevance_actionability_std","reasoning_evidence_quality_mean","reasoning_evidence_quality_std","total_mean","total_std"
+"deepseek-v4-flash","104","4.7596","0.5659","4.8269","0.4714","4.6442","0.5382","4.9135","0.315","4.9423","0.2343","4.6827","0.562","4.7933","0.3773"
+"glm-5.2","104","4.5769","0.6638","4.7885","0.569","4.5769","0.6924","4.625","0.543","4.9038","0.3274","4.4808","0.6824","4.6596","0.4998"
+"gpt-5.5","104","4.7404","0.5213","4.875","0.3864","4.5769","0.6184","4.8077","0.4423","4.8942","0.339","4.6346","0.5584","4.7529","0.3956"
+"qwen3.7-plus","104","4.1827","0.7729","4.3365","0.7453","4.0288","0.7167","4.1538","0.773","4.5962","0.6156","3.9808","0.7371","4.2154","0.6336"

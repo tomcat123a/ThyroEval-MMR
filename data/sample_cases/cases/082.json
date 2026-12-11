@@ -1,0 +1,307 @@
+{
+  "case_id": "082",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 68,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "April 6, 2017",
+      "phase": "pre-treatment",
+      "event": "Initial diagnosis of thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Initial diagnosis Apr 6th, 2017"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "May 11, 2017",
+      "phase": "pre-treatment",
+      "event": "Thyroidectomy, neck lymph node dissection, and L-T4 treatment were recorded in the case timeline.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroidectomy, neck lymph node dissection, and L-T4 treatment May 11th, 2017"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "February 5, 2018",
+      "phase": "pre-treatment",
+      "event": "Right upper-arm swelling and pain intensified.",
+      "src": {
+        "page": 2,
+        "quote": "Swelling pain intensified Feb 5th, 2018"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "September 9, 2022",
+      "phase": "pre-treatment",
+      "event": "Swelling became seriously aggravated and the patient was admitted for intermittent chronic right upper-arm pain.",
+      "src": {
+        "page": 2,
+        "quote": "Swelling pain aggravated seriously Sep 9th, 2022"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "October 24, 2022",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was administered; the patient refused surgery.",
+      "src": {
+        "page": 2,
+        "quote": "131I therapy. Refusing surgery Oct 24th, 2022"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "June 10, 2023",
+      "phase": "post-treatment",
+      "event": "Last follow-up documented stable condition and refusal of surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Last follow-up Stable condition, Refusing surgery Jun 10th, 2023"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "X-ray",
+      "examination_category": "X-ray",
+      "phase": "pre-treatment",
+      "site": "Right upper arm",
+      "findings": "Obvious erosion of the proximal humeral cortex and bone marrow, indicating lytic bone metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "X-ray imaging revealed obvious erosion of the proximal humeral cortex and bone marrow, indicating lytic bone metastasis."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right shoulder and upper arm; chest",
+      "findings": "Complete absence of the upper humerus; metastases in the axillary lymph nodes and both lungs.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A CT scan showed complete absence of her upper humerus and metastases in the axillary lymph nodes and both lungs"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right shoulder and right upper arm",
+      "findings": "Large fluid-filled regions were identified in the affected area.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "the identification of large fluid-filled regions on both the CT scan and MRI"
+      }
+    },
+    {
+      "modality": "Whole-body bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Right upper limb and skeleton",
+      "findings": "Lytic bone destruction in the right upper limb and thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "a whole-body bone scan demonstrated lytic bone destruction in her right upper limb and thyroid carcinoma"
+      }
+    },
+    {
+      "modality": "Thyroid emission computed tomography (ECT)",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "No noticeable absorption of the radioactive substance 99mTcO4 in the neck area.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Thyroid emission computed tomography (ECT) scans showed no noticeable absorption of the radioactive substance 99mTcO4 in the neck area"
+      }
+    },
+    {
+      "modality": "Post-therapy whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid region and right upper arm",
+      "findings": "No clear residual functional tissue in the thyroid region; obvious functional metastasis was seen in the right upper arm after administration of 350 mCi of 131I.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Whole-body imaging on the fifth day after oral administration of 350 mCi of 131I. There was no clear residual functional tissue in the thyroid region, but obvious functional metastasis could be seen in the right upper arm"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Right shoulder and right upper arm",
+      "findings": "No significant progression compared with earlier results.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "MRI examination of the patient's right shoulder and right upper arm indicated no significant progression compared to earlier results"
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right upper arm",
+      "findings": "Reported as part of the diagnostic evaluation for humeral metastasis; specific findings not reported.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "These efforts encompassed a series of procedures, including computed tomography (CT) scan, ultrasound, magnetic resonance imaging (MRI), and needle biopsy of her right upper arm"
+      }
+    },
+    {
+      "specimen": "Right humerus biopsy",
+      "method": "Biopsy and pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Bone metastasis from follicular thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A biopsy of the right humerus revealed bone metastases of follicular thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Postoperative thyroid specimen",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicular thyroid carcinoma with evidence of capsular and lymphovascular infiltrations.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathological examination confirmed follicular thyroid carcinoma, with evidence of capsular and lymphovascular infiltrations"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Partial thyroidectomy and modified neck lymph node dissection were performed.",
+      "dose_or_extent": "Partial thyroidectomy; modified lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment of the thyroid primary lesion.",
+      "src": {
+        "page": 2,
+        "quote": "Following these diagnostics, the patient underwent partial thyroidectomy and modified lymph node dissection performed by a surgical team."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Levothyroxine sodium (L-T4) was administered twice daily for over a year; treatment aimed to maintain TSH below 0.1 μIU/mL.",
+      "dose_or_extent": "Twice daily for over a year; TSH target below 0.1 μIU/mL",
+      "sessions": "not reported",
+      "rationale": "To maintain a thyroid-stimulating hormone level below 0.1 μIU/mL.",
+      "src": {
+        "page": 2,
+        "quote": "the patient received L-T4 treatment to maintain a thyroid stimulating hormone (TSH) level below 0.1 μIU/mL. Despite ... L-T4 administration twice daily for over a year"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Thyroid ablation was administered twice two and six months postoperatively, reaching a total dose of 200 mCi of 131I; an additional 350 mCi of 131I was administered during the October 24, 2022 admission.",
+      "dose_or_extent": "Postoperative total: 200 mCi of 131I; October 24, 2022 treatment: 350 mCi of 131I",
+      "sessions": "3 total administrations",
+      "rationale": "Postoperative thyroid ablation and subsequent radioactive iodine treatment for metastatic disease.",
+      "src": {
+        "page": 4,
+        "quote": "Whole-body imaging on the fifth day after oral administration of 350 mCi of 131I."
+      }
+    },
+    {
+      "type": "Conservative management",
+      "detail": "Herbal medicines, massage, and stretching exercises were used; the patient refused surgical intervention.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient refused surgery and chose conservative management.",
+      "src": {
+        "page": 2,
+        "quote": "She pursued alternative methods of care, including massage, stretching exercises, and herbal medicine ... the patient declined any surgical intervention."
+      }
+    },
+    {
+      "type": "Amputation recommendation",
+      "detail": "Upper-limb amputation was advised but refused.",
+      "dose_or_extent": "not performed",
+      "sessions": "not applicable",
+      "rationale": "The patient preferred preservation of residual limb function and refused surgical intervention.",
+      "src": {
+        "page": 5,
+        "quote": "Upon consultation with the surgical team, she was advised to undergo upper limb amputation. However, the patient declined it since the functionality of her right hand remained intact."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Right upper-arm and shoulder status after treatment",
+        "result": "MRI showed no significant progression compared with earlier results; forearm mobility remained without substantial alteration.",
+        "src": {
+          "page": 5,
+          "quote": "In June 2023, physical examination showed that the patient's general condition remained stable, and the mobility of her right forearm exhibited no substantial alterations relative to previous assessments."
+        }
+      },
+      {
+        "assessment": "Overall condition at last follow-up",
+        "result": "Stable condition; the patient continued to refuse surgery.",
+        "src": {
+          "page": 2,
+          "quote": "Last follow-up Stable condition, Refusing surgery Jun 10th, 2023"
+        }
+      },
+      {
+        "assessment": "Pain and swelling",
+        "result": "No significant pain relief was experienced with herbal medicines and L-T4; swelling in the right upper arm progressively worsened.",
+        "src": {
+          "page": 2,
+          "quote": "the patient experienced no significant pain relief. Moreover, the swelling in her right upper arm progressively worsened."
+        }
+      },
+      {
+        "assessment": "Functional status",
+        "result": "The patient could not move her right shoulder, but forearm motion was almost normal and she retained some daily activities independently.",
+        "src": {
+          "page": 1,
+          "quote": "The patient could not move her right shoulder, but her forearm motion was almost normal; she could complete most of her daily living activities independently."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "From thyroidectomy in May 2017 through last follow-up on June 10, 2023",
+      "src": {
+        "page": 2,
+        "quote": "Last follow-up ... Jun 10th, 2023"
+      }
+    },
+    "adverse_events": {
+      "value": "No notable discomfort from radioactive iodine treatment was reported.",
+      "src": {
+        "page": 5,
+        "quote": "the patient received 131I treatment without any notable discomfort"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient used herbal medicines and L-T4 for over a year but experienced no significant pain relief; radioactive iodine treatment was tolerated without notable discomfort.",
+      "src": {
+        "page": 2,
+        "quote": "Despite the utilization of herbal medicines and L-T4 administration twice daily for over a year, the patient experienced no significant pain relief."
+      }
+    }
+  }
+}

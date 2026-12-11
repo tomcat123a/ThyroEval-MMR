@@ -1,0 +1,367 @@
+{
+  "case_id": "200",
+  "metadata": {
+    "subtype": "oncocytic thyroid carcinoma",
+    "year": "2020",
+    "country": "not reported",
+    "age": "76 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution NonCommercial (CC BY-NC 4.0) license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2008",
+      "phase": "pre-treatment",
+      "event": "Diagnosis of multinodular goiter",
+      "src": {
+        "page": 10,
+        "quote": "2008 Multinodular goiter"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "January 2017",
+      "phase": "pre-treatment",
+      "event": "Impaired general condition",
+      "src": {
+        "page": 10,
+        "quote": "Jan, 2017 Impairment of general condition"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "March 2017",
+      "phase": "pre-treatment",
+      "event": "Diagnosis of metastatic ALK+ oncocytic carcinoma of the thyroid",
+      "src": {
+        "page": 10,
+        "quote": "Mar, 2017 Diagnosis of metastatic ALK+ oncocytic carcinoma of the thyroid"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "March 2017",
+      "phase": "pre-treatment",
+      "event": "Workup identified thyroid, nodal, breast, bone, and pulmonary disease; molecular testing identified an ALK rearrangement",
+      "src": {
+        "page": 6,
+        "quote": "A chest-abdomen-pelvis computed tomography (CT) revealed a multinodular thyroid associated with multiple mediastinal lymphadenopathies, lytic bone lesions and bilateral mammary lumps. The positron emission tomography (PET) scan found no FDG uptake in the thyroid while hypermetabolic activity was observed in the left inferior jugular lymph nodes and the supra-clavicular lymphadenopathies. Several bilateral mediastinal hypermetabolic lymphadenopathies and a right upper outer mammary lesion were also hypermetabolic."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "May 2017",
+      "phase": "pre-treatment",
+      "event": "Crizotinib administration initiated at 500 mg per day",
+      "src": {
+        "page": 10,
+        "quote": "May, 2017 Start of crizotinib administration"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "September 2017",
+      "phase": "post-treatment",
+      "event": "Complete metabolic response after 4 months of crizotinib",
+      "src": {
+        "page": 10,
+        "quote": "Sep, 2017 Complete metabolic response"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Two months after complete metabolic response",
+      "phase": "post-treatment",
+      "event": "Loss of balance, frontal syndrome with logorrhea and disinhibition; cerebral scan showed multiple supra- and infratentorial nodules suggestive of brain metastases",
+      "src": {
+        "page": 7,
+        "quote": "Two months later, the patient experienced a loss of balance that caused multiple falling episodes and a frontal syndrome with logorrhea and disinhibition. The cerebral scan revealed multiple supra and infra territorial nodules suggestive of brain metastases."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After brain metastases developed",
+      "phase": "post-treatment",
+      "event": "Crizotinib stopped during whole-brain radiotherapy; radiotherapy delivered 30 Gy in 10 fractions",
+      "src": {
+        "page": 7,
+        "quote": "Crizotinib was stopped during WBRT delivering 30 Gy in 10 fractions that resulted in a stability of the cerebral lesions."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After 3 months of palliative care",
+      "phase": "post-treatment",
+      "event": "Patient died",
+      "src": {
+        "page": 7,
+        "quote": "The patient died after 3 mo of palliative care."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest-abdomen-pelvis computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, mediastinum, bone, breasts",
+      "findings": "Multinodular thyroid associated with multiple mediastinal lymphadenopathies, lytic bone lesions, and bilateral mammary lumps",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "A chest-abdomen-pelvis computed tomography (CT) revealed a multinodular thyroid associated with multiple mediastinal lymphadenopathies, lytic bone lesions and bilateral mammary lumps."
+      }
+    },
+    {
+      "modality": "Positron emission tomography (PET)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid, lymph nodes, breast, bone, lungs",
+      "findings": "No FDG uptake in the thyroid; hypermetabolic activity in left inferior jugular and supraclavicular lymph nodes, bilateral mediastinal lymphadenopathies, and a right upper outer mammary lesion; pulmonary, nodal, and bone hypermetabolic spots were present on baseline imaging",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "The positron emission tomography (PET) scan found no FDG uptake in the thyroid while hypermetabolic activity was observed in the left inferior jugular lymph nodes and the supra-clavicular lymphadenopathies. Several bilateral mediastinal hypermetabolic lymphadenopathies and a right upper outer mammary lesion were also hypermetabolic."
+      }
+    },
+    {
+      "modality": "PET scan",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Thyroid, pulmonary, nodal, visceral, and bone sites",
+      "findings": "Complete metabolic response with no thyroid, pulmonary, nodal, or visceral hypermetabolic spot; multiple condensed bone metastases remained without significant hypermetabolism",
+      "from_figure": true,
+      "src": {
+        "page": 9,
+        "quote": "Figure 2 Comparison between baseline positron emission tomography scans (A, left) and after 4 mo of crizotinib treatment (B, right). A: Before treatment, thyroid, pulmonary, ganglion and bone hypermetabolic spots; B: Complete metabolic response with condensing bone metastases without significant hypermetabolism."
+      }
+    },
+    {
+      "modality": "Cerebral scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Multiple supra- and infratentorial nodules suggestive of brain metastases",
+      "from_figure": false,
+      "src": {
+        "page": 7,
+        "quote": "The cerebral scan revealed multiple supra and infra territorial nodules suggestive of brain metastases."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda category V lesion, suspicious for malignancy; isolated cells and clusters of large cells with oncocytic features and scanty colloid",
+      "src": {
+        "page": 6,
+        "quote": "Fine needle aspiration of the right thyroid nodule was contributive and revealed a category V lesion according to The Bethesda System for Reporting Thyroid Cytopathology (suspicious for malignancy), isolated cells, a cluster of large cells with oncocytic features, and scanty colloid."
+      }
+    },
+    {
+      "specimen": "Supraclavicular lymph node biopsy",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Metastasis from carcinoma with an oncocytic feature",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "The supra-clavicular biopsy revealed a metastasis from carcinoma with an oncocytic feature."
+      }
+    },
+    {
+      "specimen": "Bronchial biopsy",
+      "method": "Bronchoscopy with biopsy",
+      "examination_category": "Pathology",
+      "findings": "Carcinoma cells expressing TTF1 within lymphatic vessels; similar cells observed in bronchoalveolar lavage",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "A bronchoscopy with a bronchial biopsy showed carcinoma cells that expressed TTF1 within lymphatic vessels. Similar type of cells were observed in bronchoalveolar lavage."
+      }
+    },
+    {
+      "specimen": "Right breast nodules",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "The 9 mm and 5 mm right mammary nodules were classified as ACR4 and biopsied; biopsies showed an infiltrating carcinoma with oncocytic features, without vascular and perineural invasion",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "The 9 mm and 5 mm right mammary nodules were classified as ACR4 and the biopsies showed an infiltrating carcinoma with oncocytic features, without vascular and perineural invasion."
+      }
+    },
+    {
+      "marker": "Cytokeratin 7",
+      "examination_category": "Pathology",
+      "result": "Expressed in the supraclavicular biopsy",
+      "src": {
+        "page": 6,
+        "quote": "The supra-clavicular biopsy revealed a metastasis from carcinoma with an oncocytic feature, as well as cytokeratin 7 and TTF1 expression in immunohistochemistry."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Expressed in the supraclavicular biopsy and bronchial carcinoma cells; nuclear staining in breast biopsy",
+      "src": {
+        "page": 6,
+        "quote": "The supra-clavicular biopsy revealed a metastasis from carcinoma with an oncocytic feature, as well as cytokeratin 7 and TTF1 expression in immunohistochemistry."
+      }
+    },
+    {
+      "marker": "ALK protein, clone 5A4",
+      "examination_category": "Pathology",
+      "result": "Moderate cytoplasmic staining (2+) in the supraclavicular biopsy",
+      "src": {
+        "page": 6,
+        "quote": "We found moderate cytoplasmic staining (2+) of ALK protein (clone 5A4)."
+      }
+    },
+    {
+      "marker": "ALK protein, clone D5F3",
+      "examination_category": "Pathology",
+      "result": "Strong cytoplasmic staining (3+) in the breast biopsy",
+      "src": {
+        "page": 7,
+        "quote": "Interestingly, strong cytoplasmic staining (3+) of ALK protein (clone D5F3) was observed."
+      }
+    },
+    {
+      "marker": "Estrogen receptor",
+      "examination_category": "Pathology",
+      "result": "No staining in the breast biopsy",
+      "src": {
+        "page": 7,
+        "quote": "Complementary immunohistochemical assessments showed that tumor cells in the breast biopsy also presented nuclear staining for TTF1 and no staining for estrogen receptor, androgen receptor, GATA3 or HER2."
+      }
+    },
+    {
+      "marker": "Androgen receptor",
+      "examination_category": "Pathology",
+      "result": "No staining in the breast biopsy",
+      "src": {
+        "page": 7,
+        "quote": "Complementary immunohistochemical assessments showed that tumor cells in the breast biopsy also presented nuclear staining for TTF1 and no staining for estrogen receptor, androgen receptor, GATA3 or HER2."
+      }
+    },
+    {
+      "marker": "GATA3",
+      "examination_category": "Pathology",
+      "result": "No staining in the breast biopsy",
+      "src": {
+        "page": 7,
+        "quote": "Complementary immunohistochemical assessments showed that tumor cells in the breast biopsy also presented nuclear staining for TTF1 and no staining for estrogen receptor, androgen receptor, GATA3 or HER2."
+      }
+    },
+    {
+      "marker": "HER2",
+      "examination_category": "Pathology",
+      "result": "No staining in the breast biopsy",
+      "src": {
+        "page": 7,
+        "quote": "Complementary immunohistochemical assessments showed that tumor cells in the breast biopsy also presented nuclear staining for TTF1 and no staining for estrogen receptor, androgen receptor, GATA3 or HER2."
+      }
+    },
+    {
+      "test": "Fluorescence in situ hybridization analysis",
+      "examination_category": "Other",
+      "result": "ALK rearrangement in 61% of cells",
+      "src": {
+        "page": 7,
+        "quote": "Fluorescence in situ hybridization analysis revealed a rearrangement of ALK in 61% of the cells."
+      }
+    },
+    {
+      "test": "EGFR, BRAF, RAS, ERBB2, and PIK3CA gene analysis",
+      "examination_category": "Other",
+      "result": "No mutations found in the lymph node metastasis",
+      "src": {
+        "page": 7,
+        "quote": "We found no mutations in the EGFR, BRAF, RAS, ERBB2, and PIK3CA genes within the lymph node metastasis."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Targeted therapy",
+      "detail": "Crizotinib, a specific ALK inhibitor",
+      "dose_or_extent": "500 mg per day, taken as 250 mg in the morning and at night",
+      "sessions": "not reported",
+      "rationale": "A multidisciplinary tumor board discussion based on the molecular characteristics of the tumor suggested daily treatment with crizotinib",
+      "src": {
+        "page": 7,
+        "quote": "A multidisciplinary tumor board discussion, based on molecular characteristics of the tumor, suggested initiating a daily treatment of crizotinib (500 mg per day, taken as 250 mg in the morning and the night)."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Whole-brain radiotherapy (WBRT)",
+      "dose_or_extent": "30 Gy in 10 fractions",
+      "sessions": "10 fractions",
+      "rationale": "Treatment of cerebral lesions suggestive of brain metastases",
+      "src": {
+        "page": 7,
+        "quote": "Crizotinib was stopped during WBRT delivering 30 Gy in 10 fractions that resulted in a stability of the cerebral lesions."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "PET scan after 4 months of crizotinib",
+        "result": "Complete metabolic response with no thyroid, pulmonary, nodal, or visceral hypermetabolic spot; bone metastases were condensed without significant hypermetabolism",
+        "src": {
+          "page": 7,
+          "quote": "The PET scan performed 4 mo after the initiation of crizotinib showed a complete metabolic response with no thyroid, pulmonary, nodal or visceral hypermetabolic spot but with multiple condensing bone metastases on most of the skeleton without significant hypermetabolism."
+        }
+      },
+      {
+        "assessment": "Clinical response after crizotinib",
+        "result": "Complete response according to RECIST criteria",
+        "src": {
+          "page": 7,
+          "quote": "The patient presented a complete response according to RECIST criteria."
+        }
+      },
+      {
+        "assessment": "Cerebral lesions after WBRT",
+        "result": "Stability of the cerebral lesions",
+        "src": {
+          "page": 7,
+          "quote": "Crizotinib was stopped during WBRT delivering 30 Gy in 10 fractions that resulted in a stability of the cerebral lesions."
+        }
+      },
+      {
+        "assessment": "Overall survival outcome",
+        "result": "Patient died after 3 months of palliative care",
+        "src": {
+          "page": 7,
+          "quote": "The patient died after 3 mo of palliative care."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 7 months after initiation of crizotinib; subsequent 3 months of palliative care",
+      "src": {
+        "page": 10,
+        "quote": "In this case report, the patient developed secondary cerebral lesions after 7 mo under crizotinib."
+      }
+    },
+    "adverse_events": {
+      "value": "Grade 2 constipation; no nausea, diarrhea, pneumonitis, hepatotoxicity, or skin toxicity reported",
+      "src": {
+        "page": 7,
+        "quote": "The patient complained of grade 2 constipation. No dose reduction or interruption was required."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Treatment was well tolerated; no dose reduction or interruption was required",
+      "src": {
+        "page": 7,
+        "quote": "The treatment was well tolerated, and the physical condition improved. No vision disorder, nausea, diarrhea, pneumonitis, hepatotoxicity or skin toxicity was reported. The patient complained of grade 2 constipation. No dose reduction or interruption was required."
+      }
+    }
+  }
+}

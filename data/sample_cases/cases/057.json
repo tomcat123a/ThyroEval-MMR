@@ -1,0 +1,687 @@
+{
+  "case_id": "057",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 77,
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 10 hours before admission",
+      "phase": "pre-treatment",
+      "event": "Slow-onset abdominal pain began.",
+      "src": {
+        "page": 2,
+        "quote": "He presented to the emergency department of a local hospital with nausea and slow-onset abdominal pain that began approximately 10 hours before admission."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Day of admission",
+      "phase": "pre-treatment",
+      "event": "Abdominal CT identified a 5.5 cm rounded, slightly irregular mass in liver segment 3 with a medial perihepatic hematoma and laterally free fluid; the findings were interpreted as spontaneous rupture and hemorrhage of a hepatic lesion of unknown origin, possibly HCC.",
+      "src": {
+        "page": 2,
+        "quote": "An abdominal computed tomography (CT) scan was performed, revealing a 5.5 cm rounded and slightly irregular mass in the third liver segment with a medial perihepatic hematoma and laterally free fluid with varying attenuation ... interpreted as a spontaneous rupture and hemorrhage of a hepatic lesion of unknown origin, possibly HCC."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During initial admission",
+      "phase": "pre-treatment",
+      "event": "Apixaban was discontinued and prothrombin complex concentrate and tranexamic acid were administered; the patient was observed conservatively.",
+      "src": {
+        "page": 3,
+        "quote": "He received prothrombin complex concentrate and tranexamic acid while apixaban was discontinued. During observation, the patient remained hemodynamically stable"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Fourth to fifth day after admission",
+      "phase": "pre-treatment",
+      "event": "Follow-up CT showed slight hematoma expansion and an intrathoracic goiter; neck ultrasound showed a 9 cm thyroid lesion, and ultrasound-guided FNA was performed.",
+      "src": {
+        "page": 3,
+        "quote": "A follow-up abdominal and thoracic CT scan on the fifth day after admission showed a slight expansion of the hematoma ... as well as an intrathoracic goiter ... An ultrasound of the neck revealed a 9 cm ... tumor ... Ultrasound-guided fine needle aspiration (FNA) was performed due to its size."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Twelfth day after admission",
+      "phase": "pre-treatment",
+      "event": "The patient was discharged after treatment for fever and elevated CRP with piperacillin–tazobactam; cultures returned negative.",
+      "src": {
+        "page": 3,
+        "quote": "A week after admission, the patient developed a fever and elevated CRP, for which he was treated empirically with piperacillin–tazobactam. He was discharged on the 12th day after admission, after cultures returned negative."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Twenty-one days after initial admission",
+      "phase": "pre-treatment",
+      "event": "Liver MRI showed a cystic, thick-walled 4.5 cm tumor in segment 3 with a surrounding 10 cm × 13 cm × 14 cm subcapsular hematoma; core needle biopsy was recommended.",
+      "src": {
+        "page": 3,
+        "quote": "Diagnostic workup continued on an outpatient basis with a magnetic resonance imaging (MRI) of the liver, which showed a cystic, thick-walled tumor of 4.5 cm in size in segment 3 with a surrounding 10 cm × 13 cm × 14 cm subcapsular hematoma ... A core needle biopsy of the tumor was recommended."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The thyroid FNA result suggested PTC, and total thyroidectomy was performed without intraoperative signs of local nodal metastases.",
+      "src": {
+        "page": 3,
+        "quote": "In the meantime, FNA biopsy of the thyroidal mass suggested PTC, with Bethesda 5 ... Endocrine surgeons recommended total thyroidectomy, which the patient underwent uneventfully, with no intraoperative signs of local node metastases."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Approximately 2 weeks post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The liver core needle biopsy indicated PTC metastasis; worsening abdominal symptoms prompted urgent CT, which showed enlargement of the perihepatic hematoma to 20 cm × 19 cm × 23 cm.",
+      "src": {
+        "page": 3,
+        "quote": "Approximately 2 weeks post-thyroidectomy, results from the core needle biopsy arrived, indicating PTC metastasis ... An urgent abdominal CT scan showed progression of the perihepatic hematoma to 20 cm × 19 cm × 23 cm"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Sixteen days after thyroidectomy",
+      "phase": "intra-operative",
+      "event": "Subacute resection of the left lateral liver segment was performed; biopsies were taken from suspected nodules in segment 4B, the omentum, and the diaphragmatic peritoneum.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was admitted and underwent subacute resection of the left lateral segment, 16 days post-thyroidectomy. Intra-operatively, biopsies were taken from three suspected nodules on segment 4B, the omentum, and the diaphragmatic peritoneum."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative day 7",
+      "phase": "post-treatment",
+      "event": "After treatment for delayed gastric emptying and suspected infection, the patient was discharged and resumed apixaban.",
+      "src": {
+        "page": 4,
+        "quote": "The patient experienced postoperative delayed gastric emptying (DGE) and a suspected infection of unknown origin, treated briefly with a nasogastric tube and piperacillin–tazobactam, respectively. He was discharged on POD 7 and resumed apixaban treatment."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After liver resection",
+      "phase": "post-treatment",
+      "event": "Pathology showed two PTC metastases in the liver and a PTC metastasis in the diaphragmatic lesion; adjuvant radioactive iodine totaling 3.7 GBq was recommended.",
+      "src": {
+        "page": 5,
+        "quote": "Pathological examination following the liver resection (Fig. 6) revealed two PTC metastases, 6 and 4 cm in size, and a PTC metastasis in the diaphragmatic lesion. Adjuvant RAI totalling 3.7 GBq, was recommended."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "After radioactive iodine therapy and before the planned six-month follow-up",
+      "phase": "post-treatment",
+      "event": "Follow-up scintigraphy showed remaining uptake in the cervical area and elevated thyroglobulin levels, indicating residual disease; a six-month follow-up with ultrasound of the neck and liver was planned.",
+      "src": {
+        "page": 5,
+        "quote": "Follow-up scintigraphy showed remaining uptake in the cervical area, and elevated thyroglobulin levels were detected, indicating residual disease. A 6-month follow-up with ultrasound of the neck and liver was planned."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Approximately one month before planned follow-up",
+      "phase": "post-treatment",
+      "event": "Macroscopic hematuria and severe abdominal and back pain developed; ultrasound showed two suspected liver metastases, and FDG-PET showed focal hypermetabolism in the right liver lobe and vertebrae T11, L2, and L5, with soft-tissue infiltration of the spinal canal at T11.",
+      "src": {
+        "page": 5,
+        "quote": "Approximately a month before the planned follow-up, the patient developed macroscopic hematuria and experienced abdominal and back pain. Ultrasound of the liver revealed two suspected liver metastases, 2 and 2.5 cm, respectively. A fluorodeoxyglucose positron emission tomography (FDG–PET) was subsequently ordered, which showed focal hypermetabolism in the right lobe, approximately 2.5 cm in size, as well as in the vertebrae T11, L2, and L5. A soft-tissue component was noted infiltrating the spinal canal at the T11 level."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "After FDG-PET",
+      "phase": "post-treatment",
+      "event": "MRI confirmed intraspinal growth at T11 without neurological deficits; radiotherapy of 16 Gy in two fractions was administered.",
+      "src": {
+        "page": 5,
+        "quote": "MRI confirmed intraspinal growth at the T11 level, although no neurological deficits were observed. The patient was referred for radiation treatment, receiving 16 Gy in two fractions."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "After development of macroscopic hematuria",
+      "phase": "post-treatment",
+      "event": "Cystoscopy identified two bladder tumors; TURBT was performed, and microscopy identified PTC metastasis and a papillary urothelial carcinoma graded G1pTa.",
+      "src": {
+        "page": 5,
+        "quote": "Cystoscopy confirmed two tumorous processes in the bladder, and the patient underwent a transurethral resection of bladder tumor (TURBT). Microscopic analysis identified PTC metastasis and a papillary urothelial carcinoma graded G1pTa."
+      }
+    },
+    {
+      "order": 16,
+      "time_point": "After TURBT",
+      "phase": "post-treatment",
+      "event": "The patient was diagnosed with iodine-refractory disease and scheduled for lenvatinib; treatment was postponed because of the TURBT procedure.",
+      "src": {
+        "page": 5,
+        "quote": "The patient was diagnosed with iodine-refractory disease and was scheduled to begin treatment with lenvatinib, a tyrosine kinase inhibitor. However, this treatment was postponed due to the TURBT procedure."
+      }
+    },
+    {
+      "order": 17,
+      "time_point": "One week after initiation of lenvatinib",
+      "phase": "post-treatment",
+      "event": "CT showed progression of liver metastases, new suspected peritoneal and splenic metastases, and enlarged cardiac lymph nodes; lenvatinib was discontinued because of debilitating urge incontinence and back pain.",
+      "src": {
+        "page": 5,
+        "quote": "A CT scan performed 1 week into lenvatinib treatment showed progression of the liver metastases, along with new suspected peritoneal and splenic metastases, and enlargement of cardial lymph nodes. The patient experienced debilitating urge incontinence and back pain. Due to the presence of postoperative lesions in the bladder, lenvatinib was discontinued for a month"
+      }
+    },
+    {
+      "order": 18,
+      "time_point": "Approximately 3 months after the 3-month follow-up",
+      "phase": "post-treatment",
+      "event": "The patient's condition deteriorated with increasing general fatigue and back pain; CT showed extensive tumor progression including lung metastases, lenvatinib was discontinued, and palliative care was initiated.",
+      "src": {
+        "page": 6,
+        "quote": "Approximately 3 months later, the patient’s condition deteriorated, with increasing general fatigue and back pain. A CT scan revealed extensive tumor progression, including lung metastases. Lenvatinib was discontinued and palliative care was initiated."
+      }
+    },
+    {
+      "order": 19,
+      "time_point": "Approximately 22 months after initial admission",
+      "phase": "post-treatment",
+      "event": "The patient died.",
+      "src": {
+        "page": 6,
+        "quote": "The patient passed away approximately a month later, 22 months after the initial admission."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Abdomen and liver",
+      "findings": "A 5.5 cm rounded and slightly irregular mass in liver segment 3 with a medial perihepatic hematoma and laterally free fluid with varying attenuation, probably partly blood.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 ... Hepatic lesion in segment 3. Haematoma between left liver lobe and minor curvature of the ventricle. Free fluid with varying attenuation, probably partly blood."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thorax and thyroid",
+      "findings": "Cystic, tumorous component of an intrathoracic goiter; trachea displaced to the right.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 ... Cystic, tumorous component of intrathoracic goiter. Trachea, dislocated to the right."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Liver",
+      "findings": "Cystic, thick-walled 4.5 cm tumor in segment 3 with a surrounding 10 cm × 13 cm × 14 cm subcapsular hematoma.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 ... Hepatic lesion. Subcapsular haematoma, measuring 10x13x14 cm."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Liver and abdomen",
+      "findings": "Hepatic lesion with a subcapsular hematoma measuring 20 cm × 19 cm × 23 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 4 ... Hepatic lesion. Subcapsular haematoma, measuring 20x19x23 cm."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "A 9 cm inhomogeneous, well-defined tumor with cystic elements, classified as EU-TIRADS 3.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "An ultrasound of the neck revealed a 9 cm inhomogeneous, well-defined tumor with cystic elements corresponding to the European thyroid imaging reporting and data system (EU-TIRADS) 3, classifying it as a low-risk lesion."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Liver",
+      "findings": "Two suspected liver metastases measuring 2 cm and 2.5 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Ultrasound of the liver revealed two suspected liver metastases, 2 and 2.5 cm, respectively."
+      }
+    },
+    {
+      "modality": "Fluorodeoxyglucose positron emission tomography (FDG-PET)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Liver, vertebrae, and spinal canal",
+      "findings": "Focal hypermetabolism in the right liver lobe, approximately 2.5 cm, and in vertebrae T11, L2, and L5; a soft-tissue component infiltrated the spinal canal at T11.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "A fluorodeoxyglucose positron emission tomography (FDG–PET) was subsequently ordered, which showed focal hypermetabolism in the right lobe, approximately 2.5 cm in size, as well as in the vertebrae T11, L2, and L5. A soft-tissue component was noted infiltrating the spinal canal at the T11 level."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Spinal canal at T11",
+      "findings": "Intraspinal growth at T11; no neurological deficits were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "MRI confirmed intraspinal growth at the T11 level, although no neurological deficits were observed."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Liver, peritoneum, spleen, cardiac lymph nodes, and lungs",
+      "findings": "Progression of liver metastases, new suspected peritoneal and splenic metastases, enlarged cardiac lymph nodes, and later extensive tumor progression including lung metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "A CT scan performed 1 week into lenvatinib treatment showed progression of the liver metastases, along with new suspected peritoneal and splenic metastases, and enlargement of cardiac lymph nodes."
+      }
+    },
+    {
+      "specimen": "Thyroidal mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "FNA suggested papillary thyroid carcinoma, Bethesda category 5.",
+      "src": {
+        "page": 3,
+        "quote": "FNA biopsy of the thyroidal mass suggested PTC, with Bethesda 5"
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 9 cm classic variant papillary thyroid carcinoma with a follicular growth pattern, minimal extrathyroidal invasion into fibrous tissue, and intravascular invasion; a lymph node above the isthmus contained a 2.5 mm metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Pathological examination (Fig. 5) of the thyroid showed a 9 cm classic variant PTC with a follicular growth pattern, minimal extrathyroidal invasion into fibrous tissue, and intravascular invasion. A lymph node located above the isthmus contained a 2.5 mm metastasis"
+      }
+    },
+    {
+      "specimen": "Liver and diaphragmatic lesion",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Two papillary thyroid carcinoma metastases in the liver measuring 6 cm and 4 cm, and a papillary thyroid carcinoma metastasis in the diaphragmatic lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Pathological examination following the liver resection (Fig. 6) revealed two PTC metastases, 6 and 4 cm in size, and a PTC metastasis in the diaphragmatic lesion."
+      }
+    },
+    {
+      "specimen": "Bladder tumors",
+      "method": "Microscopic analysis following TURBT",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma metastasis and papillary urothelial carcinoma graded G1pTa.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Microscopic analysis identified PTC metastasis and a papillary urothelial carcinoma graded G1pTa."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive.",
+      "src": {
+        "page": 5,
+        "quote": "Positive immunohistochemical stain for thyroglobulin (B)"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive.",
+      "src": {
+        "page": 5,
+        "quote": "Positive immunohistochemical stain for ... CK19 (C)"
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 5,
+        "quote": "Negative immunohistochemical stain for CD56 (D)"
+      }
+    },
+    {
+      "marker": "TPO",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 5,
+        "quote": "Negative immunohistochemical stain for ... TPO (E)"
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Positive in the liver lesion, indicating thyroid follicular differentiation.",
+      "src": {
+        "page": 6,
+        "quote": "Positive immunohistochemical stain for TTF1 (B) ... indicating thyroid follicular differentiation and thus metastasis"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive in the liver lesion, indicating thyroid follicular differentiation.",
+      "src": {
+        "page": 6,
+        "quote": "Positive immunohistochemical stain for ... PAX8 (C), indicating thyroid follicular differentiation and thus metastasis"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": 43,
+      "unit": "mg/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed elevated leukocytes at 20.2 × 10^9/L, C-reactive protein (CRP) at 43 mg/L"
+      }
+    },
+    {
+      "test": "Leukocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 20.2,
+      "unit": "10^9/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed elevated leukocytes at 20.2 × 10^9/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 129,
+      "unit": "g/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and hemoglobin concentration of 129 g/L."
+      }
+    },
+    {
+      "test": "Bilirubin",
+      "examination_category": "Laboratory Testing",
+      "value": 13,
+      "unit": "µmol/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "bilirubin 13 µmol/L"
+      }
+    },
+    {
+      "test": "Albumin",
+      "examination_category": "Laboratory Testing",
+      "value": 26,
+      "unit": "g/L",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "albumin 26 g/L"
+      }
+    },
+    {
+      "test": "Prothrombin time international normalized ratio (PT-INR)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.1,
+      "unit": "not reported",
+      "interpretation": "Corresponding to Child–Pugh B in the presence of cirrhosis",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and prothrombin time international normalized ratio (PT–INR) of 1.1, corresponding to Child–Pugh B in the presence of cirrhosis."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "elevated",
+      "unit": "not reported",
+      "interpretation": "Indicating residual disease",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Follow-up scintigraphy showed remaining uptake in the cervical area, and elevated thyroglobulin levels were detected, indicating residual disease."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Conservative hemorrhage management",
+      "detail": "Observation with administration of prothrombin complex concentrate and tranexamic acid; apixaban was discontinued.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient remained hemodynamically stable and had no active bleeding requiring immediate intervention.",
+      "src": {
+        "page": 3,
+        "quote": "He received prothrombin complex concentrate and tranexamic acid while apixaban was discontinued. During observation, the patient remained hemodynamically stable"
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The thyroid FNA suggested PTC, Bethesda 5.",
+      "src": {
+        "page": 3,
+        "quote": "Endocrine surgeons recommended total thyroidectomy, which the patient underwent uneventfully"
+      }
+    },
+    {
+      "type": "Hepatic surgery",
+      "detail": "Subacute resection of the left lateral liver segment with biopsies of suspected nodules in segment 4B, the omentum, and diaphragmatic peritoneum.",
+      "dose_or_extent": "Left lateral segment resection",
+      "sessions": "1",
+      "rationale": "The perihepatic hematoma had progressed and the liver biopsy indicated PTC metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was admitted and underwent subacute resection of the left lateral segment, 16 days post-thyroidectomy. Intra-operatively, biopsies were taken from three suspected nodules on segment 4B, the omentum, and the diaphragmatic peritoneum."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Adjuvant radioactive iodine.",
+      "dose_or_extent": "3.7 GBq total",
+      "sessions": "not reported",
+      "rationale": "Adjuvant treatment was recommended after pathology demonstrated PTC metastases.",
+      "src": {
+        "page": 5,
+        "quote": "Adjuvant RAI totalling 3.7 GBq, was recommended."
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Radiotherapy for vertebral and intraspinal metastasis at T11.",
+      "dose_or_extent": "16 Gy",
+      "sessions": "2 fractions",
+      "rationale": "MRI confirmed intraspinal growth at T11.",
+      "src": {
+        "page": 5,
+        "quote": "MRI confirmed intraspinal growth at the T11 level ... The patient was referred for radiation treatment, receiving 16 Gy in two fractions."
+      }
+    },
+    {
+      "type": "Bladder surgery",
+      "detail": "Transurethral resection of bladder tumor (TURBT).",
+      "dose_or_extent": "Two bladder tumorous processes resected",
+      "sessions": "1",
+      "rationale": "Cystoscopy confirmed two tumorous processes in the bladder.",
+      "src": {
+        "page": 5,
+        "quote": "Cystoscopy confirmed two tumorous processes in the bladder, and the patient underwent a transurethral resection of bladder tumor (TURBT)."
+      }
+    },
+    {
+      "type": "Tyrosine kinase inhibitor",
+      "detail": "Lenvatinib was scheduled and initiated, then discontinued.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient was diagnosed with iodine-refractory disease.",
+      "src": {
+        "page": 5,
+        "quote": "The patient was diagnosed with iodine-refractory disease and was scheduled to begin treatment with lenvatinib, a tyrosine kinase inhibitor."
+      }
+    },
+    {
+      "type": "Bone-directed therapy",
+      "detail": "Zoledronate was initiated.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "There was slight disease progression at the 3-month follow-up.",
+      "src": {
+        "page": 6,
+        "quote": "At the 3-month follow-up, there was slight disease progression, leading to the initiation of zoledronate"
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Additional radiation therapy for vertebral metastases.",
+      "dose_or_extent": "8 Gy",
+      "sessions": "not reported",
+      "rationale": "The patient had vertebral metastases and postoperative bladder lesions.",
+      "src": {
+        "page": 5,
+        "quote": "the patient received an additional 8 Gy of radiation therapy for the vertebral metastases."
+      }
+    },
+    {
+      "type": "Palliative care",
+      "detail": "Palliative care was initiated.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "CT showed extensive tumor progression including lung metastases, with deteriorating condition.",
+      "src": {
+        "page": 6,
+        "quote": "A CT scan revealed extensive tumor progression, including lung metastases. Lenvatinib was discontinued and palliative care was initiated."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Initial hemorrhage",
+        "result": "Hemoglobin reached a minimum of 100 g/L and then rose spontaneously without transfusion; the patient remained hemodynamically stable.",
+        "src": {
+          "page": 3,
+          "quote": "the patient remained hemodynamically stable, although hemoglobin levels dropped to a minimum of 100 g/L on the third day of admission before spontaneously rising without the need for transfusion."
+        }
+      },
+      {
+        "assessment": "Postoperative course",
+        "result": "Delayed gastric emptying and suspected infection of unknown origin occurred; the patient was discharged on postoperative day 7 and resumed apixaban.",
+        "src": {
+          "page": 4,
+          "quote": "The patient experienced postoperative delayed gastric emptying (DGE) and a suspected infection of unknown origin ... He was discharged on POD 7 and resumed apixaban treatment."
+        }
+      },
+      {
+        "assessment": "Post-radioactive iodine follow-up before the planned six-month follow-up",
+        "result": "Remaining cervical uptake and elevated thyroglobulin indicated residual disease.",
+        "src": {
+          "page": 5,
+          "quote": "Follow-up scintigraphy showed remaining uptake in the cervical area, and elevated thyroglobulin levels were detected, indicating residual disease."
+        }
+      },
+      {
+        "assessment": "Three-month follow-up",
+        "result": "Slight disease progression; the patient was reportedly feeling better.",
+        "src": {
+          "page": 6,
+          "quote": "At the 3-month follow-up, there was slight disease progression, leading to the initiation of zoledronate and the patient was reportedly feeling better."
+        }
+      },
+      {
+        "assessment": "Subsequent three-month follow-up",
+        "result": "CT showed no progression, and thyroglobulin levels had slightly decreased.",
+        "src": {
+          "page": 6,
+          "quote": "At a subsequent follow-up 3 months later, a CT scan showed no progression, and thyroglobulin levels had slightly decreased."
+        }
+      },
+      {
+        "assessment": "Later disease course",
+        "result": "Pulmonary embolism occurred; apixaban was resumed. Approximately three months later, extensive tumor progression including lung metastases was seen, followed by initiation of palliative care.",
+        "src": {
+          "page": 6,
+          "quote": "However, the patient was diagnosed with a pulmonary embolism and resumed apixaban. Approximately 3 months later, the patient’s condition deteriorated ... A CT scan revealed extensive tumor progression, including lung metastases. Lenvatinib was discontinued and palliative care was initiated."
+        }
+      },
+      {
+        "assessment": "Survival",
+        "result": "The patient died approximately 22 months after initial admission.",
+        "src": {
+          "page": 6,
+          "quote": "The patient passed away approximately a month later, 22 months after the initial admission."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "22 months after initial admission",
+      "src": {
+        "page": 6,
+        "quote": "The patient passed away approximately a month later, 22 months after the initial admission."
+      }
+    },
+    "adverse_events": {
+      "value": "Fever with elevated CRP, delayed gastric emptying, suspected postoperative infection, macroscopic hematuria, urge incontinence, back pain, pulmonary embolism, progressive metastatic disease, and death.",
+      "src": {
+        "page": 4,
+        "quote": "The patient experienced postoperative delayed gastric emptying (DGE) and a suspected infection of unknown origin"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Lenvatinib was postponed because of TURBT, later discontinued for a month because of postoperative bladder lesions, and subsequently discontinued because of disease progression and clinical deterioration.",
+      "src": {
+        "page": 5,
+        "quote": "this treatment was postponed due to the TURBT procedure ... Due to the presence of postoperative lesions in the bladder, lenvatinib was discontinued for a month"
+      }
+    }
+  }
+}

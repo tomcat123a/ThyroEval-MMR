@@ -1,0 +1,372 @@
+{
+  "case_id": "283",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": "26 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "November 2012",
+      "phase": "pre-treatment",
+      "event": "Referred to the hospital for cervical nodules.",
+      "src": {
+        "page": 1,
+        "quote": "A 26-year-old female who complained of cervical nodules was referred to our hospital in Nov. 2012."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "November 2012",
+      "phase": "pre-treatment",
+      "event": "Papillary thyroid carcinoma was verified by ultrasound-guided fine-needle aspiration cytology, and multiple pulmonary nodules were identified by thoracic CT.",
+      "src": {
+        "page": 1,
+        "quote": "PTC was then verified by ultrasound-guided fine needle aspiration cytology and multiple pulmonary nodules were found by thoracic computed tomography (CT)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After diagnosis in 2012",
+      "phase": "pre-treatment",
+      "event": "Received near-total thyroidectomy and lymph node dissection.",
+      "src": {
+        "page": 1,
+        "quote": "The patient then received near-total thyroidectomy and lymph node dissection."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "January 2013",
+      "phase": "post-treatment",
+      "event": "Received radioiodine treatment for remnant ablation, 3700 MBq.",
+      "src": {
+        "page": 1,
+        "quote": "In the year 2013, consecutive administrations of 131I were given in Jan. and Jun. for remnant ablation (3700 MBq)"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "June 2013",
+      "phase": "post-treatment",
+      "event": "Received radioiodine treatment for pulmonary metastasis, 7400 MBq.",
+      "src": {
+        "page": 1,
+        "quote": "In the year 2013, consecutive administrations of 131I were given in Jan. and Jun. for remnant ablation (3700 MBq) and treatment of pulmonary metastasis (7400 MBq)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After the last administration of 131I",
+      "phase": "post-treatment",
+      "event": "Became pregnant approximately 7 months after the last administration of 131I.",
+      "src": {
+        "page": 1,
+        "quote": "About 7 months after the last administration of 131I, she got pregnant."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "September 2014",
+      "phase": "post-treatment",
+      "event": "Cesarean section performed at 36 weeks of gestation because of oligohydramnios.",
+      "src": {
+        "page": 1,
+        "quote": "In Sep. 2014, cesarean section was performed at 36 weeks’ gestation because of oligohydramnios."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "10 months after cesarean section",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin fluctuated between 65.76 and 70.99 ng/mL, with shrinkage of pulmonary foci and no new lesions on CT.",
+      "src": {
+        "page": 2,
+        "quote": "Compared with pregestational data (obtained in Oct. 2013) (Fig. 1c and f, Fig. 2), Tg value at 10 months after cesarean section (Jul. 2015) fluctuated slightly (48) from 65.76 to 70.99 ng/mL with evident shrinkage of pulmonary foci without new lesions demonstrated by CT"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "March 2017, 30 months after cesarean section",
+      "phase": "post-treatment",
+      "event": "Serum TSH was 0.02 mIU/L, thyroglobulin was 86.38 ng/mL, thyroglobulin antibody was 12.14 IU/mL, and CT indicated further improvement of disease.",
+      "src": {
+        "page": 2,
+        "quote": "Thirty months (Mar. 2017) after cesarean section, serum tests revealed TSH of 0.02 mIU/L, Tg of 86.38 ng/mL and TgAb of 12.14 IU/mL, and CT examination indicated further improvement of disease"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "At the time of writing",
+      "phase": "post-treatment",
+      "event": "The patient's 32-month-old child was healthy.",
+      "src": {
+        "page": 2,
+        "quote": "At the time of this writing, the 32-month-old child was healthy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thoracic computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "Multiple pulmonary nodules",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "multiple pulmonary nodules were found by thoracic computed tomography (CT)."
+      }
+    },
+    {
+      "modality": "Whole body scintigraphy (WBS)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Post-ablation 131I WBS showed only thyroid remnant uptake; post-therapy WBS revealed no 131I-avid foci in the bilateral lungs.",
+      "from_figure": true,
+      "src": {
+        "page": 1,
+        "quote": "Post-ablation 131I whole body scan (WBS) showed only thyroid remnant uptake (Fig. 1a) and post-therapy WBS (Fig. 1b) revealed no 131I–avid foci."
+      }
+    },
+    {
+      "modality": "Diagnostic CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right and left lungs",
+      "findings": "Three months before getting pregnant, the maximum diameters of the largest lesions in the right and left lung were 3.75 mm and 6.66 mm, respectively.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Diagnostic CT imaging (c and f, 3 months before getting pregnant, the maximum diameters of the largest lesions in the right and left lung were 3.75 mm and 6.66 mm, respectively)"
+      }
+    },
+    {
+      "modality": "Diagnostic CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right and left lungs",
+      "findings": "Twenty-one months after cesarean section, the maximum diameters of the largest lesions in the right and left lung were 1.83 mm and 5.34 mm, respectively.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "d and g, 21 month post cesarean section, the maximum diameters of the largest lesions in the right and left lung were 1.83 mm and 5.34 mm, respectively"
+      }
+    },
+    {
+      "modality": "Diagnostic CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right and left lungs",
+      "findings": "Thirty months after cesarean section, the largest lesion in the right lung was not seen and the maximum diameter of the largest lesion in the left lung was 4.88 mm; metastatic foci shrank without new lesions.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "e and h, 30 months post cesarean section, the largest lesion in the right lung was not seen and the maximum diameter of the largest lesion in the left lung was 4.88 mm revealed shrinkage of metastatic foci without new lesions."
+      }
+    },
+    {
+      "modality": "CT examination",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Lungs",
+      "findings": "Evident shrinkage of pulmonary foci without new lesions at 10 months after cesarean section; further improvement of disease at 30 months after cesarean section.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "with evident shrinkage of pulmonary foci without new lesions demonstrated by CT ... CT examination indicated further improvement of disease"
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma was verified by ultrasound-guided fine-needle aspiration cytology.",
+      "src": {
+        "page": 1,
+        "quote": "PTC was then verified by ultrasound-guided fine needle aspiration cytology"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "65.76–70.99",
+      "unit": "ng/mL",
+      "interpretation": "Fluctuated slightly",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg value at 10 months after cesarean section (Jul. 2015) fluctuated slightly from 65.76 to 70.99 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.02",
+      "unit": "mIU/L",
+      "interpretation": "Suppressed",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum tests revealed TSH of 0.02 mIU/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "86.38",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum tests revealed TSH of 0.02 mIU/L, Tg of 86.38 ng/mL and TgAb of 12.14 IU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "12.14",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum tests revealed TSH of 0.02 mIU/L, Tg of 86.38 ng/mL and TgAb of 12.14 IU/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.01–0.71",
+      "unit": "mIU/L",
+      "interpretation": "Continuous TSH suppression",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "continuous TSH suppression status (0.01–0.71 mIU/L) sustained by oral administration of levothyroxine"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "1493",
+      "unit": "ng/mL",
+      "interpretation": "Peaked under TSH stimulation; anti-Tg antibody level was normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Before the second administration of 131I, the thyroglobulin (Tg) level under thyroid stimulating hormone (TSH) stimulation peaked to 1493 ng/mL with normal anti-Tg antibody level and stable findings of chest CT."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Near-total thyroidectomy and lymph node dissection",
+      "dose_or_extent": "Near-total thyroidectomy; lymph node dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "The patient then received near-total thyroidectomy and lymph node dissection."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioiodine remnant ablation",
+      "dose_or_extent": "3700 MBq (100 mCi)",
+      "sessions": "1 administration reported",
+      "rationale": "Remnant ablation",
+      "src": {
+        "page": 1,
+        "quote": "consecutive administrations of 131I were given in Jan. and Jun. for remnant ablation (3700 MBq)"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioiodine treatment for pulmonary metastasis",
+      "dose_or_extent": "7400 MBq (200 mCi)",
+      "sessions": "1 administration reported",
+      "rationale": "Treatment of pulmonary metastasis",
+      "src": {
+        "page": 1,
+        "quote": "consecutive administrations of 131I were given in Jan. and Jun. for remnant ablation (3700 MBq) and treatment of pulmonary metastasis (7400 MBq)."
+      }
+    },
+    {
+      "type": "Hormone therapy",
+      "detail": "Oral levothyroxine administration",
+      "dose_or_extent": "not reported",
+      "sessions": "Continuous",
+      "rationale": "Sustained TSH suppression",
+      "src": {
+        "page": 2,
+        "quote": "continuous TSH suppression status (0.01–0.71 mIU/L) sustained by oral administration of levothyroxine"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Pregnancy and delivery",
+        "result": "Delivered a healthy male infant weighing 3 kg, with an Apgar score of 10 and normal TSH level.",
+        "src": {
+          "page": 2,
+          "quote": "The patient delivered a healthy male infant (3 kg) with Apgar score of 10 and normal TSH level."
+        }
+      },
+      {
+        "assessment": "Pulmonary metastatic lesions at 10 months after cesarean section",
+        "result": "Pulmonary foci shrank without new lesions on CT; thyroglobulin fluctuated from 65.76 to 70.99 ng/mL.",
+        "src": {
+          "page": 2,
+          "quote": "Tg value at 10 months after cesarean section (Jul. 2015) fluctuated slightly from 65.76 to 70.99 ng/mL with evident shrinkage of pulmonary foci without new lesions demonstrated by CT"
+        }
+      },
+      {
+        "assessment": "Disease status at 30 months after cesarean section",
+        "result": "CT examination indicated further improvement of disease; TSH was 0.02 mIU/L, Tg was 86.38 ng/mL, and TgAb was 12.14 IU/mL.",
+        "src": {
+          "page": 2,
+          "quote": "Thirty months (Mar. 2017) after cesarean section, serum tests revealed TSH of 0.02 mIU/L, Tg of 86.38 ng/mL and TgAb of 12.14 IU/mL, and CT examination indicated further improvement of disease"
+        }
+      },
+      {
+        "assessment": "Child health at time of writing",
+        "result": "The 32-month-old child was healthy.",
+        "src": {
+          "page": 2,
+          "quote": "At the time of this writing, the 32-month-old child was healthy."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "30 months after cesarean section; the child was 32 months old at the time of writing",
+      "src": {
+        "page": 2,
+        "quote": "Thirty months (Mar. 2017) after cesarean section ... At the time of this writing, the 32-month-old child was healthy."
+      }
+    },
+    "adverse_events": {
+      "value": "Cesarean section at 36 weeks of gestation because of oligohydramnios",
+      "src": {
+        "page": 1,
+        "quote": "In Sep. 2014, cesarean section was performed at 36 weeks’ gestation because of oligohydramnios."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient felt well before, during, and after gestation while receiving oral levothyroxine with continuous TSH suppression.",
+      "src": {
+        "page": 2,
+        "quote": "the patient felt well before, during and after gestation with continuous TSH suppression status (0.01–0.71 mIU/L) sustained by oral administration of levothyroxine."
+      }
+    }
+  }
+}

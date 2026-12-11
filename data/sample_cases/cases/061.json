@@ -1,0 +1,719 @@
+{
+  "case_id": "061",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "89 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "The patient was referred after a local doctor detected thyroid nodules and complained of cervical discomfort and hoarseness.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was an 89-year-old woman who complained of cervical discomfort and hoarseness. She was referred to our department following proximal carotid ultrasound, which revealed a 12 mm nodule in the left lobe of the thyroid gland and an enlarged left lateral cervical lymph node."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed a 21 × 17 × 13 mm hypoechoic mass in the upper left lobe with irregular shape and microcalcifications, invasion of the sternal thyroid muscle, and enlargement of the left III and left VI lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography (US) revealed a 21 × 17 × 13 mm hypoechoic mass in the upper left lobe with irregular shape and microcalcifications. Invasion of the sternal thyroid muscle was noted, along with enlargement of the left III and left VI lymph nodes."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial diagnosis",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology diagnosed malignant papillary carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "Fine-needle aspiration cytology diagnosed malignant papillary carcinoma."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After diagnosis, up to 9 months",
+      "phase": "pre-treatment",
+      "event": "A non-surgical policy was selected because of the patient's advanced age, medical history, and poor performance status; by 9 months, the primary tumor had grown to approximately 4 cm/46 mm.",
+      "src": {
+        "page": 1,
+        "quote": "However, due to the advanced age and medical history of the patient, a non-surgical policy was implemented. The primary tumor grew to 4 cm in diameter by 9 months after diagnosis"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "9 months post-diagnosis",
+      "phase": "pre-treatment",
+      "event": "Ultrasound and CT demonstrated tumor growth to 46 mm, occupying the entire left lobe and extending outward.",
+      "src": {
+        "page": 2,
+        "quote": "However, subsequent US and CT at 9 months post-diagnosis revealed tumor growth to 46 mm in size, occupying the entire left lobe and extending outward."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "10 months post-diagnosis",
+      "phase": "pre-treatment",
+      "event": "The tumor measured 75 × 52 mm and invaded the esophagus and left internal jugular vein, without distant metastasis reported on CT.",
+      "src": {
+        "page": 2,
+        "quote": "CT demonstrated a tumor diameter of 75 × 52 mm and invasion of the esophagus and left internal jugular vein, without distant metastasis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "11 months post-diagnosis",
+      "phase": "post-treatment",
+      "event": "The tumor increased to 82 × 68 mm, invaded the cricoid cartilage, and multiple lung metastases and pleural effusion appeared; best supportive care was continued.",
+      "src": {
+        "page": 2,
+        "quote": "At 11 months post-diagnosis, the tumor diameter increased to 82 × 68 mm and further invaded the cricoid cartilage, with multiple lung metastases and pleural effusion."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "63 days after identification of undifferentiated metastasis",
+      "phase": "post-treatment",
+      "event": "The patient died of disease progression.",
+      "src": {
+        "page": 1,
+        "quote": "Unfortunately, the patient died of disease progression 63 days after identification of undifferentiated metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and cervical lymph nodes",
+      "findings": "A 21 × 17 × 13 mm hypoechoic mass in the upper left lobe with irregular shape and microcalcifications; invasion of the sternal thyroid muscle; enlargement of the left III and left VI lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1 US findings in the neck. There is a 21 × 17 × 13 mm hypoechoic mass in the upper left lobe with an irregular shape and microcalcifications. Invasion of the sternal thyroid muscle is evident, along with enlargement of the left III and left VI lymph nodes"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical region",
+      "findings": "Review of previous CT findings showed multiple thyroid nodules, appearance of primary papillary thyroid carcinoma, and appearance of left VI lymph node metastasis at the reported prior time points.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 Review of previous CT findings. A Multiple thyroid nodules are seen within the thyroid gland. B Appearance of primary papillary thyroid carcinoma. C Appearance of left VI lymph node metastasis"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, neck, esophagus, and left internal jugular vein",
+      "findings": "At 10 months post-diagnosis, the tumor measured 75 × 52 mm and invaded the esophagus and left internal jugular vein; no distant metastasis was seen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT demonstrated a tumor diameter of 75 × 52 mm and invasion of the esophagus and left internal jugular vein, without distant metastasis."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, neck, lungs, and pleura",
+      "findings": "At 11 months post-diagnosis, the tumor measured 82 × 68 mm, further invaded the cricoid cartilage, and multiple lung metastases and pleural effusion were present.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At 11 months post-diagnosis, the tumor diameter increased to 82 × 68 mm and further invaded the cricoid cartilage, with multiple lung metastases and pleural effusion."
+      }
+    },
+    {
+      "specimen": "Primary thyroid tumor and cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration cytology showed papillary aggregates of follicular cells and intranuclear cytoplasmic inclusion bodies, confirming malignancy from the primary tumor and cervical lymph nodes and leading to a diagnosis of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology (FNAC) showed papillary aggregates of follicular cells and intranuclear cytoplasmic inclusion bodies and confirmed malignancy from the primary tumor and cervical lymph nodes, leading to a diagnosis of PTC"
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 6.34,
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid stimulating hormone, 6.340 μIU/mL"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": 1.19,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine, 1.19 ng/mL"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": 2.74,
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine, 2.74 pg/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 277.7,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin, 277.70 ng/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibodies (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 13.4,
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin antibodies (TgAb), 13.4 U/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibodies (TPOAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "<9.0",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroid peroxidase antibodies (TPOAb), <9.0 IU/mL"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 4900,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "WBC count, 4900 /μL"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 232000,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "platelet (PLT) count, 232,000 /μL"
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": 64.4,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "neutrophils, 64.4%"
+      }
+    },
+    {
+      "test": "Lymphocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 26.4,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "lymphocytes, 26.4%"
+      }
+    },
+    {
+      "test": "Monocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 6.1,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "monocytes, 6.1%"
+      }
+    },
+    {
+      "test": "Blood urea nitrogen",
+      "examination_category": "Laboratory Testing",
+      "value": 25.3,
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood urea nitrogen, 25.3 mg/dL"
+      }
+    },
+    {
+      "test": "Creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": 1.79,
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "creatinine, 1.79 mg/dL"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": 0.28,
+      "unit": "mg/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CRP, 0.28 mg/mL"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 7700,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed: WBC, 7700 /μL"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 207000,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PLT, 207,000 /μL"
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": 65.2,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "neutrophils, 65.2%"
+      }
+    },
+    {
+      "test": "Lymphocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 22.3,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "lymphocytes, 22.3%"
+      }
+    },
+    {
+      "test": "Neutrophil-to-lymphocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 2.9,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "NLR, 2.9"
+      }
+    },
+    {
+      "test": "Lymphocyte-to-monocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 4.1,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "lymphocyte-to-monocyte ratio (LMR), 4.1"
+      }
+    },
+    {
+      "test": "Platelet-to-lymphocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 73.5,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "platelet-to-lymphocyte ratio (PLR), 73.5"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": 0.18,
+      "unit": "mg/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CRP, 0.18 mg/mL"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 6500,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests revealed: WBC count, 6500 /μL"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 237000,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PLT, 237,000 /μL"
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": 68.2,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "neutrophils, 68.2%"
+      }
+    },
+    {
+      "test": "Lymphocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 19.3,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "lymphocytes, 19.3%"
+      }
+    },
+    {
+      "test": "Monocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 9.7,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "monocytes, 9.7%"
+      }
+    },
+    {
+      "test": "Neutrophil-to-lymphocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 3.5,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "NLR, 3.5"
+      }
+    },
+    {
+      "test": "Lymphocyte-to-monocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 2.0,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "LMR, 2.0"
+      }
+    },
+    {
+      "test": "Platelet-to-lymphocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 53.5,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PLR, 53.5"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": 1.01,
+      "unit": "mg/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CRP, 1.01 mg/mL"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 13300,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests revealed: WBC, 13,300 /μL"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 155000,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PLT, 155,000 /μL"
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": 93.6,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "neutrophils, 93.6%"
+      }
+    },
+    {
+      "test": "Lymphocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 2.3,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "lymphocytes, 2.3%"
+      }
+    },
+    {
+      "test": "Monocytes",
+      "examination_category": "Laboratory Testing",
+      "value": 4.1,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "monocytes, 4.1%"
+      }
+    },
+    {
+      "test": "Neutrophil-to-lymphocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 40.7,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "NLR, 40.7"
+      }
+    },
+    {
+      "test": "Lymphocyte-to-monocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 0.6,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "LMR, 0.6"
+      }
+    },
+    {
+      "test": "Platelet-to-lymphocyte ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 12.4,
+      "unit": "ratio",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PLR, 12.4"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": 11.28,
+      "unit": "mg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CRP, 11.28 mg/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Non-surgical management",
+      "detail": "A non-surgical policy was implemented for the thyroid carcinoma.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The authors reported that the policy was selected because of the patient's advanced age, medical history, and poor performance status.",
+      "src": {
+        "page": 1,
+        "quote": "due to the advanced age and medical history of the patient, a non-surgical policy was implemented"
+      }
+    },
+    {
+      "type": "Best supportive care",
+      "detail": "Treatment under a policy of best supportive care was provided after clinical diagnosis of anaplastic transformation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "the patient was placed on treatment under a policy of best supportive care"
+      }
+    },
+    {
+      "type": "Palliative care",
+      "detail": "Hospital-based fluid and palliative care were provided for dysphagia and poor oral intake.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was hospitalized for dysphagia and poor oral intake, receiving fluid and palliative care."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor progression",
+        "result": "The primary tumor grew from approximately 21 × 17 × 13 mm initially to 46 mm at 9 months, 75 × 52 mm at 10 months, and 82 × 68 mm at 11 months post-diagnosis.",
+        "src": {
+          "page": 2,
+          "quote": "subsequent US and CT at 9 months post-diagnosis revealed tumor growth to 46 mm in size... At 10 months post-diagnosis... tumor diameter of 75 × 52 mm... At 11 months post-diagnosis, the tumor diameter increased to 82 × 68 mm"
+        }
+      },
+      {
+        "assessment": "Inflammatory and hematological markers",
+        "result": "WBC, neutrophils, NLR, and CRP increased over time, while lymphocytes decreased.",
+        "src": {
+          "page": 4,
+          "quote": "This figure shows changes in blood tests during the course of anaplastic transformation of papillary thyroid carcinoma. From X+8 months, tumor growth and decreasing lymphocyte ratio are observed. At X+10 months, rapid tumor growth, increased NLR, and elevated CRP are observed. At X+11 months, multiple lung metastases appear, and WBC, NLR, and CRP are all abnormally high."
+        }
+      },
+      {
+        "assessment": "Metastatic disease",
+        "result": "Multiple lung metastases and pleural effusion were observed at 11 months post-diagnosis.",
+        "src": {
+          "page": 2,
+          "quote": "with multiple lung metastases and pleural effusion"
+        }
+      },
+      {
+        "assessment": "Survival outcome",
+        "result": "The patient died of disease progression 63 days after identification of undifferentiated metastasis.",
+        "src": {
+          "page": 1,
+          "quote": "Unfortunately, the patient died of disease progression 63 days after identification of undifferentiated metastasis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "11 months post-diagnosis to identification of multiple lung metastases, with death 63 days after identification of undifferentiated metastasis",
+      "src": {
+        "page": 1,
+        "quote": "Multiple lung metastases appeared 11 months after diagnosis... the patient died of disease progression 63 days after identification of undifferentiated metastasis."
+      }
+    },
+    "adverse_events": {
+      "value": "No treatment-related adverse events were explicitly reported; dysphagia and poor oral intake required hospitalization, fluid, and palliative care.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was hospitalized for dysphagia and poor oral intake, receiving fluid and palliative care."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

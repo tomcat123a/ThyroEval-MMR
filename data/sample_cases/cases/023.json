@@ -1,0 +1,539 @@
+{
+  "case_id": "023",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 57,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "October 2022",
+      "phase": "pre-treatment",
+      "event": "Thyroid abscess catheterization and drainage were performed.",
+      "src": {
+        "page": 8,
+        "quote": "Thyroid abscess catheterization and drainage"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "October 2022",
+      "phase": "pre-treatment",
+      "event": "The patient underwent incision and drainage of a left neck abscess, left thyroid lobectomy, and cryosurgery.",
+      "src": {
+        "page": 3,
+        "quote": "the patient underwent incision and drainage of a left neck abscess, left thyroid lobectomy, and cryosurgery."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "November 2022",
+      "phase": "post-treatment",
+      "event": "Postoperative pathological examination diagnosed ATC-PSCCT with Hashimoto’s thyroiditis and thyroid abscess; total thyroidectomy and left neck functional lymph node dissection were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathological analysis confirmed the diagnosis of ATC-PSCCT in conjunction with Hashimoto’s thyroiditis and a thyroid abscess."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "January 2023",
+      "phase": "post-treatment",
+      "event": "Adjuvant radiotherapy was administered to the neck and cervical lymph node regions in levels Ib, II, III, IV, V, and VI, with a total dose of 50 Gy in 25 fractions.",
+      "src": {
+        "page": 3,
+        "quote": "Following calcium supplementation and levothyroxine tablet replacement therapy postoperatively, the patient received whole neck radiation therapy directed at the cervical lymph nodes in regions Ib, II, III, IV, V, and VI (50 Gy/25 fractions)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "March 2023",
+      "phase": "post-treatment",
+      "event": "Four cycles of cisplatin combined with albumin-bound paclitaxel were administered; chemotherapy was discontinued after the fourth cycle because of grade IV myelosuppression and neurotoxic reactions.",
+      "src": {
+        "page": 3,
+        "quote": "Following the completion of radiotherapy, the patient was administered four cycles of cisplatin (30 mg, days 1-4) in combination with albumin-bound paclitaxel (300 mg, days 1-2). However, due to the onset of severe adverse effects, including grade IV myelosuppression, chemotherapy was discontinued after the fourth cycle."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "More than 8 months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient presented voluntarily with dysphagia; enhanced CT identified a mass in the left thyroid region with enlarged lymph nodes in the left cervical and submandibular areas.",
+      "src": {
+        "page": 3,
+        "quote": "the patient presented voluntarily with dysphagia more than 8 months after surgery. Subsequent enhanced computed tomography (CT) imaging identified a mass in the left thyroid region, accompanied by enlarged lymph nodes in the left cervical and submandibular areas."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "July 2023",
+      "phase": "pre-treatment",
+      "event": "Postoperative recurrence was documented with a tumor size of 4.8 cm × 4.7 cm and lymph node size of 1.6 cm × 1.4 cm.",
+      "src": {
+        "page": 8,
+        "quote": "Postoperative recurrence CT: size of tumor: 4.8cm×4.7cm; Size of lymph nodes: 1.6cm×1.4cm."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "September 26, 2023",
+      "phase": "post-treatment",
+      "event": "A combination regimen of anlotinib 8 mg and tislelizumab 200 mg was initiated in 21-day cycles.",
+      "src": {
+        "page": 4,
+        "quote": "Beginning on September 26, 2023, a treatment regimen consisting of anlotinib 8 mg (administered in 21-day cycles) combined with tislelizumab 200 mg (also in 21-day cycles) was initiated."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After 4 cycles of targeted therapy",
+      "phase": "post-treatment",
+      "event": "CT showed reduction of the recurrent tumor to 4.9 cm × 4.5 cm and the left submandibular lymph node to 1.5 cm × 1.2 cm.",
+      "src": {
+        "page": 6,
+        "quote": "After 4 cycles of anlotinib treatment ... 4.9×4.5 ... 1.5×1.2"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After 12 cycles of combined targeted therapy and immunotherapy",
+      "phase": "post-treatment",
+      "event": "CT showed reduction of the tumor to 2.1 cm × 1.1 cm and the left submandibular lymph node to 0.2 cm × 0.1 cm.",
+      "src": {
+        "page": 7,
+        "quote": "After 12 cycles of combination treatment ... 2.1×1.1 ... 0.2×0.1"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "More than 13 months following relapse",
+      "phase": "post-treatment",
+      "event": "The patient remained under treatment with an overall condition described as satisfactory.",
+      "src": {
+        "page": 2,
+        "quote": "The patient has been receiving treatment for over 13 months following the relapse, and their overall condition is presently considered satisfactory."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left lower pole of the thyroid and left cervical region",
+      "findings": "Mixed echogenic mass measuring 61 mm × 51 mm × 45 mm in the left lower pole of the thyroid, categorized as TI-RADS category 3, with normal morphology observed in the right thyroid lobe; lymphadenopathy was detected in the left cervical region.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Thyroid ultrasonography revealed a mixed echogenic mass measuring 61mm×51mm×45mm in the left lower pole of the thyroid, categorized as TI-RADS (Thyroid Imaging Reporting and Data System) category 3, with normal morphology observed in the right thyroid lobe. Additionally, the ultrasound detected lymphadenopathy in the left cervical region."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid region and cervical lymph nodes",
+      "findings": "A 5.8 cm × 5.0 cm × 4.5 cm hypodense mass with ring-shaped calcifications in the left thyroid compressed the trachea to the right; enlarged lymph nodes were present in the left cervical and submandibular regions.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "CT scan revealed a 5.8cm×5.0cm×4.5cm hypodense mass with ring-shaped calcifications in the left thyroid, compressing the trachea to the right"
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Left thyroid region, left cervical and submandibular lymph nodes",
+      "findings": "A recurrent mass in the left thyroid region was accompanied by enlarged lymph nodes in the left cervical and submandibular areas.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Subsequent enhanced computed tomography (CT) imaging identified a mass in the left thyroid region, accompanied by enlarged lymph nodes in the left cervical and submandibular areas."
+      }
+    },
+    {
+      "modality": "Neck enhanced CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Recurrent neck lesion and left submandibular lymph node",
+      "findings": "Tumor and lymph node measurements were 4.8 cm × 4.7 cm and 1.6 cm × 1.4 cm before combination treatment; after 4 cycles of anlotinib, 4.9 cm × 4.5 cm and 1.5 cm × 1.2 cm; after 4 cycles of combination treatment, 2.9 cm × 2.4 cm and 0.8 cm × 0.7 cm; after 6 cycles, 2.7 cm × 2.1 cm and 0.5 cm × 0.4 cm; after 8 cycles, 2.3 cm × 1.5 cm and 0.4 cm × 0.4 cm; after 12 cycles, 2.1 cm × 1.1 cm and 0.2 cm × 0.1 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "TABLE 2 Continued ... After 12 cycles of combination treatment ... 2.1×1.1 ... 0.2×0.1"
+      }
+    },
+    {
+      "specimen": "Thyroid/neck lesion and enlarged cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Ultrasound-guided fine-needle aspiration biopsy confirmed necrotic material and neutrophils in the lesion and metastatic squamous carcinoma cells in enlarged lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "Ultrasound-guided fine needle aspiration biopsy (FNAB) confirmed the presence of necrotic material, neutrophils, and metastatic squamous carcinoma cells in the enlarged lymph nodes"
+      }
+    },
+    {
+      "specimen": "Left thyroid mass and cervical lymph nodes",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Anaplastic thyroid carcinoma with a squamous cell carcinoma component in the left thyroid; the squamous cell carcinoma component constituted approximately 50% of the tumor, with extensive necrosis and changes consistent with Hashimoto’s thyroiditis. Cervical lymph node metastasis was present in 6 of 18 nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Postoperative pathological examination revealed anaplastic thyroid carcinoma with a squamous cell carcinoma component in the left thyroid, with tumor remnants present at the margins. The squamous cell carcinoma component constituted approximately 50% of the tumor, and an extensive necrotic area was observed, surrounded by changes consistent with Hashimoto’s thyroiditis. Lymph node metastasis of carcinoma was observed in 6 out of 18 nodes."
+      }
+    },
+    {
+      "specimen": "Cervical lymph node and tumor tissue",
+      "method": "Hematoxylin and eosin staining at 20× magnification",
+      "examination_category": "Pathology",
+      "findings": "Cervical lymph node metastasis of squamous cell carcinoma and tumor cells organized in solid nests with marked cellular heterogeneity.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Pathological findings at 20x magnification with Hematoxylin and Eosin (HE) staining: (A) Metastasis of squamous cell carcinoma in the cervical lymph nodes, as identified through fine-needle aspiration biopsy (FNAB). (B) Tumor cells are organized in solid nests, demonstrating marked cellular heterogeneity."
+      }
+    },
+    {
+      "marker": "P40",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry results indicated positive staining for P40"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry results indicated positive staining for P40, TTF-1, Vimentin, and Ki-67 (60%)."
+      }
+    },
+    {
+      "marker": "Vimentin",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry results indicated positive staining for P40, TTF-1, Vimentin, and Ki-67 (60%)."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "60%",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry results indicated positive staining for P40, TTF-1, Vimentin, and Ki-67 (60%)."
+      }
+    },
+    {
+      "marker": "P53",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "Additionally, diffuse positivity for P53"
+      }
+    },
+    {
+      "marker": "P63",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "as well as positive staining for P63 and AE1/AE3, were noted."
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "as well as positive staining for P63 and AE1/AE3, were noted."
+      }
+    },
+    {
+      "marker": "PD-1",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical evaluation indicated a negative PD-1 status."
+      }
+    },
+    {
+      "test": "Genetic analysis",
+      "examination_category": "Other",
+      "result": "No mutations were detected in BRAF, TP53, TERT, RET, or NTRK genes.",
+      "src": {
+        "page": 3,
+        "quote": "Genetic analysis revealed no mutations in the BRAF, TP53, TERT, RET, or NTRK genes."
+      }
+    },
+    {
+      "test": "Circulating Tumor Cells (CTC) test",
+      "examination_category": "Other",
+      "result": "41 single-cell CTCs were detected before treatment: 20 epithelial, 17 mixed, and 4 mesenchymal; no other CTC types were identified.",
+      "src": {
+        "page": 3,
+        "quote": "The Circulating Tumor Cells (CTC) test results, as presented in Table 1, indicated the detection of 41 single-cell CTCs. These comprised 20 epithelial, 17 mixed, and 4 mesenchymal cells, with no clusters of other CTC types identified."
+      }
+    },
+    {
+      "test": "Circulating Tumor Cells (CTC) test after 12 cycles",
+      "examination_category": "Other",
+      "result": "25 single-cell CTCs were detected: 4 epithelial, 20 mixed, and 1 mesenchymal; no other CTC types were identified.",
+      "src": {
+        "page": 6,
+        "quote": "CTC after 12 cycles of combination therapy ... 25 ... 4 ... 20 ... 1 ... 0"
+      }
+    },
+    {
+      "test": "Leukocyte count",
+      "examination_category": "Laboratory Testing",
+      "value": 14.7,
+      "unit": "×10^9/L",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The laboratory results for this patient indicated an elevated leukocyte count (14.70×10^9/L)"
+      }
+    },
+    {
+      "test": "Neutrophil count",
+      "examination_category": "Laboratory Testing",
+      "value": 10.76,
+      "unit": "×10^9/L",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and neutrophil count (10.76 × 10^9/L)"
+      }
+    },
+    {
+      "test": "Erythrocyte sedimentation rate",
+      "examination_category": "Laboratory Testing",
+      "value": 29.0,
+      "unit": "mm/h",
+      "interpretation": "slightly increased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "there were slight increases in the erythrocyte sedimentation rate (29.00 mm/h)"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": 17.9,
+      "unit": "mg/L",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "C-reactive protein level (17.90 mg/L)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 77.12,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroglobulin level (77.12 ng/mL)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": 55.55,
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and thyroglobulin antibody level (55.55 IU/mL)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Abscess drainage",
+      "detail": "Incision and drainage of the left neck abscess and thyroid abscess catheterization and drainage.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To treat the thyroid/neck abscess and improve infectious symptoms.",
+      "src": {
+        "page": 3,
+        "quote": "the patient underwent incision and drainage of a left neck abscess"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy and cryosurgery, followed by total thyroidectomy and left neck functional lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy and left neck functional lymph node dissection; tumor remnants remained at the margins.",
+      "sessions": "not reported",
+      "rationale": "To remove the thyroid tumor and involved cervical lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "the patient underwent incision and drainage of a left neck abscess, left thyroid lobectomy, and cryosurgery ... prompting a total thyroidectomy and a left neck functional lymph node dissection."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Whole-neck radiation therapy directed at cervical lymph node regions Ib, II, III, IV, V, and VI.",
+      "dose_or_extent": "50 Gy in 25 fractions",
+      "sessions": "25 fractions",
+      "rationale": "Adjuvant postoperative treatment.",
+      "src": {
+        "page": 3,
+        "quote": "the patient received whole neck radiation therapy directed at the cervical lymph nodes in regions Ib, II, III, IV, V, and VI (50 Gy/25 fractions)."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Cisplatin combined with albumin-bound paclitaxel.",
+      "dose_or_extent": "Cisplatin 30 mg on days 1–4 combined with albumin-bound paclitaxel 300 mg on days 1–2.",
+      "sessions": "4 cycles",
+      "rationale": "Post-radiotherapy systemic treatment.",
+      "src": {
+        "page": 3,
+        "quote": "the patient was administered four cycles of cisplatin (30 mg, days 1-4) in combination with albumin-bound paclitaxel (300 mg, days 1-2)."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Anlotinib.",
+      "dose_or_extent": "8 mg",
+      "sessions": "4 cycles before combination therapy; subsequently continued in combination therapy",
+      "rationale": "The multidisciplinary team recommended a multi-targeted tyrosine kinase inhibitor because the recurrent lesion showed minimal reduction after prior radiotherapy and chemotherapy and reoperation was considered inappropriate.",
+      "src": {
+        "page": 4,
+        "quote": "She commenced oral administration of anlotinib at a dosage of 8 mg per day, with each cycle lasting 21 days."
+      }
+    },
+    {
+      "type": "Immunotherapy",
+      "detail": "Tislelizumab.",
+      "dose_or_extent": "200 mg in 21-day cycles",
+      "sessions": "12 cycles in combination with anlotinib",
+      "rationale": "The authors initiated combination targeted therapy and immunotherapy for recurrent disease after minimal reduction with anlotinib alone.",
+      "src": {
+        "page": 4,
+        "quote": "Beginning on September 26, 2023, a treatment regimen consisting of anlotinib 8 mg ... combined with tislelizumab 200 mg ... was initiated."
+      }
+    },
+    {
+      "type": "Hormone replacement",
+      "detail": "Levothyroxine tablet replacement therapy after total thyroidectomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Post-thyroidectomy thyroid hormone replacement.",
+      "src": {
+        "page": 3,
+        "quote": "the patient received calcium supplementation and levothyroxine tablet replacement therapy postoperatively"
+      }
+    },
+    {
+      "type": "Calcium supplementation",
+      "detail": "Postoperative calcium supplementation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Postoperative supportive treatment.",
+      "src": {
+        "page": 3,
+        "quote": "the patient received calcium supplementation"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Response after four cycles of anlotinib alone",
+        "result": "The local recurrent mass showed minimal reduction; CT measurement was 4.9 cm × 4.5 cm compared with 4.8 cm × 4.7 cm before treatment.",
+        "src": {
+          "page": 4,
+          "quote": "Upon review of a neck-enhanced CT scan after four cycles, the lesion size remained relatively unchanged at 4.9cm×4.5cm"
+        }
+      },
+      {
+        "assessment": "Response after 12 cycles of anlotinib plus tislelizumab",
+        "result": "The neck mass and enlarged cervical lymph nodes showed substantial reduction; the treatment efficacy was evaluated as a partial response.",
+        "src": {
+          "page": 4,
+          "quote": "The reduction of the recurrent neck mass was assessed through CT imaging at the completion of the 4th, 6th, 8th, and 12th cycles ... The treatment efficacy was evaluated as a partial response (PR)."
+        }
+      },
+      {
+        "assessment": "CT after 12 cycles",
+        "result": "Tumor size was 2.1 cm × 1.1 cm and left submandibular lymph node size was 0.2 cm × 0.1 cm.",
+        "src": {
+          "page": 7,
+          "quote": "After 12 cycles of combination treatment ... 2.1×1.1 ... 0.2×0.1"
+        }
+      },
+      {
+        "assessment": "Circulating tumor cells after combination therapy",
+        "result": "A significant decrease in single-cell CTCs and a marked reduction in mesenchymal CTCs and CTC cell clusters were reported.",
+        "src": {
+          "page": 11,
+          "quote": "Following 12 cycles of combined anlotinib and tislelizumab therapy, significant reductions in both the primary tumor and metastatic lymph nodes were observed. Furthermore, CTC monitoring revealed a marked decrease in mesenchymal CTCs and CTC cell clusters"
+        }
+      },
+      {
+        "assessment": "Clinical status during follow-up",
+        "result": "The patient tolerated the combination therapy well, with no significant adverse effects aside from pronounced fatigue; the overall condition was considered satisfactory and ECOG performance status was 1.",
+        "src": {
+          "page": 4,
+          "quote": "The patient tolerated the combination therapy well, experiencing no significant adverse effects aside from pronounced fatigue. Currently, the patient is able to engage in some daily activities with light physical exertion, as indicated by an ECOG performance status score of 1"
+        }
+      },
+      {
+        "assessment": "Duration of clinical benefit",
+        "result": "The clinical benefit persisted for over 20 months according to the report.",
+        "src": {
+          "page": 11,
+          "quote": "The clinical benefit has persisted for over 20 months"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Over 20 months of clinical benefit after combination therapy; the patient had received treatment for over 13 months following relapse at the time described in the case presentation.",
+      "src": {
+        "page": 11,
+        "quote": "The clinical benefit has persisted for over 20 months"
+      }
+    },
+    "adverse_events": {
+      "value": "Grade III skin damage, grade IV myelosuppression, neurotoxic reactions, and pronounced fatigue were reported during treatment; chemotherapy was discontinued after the fourth cycle because of severe adverse effects.",
+      "src": {
+        "page": 4,
+        "quote": "the patient experienced discomforting symptoms, including grade III skin damage, grade IV myelosuppression, neurotoxic reactions, and pronounced fatigue."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The combination therapy was well tolerated aside from pronounced fatigue; the patient remained under active treatment.",
+      "src": {
+        "page": 4,
+        "quote": "The patient tolerated the combination therapy well, experiencing no significant adverse effects aside from pronounced fatigue."
+      }
+    }
+  }
+}

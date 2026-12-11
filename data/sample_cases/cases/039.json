@@ -1,0 +1,426 @@
+{
+  "case_id": "039",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "Saudi",
+    "age": "32 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "More than seven months before referral",
+        "src": {
+          "page": 1,
+          "quote": "The patient complained of a painless neck mass for more than seven months"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Left lateral neck mass remained stable in size and did not increase with time.",
+        "src": {
+          "page": 1,
+          "quote": "The patient complained of a painless neck mass for more than seven months that is stable in size and not increasing with time."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "The patient complained of a painless neck mass for more than seven months that is stable in size and not increasing with time."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "At referral and examination",
+        "src": {
+          "page": 1,
+          "quote": "A 32-year-old Saudi female ... was referred from another hospital as a case of left lateral neck mass."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Physical examination identified a palpable firm left lateral neck mass; thyroid and cervical lymph nodes were not palpable.",
+        "src": {
+          "page": 1,
+          "quote": "On examination, there was a palpable firm mass in the left lateral part of the neck... Thyroid and cervical lymph nodes were not palpable."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "On examination, there was a palpable firm mass in the left lateral part of the neck, beneath the left sternocleidomastoid, oval in shape, with regular borders, a smooth surface, not fixed to the skin, and not moving with tongue protrusion or swallowing. Thyroid and cervical lymph nodes were not palpable."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Preoperative workup",
+        "src": {
+          "page": 1,
+          "quote": "Ultrasound (US) of the neck showed... A computed tomography (CT) scan of the neck reported..."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Neck ultrasound and CT demonstrated a left lateral cystic neck lesion and small thyroid nodules.",
+        "src": {
+          "page": 1,
+          "quote": "Ultrasound (US) of the neck showed a 5.2x1.9 cm thick-walled lobulated cystic lesion... A computed tomography (CT) scan of the neck reported..."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "Ultrasound (US) of the neck showed a 5.2x1.9 cm thick-walled lobulated cystic lesion in the left lateral neck... A computed tomography (CT) scan of the neck reported a well-defined left deep cervical cystic lesion measuring about 1.7x3x4.7 cm."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "After imaging",
+        "src": {
+          "page": 1,
+          "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Excisional biopsy of the lesion was performed deep to the sternocleidomastoid muscle and abutting the jugular vein.",
+        "src": {
+          "page": 1,
+          "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "After excisional biopsy",
+        "src": {
+          "page": 1,
+          "quote": "In consequence, histopathology sections show cystic and solid lesions..."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Histopathology showed cystic and solid lesions with cysts lined by follicular epithelium and filled with colloids; solid areas showed papillary architecture and nuclear features of PTC.",
+        "src": {
+          "page": 1,
+          "quote": "In consequence, histopathology sections show cystic and solid lesions with cysts lined by follicular epithelium and filled with colloids. Solid areas show papillary architecture and nuclear features of PTC."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "In consequence, histopathology sections show cystic and solid lesions with cysts lined by follicular epithelium and filled with colloids. Solid areas show papillary architecture and nuclear features of PTC."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "After biopsy diagnosis",
+        "src": {
+          "page": 1,
+          "quote": "Therefore, the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Total thyroidectomy, central neck dissection, and left lateral neck dissection were performed.",
+        "src": {
+          "page": 1,
+          "quote": "Therefore, the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "Therefore, the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "Postoperatively",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC..."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Final histopathology showed 0.4 cm papillary thyroid carcinoma, classic subtype, with two of 13 central lymph nodes positive for metastatic PTC and all 16 left lateral lymph nodes negative.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC, classic subtype, with two out of thirteen central lymph nodes being positive for metastasis PTC while sixteen left lateral lymph nodes were negative."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC, classic subtype, with two out of thirteen central lymph nodes being positive for metastasis PTC while sixteen left lateral lymph nodes were negative."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Ultrasound of the neck",
+        "src": {
+          "page": 1,
+          "quote": "Ultrasound (US) of the neck showed a 5.2x1.9 cm thick-walled lobulated cystic lesion"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Left lateral neck, inferior to the left sternocleidomastoid muscle, with adjacent left jugular vein",
+        "src": {
+          "page": 1,
+          "quote": "a 5.2x1.9 cm thick-walled lobulated cystic lesion in the left lateral neck, inferior to the left sternocleidomastoid muscle, with a slight mass effect on the adjacent left jugular vein."
+        }
+      },
+      "findings": {
+        "value": "Thick-walled lobulated cystic lesion measuring 5.2 x 1.9 cm with internal solid components, debris, and a few septations; few non-specific cervical lymphadenopathy bilaterally.",
+        "src": {
+          "page": 1,
+          "quote": "It demonstrates internal solid components, debris, and a few septations. There are few non-specific cervical lymphadenopathy bilaterally."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ultrasound (US) of the neck showed a 5.2x1.9 cm thick-walled lobulated cystic lesion in the left lateral neck, inferior to the left sternocleidomastoid muscle, with a slight mass effect on the adjacent left jugular vein. It demonstrates internal solid components, debris, and a few septations. There are few non-specific cervical lymphadenopathy bilaterally."
+      }
+    },
+    {
+      "modality": {
+        "value": "Ultrasound of the thyroid",
+        "src": {
+          "page": 1,
+          "quote": "There are a few small left thyroid lobe colloid cysts."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Left thyroid lobe",
+        "src": {
+          "page": 1,
+          "quote": "There are a few small left thyroid lobe colloid cysts"
+        }
+      },
+      "findings": {
+        "value": "A few small left thyroid lobe colloid cysts; the largest measured 7 mm. A small, well-defined, solid isoechoic left isthmic junction mass measured 11 x 4 mm without calcifications and was classified as TI-RADS-3.",
+        "src": {
+          "page": 2,
+          "quote": "There are a few small left thyroid lobe colloid cysts. The largest measured 7 mm ... and the small, well-defined, solid isoechoic left isthmic junction mass measured 11x4 mm with no calcifications ... Thyroid Imaging Reporting and Data Systems (TIRADS)-3."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 2: Ultrasound of the thyroid ... There are a few small left thyroid lobe colloid cysts. The largest measured 7 mm ... and the small, well-defined, solid isoechoic left isthmic junction mass measured 11x4 mm with no calcifications ... Thyroid Imaging Reporting and Data Systems (TIRADS)-3."
+      }
+    },
+    {
+      "modality": {
+        "value": "Computed tomography of the neck",
+        "src": {
+          "page": 1,
+          "quote": "A computed tomography (CT) scan of the neck reported a well-defined left deep cervical cystic lesion"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Left deep cervical region between the left sternocleidomastoid and jugular vein",
+        "src": {
+          "page": 1,
+          "quote": "The lesion exhibits a deep position between the left sternocleidomastoid and jugular vein."
+        }
+      },
+      "findings": {
+        "value": "Well-defined left deep cervical cystic lesion measuring approximately 1.7 x 3 x 4.7 cm, with solid components, located between the left sternocleidomastoid and jugular vein.",
+        "src": {
+          "page": 3,
+          "quote": "The sagittal view showed a well-defined left deep cervical cystic lesion with solid components measuring about 1.7x3x4.7 cm (blue arrow). The lesion exhibits a deep position between the left sternocleidomastoid (green arrow) and jugular vein (yellow arrow)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: Computed tomography of the neck ... The sagittal view showed a well-defined left deep cervical cystic lesion with solid components measuring about 1.7x3x4.7 cm (blue arrow). The lesion exhibits a deep position between the left sternocleidomastoid (green arrow) and jugular vein (yellow arrow)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Excisional biopsy of lateral neck lesion",
+        "src": {
+          "page": 1,
+          "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+        }
+      },
+      "method": {
+        "value": "Histopathology sections",
+        "src": {
+          "page": 1,
+          "quote": "histopathology sections show cystic and solid lesions"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Cystic and solid lesions; cysts lined by follicular epithelium and filled with colloids; solid areas with papillary architecture and nuclear features of papillary thyroid carcinoma.",
+        "src": {
+          "page": 1,
+          "quote": "histopathology sections show cystic and solid lesions with cysts lined by follicular epithelium and filled with colloids. Solid areas show papillary architecture and nuclear features of PTC."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "histopathology sections show cystic and solid lesions with cysts lined by follicular epithelium and filled with colloids. Solid areas show papillary architecture and nuclear features of PTC."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Final thyroidectomy and neck dissection specimens",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC, classic subtype"
+        }
+      },
+      "method": {
+        "value": "Final histopathology",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC, classic subtype"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Papillary thyroid carcinoma measuring 0.4 cm, classic subtype; two of 13 central lymph nodes positive for metastatic PTC; 16 left lateral lymph nodes negative.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC, classic subtype, with two out of thirteen central lymph nodes being positive for metastasis PTC while sixteen left lateral lymph nodes were negative."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC, classic subtype, with two out of thirteen central lymph nodes being positive for metastasis PTC while sixteen left lateral lymph nodes were negative."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Excisional biopsy",
+        "src": {
+          "page": 1,
+          "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+        }
+      },
+      "detail": {
+        "value": "Excisional biopsy of the lateral neck cystic lesion",
+        "src": {
+          "page": 1,
+          "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+        }
+      },
+      "dose_or_extent": {
+        "value": "not reported"
+      },
+      "sessions": {
+        "value": "not reported"
+      },
+      "rationale": {
+        "value": "not reported"
+      },
+      "src": {
+        "page": 1,
+        "quote": "The patients who underwent excisional biopsy were deep to the sternocleidomastoid muscle and abutting the jugular vein."
+      }
+    },
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 1,
+          "quote": "Therefore, the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy with central neck dissection and left lateral neck dissection",
+        "src": {
+          "page": 1,
+          "quote": "Therefore, the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy; central and left lateral neck dissections",
+        "src": {
+          "page": 1,
+          "quote": "the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+        }
+      },
+      "sessions": {
+        "value": "not reported"
+      },
+      "rationale": {
+        "value": "not reported"
+      },
+      "src": {
+        "page": 1,
+        "quote": "Therefore, the patient underwent total thyroidectomy and central neck dissection with left lateral neck dissection."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Postoperative course",
+          "src": {
+            "page": 2,
+            "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC"
+          }
+        },
+        "result": {
+          "value": "Postoperative course was described as uneventful.",
+          "src": {
+            "page": 2,
+            "quote": "Postoperatively, uneventful final histopathology resulted in 0.4 cm PTC"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Final histopathology",
+          "src": {
+            "page": 2,
+            "quote": "final histopathology resulted in 0.4 cm PTC, classic subtype"
+          }
+        },
+        "result": {
+          "value": "0.4 cm classic papillary thyroid carcinoma; two of 13 central lymph nodes positive for metastatic PTC and 16 left lateral lymph nodes negative.",
+          "src": {
+            "page": 2,
+            "quote": "final histopathology resulted in 0.4 cm PTC, classic subtype, with two out of thirteen central lymph nodes being positive for metastasis PTC while sixteen left lateral lymph nodes were negative."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "not reported"
+    },
+    "adverse_events": {
+      "value": "not reported"
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

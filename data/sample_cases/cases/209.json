@@ -1,0 +1,397 @@
+{
+  "case_id": "209",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "34 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "February 2012",
+      "phase": "pre-treatment",
+      "event": "Underwent abdominoperineal radical resection (Miles operation) for rectal cancer.",
+      "src": {
+        "page": 2,
+        "quote": "A 34-year-old female patient had an abdominal perineal radical resection (Miles operation) of a rectal cancer in February 2012"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Postoperative 2012",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology showed moderately differentiated rectal adenocarcinoma with posterior vaginal wall invasion and regional lymph node metastases; received six cycles of CapeOx followed by chemoradiation.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathology revealed a moderately differentiated rectal adenocarcinoma, with obvious invasion to posterior vaginal wall and regional lymph node metastases... The patient had adjuvant chemotherapy with CapeOx (capecitabine and Oxaliplatin) for six cycles postoperatively followed by chemoradiation."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "January 2013",
+      "phase": "unspecified",
+      "event": "18F-FDG PET/CT showed no evidence of tumor recurrence or metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "No evidence of tumor recurrence and metastasis was detected by fluorine-18-fluorodeoxyglucose-positron emission tomography integrated with computed tomography (18F-FDG PET/CT) scan in January 2013."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "February 2015",
+      "phase": "unspecified",
+      "event": "Disease recurred with bilateral pulmonary metastases detected by follow-up CT; intermittent oral capecitabine was given from March 2015 at the patient's request.",
+      "src": {
+        "page": 2,
+        "quote": "Her disease recurred in February 2015 when bilateral pulmonary metastasis was found by follow-up CT scan. Intermittent oral chemotherapy of capecitabine was performed at the patient’s request from March 2015."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "June 2017",
+      "phase": "pre-treatment",
+      "event": "Noted gradual enlargement of an anterior cervical bump.",
+      "src": {
+        "page": 2,
+        "quote": "In June 2017, she noted gradual enlargement of the anterior cervical bump"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "February 2018",
+      "phase": "pre-treatment",
+      "event": "Presented with left neck pain and hoarseness; evaluation demonstrated thyroid nodules, cervical lymphadenopathy, and metabolically active thyroid, nodal, mediastinal, and pulmonary lesions.",
+      "src": {
+        "page": 2,
+        "quote": "until she presented with left neck pain and hoarseness (in February 2018)... A 18F-FDG PET/CT scan revealed increased focal FDG uptake in the multiple thyroid masses, cervical lymph nodes, enlarged lymph nodes in the fifth region of mediastinum and multiple nodules in both sides of the lung"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "2018",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration biopsy was suspicious for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A fine-needle aspiration biopsy (FNAB) showed suspicious papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "2018",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy and bilateral cervical lymph node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient then underwent a total thyroidectomy and bilateral cervical lymph nodes dissection."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Histopathology and immunohistochemistry demonstrated metastatic rectal adenocarcinoma in the thyroid concomitant with papillary thyroid carcinoma; received levothyroxine and palliative irinotecan plus anti-angiogenesis treatment.",
+      "src": {
+        "page": 1,
+        "quote": "The histopathology of thyroidectomy specimen revealed a rectal adenocarcinoma metastatic to the thyroid concomitant with the papillary carcinoma in metastatic adenocarcinoma. The patient received levothyroxine supplementation therapy and palliative chemotherapy with irinotecan and anti-angiogenesis for the metastatic rectal adenocarcinoma."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "1 year after thyroidectomy",
+      "phase": "post-treatment",
+      "event": "No newly developed lesion evidence of recurrent papillary thyroid carcinoma was observed; the patient remained alive and received regorafenib to prevent aggravation of pulmonary metastases.",
+      "src": {
+        "page": 3,
+        "quote": "After 1 year of thyroidectomy, no evidence showed newly developed lesion of recurrent PTC was observed. The patient remains alive and receives Regorafenib to prevent the aggravation of pulmonary metastases."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Follow-up CT",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Chest/lungs",
+      "findings": "Bilateral pulmonary metastases were detected.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Her disease recurred in February 2015 when bilateral pulmonary metastasis was found by follow-up CT scan."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Multiple heterogeneous hypoechoic thyroid nodules, particularly in the left lobe measuring 23 × 17 mm, with swollen bilateral cervical lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The neck ultrasound showed multiple heterogeneous hypoechoic nodules in the thyroid gland, particularly at the expense of the left lobe measuring 23 × 17 mm, and swollen bilateral cervical lymph nodes."
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid, cervical lymph nodes, mediastinal lymph nodes, and lungs",
+      "findings": "Increased focal FDG uptake in multiple thyroid masses, cervical lymph nodes, the fifth region mediastinal lymph nodes, and multiple pulmonary nodules; maximum SUV values were 9.7 in the thyroid, 7.8 in cervical lymph nodes, 7.3 in mediastinal lymph nodes, and 12.6 in pulmonary nodules. No evidence of liver metastasis or abdominal metastasis was reported.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 The 18F-FDG PET/CT scan images showing increased focal FDG uptake in the multiple thyroid masses, cervical lymph nodes, the fifth region mediastinal lymph nodes and multiple pulmonary nodules"
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A fine-needle aspiration biopsy (FNAB) showed suspicious papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Moderately differentiated adenocarcinoma in the left and right thyroid lobes with the same histology as the primary rectal adenocarcinoma; a 5-mm papillary thyroid carcinoma was present in the right thyroid lobe. Neck lymph node histopathology was consistent with metastatic rectal adenocarcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Histopathology of thyroidectomy specimen revealed moderately differentiated adenocarcinomas in the left and right thyroid lobes, which had the same histology as the primary rectal adenocarcinoma. In the right thyroid lobe, an incidental concomitant presence of primary papillary carcinoma (diameter 5 mm) was detected in metastatic adenocarcinoma... Histopathological and IHC examinations of the neck lymph nodes were consistent with the diagnosis of rectal adenocarcinoma metastasis."
+      }
+    },
+    {
+      "marker": "CDX2",
+      "examination_category": "Pathology",
+      "result": "Positive in metastatic rectal adenocarcinoma; negative in papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells of metastatic rectal adenocarcinoma were positive for gastrointestinal markers CDX2, CK20 and Villin but were negative for TTF-1 and PAX8... the tumor cells in the PTC were positive for TTF-1 and PAX8, but negative for rectal adenocarcinoma marker."
+      }
+    },
+    {
+      "marker": "CK20",
+      "examination_category": "Pathology",
+      "result": "Positive in metastatic rectal adenocarcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells of metastatic rectal adenocarcinoma were positive for gastrointestinal markers CDX2, CK20 and Villin"
+      }
+    },
+    {
+      "marker": "Villin",
+      "examination_category": "Pathology",
+      "result": "Positive in metastatic rectal adenocarcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells of metastatic rectal adenocarcinoma were positive for gastrointestinal markers CDX2, CK20 and Villin"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative in metastatic rectal adenocarcinoma and positive in papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells of metastatic rectal adenocarcinoma were ... negative for TTF-1 and PAX8... the tumor cells in the PTC were positive for TTF-1 and PAX8"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Negative in metastatic rectal adenocarcinoma and positive in papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells of metastatic rectal adenocarcinoma were ... negative for TTF-1 and PAX8... the tumor cells in the PTC were positive for TTF-1 and PAX8"
+      }
+    },
+    {
+      "test": "RAS, BRAF V600E and PI3K molecular assay",
+      "examination_category": "Other",
+      "result": "NRAS, BRAF V600E and PI3K were wild type; KRAS exon 2 had a mutation.",
+      "src": {
+        "page": 3,
+        "quote": "Due to metastatic rectal adenocarcinoma, RAS, BRAF V600E and PI3K molecular assay was performed and revealed NRAS, BRAF V600E and PI3K was wild type but KRAS exon 2 had a mutation."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "3",
+      "unit": "ng/mL",
+      "interpretation": "Within the stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with a normal carcinoembryonic antigen (CEA) level of 3 ng/mL (reference range: <5.2 ng/mL)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "19",
+      "unit": "ng/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At this time, the blood tests revealed an elevated CEA (19 ng/ml)"
+      }
+    },
+    {
+      "test": "Thyroid function",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal thyroid function",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and normal thyroid function"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Abdominoperineal radical resection (Miles operation) for rectal cancer.",
+      "dose_or_extent": "Abdominal perineal radical resection",
+      "sessions": "1",
+      "rationale": "Treatment of the initial rectal cancer.",
+      "src": {
+        "page": 2,
+        "quote": "A 34-year-old female patient had an abdominal perineal radical resection (Miles operation) of a rectal cancer in February 2012"
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Adjuvant CapeOx consisting of capecitabine and oxaliplatin.",
+      "dose_or_extent": "not reported",
+      "sessions": "6 cycles",
+      "rationale": "Adjuvant treatment after rectal cancer surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had adjuvant chemotherapy with CapeOx (capecitabine and Oxaliplatin) for six cycles postoperatively"
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Chemoradiation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Postoperative treatment after rectal cancer surgery and chemotherapy.",
+      "src": {
+        "page": 2,
+        "quote": "for six cycles postoperatively followed by chemoradiation."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Intermittent oral capecitabine.",
+      "dose_or_extent": "not reported",
+      "sessions": "From March 2015; intermittent",
+      "rationale": "Administered at the patient's request after bilateral pulmonary metastases were detected.",
+      "src": {
+        "page": 2,
+        "quote": "Intermittent oral chemotherapy of capecitabine was performed at the patient’s request from March 2015."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and bilateral cervical lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy with bilateral cervical lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment of the thyroid lesion; the authors report that surgery relieved clinical symptoms and controlled local recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "The patient then underwent a total thyroidectomy and bilateral cervical lymph nodes dissection."
+      }
+    },
+    {
+      "type": "Hormone replacement",
+      "detail": "Levothyroxine supplementation therapy.",
+      "dose_or_extent": "Dose not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "She received levothyroxine supplementation therapy"
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Palliative chemotherapy with irinotecan and anti-angiogenesis treatment.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of metastatic rectal adenocarcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "She received levothyroxine supplementation therapy and palliative chemotherapy with irinotecan and anti-angiogenesis for the metastatic rectal adenocarcinoma."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Regorafenib.",
+      "dose_or_extent": "Dose not reported",
+      "sessions": "not reported",
+      "rationale": "To prevent aggravation of pulmonary metastases.",
+      "src": {
+        "page": 3,
+        "quote": "The patient remains alive and receives Regorafenib to prevent the aggravation of pulmonary metastases."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Recurrence of papillary thyroid carcinoma after thyroidectomy",
+        "result": "After 1 year of thyroidectomy, no newly developed lesion indicating recurrent PTC was observed.",
+        "src": {
+          "page": 3,
+          "quote": "After 1 year of thyroidectomy, no evidence showed newly developed lesion of recurrent PTC was observed."
+        }
+      },
+      {
+        "assessment": "Vital status",
+        "result": "Patient remained alive.",
+        "src": {
+          "page": 3,
+          "quote": "The patient remains alive"
+        }
+      },
+      {
+        "assessment": "Pulmonary metastatic disease",
+        "result": "The patient received regorafenib to prevent aggravation of pulmonary metastases.",
+        "src": {
+          "page": 3,
+          "quote": "The patient remains alive and receives Regorafenib to prevent the aggravation of pulmonary metastases."
+        }
+      },
+      {
+        "assessment": "Symptoms after surgery",
+        "result": "Surgery relieved the patient's clinical symptoms and controlled local recurrence.",
+        "src": {
+          "page": 6,
+          "quote": "In the present case, although our patient had recurrent laryngeal nerve palsy and pulmonary metastasis of rectal adenocarcinoma, surgery relieved her clinic symptoms and controlled the local recurrence."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year after thyroidectomy",
+      "src": {
+        "page": 3,
+        "quote": "After 1 year of thyroidectomy"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

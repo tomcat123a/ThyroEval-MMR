@@ -1,0 +1,382 @@
+{
+  "case_id": "031",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 56,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "July 2023",
+      "phase": "pre-treatment",
+      "event": "Referral to the outpatient endocrinology department for a three-month history of progressive enlargement of a right-sided anterior neck mass",
+      "src": {
+        "page": 2,
+        "quote": "A 56-year-old male was referred to our outpatient endocrinology department in July 2023 with a three-month history of progressive enlargement of a right-sided anterior neck mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before October 2023",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided fine-needle aspiration confirmed papillary thyroid carcinoma; preoperative contrast-enhanced CT demonstrated a right thyroid mass with an intraluminal right internal jugular vein tumor thrombus",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) guided by ultrasonography confirmed the diagnosis of papillary thyroid carcinoma (PTC). Preoperative enhanced contrast computed tomography (CT) of the neck and chest demonstrated a heterogeneous 5.5 x 6.5 cm right thyroid mass with hypodense areas and poorly defined margins at the base of the right neck, showing lateral extension. The right internal jugular vein (RIJ) was enlarged and heterogeneous, with an extensive filling defect consistent with an intraluminal tumor thrombus."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "October 2023",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy, right modified lymph node dissection, and resection of the involved internal jugular vein",
+      "src": {
+        "page": 2,
+        "quote": "In October 2023, the patient underwent a total thyroidectomy, right modified lymph node dissection, and resection of the internal jugular vein (IJV)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "February 2024",
+      "phase": "post-treatment",
+      "event": "Underwent radioiodine ablation with 150 mCi and was prescribed levothyroxine 200 mcg daily",
+      "src": {
+        "page": 2,
+        "quote": "In February 2024, the patient underwent radioiodine ablation therapy with a dose of 150 mCi and was prescribed levothyroxine at 200 mcg daily."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "July 2024",
+      "phase": "post-treatment",
+      "event": "One-year follow-up imaging identified a suspicious right lymph node and pulmonary nodules",
+      "src": {
+        "page": 2,
+        "quote": "At the one-year follow-up in July 2024, a neck ultrasound revealed a suspicious right lymph node measuring 11 x 6.5 x 5 mm at level 3. Positron emission tomography/computed tomography (PET/CT) demonstrated pathological FDG uptake in a 10 mm lymph node in the right mid-neck, along with pulmonary nodules suggestive of lung metastasis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "August 2024",
+      "phase": "intra-operative",
+      "event": "Underwent resection of the lymph node and a left modified neck dissection",
+      "src": {
+        "page": 2,
+        "quote": "In August 2024, the patient underwent resection of the lymph node and a left modified neck dissection."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperatively after August 2024",
+      "phase": "post-treatment",
+      "event": "Detectable thyroglobulin with normal thyroglobulin antibodies led to referral to oncology for further evaluation, ongoing follow-up, and treatment",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, a detectable Tg of 9.4 mcg/L with normal TgAbs was observed. Therefore, the patient was referred to the oncology department for further evaluation, ongoing follow-up, and treatment."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and right internal jugular vein",
+      "findings": "A 5.5 x 6.5 cm heterogeneous mass in the right thyroid lobe with a suspected intraluminal thrombus in the right internal jugular vein",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Neck ultrasonography revealed a 5.5 x 6.5 cm heterogeneous mass within the right thyroid lobe and a suspected intraluminal thrombus in the right internal jugular vein."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography of the neck and chest",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe, right internal jugular vein, and chest",
+      "findings": "Heterogeneous 5.5 x 6.5 cm right thyroid mass with hypodense areas and poorly defined margins at the base of the right neck with lateral extension; enlarged heterogeneous right internal jugular vein with an extensive filling defect consistent with an intraluminal tumor thrombus; an 8 mm right upper-lobe lung lymph node was noted; no pericardial or pleural effusion",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Preoperative enhanced contrast computed tomography (CT) of the neck and chest demonstrated a heterogeneous 5.5 x 6.5 cm right thyroid mass with hypodense areas and poorly defined margins at the base of the right neck, showing lateral extension. The right internal jugular vein (RIJ) was enlarged and heterogeneous, with an extensive filling defect consistent with an intraluminal tumor thrombus. Additionally, an 8 mm lymph node in the right upper lobe of the lung was noted, raising suspicion for metastasis, though there was no evidence of pericardial or pleural effusion."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and chest",
+      "findings": "Large nodule with areas of cystic degeneration within the right thyroid lobe; tumor thrombus extending into the right internal jugular vein",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced computed tomography (CT) images of the neck and chest reveal a large nodule with areas of cystic degeneration within the right lobe of the thyroid gland. The yellow arrow indicates a tumor thrombus obstructing the right internal jugular vein (IJV)."
+      }
+    },
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Right level III cervical lymph node",
+      "findings": "Suspicious right lymph node measuring 11 x 6.5 x 5 mm",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At the one-year follow-up in July 2024, a neck ultrasound revealed a suspicious right lymph node measuring 11 x 6.5 x 5 mm at level 3."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography (PET/CT)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Right mid-neck and lungs",
+      "findings": "Pathological FDG uptake in a 10 mm right mid-neck lymph node, with pulmonary nodules suggestive of lung metastasis",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography/computed tomography (PET/CT) demonstrated pathological FDG uptake in a 10 mm lymph node in the right mid-neck, along with pulmonary nodules suggestive of lung metastasis."
+      }
+    },
+    {
+      "specimen": "Right thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) guided by ultrasonography confirmed the diagnosis of papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "specimen": "Recurrent right cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Suspicious for metastatic papillary thyroid carcinoma",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) indicated the lymph node was suspicious for metastatic PTC."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe and resected internal jugular vein segment",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal papillary thyroid carcinoma measuring up to 7 cm, predominantly displaying a follicular growth pattern, with areas consistent with poorly differentiated carcinoma constituting approximately 10–15% of the tumor volume; vascular invasion involving a large vein identified as the internal jugular vein with tumor thrombus; striated muscle invasion",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination revealed a multifocal papillary thyroid carcinoma (PTC) measuring up to 7 cm, predominantly displaying a follicular growth pattern. There were also areas consistent with poorly differentiated carcinoma, constituting approximately 10-15% of the tumor volume. Evidence of vascular invasion was observed, including a large vein identified as the IJV containing a tumor thrombus. Invasion of the striated muscle was also noted."
+      }
+    },
+    {
+      "specimen": "Metastatic lymph nodes from initial surgery",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastatic carcinoma in 3 of 26 lymph nodes, with the largest metastatic focus measuring 4 mm; the left thyroid lobe contained two foci of papillary thyroid microcarcinoma, each up to 5 mm, without extrathyroidal extension or vascular invasion",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Metastatic carcinoma was detected in 3 of 26 lymph nodes, with the largest metastatic focus measuring 4 mm. The left thyroid lobe contained two foci of papillary thyroid microcarcinoma, each up to 5 mm, without extrathyroidal extension or vascular invasion."
+      }
+    },
+    {
+      "specimen": "Resected right level III lymph node",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 1.3 cm level III lymph node was almost totally replaced by papillary metastatic carcinoma of a poorly differentiated variant; focal extranodal tumor extension was less than 1 mm",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histological findings revealed a 1.3 cm lymph node at level 3 on the right side, which was almost totally replaced by papillary metastatic carcinoma of a poorly differentiated variant. Focally extranodal tumor extension less than 1 mm was also observed."
+      }
+    },
+    {
+      "specimen": "Left level III neck dissection specimens",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Fragments of lymph node tissue and surrounding fibrofatty tissues infiltrated by metastatic poorly differentiated thyroid carcinoma variant; 13 additional level III lymph nodes were free of tumor",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Examination of the excised lymph node at level 3 on the left disclosed fragments of lymph node tissue and surrounding fibrofatty tissues infiltrated by metastatic poorly differentiated thyroid carcinoma variant. The other 13 dissected lymph nodes at this level were free of tumor."
+      }
+    },
+    {
+      "specimen": "Left level II and level IV lymph nodes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Nine level II lymph nodes were free of tumor; at level IV, one of eight lymph nodes measuring 3 mm contained metastatic thyroid carcinoma, with no extranodal extension",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At level 2, nine lymph nodes were dissected and found to be free of tumor. At level 4, one lymph node measuring 3 mm out of eight lymph nodes revealed metastatic thyroid carcinoma. No extranodal extension was observed."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor and internal jugular vein tumor thrombus",
+      "method": "H&E staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with a predominantly follicular growth pattern, areas consistent with poorly differentiated carcinoma, and vascular invasion observed in a large vessel within the internal jugular vein containing a tumor thrombus",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Histopathological examination revealed papillary thyroid carcinoma with a predominantly follicular growth pattern, along with areas consistent with poorly differentiated carcinoma. Vascular invasion was observed in a large vessel within the internal jugular vein, which contained a tumor thrombus (H&E staining): (A) x10 magnification, (B) x60 magnification."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "suppressed",
+      "unit": "not reported",
+      "interpretation": "Suppressed",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory results showed suppressed thyroid-stimulating hormone (TSH) levels"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory results showed suppressed thyroid-stimulating hormone (TSH) levels and undetectable thyroglobulin (Tg) levels with normal thyroglobulin antibodies (TgAbs)."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "undetectable thyroglobulin (Tg) levels with normal thyroglobulin antibodies (TgAbs)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 9.4,
+      "unit": "mcg/L",
+      "interpretation": "Detectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, a detectable Tg of 9.4 mcg/L with normal TgAbs was observed."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "a detectable Tg of 9.4 mcg/L with normal TgAbs was observed"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, right modified lymph node dissection, and resection of the involved internal jugular vein segment",
+      "dose_or_extent": "Total thyroidectomy; right modified neck dissection; resection of involved internal jugular vein",
+      "sessions": "1",
+      "rationale": "Performed after an extensive preoperative evaluation including multidisciplinary consultation with a vascular surgeon",
+      "src": {
+        "page": 2,
+        "quote": "After an extensive preoperative evaluation, including multidisciplinary consultation with a vascular surgeon team, in October 2023, the patient underwent a total thyroidectomy, right modified lymph node dissection, and resection of the internal jugular vein (IJV)."
+      }
+    },
+    {
+      "type": "Radioiodine ablation",
+      "detail": "Radioiodine ablation therapy",
+      "dose_or_extent": "150 mCi of I-131",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "Postoperatively, the patient received radioactive iodine (I-131) ablation therapy."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "200 mcg daily",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "was prescribed levothyroxine at 200 mcg daily"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Resection of the suspicious lymph node and left modified neck dissection",
+      "dose_or_extent": "Left modified neck dissection with lymph node resection",
+      "sessions": "1",
+      "rationale": "Performed after follow-up ultrasound and PET/CT identified a suspicious right mid-neck lymph node",
+      "src": {
+        "page": 2,
+        "quote": "In August 2024, the patient underwent resection of the lymph node and a left modified neck dissection."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neck ultrasound at follow-up",
+        "result": "Suspicious right level III lymph node measuring 11 x 6.5 x 5 mm",
+        "src": {
+          "page": 2,
+          "quote": "a neck ultrasound revealed a suspicious right lymph node measuring 11 x 6.5 x 5 mm at level 3"
+        }
+      },
+      {
+        "assessment": "PET/CT at follow-up",
+        "result": "Pathological FDG uptake in a 10 mm right mid-neck lymph node and pulmonary nodules suggestive of lung metastasis",
+        "src": {
+          "page": 2,
+          "quote": "PET/CT demonstrated pathological FDG uptake in a 10 mm lymph node in the right mid-neck, along with pulmonary nodules suggestive of lung metastasis."
+        }
+      },
+      {
+        "assessment": "Postoperative thyroglobulin",
+        "result": "Detectable thyroglobulin of 9.4 mcg/L with normal thyroglobulin antibodies",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, a detectable Tg of 9.4 mcg/L with normal TgAbs was observed."
+        }
+      },
+      {
+        "assessment": "Postoperative pathology of subsequent neck dissection",
+        "result": "Metastatic poorly differentiated thyroid carcinoma variant identified in right level III and left neck dissection specimens; additional sampled nodes were free of tumor as reported",
+        "src": {
+          "page": 2,
+          "quote": "The histological findings revealed a 1.3 cm lymph node at level 3 on the right side, which was almost totally replaced by papillary metastatic carcinoma of a poorly differentiated variant... metastatic poorly differentiated thyroid carcinoma variant... The other 13 dissected lymph nodes at this level were free of tumor."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "One-year follow-up reported; ongoing follow-up thereafter",
+      "src": {
+        "page": 2,
+        "quote": "At the one-year follow-up in July 2024... the patient was referred to the oncology department for further evaluation, ongoing follow-up, and treatment."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

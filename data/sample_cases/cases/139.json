@@ -1,0 +1,316 @@
+{
+  "case_id": "139",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 67,
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 License (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1 year before presentation, with recent onset rapid enlargement",
+      "phase": "pre-treatment",
+      "event": "Goitre developed over approximately 1 year and then rapidly enlarged, with breathing and swallowing difficulty.",
+      "src": {
+        "page": 2,
+        "quote": "presented to surgical clinic with a goitre spanning over a period of 1 year with recent onset rapid enlargement, difficulty in breathing and swallowing"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid profile, neck ultrasound, fine needle aspiration cytology, contrast-enhanced CT of the neck and chest, upper gastrointestinal endoscopy, laryngoscopy, and chest X-ray were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Her workup was initiated with a thyroid profile, neck USS and fine needle aspiration cytology (FNAC). ... These initial tests were followed up by a contrast-enhanced computed tomography (CECT) of the neck and chest ... Upper gastrointestinal (GI) endoscopy and laryngoscopy were normal and so was the erect postero-anterior (PA) chest X-ray."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After diagnostic workup",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with bilateral selective central and lateral cervical lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "She then underwent total thyroidectomy with bilateral selective central and lateral cervical lymph node dissection."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Histology showed anaplastic carcinoma in the left thyroid lobe, Hashimoto thyroiditis in the right lobe, and papillary carcinoma deposits in lymph nodes from both sides.",
+      "src": {
+        "page": 2,
+        "quote": "Histology of the specimen revealed anaplastic carcinoma in the left lobe, whereas the right showed Hashimoto thyroiditis. Well-formed papillary carcinoma deposits were observed in one and four cervical lymph nodes from left and right sides, respectively."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Adjuvant chemoradiation was commenced.",
+      "src": {
+        "page": 2,
+        "quote": "She was discharged and adjuvant chemo-radiation was commenced thereafter."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "1 year after surgery",
+      "phase": "post-treatment",
+      "event": "Follow-up found the patient healthy.",
+      "src": {
+        "page": 2,
+        "quote": "We have followed up the patient monthly and after a year of surgery, she is healthy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasound / USS",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "Thyroid Imaging Reporting and Data System (TIRADS) 5 lesion with suspicious left-sided level 3 cervical lymphadenopathy",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "USS of the neck revealed Thyroid Imaging Reporting and Data System (TIRADS) 5 lesion with suspicious left-sided level 3 cervical lymphadenopathy."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and chest",
+      "findings": "Anaplastic carcinoma of the thyroid with left-sided level 3 cervical lymphadenopathy, possible local invasion of the left jugular vein, and tracheal deviation without evidence of retrosternal extension",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CECT of the neck and chest which was reported as anaplastic carcinoma of thyroid with left-sided level 3 cervical lymphadenopathy with possible local invasion of the left jugular vein, tracheal deviation without evidence of retrosternal extension."
+      }
+    },
+    {
+      "modality": "Upper gastrointestinal endoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Upper gastrointestinal tract",
+      "findings": "Normal",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Upper gastrointestinal (GI) endoscopy and laryngoscopy were normal"
+      }
+    },
+    {
+      "modality": "Laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Larynx",
+      "findings": "Normal",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Upper gastrointestinal (GI) endoscopy and laryngoscopy were normal"
+      }
+    },
+    {
+      "modality": "Erect postero-anterior chest X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Normal",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the erect postero-anterior (PA) chest X-ray. Routine blood investigations showed the following"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Reported as anaplastic carcinoma of the thyroid",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration cytology (FNAC) ... was reported as anaplastic carcinoma of the thyroid."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Anaplastic carcinoma in the left thyroid lobe; Hashimoto thyroiditis in the right lobe",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histology of the specimen revealed anaplastic carcinoma in the left lobe, whereas the right showed Hashimoto thyroiditis."
+      }
+    },
+    {
+      "specimen": "Cervical lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Well-formed papillary carcinoma deposits in one left-sided and four right-sided cervical lymph nodes",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Well-formed papillary carcinoma deposits were observed in one and four cervical lymph nodes from left and right sides, respectively."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 5.35,
+      "unit": "mIU/L",
+      "interpretation": "Mildly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid-stimulating hormone (TSH) level was mildly elevated at 5.35 mIU/L"
+      }
+    },
+    {
+      "test": "Thyroxine (T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 7.55,
+      "unit": "pmol/L",
+      "interpretation": "The authors stated that this meant she was hypothyroid",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her thyroxine (T4) level was 7.55 pmol/L which meant she was hypothyroid."
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 8.47,
+      "unit": "×10⁹/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "white blood cell (WBC) – 8.47 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Haemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 11.5,
+      "unit": "g/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Haemoglobin – 11.5 g/dL"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 248,
+      "unit": "×10⁹/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "platelet count – 248 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Prothrombin international normalized ratio (PT INR)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.0,
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "prothrombin time international normalized ratio (PT INR) – 1.0"
+      }
+    },
+    {
+      "test": "Renal and liver function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "insignificant",
+      "unit": "not reported",
+      "interpretation": "No significant abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Renal and liver functions were insignificant"
+      }
+    },
+    {
+      "test": "Electrocardiogram",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and so was the electrocardiogram."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral selective central and lateral cervical lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy; bilateral selective central and lateral cervical lymph node dissection",
+      "sessions": "1",
+      "rationale": "Curative resection was feasible after early diagnosis and workup",
+      "src": {
+        "page": 2,
+        "quote": "She then underwent total thyroidectomy with bilateral selective central and lateral cervical lymph node dissection."
+      }
+    },
+    {
+      "type": "Adjuvant chemoradiation",
+      "detail": "Adjuvant chemo-radiation commenced after discharge",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She was discharged and adjuvant chemo-radiation was commenced thereafter."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Postoperative stay was uneventful without evidence of nerve injury or hypocalcaemia",
+        "src": {
+          "page": 2,
+          "quote": "Her post-operative stay was uneventful without evidence of nerve injury and hypocalcaemia."
+        }
+      },
+      {
+        "assessment": "Follow-up at 1 year after surgery",
+        "result": "Patient was healthy",
+        "src": {
+          "page": 2,
+          "quote": "after a year of surgery, she is healthy."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year after surgery",
+      "src": {
+        "page": 2,
+        "quote": "after a year of surgery, she is healthy."
+      }
+    },
+    "adverse_events": "No evidence of nerve injury or hypocalcaemia during the postoperative stay",
+    "adherence_tolerability": "not reported"
+  }
+}

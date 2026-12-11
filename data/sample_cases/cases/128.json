@@ -1,0 +1,656 @@
+{
+  "case_id": "128",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 31,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "10 years before presentation",
+      "phase": "unspecified",
+      "event": "Diagnosed with hyperthyroidism",
+      "src": {
+        "page": 2,
+        "quote": "The patient was diagnosed with hyperthyroidism 10 years ago."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "4 years before presentation",
+      "phase": "unspecified",
+      "event": "Discontinued methimazole after follow-up examination suggested normal thyroid hormone function",
+      "src": {
+        "page": 2,
+        "quote": "Four years ago, she discontinued the medication after the follow-up examination suggested normal thyroid hormone function."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before hospital presentation",
+      "phase": "pre-treatment",
+      "event": "Had not undergone thyroid-related tests or examinations for the preceding 4 years",
+      "src": {
+        "page": 2,
+        "quote": "Until she came to our hospital this time, she had not taken any thyroid-related tests or examinations in the last 4 years."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with a palpable right breast lump for a week without a history of trauma or surgery.",
+      "src": {
+        "page": 2,
+        "quote": "A 31-year-old woman found a palpable lump in her right breast for a week without a history of trauma or surgery."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Right breast lump was considered an intraductal lesion or BI-RADS 4b; PET/CT was refused for economic reasons.",
+      "src": {
+        "page": 2,
+        "quote": "The lump was considered an intraductal lesion or an occupational tumor-level BI-RADS 4b (Figure 1). Because of economic reasons, the patient refused PET/CT test."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Two sentinel lymph nodes were found with breast cancer metastasis; right axillary lymph node clearance was performed",
+      "src": {
+        "page": 2,
+        "quote": "During the surgery, two sentinel lymph nodes were found with breast cancer metastasis. Therefore, right axillary lymph node clearance was performed consequently."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After breast surgery",
+      "phase": "post-treatment",
+      "event": "Pathological examination of 14 axillary lymph nodes identified two breast cancer macrometastatic sentinel lymph nodes and two lymph nodes with thyroid papillary cancer metastasis",
+      "src": {
+        "page": 2,
+        "quote": "Regarding the lymph nodes in the axilla area, 14 lymph nodes were found eventually. The pathological examination found no more breast cancer metastasis with the exception of the two breast cancer macro-metastasis sentinel lymph nodes. To our surprise, two of these lymph nodes presented metastasis from thyroid papillary cancer unexpectedly."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After diagnosis",
+      "phase": "post-treatment",
+      "event": "Underwent bilateral thyroidectomy and bilateral central area lymph node clearance, followed by breast cancer systemic and local treatments",
+      "src": {
+        "page": 3,
+        "quote": "Considering skip metastasis to the opposite axillary lymph nodes, the patient underwent a bilateral thyroidectomy and bilateral central area lymph node clearance (cervical region VI)."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Received six cycles of paclitaxel and cyclophosphamide chemotherapy, antiestrogen therapy with ovarian function suppression and tamoxifen, and radiotherapy",
+      "src": {
+        "page": 3,
+        "quote": "After surgery, six cycles of standard chemotherapy with paclitaxel and cyclophosphamide were performed according to the treatment guideline of the Chinese Anti-Cancer Association. The patient also received antiestrogen therapy with ovarian function suppression and tamoxifen for long-term control of breast cancer. Radiotherapy was administered to decrease the risk of axillary metastasis."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After thyroid surgery",
+      "phase": "post-treatment",
+      "event": "Started lifetime levothyroxine replacement and received radioactive iodine treatment after comprehensive evaluation",
+      "src": {
+        "page": 3,
+        "quote": "Regarding thyroid cancer, a lifetime Euthyrox medication was needed, and radioactive iodine treatment was performed after a comprehensive evaluation."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "8 months after treatment",
+      "phase": "post-treatment",
+      "event": "No signs of breast or thyroid cancer recurrence or metastasis were found",
+      "src": {
+        "page": 3,
+        "quote": "With a follow-up of 8 months, no sign of BC or TC recurrence and metastasis has been found."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Doppler ultrasound of the breast and axilla",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right breast and axilla",
+      "findings": "Retro-areolar lump at the 8 o'clock position measuring 1.85 x 1.12 x 1.54 cm; no swollen or suspicious lymph node was found in the axilla drainage areas or laterally.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The Doppler ultrasound test of the breast and axilla demonstrated a large, 1.85 × 1.12 × 1.54 cm retro-areolar lump at the 8 o’clock position (A). No swollen or suspicious lymph node was found in axilla drainage areas both laterally."
+      }
+    },
+    {
+      "modality": "CT scan",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid",
+      "findings": "A 4-mm calcified lesion in the left thyroid lobule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The CT scan of the thyroid presented a 4-mm calcium lesion in the left lobular (B)."
+      }
+    },
+    {
+      "modality": "Doppler ultrasound of the thyroid gland and neck",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "A 0.65 x 0.58 x 0.65 cm TI-RADS 4a solid nodule with calcification in the middle-upper part of the left thyroid lobule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The Doppler ultrasound test of the thyroid gland showed a large, 0.65 × 0.58 × 0.65 cm TI-RADS 4a solid nodule with calcification found in the middle-upper part of the left lobular (C)."
+      }
+    },
+    {
+      "modality": "Ultrasound examination",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Breast, thyroid, and related lymph node regions",
+      "findings": "No positive signs of recurrence or metastasis were present at 8-month follow-up.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The ultrasound examination of the breast, thyroid, and related lymph node regions presented no positive signs."
+      }
+    },
+    {
+      "specimen": "Right breast lesion",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Invasive breast cancer of non-special type, grade 2, with approximately 20% ductal carcinoma in situ.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The final pathological results demonstrated a large, 12-mm non-special type invasive breast cancer (grade 2), with about 20% ductal carcinoma in situ (Figure 2)."
+      }
+    },
+    {
+      "specimen": "Right axillary lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Fourteen lymph nodes were examined; two sentinel lymph nodes had breast cancer macrometastasis and two lymph nodes had metastasis from thyroid papillary cancer. Breast cancer cells showed a solid nest-like or sheet-like pattern with disordered cell polarity, deep-stained nuclei, eosinophilic cytoplasm, and visible nuclear fission images. Thyroid cancer metastatic lymph nodes showed a follicular pattern with thyroid glue in the follicles, enlarged transparent nuclei, hairy glass-like appearance, irregular nuclear outlines, nuclear grooves, and pseudo-inclusion bodies.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Regarding the lymph nodes in the axilla area, 14 lymph nodes were found eventually... two of these lymph nodes presented metastasis from thyroid papillary cancer unexpectedly."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary carcinoma measuring 0.6 cm, without capsule invasion; no vascular tumor thrombus or nerve invasion was seen.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The pathological result of thyroid cancer confirmed papillary carcinoma (BRAF positive) (Figure 3). The gray-white rigid nodular in the left thyroid lobular is 0.6 cm without capsule invasion. No vascular cancer thrombus or nerve invasion was seen"
+      }
+    },
+    {
+      "marker": "Estrogen receptor",
+      "examination_category": "Pathology",
+      "result": "Positive in 70% of tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "a luminal-type breast cancer that is estrogen receptor positive (70%)"
+      }
+    },
+    {
+      "marker": "Progesterone receptor",
+      "examination_category": "Pathology",
+      "result": "Positive in 90% of tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "progesterone receptor positive (90%)"
+      }
+    },
+    {
+      "marker": "Cerb-B2/HER2",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "C-erB-2 negative (-)"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "15%",
+      "src": {
+        "page": 2,
+        "quote": "and Ki-67 index (15%) was shown."
+      }
+    },
+    {
+      "test": "BRAF",
+      "examination_category": "Other",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "The pathological result of thyroid cancer confirmed papillary carcinoma (BRAF positive)"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": 4.58,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT3 (pmol/L) ... 18 Jan. 4.58"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": 15.37,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT4 (pmol/L) ... 18 Jan. 15.37"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.3084,
+      "unit": "uIU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TSH (uIU/ml) ... 18 Jan. 0.3084"
+      }
+    },
+    {
+      "test": "TPO",
+      "examination_category": "Laboratory Testing",
+      "value": 9.67,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TPO (IU/ml) ... 18 Jan. 9.67"
+      }
+    },
+    {
+      "test": "TG",
+      "examination_category": "Laboratory Testing",
+      "value": 13.59,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TG (IU/ml) ... 18 Jan. 13.59"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": 4.51,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT3 (pmol/L) ... 14 Feb. 4.51"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": 16.13,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT4 (pmol/L) ... 14 Feb. 16.13"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 1.5188,
+      "unit": "uIU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TSH (uIU/ml) ... 14 Feb. 1.5188"
+      }
+    },
+    {
+      "test": "TGAB",
+      "examination_category": "Laboratory Testing",
+      "value": 26.92,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TGAB (IU/ml) ... 14 Feb. 26.92"
+      }
+    },
+    {
+      "test": "TG",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.04",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TG (IU/ml) ... 14 Feb. <0.04"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": 4.36,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT3 (pmol/L) ... 14 Mar. 4.36"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": 15.74,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT4 (pmol/L) ... 14 Mar. 15.74"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 1.8966,
+      "unit": "uIU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TSH (uIU/ml) ... 14 Mar. 1.8966"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": 5.98,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT3 (pmol/L) ... 18 Apr. 5.98"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": 22.32,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT4 (pmol/L) ... 18 Apr. 22.32"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.0311,
+      "unit": "uIU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TSH (uIU/ml) ... 18 Apr. 0.0311"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": 5.81,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT3 (pmol/L) ... 11 Jul. 5.81"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": 19.69,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... FT4 (pmol/L) ... 11 Jul. 19.69"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.0563,
+      "unit": "uIU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TSH (uIU/ml) ... 11 Jul. 0.0563"
+      }
+    },
+    {
+      "test": "TGAB",
+      "examination_category": "Laboratory Testing",
+      "value": 2.66,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TGAB (IU/ml) ... 11 Jul. 2.66"
+      }
+    },
+    {
+      "test": "TG",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.04",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 ... TG (IU/ml) ... 11 Jul. <0.04"
+      }
+    },
+    {
+      "test": "TG",
+      "examination_category": "Laboratory Testing",
+      "value": 2.31,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The thyroglobulin (TG) is 2.31 ng/ml."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Breast surgery",
+      "detail": "Right breast resection and sentinel lymph node biopsy",
+      "dose_or_extent": "Right breast lesion resection; sentinel lymph node biopsy",
+      "sessions": "not reported",
+      "rationale": "The patient chose breast resection and sentinel lymph node biopsy after refusing oncoplastic surgery and breast reconstruction surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The patient did not want any oncoplastic surgery or breast reconstruction surgery, right breast resection and sentinel lymph node biopsy were chosen to be performed."
+      }
+    },
+    {
+      "type": "Axillary lymph node surgery",
+      "detail": "Right axillary lymph node clearance",
+      "dose_or_extent": "Right axillary lymph node clearance",
+      "sessions": "not reported",
+      "rationale": "Two sentinel lymph nodes were found with breast cancer metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "During the surgery, two sentinel lymph nodes were found with breast cancer metastasis. Therefore, right axillary lymph node clearance was performed consequently."
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Bilateral thyroidectomy and bilateral central area lymph node clearance",
+      "dose_or_extent": "Bilateral thyroidectomy; bilateral central cervical region VI lymph node clearance",
+      "sessions": "not reported",
+      "rationale": "The procedure was performed in the context of thyroid cancer with axillary skip metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "Considering skip metastasis to the opposite axillary lymph nodes, the patient underwent a bilateral thyroidectomy and bilateral central area lymph node clearance (cervical region VI)."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Paclitaxel and cyclophosphamide",
+      "dose_or_extent": "Standard chemotherapy",
+      "sessions": "Six cycles",
+      "rationale": "Performed according to the treatment guideline of the Chinese Anti-Cancer Association.",
+      "src": {
+        "page": 3,
+        "quote": "After surgery, six cycles of standard chemotherapy with paclitaxel and cyclophosphamide were performed according to the treatment guideline of the Chinese Anti-Cancer Association."
+      }
+    },
+    {
+      "type": "Endocrine therapy",
+      "detail": "Ovarian function suppression and tamoxifen",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Long-term control of breast cancer",
+      "src": {
+        "page": 3,
+        "quote": "The patient also received antiestrogen therapy with ovarian function suppression and tamoxifen for long-term control of breast cancer."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Radiotherapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To decrease the risk of axillary metastasis",
+      "src": {
+        "page": 3,
+        "quote": "Radiotherapy was administered to decrease the risk of axillary metastasis."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Euthyrox/levothyroxine",
+      "dose_or_extent": "Lifetime treatment",
+      "sessions": "not reported",
+      "rationale": "Thyroid hormone replacement after thyroidectomy",
+      "src": {
+        "page": 3,
+        "quote": "Regarding thyroid cancer, a lifetime Euthyrox medication was needed"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Performed after comprehensive evaluation",
+      "src": {
+        "page": 3,
+        "quote": "radioactive iodine treatment was performed after a comprehensive evaluation."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Recurrence and metastasis at 8-month follow-up",
+        "result": "No sign of breast cancer or thyroid cancer recurrence or metastasis",
+        "src": {
+          "page": 3,
+          "quote": "With a follow-up of 8 months, no sign of BC or TC recurrence and metastasis has been found."
+        }
+      },
+      {
+        "assessment": "Ultrasound of breast, thyroid, and related lymph node regions",
+        "result": "No positive signs",
+        "src": {
+          "page": 3,
+          "quote": "The ultrasound examination of the breast, thyroid, and related lymph node regions presented no positive signs."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin and thyroglobulin antibodies after surgery",
+        "result": "TG and TGAB showed an obvious decrease after surgery",
+        "src": {
+          "page": 3,
+          "quote": "TG and TGAB showed an obvious decrease after surgery (Table 1)."
+        }
+      },
+      {
+        "assessment": "TSH during follow-up",
+        "result": "TSH was controlled according to the 2015 ATA guidelines",
+        "src": {
+          "page": 3,
+          "quote": "The patient had a high recurrence rate, the thyroid-stimulating hormone (TSH) level is controlled well according to the 2015 ATA guidelines"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "8 months",
+      "src": {
+        "page": 3,
+        "quote": "With a follow-up of 8 months"
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative complications such as lymphedema, hoarseness, or hypocalcemia were identified.",
+      "src": {
+        "page": 3,
+        "quote": "To date, no postoperative complications such as lymphedema, hoarseness, or hypocalcemia have been identified."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

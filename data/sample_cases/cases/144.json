@@ -1,0 +1,355 @@
+{
+  "case_id": "144",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 37,
+    "sex": "male",
+    "licence": "Creative Commons Non Commercial CC BY-NC: This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "A 37-year-old man was admitted with a 1-year history of a right neck mass and 2-month history of hoarseness.",
+      "src": {
+        "page": 2,
+        "quote": "A 37-year-old man was admitted to our clinic because of a 1-year history of a right neck mass and 2-month history of hoarseness."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Physical examination, laboratory testing, ultrasound, laryngoscopy, CT, plain chest CT, and tracheoscopy were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Color Doppler ultrasound of the thyroid showed hypoechoic nodules with calcification in the right thyroid lobe... Computed tomography (CT) revealed bilateral cervical lymph node metastasis with possible invasion of the trachea and esophagus... Tracheoscopy showed that the trachea was compressed by the tumor, but there was no obvious invasion."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial diagnostic assessment",
+      "phase": "pre-treatment",
+      "event": "The initial diagnoses were thyroid cancer, bilateral cervical lymph node metastasis, upper mediastinal lymph node metastasis, bilateral recurrent laryngeal nerve invasion, and tracheal and esophageal invasion.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, the patient’s initial diagnoses were thyroid cancer, bilateral cervical lymph node metastasis, upper mediastinal lymph node metastasis, bilateral recurrent laryngeal nerve invasion, and tracheal and esophageal invasion."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial operation",
+      "phase": "intra-operative",
+      "event": "The patient underwent total thyroidectomy, right neck lymph node dissection, tracheostomy, and esophageal repair.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy, right neck lymph node dissection, tracheostomy, and esophageal repair."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology supported papillary thyroid cancer of both thyroid lobes, with metastatic disease identified in cervical and upper mediastinal lymph node specimens.",
+      "src": {
+        "page": 3,
+        "quote": "The postoperative pathology results supported papillary thyroid cancer of the left thyroid lobe... and papillary thyroid cancer of the right thyroid lobe and central region"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "19 April 2021",
+      "phase": "post-treatment",
+      "event": "I131 therapy was performed in the nuclear medicine department.",
+      "src": {
+        "page": 4,
+        "quote": "I131 therapy was performed in the nuclear medicine department on 19 April 2021"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "24 May 2021",
+      "phase": "pre-treatment",
+      "event": "The patient was rehospitalized; color Doppler ultrasound after total thyroidectomy showed multiple enlarged lymph nodes in stations III and IV of the left neck, indicating the possibility of metastatic carcinoma.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was rehospitalized on 24 May 2021. Color Doppler ultrasound of the thyroid after total thyroidectomy revealed multiple enlarged lymph nodes in stations III and IV of the left neck, indicating the possibility of metastatic carcinoma."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Secondary operation",
+      "phase": "intra-operative",
+      "event": "Three-port thoracoscopy under the xiphoid process was combined with a neck incision to remove the upper mediastinal lymph nodes; left-neck lymph nodes were removed and the invaded internal jugular vein was repaired.",
+      "src": {
+        "page": 4,
+        "quote": "The space between the upper mediastinal lymph node and the left innominate vein was dissociated by three-port thoracoscopy under the xiphoid process... the upper mediastinal lymph nodes were completely removed. The lymph nodes in stations III and IV of the left neck were thoroughly removed under the neck incision."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After the secondary operation",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology showed lymph node metastasis of papillary thyroid cancer in 7 of 23 lymph nodes.",
+      "src": {
+        "page": 5,
+        "quote": "The postoperative pathology results indicated lymph node metastasis of papillary thyroid cancer in 7 of 23 lymph nodes"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "One month after the operation",
+      "phase": "post-treatment",
+      "event": "Thyroglobulin concentration was 15.7 ng/mL and postoperative CT showed no obvious tumor residue or enlarged lymph nodes around the trachea and esophagus.",
+      "src": {
+        "page": 5,
+        "quote": "One month later, his thyroglobulin concentration was 15.7 ng/mL, which was within the reference range. CT showed postoperative changes in the thyroid and no obviously enlarged lymph nodes around the trachea and esophagus"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Color Doppler ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Hypoechoic nodules with calcification in the right thyroid lobe measuring approximately 33.6 × 20.5 × 38.2 mm, classified as TI-RADS 5; multiple hypoechoic masses in the left tracheoesophageal sulcus and suprasternal fossa; multiple enlarged lymph nodes on both sides of the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Color Doppler ultrasound of the thyroid showed hypoechoic nodules with calcification in the right thyroid lobe, which measured about 33.6 × 20.5 × 38.2 mm (TI-RADS 5)... Multiple hypoechoic masses were detected in the left tracheoesophageal sulcus and suprasternal fossa, and multiple enlarged lymph nodes were present on both sides of the neck"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and upper mediastinum",
+      "findings": "Bilateral cervical lymph node metastasis with possible invasion of the trachea and esophagus. Station VI and VII lymph nodes of the left neck were fused into a mass, deep and closely adherent to the left innominate vein.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) revealed bilateral cervical lymph node metastasis with possible invasion of the trachea and esophagus... the lymph nodes in stations VI and VII of the left neck were fused into a mass, which was deep and closely adhered to the left innominate vein"
+      }
+    },
+    {
+      "modality": "Plain chest CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Upper mediastinum",
+      "findings": "Station VI and VII lymph nodes of the left neck were fused into a mass and closely adhered to the left innominate vein.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Preoperative plain computed tomography of the neck and chest and tracheoscopy. (c) The red arrow indicates station VII lymph nodes, and the green arrow indicates the innominate vein."
+      }
+    },
+    {
+      "modality": "Tracheoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Trachea",
+      "findings": "Tracheal compression by the tumor without obvious invasion.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Tracheoscopy shows tracheal compression."
+      }
+    },
+    {
+      "modality": "Color Doppler ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left cervical lymph nodes",
+      "findings": "Multiple enlarged lymph nodes in stations III and IV of the left neck after total thyroidectomy.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Color Doppler ultrasound of the thyroid after total thyroidectomy revealed multiple enlarged lymph nodes in stations III and IV of the left neck, indicating the possibility of metastatic carcinoma."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck, trachea, and esophagus",
+      "findings": "Postoperative changes in the thyroid; no obvious tumor residue and no obviously enlarged lymph nodes around the trachea and esophagus.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Figure 5. Postoperative computed tomography scan of the neck. No obvious tumor residue is shown."
+      }
+    },
+    {
+      "specimen": "Thyroid and lymph node specimens from the initial operation",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid cancer in the left thyroid lobe with lesions ranging from approximately 0.2 to 0.6 cm; papillary thyroid cancer in the right thyroid lobe and central region with a lesion approximately 3.0 × 2.8 × 1.5 cm. Metastasis was present in 8 of 23 lymph nodes: 1/1 anterior laryngeal lymph node, 2/4 right station II lymph nodes, 4/16 right station III and IV lymph nodes, and 1/2 right station V lymph nodes. Soft tissue in the left station VI lymph node region was positive for metastasis, while anterior cervical soft tissue was negative.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The postoperative pathology results supported papillary thyroid cancer of the left thyroid lobe with three lesions ranging in diameter from about 0.2 to 0.6 cm and papillary thyroid cancer of the right thyroid lobe and central region with a size of about 3.0 × 2.8 × 1.5 cm. Cancer metastasis was seen in 8 of 23 lymph nodes (1/1 anterior laryngeal lymph node, 2/4 right station II lymph nodes, 4/16 right station III and IV lymph nodes, and 1/2 right station V lymph nodes). The soft tissues in the region of the left station VI lymph nodes were positive for metastasis, and the soft tissues in the anterior cervical region were negative for metastasis."
+      }
+    },
+    {
+      "specimen": "Lymph node specimens from the secondary operation",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Lymph node metastasis of papillary thyroid cancer in 7 of 23 lymph nodes, including peripheral scar tissue (1/1), upper mediastinum (0/7), paravertebral veins (1/1), left neck station II (1/5), left neck station III (2/5), left neck station IV (1/3), and left neck stations VI and VII (1/1).",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "The postoperative pathology results indicated lymph node metastasis of papillary thyroid cancer in 7 of 23 lymph nodes, including those in the regions of peripheral scar tissue (1/1), upper mediastinum (0/7), paravertebral veins (1/1), station II of the left neck (1/5), station III of the left neck (2/5), station IV of the left neck (1/3), and stations VI and VII of the left neck (1/1)."
+      }
+    },
+    {
+      "test": "Thyroid function",
+      "examination_category": "Laboratory Testing",
+      "value": "within reference ranges",
+      "unit": "not reported",
+      "interpretation": "within reference ranges",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s thyroid function, electrolyte concentrations, and parathyroid hormone concentration were all within the reference ranges"
+      }
+    },
+    {
+      "test": "Electrolyte concentrations",
+      "examination_category": "Laboratory Testing",
+      "value": "within reference ranges",
+      "unit": "not reported",
+      "interpretation": "within reference ranges",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s thyroid function, electrolyte concentrations, and parathyroid hormone concentration were all within the reference ranges"
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "within reference ranges",
+      "unit": "not reported",
+      "interpretation": "within reference ranges",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s thyroid function, electrolyte concentrations, and parathyroid hormone concentration were all within the reference ranges"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": ">500",
+      "unit": "ng/mL",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "whereas his thyroglobulin concentration was >500 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 15.7,
+      "unit": "ng/mL",
+      "interpretation": "within the reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "One month later, his thyroglobulin concentration was 15.7 ng/mL, which was within the reference range."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, right neck lymph node dissection, tracheostomy, and esophageal repair.",
+      "dose_or_extent": "Total thyroidectomy and right neck lymph node dissection; tracheostomy and esophageal repair",
+      "sessions": "1 operation",
+      "rationale": "The authors decided to perform staged surgery because of the patient’s severe condition and high risk of surgical trauma.",
+      "src": {
+        "page": 2,
+        "quote": "Because of the patient’s severe condition and high risk of surgical trauma, we decided to perform staged surgery. The patient underwent total thyroidectomy, right neck lymph node dissection, tracheostomy, and esophageal repair."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "I131 therapy in the nuclear medicine department.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To delay progression of thyroid cancer, reduce the cancer focus, and prepare for the second operation.",
+      "src": {
+        "page": 4,
+        "quote": "To delay the progression of thyroid cancer, reduce the cancer focus, and prepare for the second operation, I131 therapy was performed in the nuclear medicine department on 19 April 2021"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Three-port thoracoscopy under the xiphoid process combined with a neck incision; upper mediastinal lymph nodes and left-neck lymph nodes were removed, with repair of the invaded internal jugular vein.",
+      "dose_or_extent": "Complete removal of upper mediastinal lymph nodes and thorough removal of stations III and IV left-neck lymph nodes; internal jugular vein repaired with 4-0 Prolene suture",
+      "sessions": "1 secondary operation",
+      "rationale": "The lymph node mass was deep and closely adhered to the left innominate vein; conventional neck incision and longitudinal sternum splitting were considered unsuitable because of trauma and limited access.",
+      "src": {
+        "page": 4,
+        "quote": "Therefore, we decided to perform three-port thoracoscopy under the xiphoid process to support performance of the neck incision... the upper mediastinal lymph nodes were completely removed... The lymph nodes in stations III and IV of the left neck were thoroughly removed under the neck incision."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical recovery after the initial operation",
+        "result": "The patient recovered well.",
+        "src": {
+          "page": 3,
+          "quote": "The patient recovered well after the operation."
+        }
+      },
+      {
+        "assessment": "Clinical recovery after the secondary operation",
+        "result": "The patient recovered well, and no complications were reported after the operation.",
+        "src": {
+          "page": 7,
+          "quote": "After the operation, the patient developed no complications and recovered well."
+        }
+      },
+      {
+        "assessment": "Postoperative thyroglobulin one month after surgery",
+        "result": "15.7 ng/mL, within the reference range.",
+        "src": {
+          "page": 5,
+          "quote": "One month later, his thyroglobulin concentration was 15.7 ng/mL, which was within the reference range."
+        }
+      },
+      {
+        "assessment": "Postoperative CT of the neck",
+        "result": "No obvious tumor residue was shown; no obviously enlarged lymph nodes were seen around the trachea and esophagus.",
+        "src": {
+          "page": 5,
+          "quote": "CT showed postoperative changes in the thyroid and no obviously enlarged lymph nodes around the trachea and esophagus"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "One month after the operation",
+      "src": {
+        "page": 5,
+        "quote": "One month later, his thyroglobulin concentration was 15.7 ng/mL"
+      }
+    },
+    "adverse_events": {
+      "value": "No complications were reported after the operation.",
+      "src": {
+        "page": 7,
+        "quote": "After the operation, the patient developed no complications and recovered well."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

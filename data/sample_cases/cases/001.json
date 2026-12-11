@@ -1,0 +1,287 @@
+{
+  "case_id": "001",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "30 years",
+    "sex": "female",
+    "licence": "Creative Commons Non Commercial CC BY-NC 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Mid-March 2022",
+      "phase": "pre-treatment",
+      "event": "Admission with a 3-month history of left-sided papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "A female patient in her early 30s was admitted in mid-March 2022 with a 3-month history of left-sided papillary thyroid cancer."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before surgery",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasonography showed a left thyroid hypoechoic nodule, and fine needle aspiration biopsy suggested suspicious papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasonography revealed a hypoechoic nodule in the left thyroid lobe, measuring 11 × 7 mm, with incomplete capsule, unclear margins, and vertical growth, classified as TI-RADS 4a. Thyroid function tests showed no significant abnormalities. Fine needle aspiration biopsy of the left thyroid nodule suggested suspicious papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "18 March 2022",
+      "phase": "intra-operative",
+      "event": "Underwent left thyroid lobectomy, isthmectomy, and left-sided lymph node dissection of levels II, III, IV, V, and VI under general anesthesia.",
+      "src": {
+        "page": 2,
+        "quote": "On 18 March, the patient underwent left thyroid lobectomy, isthmectomy, and left-sided lymph node dissection of levels II, III, IV, V, and VI under general anesthesia."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "First postoperative day",
+      "phase": "post-treatment",
+      "event": "Developed left-sided ptosis, a smaller left pupil, blurred vision, and conjunctival congestion; Horner syndrome was confirmed after consultations with ophthalmology and neurology specialists.",
+      "src": {
+        "page": 3,
+        "quote": "On the first postoperative day, the patient developed left ptosis, slight redness on the left side of the face, a smaller left pupil compared to the right, blurred vision, and conjunctival congestion... After consultations with ophthalmology and neurology specialists, a diagnosis of HS was confirmed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After diagnosis of Horner syndrome",
+      "phase": "post-treatment",
+      "event": "Oral neurotrophic treatment with methylcobalamin was started.",
+      "src": {
+        "page": 3,
+        "quote": "Following the recommendations, oral neurotrophic treatment with methylcobalamin (0.5 mg per dose, three times daily) was started."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "One week later",
+      "phase": "post-treatment",
+      "event": "Facial redness reduced, but anisocoria, blurred vision, and conjunctival congestion persisted; diosmin was added while methylcobalamin was continued.",
+      "src": {
+        "page": 3,
+        "quote": "One week later, her facial redness reduced; however, the left pupil remained slightly smaller than the right, with continued blurred vision and conjunctival congestion. Treatment with methylcobalamin was continued, and diosmin was added."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Four months postoperatively",
+      "phase": "post-treatment",
+      "event": "Persistent eye symptoms led to introduction of naphazoline eye drops.",
+      "src": {
+        "page": 3,
+        "quote": "Four months postoperatively, the eye symptoms had not significantly improved; therefore, naphazoline eye drops were introduced."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After naphazoline administration",
+      "phase": "post-treatment",
+      "event": "Left conjunctival congestion disappeared, vision became clear, and pupil sizes equalized; the effect lasted approximately 2 hours.",
+      "src": {
+        "page": 1,
+        "quote": "Four months postoperatively, the introduction of topical naphazoline eye drops resulted in marked improvement. Ptosis diminished, the palpebral fissure returned to normal, pupil sizes equalized, and conjunctival congestion resolved, with effects lasting approximately 2 h after each application."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Current report time",
+      "phase": "post-treatment",
+      "event": "Intermittently uses naphazoline eye drops during working hours and remains in good general condition.",
+      "src": {
+        "page": 3,
+        "quote": "Currently, the patient intermittently uses naphazoline eye drops during working hours and remains in good general condition."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Hypoechoic nodule measuring 11 × 7 mm, with incomplete capsule, unclear margins, and vertical growth; classified as TI-RADS 4a.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasonography revealed a hypoechoic nodule in the left thyroid lobe, measuring 11 × 7 mm, with incomplete capsule, unclear margins, and vertical growth, classified as TI-RADS 4a."
+      }
+    },
+    {
+      "modality": "Brain magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Negative result.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Brain magnetic resonance imaging, cervical and chest computed tomography scans, and other diagnostic tests yielded negative results."
+      }
+    },
+    {
+      "modality": "Cervical and chest computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Cervical region and chest",
+      "findings": "Negative result.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Brain magnetic resonance imaging, cervical and chest computed tomography scans, and other diagnostic tests yielded negative results."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule fine needle aspiration biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration biopsy of the left thyroid nodule suggested suspicious papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Postoperative thyroid and lymph node specimens",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal micropapillary thyroid carcinoma with two tumors measuring 0.2 cm and 0.9 cm; cancerous tissue infiltrated the surrounding fibrous adipose connective tissue. Four of five left central lymph nodes showed metastatic cancer; five left level V lymph nodes showed no evidence of cancer metastasis; one of six left levels III and IV lymph nodes showed cancer metastasis; one left level II lymph node showed no evidence of cancer metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology revealed multifocal micropapillary thyroid carcinoma with two tumors measuring 0.2 cm and 0.9 cm, respectively. The cancerous tissue infiltrated the surrounding fibrous adipose connective tissue. Left central lymph nodes: four of the five lymph nodes showed metastatic cancer. Left level V lymph nodes: five lymph nodes showed no evidence of cancer metastasis. Left levels III and IV lymph nodes: one of the six lymph nodes showed cancer metastasis. Left level II lymph nodes: one lymph node showed no evidence of cancer metastasis."
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "no significant abnormalities",
+      "unit": "not reported",
+      "interpretation": "No significant abnormalities.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function tests showed no significant abnormalities."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy, isthmectomy, and left-sided lymph node dissection of levels II, III, IV, V, and VI under general anesthesia.",
+      "dose_or_extent": "Left thyroid lobectomy, isthmectomy, and lymph node dissection of levels II-VI",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "On 18 March, the patient underwent left thyroid lobectomy, isthmectomy, and left-sided lymph node dissection of levels II, III, IV, V, and VI under general anesthesia."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Oral methylcobalamin",
+      "dose_or_extent": "0.5 mg per dose",
+      "sessions": "Three times daily",
+      "rationale": "Following recommendations after confirmation of Horner syndrome.",
+      "src": {
+        "page": 3,
+        "quote": "Following the recommendations, oral neurotrophic treatment with methylcobalamin (0.5 mg per dose, three times daily) was started."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Diosmin",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Added because the left pupil remained slightly smaller than the right, with continued blurred vision and conjunctival congestion.",
+      "src": {
+        "page": 3,
+        "quote": "One week later, her facial redness reduced; however, the left pupil remained slightly smaller than the right, with continued blurred vision and conjunctival congestion. Treatment with methylcobalamin was continued, and diosmin was added."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Topical naphazoline eye drops",
+      "dose_or_extent": "not reported",
+      "sessions": "Intermittent use during working hours",
+      "rationale": "Eye symptoms had not significantly improved four months postoperatively.",
+      "src": {
+        "page": 3,
+        "quote": "Four months postoperatively, the eye symptoms had not significantly improved; therefore, naphazoline eye drops were introduced."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Eyelid position and palpebral fissure",
+        "result": "Ptosis diminished and the palpebral fissure returned to normal after naphazoline eye drops.",
+        "src": {
+          "page": 1,
+          "quote": "Ptosis diminished, the palpebral fissure returned to normal"
+        }
+      },
+      {
+        "assessment": "Pupil size",
+        "result": "Pupil sizes equalized after naphazoline eye drops.",
+        "src": {
+          "page": 1,
+          "quote": "pupil sizes equalized"
+        }
+      },
+      {
+        "assessment": "Conjunctival congestion",
+        "result": "Conjunctival congestion resolved after naphazoline eye drops.",
+        "src": {
+          "page": 1,
+          "quote": "and conjunctival congestion resolved"
+        }
+      },
+      {
+        "assessment": "Vision",
+        "result": "Vision became clear after naphazoline administration.",
+        "src": {
+          "page": 3,
+          "quote": "Following drug administration, the left conjunctival congestion disappeared, vision became clear"
+        }
+      },
+      {
+        "assessment": "Duration of naphazoline effect",
+        "result": "Approximately 2 hours after each application.",
+        "src": {
+          "page": 1,
+          "quote": "with effects lasting approximately 2 h after each application"
+        }
+      },
+      {
+        "assessment": "General condition",
+        "result": "Remained in good general condition while intermittently using naphazoline eye drops during working hours.",
+        "src": {
+          "page": 3,
+          "quote": "Currently, the patient intermittently uses naphazoline eye drops during working hours and remains in good general condition."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least four months postoperatively; subsequent duration not reported",
+      "src": {
+        "page": 3,
+        "quote": "Four months postoperatively, the eye symptoms had not significantly improved; therefore, naphazoline eye drops were introduced."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "Intermittently used naphazoline eye drops during working hours and remained in good general condition.",
+      "src": {
+        "page": 3,
+        "quote": "Currently, the patient intermittently uses naphazoline eye drops during working hours and remains in good general condition."
+      }
+    }
+  }
+}

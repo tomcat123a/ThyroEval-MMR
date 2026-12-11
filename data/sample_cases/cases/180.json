@@ -1,0 +1,649 @@
+{
+  "case_id": "180",
+  "metadata": {
+    "subtype": "PSCC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "76 years",
+    "sex": "female",
+    "licence": "Creative Commons Non Commercial CC BY-NC: This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "June 26, 2019",
+      "phase": "pre-treatment",
+      "event": "Presented to the Department of Endocrinology with a 1-month history of progressive neck pain exacerbated by swallowing and productive cough with yellow sputum.",
+      "src": {
+        "page": 2,
+        "quote": "A 76-year-old woman presented to the Department of Endocrinology, Peking University International Hospital on June 26, 2019 with a 1-month history of progressive neck pain that was exacerbated by swallowing and a productive cough with yellow sputum."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Thyroid function tests showed subclinical thyrotoxicosis; ultrasound disclosed a calcified solid nodule in the right thyroid lobe; the outpatient diagnosis was subacute thyroiditis.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid function tests revealed subclinical thyrotoxicosis. Ultrasound disclosed a solid nodule with calcification in the right thyroid lobe. Laboratory findings included neutrophilic leukocytosis and an elevated erythrocyte sedimentation rate. The patient’s condition was diagnosed as subacute thyroiditis"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial treatment",
+      "phase": "pre-treatment",
+      "event": "Treated with cefixime and ibuprofen; treatment response was poor.",
+      "src": {
+        "page": 1,
+        "quote": "The patient’s condition was diagnosed as subacute thyroiditis, and she was treated with cefixime and ibuprofen. However, her treatment response was poor."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "One month later",
+      "phase": "pre-treatment",
+      "event": "Repeat thyroid function tests and laboratory studies showed persistent thyrotoxicosis, increased leukocytosis and ESR, elevated neuron-specific enolase, and elevated CYFRA21-1; ultrasound showed diffuse thyroid disease and a hypoechoic calcified right-lobe nodule with cervical lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "One month later, repeat thyroid function tests disclosed the following findings ... The patient’s peripheral blood leukocyte count was 16.87 × 10⁹/L, and it increased to 22.46 × 10⁹/L ... The ESR was 86 mm/hour. ... Ultrasound revealed diffuse thyroid disease suggestive of subacute thyroiditis, and a 1.7 × 1.4 × 1.3 cm hypoechoic solid nodule with calcification was detected in the right thyroid lobe. Ultrasound also disclosed polyglangular lymphadenopathy"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After hospitalization",
+      "phase": "pre-treatment",
+      "event": "Prednisone was administered and tapered; neck pain resolved, but dysphagia, choking cough, dyspnea, and dysphonia developed.",
+      "src": {
+        "page": 3,
+        "quote": "She was hospitalized and treated with oral prednisone acetate 10 mg twice daily ... Prednisone was tapered to 10 mg daily on day 16 of hospitalization with the accompanying resolution of neck pain. Although neck pain did not recur, the patient experienced an insidious onset of dysphagia, choking cough, dyspnea, and dysphonia."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Chest radiography, CT of the chest and neck, stroboscopic laryngoscopy, and painless gastroscopy demonstrated airway deviation and stenosis, enlarged thyroid lobes extending into the anterior superior mediastinum, lymphadenopathy, limited right vocal-cord and arytenoid movement, vocal-cord closure, and stenotic esophageal entrance.",
+      "src": {
+        "page": 3,
+        "quote": "Chest radiography disclosed right-sided tracheal deviation ... Computed tomography of the chest and neck revealed bilateral enlargement of the thyroid lobes and isthmus extending inferiorly to the anterior superior mediastinum ... Other findings included tracheal stenosis and polyglangular lymphadenopathy ... Stroboscopic laryngoscopy disclosed limited movement of right vocal cord and arytenoid cartilage ... Both vocal cords were closed ... Painless gastroscopy revealed a stenotic esophageal entrance."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "August 15, 2019",
+      "phase": "intra-operative",
+      "event": "Partial thyroidectomy and tracheotomy were performed under extracorporeal membrane oxygenation to relieve tracheal and esophageal stenoses.",
+      "src": {
+        "page": 4,
+        "quote": "To relieve tracheal and esophageal stenoses, partial thyroidectomy and tracheotomy were performed under extracorporeal membrane oxygenation on August 15, 2019."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology and immunohistochemistry confirmed primary squamous cell carcinoma of the thyroid.",
+      "src": {
+        "page": 4,
+        "quote": "The histopathologic and immunohistochemical findings confirmed a final diagnosis of PSCC."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative course",
+      "phase": "post-treatment",
+      "event": "The tumor metastasized to the lungs, face, and anatomic sites; surgical-site infection and multiple organ failures developed, precluding antineoplastic therapy.",
+      "src": {
+        "page": 4,
+        "quote": "Unfortunately, the tumor gradually metastasized to the lungs, face, and other anatomic sites. Her course was further complicated by a surgical site infection and multiple organ failures that precluded antineoplastic therapy."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative day 23 (September 7, 2019)",
+      "phase": "post-treatment",
+      "event": "The wound infection progressed to sepsis, resulting in death.",
+      "src": {
+        "page": 4,
+        "quote": "The wound infection unfortunately progressed to sepsis that led to death on postoperative day 23 (September 7, 2019)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Diffuse thyroid disease suggestive of subacute thyroiditis; hypoechoic solid nodule with calcification in the right thyroid lobe, measuring 1.7 × 1.4 × 1.3 cm, with aspect ratio less than 1, smooth edge, and ring enhancement; polyglangular lymphadenopathy with cortical thickening involving bilateral cervical chains and the hilum.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound revealed diffuse thyroid disease suggestive of subacute thyroiditis, and a 1.7 × 1.4 × 1.3 cm hypoechoic solid nodule with calcification was detected in the right thyroid lobe. The lesion featured an aspect ratio smaller than 1, a smooth edge, and ring enhancement. Ultrasound also disclosed polyglangular lymphadenopathy with cortical thickening involving bilateral cervical chains and the hilum"
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Diffuse thyroid disease, possible subacute thyroiditis, and a hypoechoic solid nodule with annular calcification measuring approximately 1.7 × 1.4 × 1.3 cm; the lesion had an aspect ratio less than 1, a smooth edge, and ring enhancement.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1. (A) Diffuse thyroid disease (possible subacute thyroiditis) and a hypoechoic solid nodule with annular calcification in the right thyroid lobe. The lesion was approximately 1.7 × 1.4 × 1.3 cm in size with an aspect ratio of less than 1, a smooth edge, and ring enhancement (July 1, 2019)."
+      }
+    },
+    {
+      "modality": "Chest radiography",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Trachea",
+      "findings": "Tracheal stenosis and right-sided deviation.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 3. Chest radiography revealed tracheal stenosis and right-sided deviation."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest, neck, thyroid, lymph nodes",
+      "findings": "Bilateral enlargement of the thyroid lobes and isthmus extending inferiorly to the anterior superior mediastinum with heterogeneity and indistinct boundaries; tracheal stenosis; polyglangular lymphadenopathy involving bilateral supraclavicular nodes and the perithyroid and carotid spaces.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 4. Computed tomography of the chest and neck revealed bilateral enlargement of the thyroid lobes and isthmus extending to the anterior superior mediastinum with heterogeneity and indistinct boundaries. Other findings included tracheal stenosis and polyglangular lymphadenopathy involving the bilateral supraclavicular nodes and perithyroid and carotid spaces."
+      }
+    },
+    {
+      "modality": "Stroboscopic laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Larynx",
+      "findings": "Limited movement of the right vocal cord and arytenoid cartilage with normal left-sided function; both vocal cords were closed.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Stroboscopic laryngoscopy disclosed limited movement of right vocal cord and arytenoid cartilage with normal left-sided function. Both vocal cords were closed"
+      }
+    },
+    {
+      "modality": "Painless gastroscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Esophagus",
+      "findings": "Stenotic esophageal entrance.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 5. Painless gastroscopy disclosed a stenotic esophageal entrance."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Adenomatoid thyroid nodules were diagnosed by fine-needle aspiration cytology 2 years before the present illness.",
+      "src": {
+        "page": 3,
+        "quote": "Adenomatoid thyroid nodules were diagnosed via fine-needle aspiration cytology (FNAC) 2 years before the present illness"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration cytology disclosed adenomatoid nodules.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Fine-needle aspiration cytology of the thyroid nodules 2 years before the present illness disclosed adenomatoid nodules."
+      }
+    },
+    {
+      "specimen": "Postoperative thyroid lesion",
+      "method": "Postoperative histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 4 × 3 × 2.5 cm lesion with an eggshell-calcified nodule; poorly differentiated malignant tumor with features of squamous cell carcinoma, extensive necrosis with inflammatory reaction, and invasion of adjacent striated muscle, vasculature, and nerves.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The postoperative pathological examination disclosed a 4- × 3- × 2.5-cm³ lesion with an eggshell-calcified nodule. Histopathologic evaluation revealed a poorly differentiated malignant tumor with features of squamous cell carcinoma (SCC), extensive necrosis with inflammatory reaction, and invasion of adjacent striated muscle, vasculature, and nerves."
+      }
+    },
+    {
+      "specimen": "Postoperative thyroid lesion",
+      "method": "Histopathologic evaluation",
+      "examination_category": "Pathology",
+      "findings": "Poorly differentiated malignant tumor with features of squamous cell carcinoma, extensive necrosis with inflammatory reaction, and invasion of adjacent striated muscle, vasculature, and nerves.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 6. Histopathologic evaluation revealed a poorly differentiated malignant tumor with features of squamous cell carcinoma, extensive necrosis with inflammatory reaction, and invasion of adjacent striated muscle, vasculature, and nerves."
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemistry revealed the following findings: galectin-3 (+)"
+      }
+    },
+    {
+      "marker": "Cytokeratin 19 (CK19)",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 4,
+        "quote": "cytokeratin 19 (CK19; +)"
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 4,
+        "quote": "CD56 (−)"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "70% positive",
+      "src": {
+        "page": 4,
+        "quote": "Ki-67 (70% +)"
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 4,
+        "quote": "p53 (−)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "minority positive",
+      "src": {
+        "page": 4,
+        "quote": "TTF-1 (minority +)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin (TG)",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 4,
+        "quote": "TG (−)"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 4,
+        "quote": "calcitonin (−)"
+      }
+    },
+    {
+      "marker": "Synuclein",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 4,
+        "quote": "synuclein (−)"
+      }
+    },
+    {
+      "marker": "Chromogranin A (CGA)",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 4,
+        "quote": "CGA (−)"
+      }
+    },
+    {
+      "marker": "Pax8",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 4,
+        "quote": "Pax8 (+)"
+      }
+    },
+    {
+      "marker": "Vimentin",
+      "examination_category": "Pathology",
+      "result": "scattered positive",
+      "src": {
+        "page": 4,
+        "quote": "vimentin (scattered +)"
+      }
+    },
+    {
+      "test": "Thyrotropin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.04",
+      "unit": "μIU/mL",
+      "interpretation": "low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Pre-hospital thyroid function tests revealed a thyrotropin level of 0.04 μIU/mL"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "1.64",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "a free thyroxine level of 1.64 ng/dL"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and a normal free triiodothyronine level"
+      }
+    },
+    {
+      "test": "Peripheral blood leukocyte count",
+      "examination_category": "Laboratory Testing",
+      "value": "11.58 × 10^9/L",
+      "unit": "10^9/L",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The peripheral blood leukocyte count was 11.58 × 10⁹/L (78% neutrophils)."
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": "78%",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The peripheral blood leukocyte count was 11.58 × 10⁹/L (78% neutrophils)."
+      }
+    },
+    {
+      "test": "Erythrocyte sedimentation rate",
+      "examination_category": "Laboratory Testing",
+      "value": "95",
+      "unit": "mm/hour",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The erythrocyte sedimentation rate (ESR) was 95 mm/hour."
+      }
+    },
+    {
+      "test": "Thyrotropin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.02",
+      "unit": "μIU/mL",
+      "interpretation": "low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyrotropin, 0.02 μIU/mL (normal range, 0.27–4.2 μIU/mL)"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "35.0",
+      "unit": "pmol/L",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine, 35.0 pmol/L (normal range, 12–22 pmol/L)"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "5.3",
+      "unit": "pmol/L",
+      "interpretation": "within reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine, 5.3 pmol/L (normal range, 3.1–6.8 pmol/L)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "78.93",
+      "unit": "ng/mL",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin 78.93 ng/mL (normal range, 3.5–77 ng/mL)"
+      }
+    },
+    {
+      "test": "Thyroxine receptor antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "0.46",
+      "unit": "IU/L",
+      "interpretation": "within reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroxine receptor antibody, 0.46 IU/L (normal range, <1.75 IU/L)"
+      }
+    },
+    {
+      "test": "Peripheral blood leukocyte count",
+      "examination_category": "Laboratory Testing",
+      "value": "16.87 × 10^9/L",
+      "unit": "10^9/L",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s peripheral blood leukocyte count was 16.87 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Peripheral blood leukocyte count",
+      "examination_category": "Laboratory Testing",
+      "value": "22.46 × 10^9/L",
+      "unit": "10^9/L",
+      "interpretation": "increased; 86.9% neutrophils",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and it increased to 22.46 × 10⁹/L (86.9% neutrophils)."
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": "86.9%",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "22.46 × 10⁹/L (86.9% neutrophils)"
+      }
+    },
+    {
+      "test": "Erythrocyte sedimentation rate",
+      "examination_category": "Laboratory Testing",
+      "value": "86",
+      "unit": "mm/hour",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The ESR was 86 mm/hour."
+      }
+    },
+    {
+      "test": "Neuron-specific enolase",
+      "examination_category": "Laboratory Testing",
+      "value": "16.6",
+      "unit": "ng/mL",
+      "interpretation": "above the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The neuron-specific enolase level was 16.6 ng/mL (normal range, <16.3 ng/mL)."
+      }
+    },
+    {
+      "test": "CYFRA21-1",
+      "examination_category": "Laboratory Testing",
+      "value": "11.16",
+      "unit": "ng/mL",
+      "interpretation": "elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CYFRA21-1 level was 11.16 ng/mL (normal range, <3.3 ng/mL)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Antibiotic therapy",
+      "detail": "Cefixime administered orally.",
+      "dose_or_extent": "0.1 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "Treatment for the initial diagnosis of subacute thyroiditis.",
+      "src": {
+        "page": 2,
+        "quote": "Treatment was initiated with cefixime 0.1 mg taken orally twice daily"
+      }
+    },
+    {
+      "type": "Analgesic and anti-inflammatory therapy",
+      "detail": "Ibuprofen sustained-release capsules.",
+      "dose_or_extent": "300 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "Treatment for the initial diagnosis of subacute thyroiditis.",
+      "src": {
+        "page": 2,
+        "quote": "with ibuprofen 300 mg sustained-release capsules twice daily."
+      }
+    },
+    {
+      "type": "Corticosteroid therapy",
+      "detail": "Oral prednisone acetate followed by tapering.",
+      "dose_or_extent": "10 mg twice daily initially; tapered to 10 mg daily on hospital day 16",
+      "sessions": "not reported",
+      "rationale": "Treatment during hospitalization for the presumed thyroid inflammatory condition; neck pain resolved.",
+      "src": {
+        "page": 3,
+        "quote": "She was hospitalized and treated with oral prednisone acetate 10 mg twice daily ... Prednisone was tapered to 10 mg daily on day 16 of hospitalization with the accompanying resolution of neck pain."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Partial thyroidectomy and tracheotomy performed under extracorporeal membrane oxygenation.",
+      "dose_or_extent": "Partial thyroidectomy; tracheotomy",
+      "sessions": "One operative intervention",
+      "rationale": "To relieve tracheal and esophageal stenoses.",
+      "src": {
+        "page": 4,
+        "quote": "To relieve tracheal and esophageal stenoses, partial thyroidectomy and tracheotomy were performed under extracorporeal membrane oxygenation on August 15, 2019."
+      }
+    },
+    {
+      "type": "Antineoplastic therapy",
+      "detail": "No antineoplastic therapy was administered.",
+      "dose_or_extent": "not applicable",
+      "sessions": "not applicable",
+      "rationale": "Multiple organ failures precluded antineoplastic therapy.",
+      "src": {
+        "page": 4,
+        "quote": "Her course was further complicated by a surgical site infection and multiple organ failures that precluded antineoplastic therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neck pain",
+        "result": "Resolved after prednisone treatment and did not recur.",
+        "src": {
+          "page": 3,
+          "quote": "Prednisone was tapered to 10 mg daily on day 16 of hospitalization with the accompanying resolution of neck pain. Although neck pain did not recur"
+        }
+      },
+      {
+        "assessment": "Tumor progression",
+        "result": "The tumor gradually metastasized to the lungs, face, and other anatomic sites.",
+        "src": {
+          "page": 4,
+          "quote": "Unfortunately, the tumor gradually metastasized to the lungs, face, and other anatomic sites."
+        }
+      },
+      {
+        "assessment": "Postoperative complications",
+        "result": "Surgical-site infection and multiple organ failures developed; the infection progressed to sepsis.",
+        "src": {
+          "page": 4,
+          "quote": "Her course was further complicated by a surgical site infection and multiple organ failures ... The wound infection unfortunately progressed to sepsis"
+        }
+      },
+      {
+        "assessment": "Vital status",
+        "result": "Death on postoperative day 23, September 7, 2019.",
+        "src": {
+          "page": 4,
+          "quote": "that led to death on postoperative day 23 (September 7, 2019)."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "23 postoperative days",
+      "src": {
+        "page": 4,
+        "quote": "death on postoperative day 23 (September 7, 2019)"
+      }
+    },
+    "adverse_events": {
+      "value": "Surgical-site infection, multiple organ failures, sepsis, and death.",
+      "src": {
+        "page": 4,
+        "quote": "Her course was further complicated by a surgical site infection and multiple organ failures ... The wound infection unfortunately progressed to sepsis that led to death"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

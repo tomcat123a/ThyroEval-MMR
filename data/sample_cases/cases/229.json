@@ -1,0 +1,451 @@
+{
+  "case_id": "229",
+  "metadata": {
+    "subtype": "PTC",
+    "year": 2019,
+    "country": "not reported",
+    "age": "20 years",
+    "sex": "Male",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with a left thyroid nodule; ultrasound and FNA performed.",
+      "src": {
+        "page": 2,
+        "quote": "presented to his primary care physician with a left-sided thyroid nodule. Ultrasound showed a 3.2 × 1.9 × 2.7 cm heterogeneous nodule in the left thyroid lobe without calcifications or increased vascularity (Fig. 1A). Fine needle aspiration (FNA) yielded a mixture of spindle cells and epithelioid histiocytes classified as benign and suggestive of granulomatous inflammation."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "6-month follow-up",
+      "phase": "pre-treatment",
+      "event": "Nodule enlarged to 3.9 cm, prompting surgical referral; repeat FNA was atypical and preoperative MRI was obtained.",
+      "src": {
+        "page": 2,
+        "quote": "A 6-month follow-up ultrasound revealed growth of the nodule to 3.9 cm in its largest dimension, prompting surgical referral."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial operation",
+      "phase": "intra-operative",
+      "event": "Diagnostic left hemithyroidectomy; pathology demonstrated PTC with desmoid-type fibromatosis and a positive margin for the fibromatosis-like component.",
+      "src": {
+        "page": 2,
+        "quote": "Pathology demonstrated a 4.2 cm tumor with desmoid-type fibromatosis and PTC comprising <10% of the tumor (described in detail below). The stromal component extended outside the thyroid into adjacent skeletal muscle. Surgical margin was positive for the fibromatosis-like component."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Subsequent to left hemithyroidectomy",
+      "phase": "post-treatment",
+      "event": "Completion thyroidectomy; right thyroid lobe showed no malignancy or fibromatosis.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent completion thyroidectomy. Histopathology of the right thyroid lobe revealed no malignancy or fibromatosis."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "3 months after completion thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Neck CT for persistent neck firmness showed postoperative changes without recurrent tumor.",
+      "src": {
+        "page": 2,
+        "quote": "a neck CT was performed 3 months after completion thyroidectomy, revealing a 2 cm fluid accumulation in the left surgical bed as well as obscuration of adjacent fat planes, consistent with postoperative changes (Fig. 1C). There was no evidence of recurrent tumor."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "16 months after the initial operation",
+      "phase": "post-treatment",
+      "event": "Returned after being lost to follow-up; MRI showed a 10.5 cm left thyroid bed tumor, and core and open excisional biopsies showed recurrent desmoid-type fibromatosis without PTC.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was scheduled for neck MRI but was lost for follow up. He returned 16 months after the initial operation with a palpable mass in his left neck and an MRI revealing a 10.5 cm tumor in the left thyroid bed (Fig. 1D). Core biopsy and open excisional biopsy revealed desmoid-type fibromatosis without recurrent PTC."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After multidisciplinary evaluation",
+      "phase": "post-treatment",
+      "event": "Doxorubicin treatment initiated for recurrent desmoid-type fibromatosis.",
+      "src": {
+        "page": 2,
+        "quote": "After multidisciplinary evaluation, the patient is undergoing treatment with doxorubicin for his recurrent desmoid-type fibromatosis"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After two cycles of doxorubicin",
+      "phase": "post-treatment",
+      "event": "MRI showed no further significant tumor growth; no airway symptoms and normal spirometry.",
+      "src": {
+        "page": 2,
+        "quote": "After two cycles of doxorubicin treatment, a neck MRI showed that no further significant growth of the tumor had occurred. The trachea remained deviated to the right but there was no tracheal compression. The patient had no airway symptoms and a spirometry was within normal limits."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Heterogeneous 3.2 × 1.9 × 2.7 cm nodule without calcifications or increased vascularity.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound showed a 3.2 × 1.9 × 2.7 cm heterogeneous nodule in the left thyroid lobe without calcifications or increased vascularity (Fig. 1A)."
+      }
+    },
+    {
+      "modality": "Neck ultrasound, Fig. 1A",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Heterogeneous 3.2 × 2.7 × 1.9 cm nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. (A) Neck ultrasound revealing a 3.2 × 2.7 × 1.9 cm heterogenous nodule in the left thyroid lobe."
+      }
+    },
+    {
+      "modality": "Follow-up ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid nodule",
+      "findings": "At 6 months, growth to 3.9 cm in largest dimension.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A 6-month follow-up ultrasound revealed growth of the nodule to 3.9 cm in its largest dimension"
+      }
+    },
+    {
+      "modality": "Neck MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Thyroid and adjacent structures",
+      "findings": "Left thyroid nodule without obliterated tissue planes or invasion of adjacent structures; right thyroid lobe appeared normal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "preoperative neck MRI was performed, confirming left-sided thyroid nodule but no obliterated tissue planes or invasion into adjacent structures (Fig. 1B). The right thyroid lobe appeared normal."
+      }
+    },
+    {
+      "modality": "Neck MRI, Fig. 1B",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left thyroid and surrounding tissues",
+      "findings": "No evidence of invasion into surrounding tissues before left hemithyroidectomy.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "(B) Neck MRI performed before left hemithyroidectomy showing no evidence of invasion of the left thyroid tumor into surrounding tissues."
+      }
+    },
+    {
+      "modality": "Neck CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Left surgical bed",
+      "findings": "At 3 months after completion thyroidectomy, 2 cm fluid accumulation and obscuration of adjacent fat planes; no evidence of recurrent tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a neck CT was performed 3 months after completion thyroidectomy, revealing a 2 cm fluid accumulation in the left surgical bed as well as obscuration of adjacent fat planes, consistent with postoperative changes (Fig. 1C). There was no evidence of recurrent tumor."
+      }
+    },
+    {
+      "modality": "Neck CT, Fig. 1C",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Left thyroid bed",
+      "findings": "2 cm fluid accumulation without evidence of tumor recurrence, 3 months after completion thyroidectomy.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "(C) Neck CT performed 3 months after completion thyroidectomy revealing a 2 cm fluid accumulation in the left thyroid bed (arrow) but no evidence of tumor recurrence."
+      }
+    },
+    {
+      "modality": "Neck MRI, Fig. 1D",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Left thyroid bed",
+      "findings": "10.5 cm tumor 16 months after initial left hemithyroidectomy.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "(D) Neck MRI revealing a 10.5 cm tumor in the left thyroid bed 16 months after the initial left hemithyroidectomy."
+      }
+    },
+    {
+      "modality": "Neck MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Left thyroid bed and trachea",
+      "findings": "After two doxorubicin cycles, no further significant tumor growth; persistent rightward tracheal deviation without compression.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After two cycles of doxorubicin treatment, a neck MRI showed that no further significant growth of the tumor had occurred. The trachea remained deviated to the right but there was no tracheal compression."
+      }
+    },
+    {
+      "modality": "Spirometry",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Respiratory system",
+      "findings": "Within normal limits.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient had no airway symptoms and a spirometry was within normal limits."
+      }
+    },
+    {
+      "specimen": "Initial FNA of left thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Mixture of spindle cells and epithelioid histiocytes; classified as benign, suggestive of granulomatous inflammation.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration (FNA) yielded a mixture of spindle cells and epithelioid histiocytes classified as benign and suggestive of granulomatous inflammation."
+      }
+    },
+    {
+      "specimen": "Repeat FNA of left thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Hypocellular specimen with mildly atypical spindle and epithelioid cells; classified as atypical, with a spindle cell neoplasm not excluded.",
+      "src": {
+        "page": 2,
+        "quote": "Repeat FNA yielded a hypocellular specimen with mildly atypical spindle and epithelioid cells classified as “atypical – a spindle cell neoplasm cannot be excluded.”"
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe",
+      "method": "Gross examination and microscopy",
+      "examination_category": "Pathology",
+      "findings": "Circumscribed yellow-to-white 4.2 × 3.9 × 3.1 cm fibrotic nodule with focal hemorrhage. More than 90% stromal fibroblastic/myofibroblastic proliferation consistent with desmoid-type fibromatosis; stromal component extended outside the thyroid into adjacent skeletal muscle and reached the inked surgical margin. PTC comprised less than 10%, was confined to the thyroid, and had negative surgical margins. Epithelial nuclear enlargement, elongation, grooves, irregular contours and chromatin pallor. No metastatic lymph nodes identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On gross examination, cut section of the left thyroid lobe showed a circumscribed yellow to white 4.2 × 3.9 × 3.1 cm fibrotic nodule with areas of focal hemorrhage (Fig. 2A). Microscopically, the tumor had two components. The stromal component comprised >90% of the lesion and consisted of fibroblastic/myofibroblastic proliferation, consistent with desmoid-type fibromatosis (Fig. 2B and C). The stromal component extended outside the thyroid with microscopic infiltration into adjacent skeletal muscle (Fig. 2D) and was present at the inked surgical margin. The PTC comprised <10% of the tumor and was confined to the thyroid with negative surgical margins (Fig. 2E). The epithelial component demonstrated characteristic cytological features of PTC, including nuclear enlargement, elongation, grooves, irregular contours, and chromatin pallor (Fig. 2F). No metastatic lymph nodes were identified."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobectomy, Fig. 2",
+      "method": "Macroscopic examination and hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Whorled fibrotic nodule with uninvolved thyroid parenchyma. Stromal component over 90%; extrathyroidal tumor infiltrating skeletal muscle with atrophic skeletal muscle fibers. PTC epithelial component with nuclear enlargement, nuclear irregularity and chromatin pallor.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2. Macroscopic and microscopic findings from left thyroid lobectomy. (A) Cut sections of thyroid demonstrating a whorled fibrotic nodule. The arrowhead shows thyroid parenchyma uninvolved by tumor. (B) Low-magnification (40×) image of interface between the tumor and adjacent thyroid parenchyma (lower right corner of panel). (C) Stromal component comprising over 90% of the tumor (100× magnification). (D) Extrathyroidal portion of tumor (lower right corner of panel) infiltrating skeletal muscle (arrow). Atrophic skeletal muscle fibers are present (arrowhead) (100× magnification). (E) Epithelial component (PTC) of the tumor and its relationship to the stromal component (100× magnification). (F) High-magnification (400×) of the PTC component of the tumor. Note the nuclear enlargement, nuclear irregularity, and chromatin pallor. Panels B–F stained with hematoxylin & eosin."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe following completion thyroidectomy",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "No malignancy or fibromatosis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology of the right thyroid lobe revealed no malignancy or fibromatosis."
+      }
+    },
+    {
+      "specimen": "Recurrent left thyroid bed mass",
+      "method": "Core biopsy and open excisional biopsy",
+      "examination_category": "Pathology",
+      "findings": "Desmoid-type fibromatosis without recurrent PTC.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Core biopsy and open excisional biopsy revealed desmoid-type fibromatosis without recurrent PTC."
+      }
+    },
+    {
+      "marker": "β-catenin",
+      "examination_category": "Pathology",
+      "result": "Aberrant nuclear staining in stromal cells; membranous staining without aberrant nuclear expression in the epithelial component.",
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3. Immunohistochemical staining from the left thyroid tumor. (A) Beta-catenin immunostain, showing aberrant nuclear staining (arrow) in many of the stromal cells (200× magnification). (B) Beta-catenin immunostain, showing aberrant nuclear staining in the stromal cells (arrow). The epithelial (papillary carcinoma) component of the tumor shows membranous staining for beta-catenin without aberrant nuclear localization of the protein (400× magnification)."
+      }
+    },
+    {
+      "marker": "Smooth muscle actin and desmin",
+      "examination_category": "Pathology",
+      "result": "Positive in stromal cells.",
+      "src": {
+        "page": 3,
+        "quote": "Stromal cells were positive for smooth muscle actin (Fig. 3C) and desmin (not shown)."
+      }
+    },
+    {
+      "marker": "TTF-1, PAX-8 and cytokeratin",
+      "examination_category": "Pathology",
+      "result": "Positive in PTC; TTF-1 and PAX-8 nuclear positivity.",
+      "src": {
+        "page": 3,
+        "quote": "In the PTC, the nuclei were positive for TTF-1 (Fig. 3D), PAX-8, and cytokeratin (not shown)."
+      }
+    },
+    {
+      "marker": "Calcitonin, smooth muscle actin, desmin, S100, estrogen and androgen receptors",
+      "examination_category": "Pathology",
+      "result": "Negative in PTC.",
+      "src": {
+        "page": 3,
+        "quote": "The PTC was negative for calcitonin, smooth muscle actin, desmin, S100, estrogen, and androgen receptors."
+      }
+    },
+    {
+      "marker": "Cytokeratin (AE1/AE3, Cam 5.2), S100, TTF-1, PAX-8, estrogen and androgen receptors",
+      "examination_category": "Pathology",
+      "result": "Negative in stromal component.",
+      "src": {
+        "page": 3,
+        "quote": "The stromal component was negative for cytokeratin (AE1/AE3, Cam 5.2), S100, TTF1, PAX-8, estrogen and androgen receptors."
+      }
+    },
+    {
+      "marker": "BRAF V600E, monoclonal antibody VE1",
+      "examination_category": "Pathology",
+      "result": "Negative in both epithelial and stromal components.",
+      "src": {
+        "page": 3,
+        "quote": "A monoclonal antibody (VE1) for the BRAF V600E mutation was negative in the epithelial and stromal components of the tumor."
+      }
+    },
+    {
+      "test": "APC gene mutation testing",
+      "examination_category": "Other",
+      "result": "Not performed in the patient.",
+      "src": {
+        "page": 3,
+        "quote": "the patient and family members have not been tested for APC gene mutations."
+      }
+    },
+    {
+      "test": "Thyroid biochemical assessment",
+      "examination_category": "Laboratory Testing",
+      "value": "Biochemically euthyroid",
+      "unit": "not reported",
+      "interpretation": "Euthyroid",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "He was clinically and biochemically euthyroid."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Diagnostic left hemithyroidectomy",
+      "dose_or_extent": "Left thyroid lobe; no residual gross disease at completion.",
+      "sessions": "not reported",
+      "rationale": "Atypical repeat FNA and worrisome physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "Repeat FNA yielded a hypocellular specimen with mildly atypical spindle and epithelioid cells classified as “atypical – a spindle cell neoplasm cannot be excluded.” The patient was recommended a diagnostic left hemithyroidectomy. Because of the worrisome physical examination, preoperative neck MRI was performed"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Completion thyroidectomy",
+      "dose_or_extent": "Right thyroid lobe",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent completion thyroidectomy. Histopathology of the right thyroid lobe revealed no malignancy or fibromatosis."
+      }
+    },
+    {
+      "type": "Management decision",
+      "detail": "Avoided reoperation for the positive margin and aggressive surgery for local recurrence.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Followed contemporary recommendations to avoid aggressive surgery to achieve negative margins, particularly when surgery could cause unnecessary functional loss.",
+      "src": {
+        "page": 4,
+        "quote": "These observations have led to recommendations to avoid aggressive surgery to achieve negative margins, particularly if surgery could result in unnecessary functional loss [8–11]. Additionally, surgical trauma may in itself stimulate growth of DTF [8]. In our patient, the decisions to avoid reoperation for positive margin and aggressive surgery for local recurrence reflected these recommendations [8–11]."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Doxorubicin for recurrent desmoid-type fibromatosis following multidisciplinary evaluation.",
+      "dose_or_extent": "not reported",
+      "sessions": "Two cycles completed at reported MRI assessment; treatment ongoing.",
+      "rationale": "Treatment of recurrent desmoid-type fibromatosis in line with recent literature recommendations.",
+      "src": {
+        "page": 2,
+        "quote": "After multidisciplinary evaluation, the patient is undergoing treatment with doxorubicin for his recurrent desmoid-type fibromatosis in line with recent recommendations in the literature [8–11]. After two cycles of doxorubicin treatment, a neck MRI showed that no further significant growth of the tumor had occurred."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Recovery after completion thyroidectomy",
+        "result": "Uneventful recovery; doing well at 3 and 6 months postoperatively with a well-healed neck incision.",
+        "src": {
+          "page": 2,
+          "quote": "The patient had an uneventful recovery after completion thyroidectomy and was doing well 3 and 6 months postoperatively with well-healed neck incision."
+        }
+      },
+      {
+        "assessment": "Recurrence at 16 months after initial surgery",
+        "result": "10.5 cm left thyroid bed mass; biopsies demonstrated desmoid-type fibromatosis without recurrent PTC.",
+        "src": {
+          "page": 2,
+          "quote": "He returned 16 months after the initial operation with a palpable mass in his left neck and an MRI revealing a 10.5 cm tumor in the left thyroid bed (Fig. 1D). Core biopsy and open excisional biopsy revealed desmoid-type fibromatosis without recurrent PTC."
+        }
+      },
+      {
+        "assessment": "Response after two cycles of doxorubicin",
+        "result": "No further significant tumor growth. Persistent rightward tracheal deviation without compression, no airway symptoms, and normal spirometry.",
+        "src": {
+          "page": 2,
+          "quote": "After two cycles of doxorubicin treatment, a neck MRI showed that no further significant growth of the tumor had occurred. The trachea remained deviated to the right but there was no tracheal compression. The patient had no airway symptoms and a spirometry was within normal limits."
+        }
+      },
+      {
+        "assessment": "Long-term outcome",
+        "result": "Not established because treatment for recurrent DTF was ongoing.",
+        "src": {
+          "page": 4,
+          "quote": "Although the patient is still undergoing treatment for his recurrent DTF, precluding statement about the long-term outcome"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Recurrence documented 16 months after initial operation, with additional assessment after two cycles of doxorubicin; total follow-up duration not specified.",
+      "src": {
+        "page": 2,
+        "quote": "He returned 16 months after the initial operation with a palpable mass in his left neck"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "Lost to follow-up after MRI surveillance was scheduled.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was scheduled for neck MRI but was lost for follow up."
+      }
+    }
+  }
+}

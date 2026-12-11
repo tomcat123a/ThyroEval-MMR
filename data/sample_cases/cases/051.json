@@ -1,0 +1,345 @@
+{
+  "case_id": "051",
+  "metadata": {
+    "subtype": "MTC,PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 58,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Yearly routine follow-up investigation",
+      "phase": "pre-treatment",
+      "event": "Referral for evaluation of known asymptomatic thyroid nodules.",
+      "src": {
+        "page": 2,
+        "quote": "A 58-year-old female with known asymptomatic thyroid nodules was referred for a yearly routine follow-up investigation."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound, technetium-99m pertechnetate scintigraphy, FNA of the right-sided nodule, and laboratory testing were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound revealed ... European Thyroid Imaging and Reporting Data System (EU-TIRADS) 3 ... and ... EU-TIRADS 4 ... Fine-needle aspiration (FNA) of the right-sided nodule revealed a follicular neoplasia (Bethesda IV) ... Laboratory values determined on the basis of the suspicion of MTC showed highly elevated levels of calcitonin ... and carcinoembryonic antigen."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After detailed explanatory discussion",
+      "phase": "pre-treatment",
+      "event": "The patient underwent total thyroidectomy with central and lateral lymph node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "Due to the high suspicion of MTC and highly elevated levels of calcitonin, after a detailed explanatory discussion, the patient underwent total thyroidectomy with central (level VI) and lateral (level II–IV) lymph node dissection."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative histological examination",
+      "phase": "post-treatment",
+      "event": "Histology confirmed medullary thyroid carcinoma in the right lobe and incidental papillary thyroid carcinoma in the left lobe with central cervical lymph node metastasis.",
+      "src": {
+        "page": 1,
+        "quote": "Histopathological workup confirmed the suspected diagnosis but also described an incidental PTC in the contralateral lobe with lymph node metastasis in the central compartment."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Fifty-two days after surgery",
+      "phase": "post-treatment",
+      "event": "A 131-I scintigraphy was conducted after oral administration of 3000 MBq 131-I.",
+      "src": {
+        "page": 2,
+        "quote": "Fifty-two days after surgery, a 131-I scintigraphy was conducted."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Two months after surgery",
+      "phase": "post-treatment",
+      "event": "Calcitonin and CEA were normalized.",
+      "src": {
+        "page": 2,
+        "quote": "Two months later, both calcitonin (0.33 pmol/L) and CEA (0.8 ng/mL) were normalized."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Thyroid gland of normal size with a progressive isoechoic nodule measuring 18 mm × 17 mm × 14 mm in the right central lobe, classified EU-TIRADS 3, and a small hypoechoic ventrobasal nodule measuring 7 mm × 6 mm × 6 mm in the left lobe, classified EU-TIRADS 4.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound revealed a thyroid gland of normal size with a progressive isosense nodule of 18 mm × 17 mm × 14 mm in the right central lobe, European Thyroid Imaging and Reporting Data System (EU-TIRADS 3), and a small hypoechoic ventrobasal nodule of 7 mm×6 mm×6 mm in the left lobe, EU-TIRADS 4"
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, thorax, and abdomen",
+      "findings": "No evidence of conspicuous cervical lymph nodes or distant metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A preoperative computed tomography scan of the neck, thorax, and abdomen did not show evidence of conspicuous cervical lymph nodes or distant metastases."
+      }
+    },
+    {
+      "modality": "Technetium-99m pertechnetate scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Uptake was 2.12% and was described as normal and homogeneous.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "According to 55 MBq Tc99m pertechnetate scintigraphy ... the uptake of 2.12% was normal and homogeneous."
+      }
+    },
+    {
+      "modality": "131-I scintigraphy, whole-body and static neck/upper mediastinum views",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid lodge and whole body",
+      "findings": "Tracer accumulation in the thyroid lodge as an indicator of postoperative thyroid remnants; no extrathyroidal tracer accumulation was seen.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Whole-body scans 72 h after oral administration of 3000 MBq 131-I. From the anterior (A) and posterior (B) as well as the static view of the neck and upper mediastinum (C) showing tracer accumulation in the thyroid lodge as an indicator of postoperative thyroid remnants. No extrathyroidal tracer accumulation is seen."
+      }
+    },
+    {
+      "specimen": "Right-sided thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Follicular neoplasia, Bethesda IV, consistent with medullary thyroid carcinoma in the context of immunohistochemistry.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) of the right-sided nodule revealed a follicular neoplasia (Bethesda IV), which was consistent with MTC on the basis of calcitonin in immunohistochemistry."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe tumor",
+      "method": "Histological examination with H&E staining",
+      "examination_category": "Pathology",
+      "findings": "Medullary thyroid carcinoma measuring 20 mm; moderately positive for transcription factor 1 (TTF-1), predominantly negative for paired-box protein 8 (PAX-8), with follicles showing thyrocytes with clearly positive signals for nuclear PAX-8 and cytoplasmic chromogranin A, cytoplasmic co-expression of CK7, and positive reaction for oncoptrotein cyclin D1.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histological examination revealed a tumor (with a maximum diameter of 20 mm) in the right thyroid lobe (moderately positive for transcription factor 1 [TTF-1] and a predominantly negative for paired-box protein 8 [PAX-8]). Included follicles showed thyrocytes with clearly positive signals for nuclear PAX-8 and cytoplasmic chromogranin A, a cytoplasmic co-expression of the epithelial intermediate filament CK7, and positive reaction for the oncoprotein cyclin D1."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe tumor",
+      "method": "Histological examination with H&E staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma measuring 11 mm without infiltration of the capsular boundary or parathyroid tissue.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Surprisingly, a PTC of 11 mm without infiltration of the capsular boundary or the parathyroid tissue was detected in the left thyroid lobe (Figure 3)."
+      }
+    },
+    {
+      "specimen": "Resected lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "One 5-mm lymph node metastasis of the PTC was found in the resected lymph nodes, without infiltration of perinodal tissue, in level VI or the central compartment.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In the resected lymph nodes, one 5-mm lymph node metastasis of the PTC (pT1b and pN1a) without infiltration of the perinodal tissue was found in level VI or the central compartment I according to Dralle [17]."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive in the medullary thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: Staining of the right-sided medullary thyroid carcinoma ... (E) high-power (100x) calcitonin stain"
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Pathology",
+      "result": "Positive in the medullary thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: Staining of the right-sided medullary thyroid carcinoma ... (C) high-power (100x) CEA stain"
+      }
+    },
+    {
+      "marker": "Chromogranin A",
+      "examination_category": "Pathology",
+      "result": "Positive in the medullary thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: Staining of the right-sided medullary thyroid carcinoma ... (D) high-power (100x) chromogranin A stain"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in the medullary thyroid carcinoma",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: Staining of the right-sided medullary thyroid carcinoma ... (F) high-power (100x) TTF-1 stain"
+      }
+    },
+    {
+      "test": "BRAF gene sequencing",
+      "examination_category": "Other",
+      "result": "Activating BRAF V600E mutation detected; KRAS, NRAS, and RET were wild type.",
+      "src": {
+        "page": 2,
+        "quote": "Genetic workup via parallel sequencing revealed an activating mutation in the BRAF gene (V600E), whereas other genes (KRAS, NRAS, and RET) showed the unmutated wild type."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 537.3,
+      "unit": "pmol/L",
+      "interpretation": "Highly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory values determined on the basis of the suspicion of MTC showed highly elevated levels of calcitonin (537.3 pmol/L, normal range ≤ 1.72 pmol/L)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": 31.1,
+      "unit": "ng/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and carcinoembryonic antigen (CEA) (31 ng/mL, normal range ≤ 2.5 ng/mL)"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": ">100",
+      "unit": "µU/mL",
+      "interpretation": "Elevated; indicates biochemically overt hypothyroidism",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH > 100 µU/mL, normal range 0.27–4.20 µIU/mL) 2 months after surgery."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 0.33,
+      "unit": "pmol/L",
+      "interpretation": "Normalized",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Two months later, both calcitonin (0.33 pmol/L) ... were normalized."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.8,
+      "unit": "ng/mL",
+      "interpretation": "Normalized",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Two months later, both calcitonin (0.33 pmol/L) and CEA (0.8 ng/mL) were normalized."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central and lateral lymph node dissection",
+      "dose_or_extent": "Central level VI and lateral levels II–IV lymph node dissection",
+      "sessions": "1",
+      "rationale": "High suspicion of medullary thyroid carcinoma and highly elevated calcitonin levels",
+      "src": {
+        "page": 2,
+        "quote": "Due to the high suspicion of MTC and highly elevated levels of calcitonin ... the patient underwent total thyroidectomy with central (level VI) and lateral (level II–IV) lymph node dissection."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Oral administration of iodine-131 followed by scintigraphic assessment",
+      "dose_or_extent": "3000 MBq 131-I",
+      "sessions": "1",
+      "rationale": "Postoperative radioiodine therapy was performed; the article reports thyroid-remnant tracer accumulation without extrathyroidal accumulation.",
+      "src": {
+        "page": 2,
+        "quote": "Accordingly, adioiodine therapy was performed by oral application of 3,000 MBq iodine131 in a state of biochemical overt hypothyroidism."
+      }
+    },
+    {
+      "type": "not reported",
+      "detail": "No separate thyroid hormone replacement intervention was reported; TSH >100 µIU/mL was reported in the context of biochemically overt hypothyroidism before radioiodine therapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Accordingly, radioiodine therapy was performed by oral application of 3,000 MBq iodine131 in a state of biochemically overt hypothyroidism (i.e., thyroid-stimulating hormone [TSH] > 100 µIU/mL, normal range 0.27–4.20 µIU/mL) 2 months after surgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative clinical course",
+        "result": "No complications were observed; discharged on the third postoperative day.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, no complications were observed, and the patient was discharged on the third postoperative day."
+        }
+      },
+      {
+        "assessment": "131-I scintigraphy 72 hours after administration",
+        "result": "Tracer accumulation in the thyroid lodge indicating postoperative thyroid remnants; no extrathyroidal tracer accumulation.",
+        "src": {
+          "page": 4,
+          "quote": "showing tracer accumulation in the thyroid lodge as an indicator of postoperative thyroid remnants. No extrathyroidal tracer accumulation is seen."
+        }
+      },
+      {
+        "assessment": "Calcitonin two months after surgery",
+        "result": "0.33 pmol/L, normalized.",
+        "src": {
+          "page": 2,
+          "quote": "Two months later, both calcitonin (0.33 pmol/L) ... were normalized."
+        }
+      },
+      {
+        "assessment": "CEA two months after surgery",
+        "result": "0.8 ng/mL, normalized.",
+        "src": {
+          "page": 2,
+          "quote": "Two months later, both calcitonin (0.33 pmol/L) and CEA (0.8 ng/mL) were normalized."
+        }
+      }
+    ],
+    "follow_up_duration": "Two months after surgery",
+    "adverse_events": "No complications were observed postoperatively.",
+    "adherence_tolerability": "not reported"
+  }
+}

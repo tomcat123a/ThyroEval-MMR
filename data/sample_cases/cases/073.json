@@ -1,0 +1,505 @@
+{
+  "case_id": "073",
+  "metadata": {
+    "subtype": "FTC,MTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "69 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Referred to hospital with a right thyroid lobe mass and mediastinal mass.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was a 69-year-old male, referred to our hospital with a right lobe thyroid mass and mediastinal mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography and CT demonstrated right thyroid and superior mediastinal tumors; FNA cytology of the right thyroid lobe tumor revealed medullary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) scan showed an 11-mm solid tumor with internal calcification in the right thyroid lobe and a 40-mm solid tumor with contrast enhancement in the superior mediastinum, without evidence of distant metastasis (Fig. 1). Fine-needle aspiration (FNA) cytology of the right thyroid lobe nodule showed ... leading to the diagnosis of medullary thyroid carcinoma (MTC)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial surgery",
+      "phase": "intra-operative",
+      "event": "Right lobe thyroidectomy with central node dissection was initiated; intraoperative biopsy of the upper mediastinal mass confirmed malignancy, leading to total thyroidectomy and open mediastinal tumor resection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient initially underwent right lobe thyroidectomy with central node dissection, but intraoperative biopsy of the upper mediastinal mass confirmed the presence of malignancy. Therefore, total thyroidectomy and open mediastinal tumor resection were performed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "The right thyroid lobe tumor and pretracheal lymph node showed mixed medullary and follicular carcinoma components; the mediastinal lymph node showed only medullary carcinoma components.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor in the right thyroid lobe and the pretracheal lymph node showed a mixture of medullary and follicular carcinoma components, diagnosed as MMFCC. The mediastinal lymph node exhibited only medullary carcinoma components."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "11 months postoperatively",
+      "phase": "post-treatment",
+      "event": "CT showed recurrence or enlargement of right cervical and upper mediastinal lymph nodes; FNA cytology of the right cervical lymph node confirmed medullary carcinoma metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "At 11 months postoperatively, CT scans revealed enlargement of the right cervical and upper mediastinal lymph nodes (Fig. 5a, b). FNA cytology of the right cervical lymph node confirmed metastasis of the MTC."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "15 months postoperatively",
+      "phase": "post-treatment",
+      "event": "Selpercatinib was initiated at 320 mg/day.",
+      "src": {
+        "page": 4,
+        "quote": "At 15 months postoperatively, treatment with selpercatinib at a dose of 320 mg/day was initiated."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "5 days after selpercatinib initiation",
+      "phase": "post-treatment",
+      "event": "Aspartate aminotransferase increased to grade 3, leading to temporary discontinuation and subsequent resumption at 160 mg/day.",
+      "src": {
+        "page": 4,
+        "quote": "However, after 5 days, aspartate aminotransferase (AST) increased (grade 3, Common Terminology Criteria for Adverse Events version 5.0) was observed, which led to temporary discontinuation and subsequent resumption at a reduced dose of 160 mg/day."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After selpercatinib dose reduction",
+      "phase": "post-treatment",
+      "event": "AST increased again to grade 3 and arthralgia grade 1 developed; selpercatinib was further reduced to 80 mg/day and prednisolone 60 mg/day was initiated.",
+      "src": {
+        "page": 4,
+        "quote": "Because of the recurrence of AST increased (grade3) and development of arthralgia (grade1), the dose was further reduced to 80 mg/day, and prednisolone at 60 mg/day was initiated to consider the possibility of hypersensitivity reaction."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "9 weeks after selpercatinib initiation",
+      "phase": "post-treatment",
+      "event": "Both cervical and mediastinal lymph nodes showed reduction in size, indicating a partial response.",
+      "src": {
+        "page": 4,
+        "quote": "At 9 weeks after initiation, both the cervical and mediastinal lymph nodes showed a reduction in size, indicating a partial response."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "18 weeks after selpercatinib initiation",
+      "phase": "post-treatment",
+      "event": "Bacterial pneumonia developed; selpercatinib was discontinued for 4 weeks and then resumed.",
+      "src": {
+        "page": 4,
+        "quote": "After 18 weeks of treatment, the patient developed bacterial pneumonia and discontinued selpercatinib for 4 weeks, after which it was resumed."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "33 weeks after selpercatinib initiation",
+      "phase": "post-treatment",
+      "event": "The partial response was maintained.",
+      "src": {
+        "page": 4,
+        "quote": "which was maintained at 33 weeks after initiation (Fig. 5c, d)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Cervical ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and superior mediastinum",
+      "findings": "A 12-mm hypoechoic nodule with internal calcification in the right thyroid lobe and a 40-mm hypoechoic mass in the superior mediastinum.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Cervical ultrasonography revealed a 12-mm hypoechoic nodule with internal calcification in the right lobe of the thyroid and a 40-mm hypoechoic mass in the superior mediastinum."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and superior mediastinum",
+      "findings": "An 11-mm solid tumor with internal calcification in the right thyroid lobe and a 40-mm solid tumor with contrast enhancement in the superior mediastinum; no evidence of distant metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) scan showed an 11-mm solid tumor with internal calcification in the right thyroid lobe and a 40-mm solid tumor with contrast enhancement in the superior mediastinum, without evidence of distant metastasis (Fig. 1)."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right cervical and upper mediastinal lymph nodes",
+      "findings": "At 11 months postoperatively, CT revealed recurrence or enlargement of the right cervical and upper mediastinal lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "CT scans at 11 months postoperatively revealed recurrence of mixed medullary and follicular cell-derived thyroid carcinoma at the right cervical lymph nodes (a) and upper mediastinal lymph nodes (b)."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right cervical and mediastinal lymph nodes",
+      "findings": "After 9 weeks of selpercatinib treatment, the cervical and mediastinal lymph nodes showed a reduction in size.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "After 9 weeks of treatment with selpercatinib, the cervical (c) and mediastinal lymph nodes (d) showed a reduction in size."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Loose cohesiveness to isolated tumor cells with varying nuclear sizes, coarse granular chromatin with focal distribution, relatively abundant cytoplasm, and amyloid-like substances in the background; findings led to a diagnosis of medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) cytology of the right thyroid lobe nodule showed loose cohesiveness to isolated tumor cells with varying nuclear sizes, coarse granular chromatin with focal distribution, and relatively abundant cytoplasm. Amyloid-like substances were observed in the background, leading to the diagnosis of medullary thyroid carcinoma (MTC)."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Cytology confirmed metastasis of medullary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "FNA cytology of the right cervical lymph node confirmed metastasis of the MTC."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe tumor and pretracheal lymph node",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "The tumor contained two coexisting components. One component showed features of medullary thyroid carcinoma, including nests of short spindle-shaped or polygonal cells with nuclear atypia and eosinophilic granular cytoplasm with amyloid deposition. The other component resembled follicular structures composed of glandular epithelial cells with nuclear enlargement, distinct nucleoli, and coarse chromatin, differing from normal follicles.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Microscopically, the right lobe thyroid mass and peritracheal lymph node metastasis had two coexisting components. One component showed features of MTC, such as nests of short spindle-shaped or polygonal cells with nuclear atypia and eosinophilic granular cytoplasm with amyloid deposition in the background. The other component resembled follicular structures composed of glandular epithelial cells with swollen nuclei and distinct nucleoli."
+      }
+    },
+    {
+      "specimen": "Mediastinal lymph node",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Only medullary carcinoma components were present. The mediastinal lymph node metastasis was on the left side and was accompanied by extra-nodal invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "In our case, the primary tumor was located in the right lobe of the thyroid gland, but mediastinal lymph node metastasis was on the left side. Furthermore, the mediastinal lymph node metastasis was accompanied by extra-nodal invasion."
+      }
+    },
+    {
+      "specimen": "Peritracheal lymph node metastasis",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastasis with mixed medullary and follicular cell-derived thyroid carcinoma components.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Microscopic examination of peritracheal lymph node metastasis with mixed medullary and follicular cell-derived thyroid carcinoma: H&E ×40, b H&E ×200, c Calcitonin, d Thyroglobulin."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive in the medullary carcinoma component and negative in the follicular component.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical analysis revealed that the MTC component was positive for calcitonin and CEA and negative for thyroglobulin, whereas the follicular component was positive for thyroglobulin and negative for calcitonin and CEA."
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Pathology",
+      "result": "Positive in the medullary carcinoma component and negative in the follicular component.",
+      "src": {
+        "page": 3,
+        "quote": "The MTC component was positive for calcitonin and CEA and negative for thyroglobulin, whereas the follicular component was positive for thyroglobulin and negative for calcitonin and CEA."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive in the follicular component and negative in the medullary carcinoma component.",
+      "src": {
+        "page": 3,
+        "quote": "The MTC component was positive for calcitonin and CEA and negative for thyroglobulin, whereas the follicular component was positive for thyroglobulin and negative for calcitonin and CEA."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive in the peritracheal lymph node metastasis component corresponding to medullary carcinoma.",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical findings of peritracheal lymph node metastasis with mixed medullary and follicular cell-derived thyroid carcinoma: H&E ×40, b H&E ×200, c Calcitonin, d Thyroglobulin."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive in the peritracheal lymph node metastasis component corresponding to follicular cell-derived carcinoma.",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical findings of peritracheal lymph node metastasis with mixed medullary and follicular cell-derived thyroid carcinoma: H&E ×40, b H&E ×200, c Calcitonin, d Thyroglobulin."
+      }
+    },
+    {
+      "test": "Oncomine Dx Target Test Multi-CDx system next-generation sequencing",
+      "examination_category": "Other",
+      "result": "RET somatic mutation M918T detected in the metastatic mediastinal lymph node.",
+      "src": {
+        "page": 4,
+        "quote": "The Oncomine Dx Target Test system, a gene panel test using a next-generation sequencer, of mediastinal lymph node metastasis was positive for RET somatic mutation (M918T)."
+      }
+    },
+    {
+      "test": "Germline RET mutation testing",
+      "examination_category": "Other",
+      "result": "No germline RET mutations were detected.",
+      "src": {
+        "page": 2,
+        "quote": "Germline RET mutations were not detected."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "1036",
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed elevated calcitonin (1036 pg/mL, normal: <5.15 pg/mL)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "48.2",
+      "unit": "ng/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and carcinoembryonic antigen (CEA) levels (48.2 ng/mL, normal: 0.6–3.8 ng/mL)."
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid stimulating hormone (TSH), free triiodothyronine (FT3), free thyroxine (FT4), thyroglobulin, and thyroglobulin antibodies were within normal limits."
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid stimulating hormone (TSH), free triiodothyronine (FT3), free thyroxine (FT4), thyroglobulin, and thyroglobulin antibodies were within normal limits."
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid stimulating hormone (TSH), free triiodothyronine (FT3), free thyroxine (FT4), thyroglobulin, and thyroglobulin antibodies were within normal limits."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits preoperatively",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid stimulating hormone (TSH), free triiodothyronine (FT3), free thyroxine (FT4), thyroglobulin, and thyroglobulin antibodies were within normal limits."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "below measurable sensitivity",
+      "unit": "not reported",
+      "interpretation": "Below measurable sensitivity postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Postoperatively, thyroglobulin levels remained below the measurable sensitivity"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "remained elevated",
+      "unit": "not reported",
+      "interpretation": "Remained elevated postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "whereas calcitonin and CEA levels remained elevated."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "remained elevated",
+      "unit": "not reported",
+      "interpretation": "Remained elevated postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "whereas calcitonin and CEA levels remained elevated."
+      }
+    },
+    {
+      "test": "Aspartate aminotransferase (AST)",
+      "examination_category": "Laboratory Testing",
+      "value": "grade 3 increased",
+      "unit": "not reported",
+      "interpretation": "Adverse event associated with selpercatinib",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "after 5 days, aspartate aminotransferase (AST) increased (grade 3, Common Terminology Criteria for Adverse Events version 5.0)"
+      }
+    },
+    {
+      "test": "FNA washout fluid tumor markers",
+      "examination_category": "Laboratory Testing",
+      "value": "High CEA and calcitonin levels; low thyroglobulin levels",
+      "unit": "not reported",
+      "interpretation": "Findings supported a medullary carcinoma component in the recurrent lymph node",
+      "phase": "post-treatment",
+      "src": {
+        "page": 6,
+        "quote": "CEA and calcitonin levels were high and thyroglobulin levels were low in the wash-out fluid from FNA of the recurrent lymph node."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right lobe thyroidectomy with central node dissection, followed by total thyroidectomy and open mediastinal tumor resection after intraoperative confirmation of malignancy.",
+      "dose_or_extent": "Total thyroidectomy, central node dissection, and open mediastinal tumor resection",
+      "sessions": "1 operative episode",
+      "rationale": "The mediastinal mass was confirmed as malignant intraoperatively, requiring determination of the extent of thyroidectomy and resection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient initially underwent right lobe thyroidectomy with central node dissection, but intraoperative biopsy of the upper mediastinal mass confirmed the presence of malignancy. Therefore, total thyroidectomy and open mediastinal tumor resection were performed."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Selpercatinib initiated for recurrent disease with a somatic RET M918T mutation.",
+      "dose_or_extent": "Initially 320 mg/day; reduced to 160 mg/day after AST grade 3 elevation, then to 80 mg/day after recurrent AST grade 3 elevation and arthralgia; temporarily re-escalated to 160 mg/day during weeks 14–17, followed by a pneumonia-related interruption and resumption at 80 mg/day.",
+      "sessions": "Continuous oral treatment with temporary interruptions",
+      "rationale": "Treatment was initiated because of recurrence of mediastinal lymph node disease and the presence of a RET somatic mutation; the authors state that selpercatinib was selected as the treatment of choice in this case.",
+      "src": {
+        "page": 4,
+        "quote": "At 15 months postoperatively, treatment with selpercatinib at a dose of 320 mg/day was initiated... Because of the recurrence of AST increased (grade3) and development of arthralgia (grade1), the dose was further reduced to 80 mg/day."
+      }
+    },
+    {
+      "type": "Corticosteroid",
+      "detail": "Prednisolone initiated after recurrent AST elevation and arthralgia.",
+      "dose_or_extent": "60 mg/day initially, with subsequent dose reductions shown in the treatment course.",
+      "sessions": "not reported",
+      "rationale": "Initiated to consider the possibility of a hypersensitivity reaction.",
+      "src": {
+        "page": 4,
+        "quote": "Prednisolone at 60 mg/day was initiated to consider the possibility of hypersensitivity reaction."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor response on CT",
+        "result": "At 9 weeks after selpercatinib initiation, both cervical and mediastinal lymph nodes decreased in size, indicating a partial response.",
+        "src": {
+          "page": 4,
+          "quote": "At 9 weeks after initiation, both the cervical and mediastinal lymph nodes showed a reduction in size, indicating a partial response."
+        }
+      },
+      {
+        "assessment": "Durability of response",
+        "result": "The partial response was maintained at 33 weeks after selpercatinib initiation.",
+        "src": {
+          "page": 4,
+          "quote": "which was maintained at 33 weeks after initiation"
+        }
+      },
+      {
+        "assessment": "Calcitonin and CEA during selpercatinib treatment",
+        "result": "Figure 6 showed calcitonin decreasing markedly from more than 400 pg/mL at baseline to less than 50 pg/mL at week 33, with transient rebounds during treatment interruptions; CEA was also serially plotted.",
+        "src": {
+          "page": 5,
+          "quote": "Fig. 6 Treatment and clinical course after initiation of selpercatinib"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "33 weeks after selpercatinib initiation",
+      "src": {
+        "page": 4,
+        "quote": "which was maintained at 33 weeks after initiation"
+      }
+    },
+    "adverse_events": {
+      "value": "AST elevation, including grade 3 AST elevation on two occasions; grade 1 arthralgia; bacterial pneumonia after 18 weeks of treatment.",
+      "src": {
+        "page": 4,
+        "quote": "after 5 days, aspartate aminotransferase (AST) increased (grade 3)... Because of the recurrence of AST increased (grade3) and development of arthralgia (grade1)... After 18 weeks of treatment, the patient developed bacterial pneumonia"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Selpercatinib was temporarily discontinued after AST elevation and for 4 weeks after bacterial pneumonia, then resumed at reduced doses.",
+      "src": {
+        "page": 4,
+        "quote": "which led to temporary discontinuation and subsequent resumption at a reduced dose of 160 mg/day... discontinued selpercatinib for 4 weeks, after which it was resumed."
+      }
+    }
+  }
+}

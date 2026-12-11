@@ -1,0 +1,257 @@
+{
+  "case_id": "069",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "55 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before bariatric surgery",
+      "phase": "pre-treatment",
+      "event": "Routine EGD identified an incidental gastric ulcer.",
+      "src": {
+        "page": 1,
+        "quote": "Upon routine esophagogastroduodenoscopy (EGD) prior to bariatric surgery, an incidental gastric ulcer was found at the lesser curvature of the upper gastric body."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative work-up",
+      "phase": "pre-treatment",
+      "event": "Gastric ulcer biopsy suggested gastric adenocarcinoma; PET CT and ultrasound identified a thyroid mass.",
+      "src": {
+        "page": 2,
+        "quote": "The gastric ulcer biopsy suggested gastric adenocarcinoma. A positron emission tomography (PET) CT was performed, which demonstrated a mild non-specific diffuse uptake in the stomach without hypermetabolic masses, nodules or lymphadenopathy. Additionally, an asymmetric increase in contrast uptake was observed in the right lobe of the thyroid, which was confirmed as a thyroid mass on ultrasound."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative work-up",
+      "phase": "pre-treatment",
+      "event": "The thyroid nodule was characterized by ultrasound as markedly hypoechoic, solid, with indistinct margins and a widened shape measuring 0.7 x 0.7 x 0.6 cm in the posterior interpolar right thyroid; it was assigned a TI-RADS score of 5.",
+      "src": {
+        "page": 4,
+        "quote": "Thyroid ultrasound revealed a markedly hypoechoic solid nodule with indistinct margins and a widened shape measuring 0.7 x 0.7 x 0.6 cm in the posterior interpolar right thyroid, corresponding to a Thyroid Imaging Reporting and Data System (TI-RADS) score of 5."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Two days before gastric surgery",
+      "phase": "pre-treatment",
+      "event": "Fine needle aspiration of the right thyroid nodule was performed and the results were consistent with PTC.",
+      "src": {
+        "page": 4,
+        "quote": "The patient underwent fine needle aspiration (FNA) of the right thyroid nodule two days prior to her gastric surgery. The results of the FNA were consistent with PTC."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Operative treatment",
+      "phase": "intra-operative",
+      "event": "The patient underwent total gastrectomy with Roux-en-Y reconstruction and robotic-assisted laparoscopic surgery; the gastric tumor was removed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient consented to undergo intraoperative upper endoscopy and robotic-assisted laparoscopic total gastrectomy with roux en Y reconstruction."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Approximately one month after gastric surgery",
+      "phase": "intra-operative",
+      "event": "Right thyroid lobectomy, isthmectomy, and central neck dissection were performed.",
+      "src": {
+        "page": 4,
+        "quote": "The patient underwent a right lobectomy and isthmectomy with central neck dissection approximately a month following her gastric surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative day 3 after gastrectomy",
+      "phase": "post-treatment",
+      "event": "The postoperative course after gastrectomy was unremarkable and the patient was discharged.",
+      "src": {
+        "page": 2,
+        "quote": "Her postoperative course was unremarkable, and she was discharged on postoperative day 3."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Positron emission tomography (PET) CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Stomach and thyroid",
+      "findings": "Mild non-specific diffuse uptake in the stomach without hypermetabolic masses, nodules, or lymphadenopathy; asymmetric increased contrast uptake in the right thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2: Imaging work-up for suspected gastric cancer demonstrates diffuse gastric uptake on positron emission tomography (PET) CT and a thyroid nodule on PET CT and ultrasound (US). Panel A shows the patient's full body PET CT scan with non-specific uptake in the stomach and right lobe of the thyroid."
+      }
+    },
+    {
+      "modality": "Ultrasound (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Hypoechoic solid nodule with indistinct margins and a widened shape, measuring 0.7 x 0.7 x 0.6 cm in the posterior interpolar right thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Panel B is a follow-up thyroid US revealing a hypoechoic solid nodule with indistinct margins and a widened shape measuring 0.7x0.7x0.6 cm in the posterior interpolar right thyroid."
+      }
+    },
+    {
+      "modality": "Post-gastrectomy upper gastrointestinal X-ray series with barium swallow",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Anastomosed bowel and esophagus",
+      "findings": "Anastomosed bowel without evidence of a leak; esophagus with normal contour, caliber, and motility.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 4: Post-gastrectomy upper GI X-ray series with barium swallow shows anastomosed bowel without evidence of a leak."
+      }
+    },
+    {
+      "specimen": "Right thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Results consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 4,
+        "quote": "The patient underwent fine needle aspiration (FNA) of the right thyroid nodule two days prior to her gastric surgery. The results of the FNA were consistent with PTC."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe and isthmus",
+      "method": "Histological analysis after right thyroid lobectomy and isthmectomy with central neck dissection",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, tall cell subtype, measuring 1.1 cm; reported as pT1bN0. Background thyroid parenchyma showed lymphocytic thyroiditis.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Histological analysis confirmed PTC, tall cell subtype, measuring 1.1 cm, pT1bN0. The background thyroid parenchyma showed lymphocytic thyroiditis"
+      }
+    },
+    {
+      "specimen": "Gastric tumor specimen",
+      "method": "Histologic examination of gastric resection specimen",
+      "examination_category": "Pathology",
+      "findings": "The specimen was a 2.6 cm centrally ulcerated mass. Histologic examination revealed malignant cells with abundant granular amphophilic cytoplasm, round nuclei, and finely granular chromatin, with intracytoplasmic mucin production. The tumor extended from the mucosal surface to the muscularis propria, with focal angioinvasion and perineural invasion. The findings were consistent with amphicrine carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Grossly, the specimen was a 2.6 cm centrally-ulcerated mass. Histologic examination revealed malignant cells with abundant granular amphophilic cytoplasm, round nuclei, and a finely granular chromatin. Additionally, intracytoplasmic mucin production was observed (Figure 3). The tumor was found to extend from the mucosal surface to the muscularis propria, and there was focal angioinvasion and perineural invasion."
+      }
+    },
+    {
+      "marker": "Synaptophysin and chromogranin",
+      "examination_category": "Pathology",
+      "result": "Positive; intracytoplasmic mucin production in cells expressing neuroendocrine markers supported amphicrine carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining was positive for pankreatin, synaptophysin, chromogranin, and CDX-2 (Figure 3B). A mucicarmine stain was performed to highlight the presence of mucin. This intracytoplasmic mucin production in cells expressing neuroendocrine markers helped distinguish the mass as an amphicrine carcinoma rather than a neuroendocrine tumor."
+      }
+    },
+    {
+      "marker": "Mucicarmine",
+      "examination_category": "Pathology",
+      "result": "Positive for intracytoplasmic mucin.",
+      "src": {
+        "page": 3,
+        "quote": "A mucicarmine stain was performed to highlight the presence of mucin."
+      }
+    },
+    {
+      "marker": "S100, CD117, DOG-1, PAX-8, TTF-1, and gastrin",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor was negative for S100, CD117, DOG-1, PAX-8, TTF-1, and gastrin."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Proliferation index of up to 5%, with a mitotic count of two per 2 mm2.",
+      "src": {
+        "page": 3,
+        "quote": "A Ki67 demonstrated a proliferation index of up to 5% with a mitotic count of two per 2 mm2."
+      }
+    },
+    {
+      "test": "Genetic analysis of gastric tumor specimen",
+      "examination_category": "Other",
+      "result": "HRAS variant p.G13R (DNA change c.27G>C; frequency 14.9%) and RAD50 variant p.A149Gfs*5 (DNA change c.445dupG; frequency 7.6%) mutations were identified.",
+      "src": {
+        "page": 4,
+        "quote": "Genetic analysis of the gastric tumor specimen revealed mutations in HRAS (variant p.G13R, DNA change c.27G>C, frequency 14.9%, 644 reads, chromosome 11, position 534296) and RAD50 (variant p.A149Gfs*5, DNA change c.445dupG, frequency 7.6%, 938 reads, chromosome 5, position 131915088)."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "104",
+      "unit": "IU/mL",
+      "interpretation": "Increased; normal <1 IU/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "laboratory studies revealed an increased level of thyroglobulin antibody (104 IU/mL, normal is <1 IU/mL)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy and isthmectomy with central neck dissection.",
+      "dose_or_extent": "Right lobectomy and isthmectomy with central neck dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "The patient underwent a right lobectomy and isthmectomy with central neck dissection approximately a month following her gastric surgery."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Robotic-assisted laparoscopic total gastrectomy with Roux-en-Y reconstruction.",
+      "dose_or_extent": "Total gastrectomy with Roux-en-Y reconstruction",
+      "sessions": "1",
+      "rationale": "The patient was determined to benefit most from immediate surgery to remove her gastric tumor.",
+      "src": {
+        "page": 2,
+        "quote": "It was determined that she would benefit most from immediate surgery to remove her gastric tumor. The patient consented to undergo intraoperative upper endoscopy and robotic-assisted laparoscopic total gastrectomy with roux en Y reconstruction."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "No postoperative complications; the patient was discharged on postoperative day 3.",
+        "src": {
+          "page": 2,
+          "quote": "Her postoperative course was unremarkable, and she was discharged on postoperative day 3."
+        }
+      },
+      {
+        "assessment": "Post-gastrectomy upper gastrointestinal X-ray series",
+        "result": "Anastomosed bowel without evidence of a leak; esophagus was normal in contour, caliber, and motility with no mucosal abnormality.",
+        "src": {
+          "page": 4,
+          "quote": "There were no postoperative complications, and follow-up fluoroscopic upper gastrointestinal (GI) series demonstrated contrast coursing through the distal esophagus directly into the anastomosed bowel without evidence of a leak. Furthermore, the esophagus was of normal contour, caliber, and motility with no evidence of mucosal abnormality."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "No postoperative complications reported.",
+    "adherence_tolerability": "not reported"
+  }
+}

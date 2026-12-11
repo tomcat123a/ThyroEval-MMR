@@ -1,0 +1,604 @@
+{
+  "case_id": "323",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2015",
+    "country": "not reported",
+    "age": "60 years at initial treatment; 68 years in July 2012",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "July 2004",
+        "src": {
+          "page": 1,
+          "quote": "A 60-year-old man underwent total thyroidectomy with bilateral neck dissection in July 2004 for the treatment of well-differentiated papillary thyroid carcinoma (PTC)."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Total thyroidectomy with bilateral neck dissection was performed for well-differentiated papillary thyroid carcinoma.",
+        "src": {
+          "page": 1,
+          "quote": "A 60-year-old man underwent total thyroidectomy with bilateral neck dissection in July 2004 for the treatment of well-differentiated papillary thyroid carcinoma (PTC)."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "A 60-year-old man underwent total thyroidectomy with bilateral neck dissection in July 2004 for the treatment of well-differentiated papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "July 2004",
+        "src": {
+          "page": 1,
+          "quote": "The pathological classification was pT4a (esophagus), pN1a, M0, stage IVA."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The initial thyroid carcinoma was pathologically classified as pT4a (esophagus), pN1a, M0, stage IVA.",
+        "src": {
+          "page": 1,
+          "quote": "The pathological classification was pT4a (esophagus), pN1a, M0, stage IVA."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "The pathological classification was pT4a (esophagus), pN1a, M0, stage IVA."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "September 2006",
+        "src": {
+          "page": 1,
+          "quote": "In September 2006, local recurrence of thyroid cancer and distant metastasis to the femur were observed by positron emission tomography/computed tomography (PET/CT)."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Local thyroid cancer recurrence and distant femoral metastasis were observed by PET/CT; the patient declined proposed resection and internal radiation therapy, and palliative external radiation therapy was administered to both regions.",
+        "src": {
+          "page": 1,
+          "quote": "In September 2006, local recurrence of thyroid cancer and distant metastasis to the femur were observed by positron emission tomography/computed tomography (PET/CT). The patient rejected our proposed treatment regimen of resection at the local site recurrence and internal radiation therapy against the distant metastasis and was thus required to start specific substance of Maryuama (SSA). Thus, only external radiation therapy to both regions was administered as a palliative therapy."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "In September 2006, local recurrence of thyroid cancer and distant metastasis to the femur were observed by positron emission tomography/computed tomography (PET/CT)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "After September 2006",
+        "src": {
+          "page": 1,
+          "quote": "A trial of suppressive therapy with levothyroxine was also initiated."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Levothyroxine suppressive therapy was initiated.",
+        "src": {
+          "page": 1,
+          "quote": "A trial of suppressive therapy with levothyroxine was also initiated."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "A trial of suppressive therapy with levothyroxine was also initiated."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "May 2007",
+        "src": {
+          "page": 1,
+          "quote": "Follow-up CT in May 2007 still indicated the existence of metastatic tumor at left side of trachea without changing its size."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Follow-up CT showed a metastatic tumor on the left side of the trachea without size change.",
+        "src": {
+          "page": 1,
+          "quote": "Follow-up CT in May 2007 still indicated the existence of metastatic tumor at left side of trachea without changing its size."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "Follow-up CT in May 2007 still indicated the existence of metastatic tumor at left side of trachea without changing its size."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Until December 2010",
+        "src": {
+          "page": 1,
+          "quote": "Until December 2010, there was no evidence of growth of the neck tumor or new recurrence site observed by CT scan."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "CT showed no evidence of growth of the neck tumor or a new recurrence site.",
+        "src": {
+          "page": 1,
+          "quote": "Until December 2010, there was no evidence of growth of the neck tumor or new recurrence site observed by CT scan."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "Until December 2010, there was no evidence of growth of the neck tumor or new recurrence site observed by CT scan."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "July 2012",
+        "src": {
+          "page": 2,
+          "quote": "In July 2012, the patient (68 years old) developed persistent abdominal pain accompanied by a fever of 38 °C."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Emergency CT revealed an intra-abdominal mass partially involving the adjacent small bowel; emergency exploratory laparotomy was performed, with complete excision of the mass and partial small-intestinal resection.",
+        "src": {
+          "page": 2,
+          "quote": "At the time of admission to our hospital, an emergent CT scan revealed an intra-abdominal mass that partially involved the adjacent small bowel... we decided to perform emergent exploratory laparotomy. Intra-operatively, we identified an intra-abdominal abscess... The mass was completely excised together with partial resection of the small intestine."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "In July 2012, the patient (68 years old) developed persistent abdominal pain accompanied by a fever of 38 °C."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "Postoperative period in July 2012",
+        "src": {
+          "page": 2,
+          "quote": "The postoperative course was uneventful, and the patient was discharged on postoperative day 12."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The postoperative course was uneventful; the patient was discharged on postoperative day 12. The small-intestinal tumor was diagnosed as undifferentiated carcinoma, and FOLFIRI chemotherapy was started until March 2013.",
+        "src": {
+          "page": 2,
+          "quote": "Histologically, the tumor was diagnosed as undifferentiated carcinoma. The postoperative course was uneventful, and the patient was discharged on postoperative day 12. Following the pathological results of the small intestinal tumor, we started adjuvant chemotherapy using FOLFIRI regimen until March 2013."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Histologically, the tumor was diagnosed as undifferentiated carcinoma."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "October 2012",
+        "src": {
+          "page": 2,
+          "quote": "During chemotherapy, a follow-up PET and CT scan in October 2012 detected progression of lymph node metastasis at the cervical paratracheal site suspected as a recurrence of the former thyroid cancer."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Follow-up PET/CT detected progression of lymph-node metastasis at the cervical paratracheal site; FDG uptake increased from SUVmax 6.0 in 2006 to 28.8 in 2012.",
+        "src": {
+          "page": 2,
+          "quote": "Maximum standardized uptake value (SUVmax) of fluorodeoxyglucose-positron emission tomography (FDG-PET) at the paratracheal lesion increased from 6.0 in 2006 to 28.8 in 2012."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "During chemotherapy, a follow-up PET and CT scan in October 2012 detected progression of lymph node metastasis at the cervical paratracheal site suspected as a recurrence of the former thyroid cancer."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": {
+        "value": "October 2012",
+        "src": {
+          "page": 2,
+          "quote": "Simultaneously, FDG uptake of the thoracic esophagus at the middle mediastinum was observed positively"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "FDG uptake was observed at the thoracic esophagus in the middle mediastinum; the patient had no clinical symptoms of swallowing trouble at that time.",
+        "src": {
+          "page": 2,
+          "quote": "Simultaneously, FDG uptake of the thoracic esophagus at the middle mediastinum was observed positively... Despite the deterioration of the PET results in 2012, the patient had no clinical symptoms of trouble in swallowing at that point."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Simultaneously, FDG uptake of the thoracic esophagus at the middle mediastinum was observed positively"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": {
+        "value": "March 2013",
+        "src": {
+          "page": 2,
+          "quote": "In March 2013, the patient developed dysphagia and was readmitted to our hospital."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Endoscopy revealed circular occlusion from a middle-esophageal tumor; biopsy confirmed the suspicion of undifferentiated carcinoma. CT showed the esophageal tumor expanding around the middle mediastinum. Endoscopic balloon dilation and self-expandable metal stent placement were performed.",
+        "src": {
+          "page": 2,
+          "quote": "Endoscopic examination revealed a circular occlusion caused by an esophageal tumor at the middle part of the esophagus and a biopsy confirmed the suspicion of undifferentiated carcinoma... A CT scan at this time clearly indicated the esophageal tumor expanding around the middle portion of the mediastinum... endoscopic balloon dilation and the placement of a self-expandable metal stent were performed."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "In March 2013, the patient developed dysphagia and was readmitted to our hospital."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": {
+        "value": "9 days after endoscopic treatment in March 2013",
+        "src": {
+          "page": 3,
+          "quote": "he died 9 days after endoscopic treatment due to dyspnea caused by tracheal stenosis"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient died from dyspnea caused by tracheal stenosis.",
+        "src": {
+          "page": 3,
+          "quote": "Although the patient was able to swallow food, he died 9 days after endoscopic treatment due to dyspnea caused by tracheal stenosis."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Although the patient was able to swallow food, he died 9 days after endoscopic treatment due to dyspnea caused by tracheal stenosis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Neck",
+      "findings": "Thyroid tumor with a diagnosis as a well-differentiated papillary carcinoma, invading the cervical esophagus and right jugular vein with lymph node metastasis in July 2004.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Computed tomography. Thyroid tumor with a diagnosis as a well-differentiated papillary carcinoma, invaded the cervical esophagus and right jugular vein with lymph node metastasis in July 2004"
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Abdomen and small intestine",
+      "findings": "Intra-abdominal abscess adjacent to the small intestine.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2 Computed tomography. Abdominal computed tomography showing an intra-abdominal abscess adjacent to the small intestine"
+      }
+    },
+    {
+      "modality": "PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Cervical paratracheal site",
+      "findings": "Increased FDG uptake at the paratracheal site; PET/CT in 2006 compared with PET/CT in 2012.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 4 PET/CT depicting increased of FDG uptake at the paratracheal site. a PET/CT in 2006. b PET/CT in 2012"
+      }
+    },
+    {
+      "modality": "PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Intrathoracic esophagus",
+      "findings": "PET/CT in 2006 showed no accumulation of FDG around the middle mediastinum; PET/CT in 2012 indicated FDG uptake on the thoracic esophagus and adjacent lymph node.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 5 PET/CT depicting increased of FDG uptake at the intrathoracic esophagus site. a PET/CT in 2006 showed no accumulation of FDG around the middle mediastinum. b PET/CT in 2012 indicated FDG uptake on the thoracic esophagus and adjacent lymph node"
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Thoracic esophagus and mediastinum",
+      "findings": "Thoracic esophageal tumor growing in the middle portion of the mediastinum at the time of severe dysphagia.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 7 Computed tomography scan of the thoracic esophageal tumor growing in the middle portion of the mediastinum at the time when the patient suffered from severe dysphagia"
+      }
+    },
+    {
+      "specimen": "Small-intestinal tumor",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Tumor cells proliferating in the submucosal area of the small intestine with a prominent neutrophilic infiltrate; anaplastic polygonal tumor cells.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 8 Histological findings of the tumor in the small intestine. a Tumor cells proliferating in the submucosal area of the small intestine (HE, ×100). b Anaplastic polygonal tumor cells with a prominent neutrophilic infiltrate (HE, ×400)"
+      }
+    },
+    {
+      "specimen": "Small-intestinal tumor",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Widely invasive growth composed of an admixture of pleomorphic giant cells and spindle cells; no specific patterns of adenocarcinoma, squamous cell carcinoma, or PTC were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Histological scrutiny of both specimens from the small intestine (Fig. 8) and esophagus (Fig. 9) revealed that the tumors were similarly composed of large anaplastic polygonal cells which were dissociative and tended to dissociate from each other with a prominent neutrophilic infiltrate."
+      }
+    },
+    {
+      "specimen": "Esophageal tumor biopsy",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Undifferentiated tumor cells with a small number of non-neoplastic squamous cells; anaplastic tumor cells almost identical to those of the small-intestinal tumor.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 9 Histological findings of the biopsy specimen from the esophageal tumor. a Undifferentiated tumor cells with a small number of non-neoplastic squamous cells (HE, ×100). b Anaplastic tumor cells almost identical to those of the small intestine tumor (HE, ×400)"
+      }
+    },
+    {
+      "specimen": "Small-intestinal tumor and esophageal tumor",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "The tumors had similar pathological findings and were diagnosed as anaplastic thyroid carcinoma in the report.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The pathological findings of the esophageal tumor were almost identical to those of the small intestinal tumor, which were both diagnosed as ATC."
+      }
+    },
+    {
+      "marker": "Pankeratin",
+      "examination_category": "Pathology",
+      "result": "Positive in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "Cells from both tumors were strongly positive for pankeratin"
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Positive in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "Cells from both tumors were strongly positive for pankeratin and p53"
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Negative in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "negative for CK7, CK20, HMW-CK, CDX-2, TTF-1, and thyroglobulin"
+      }
+    },
+    {
+      "marker": "CK20",
+      "examination_category": "Pathology",
+      "result": "Negative in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "negative for CK7, CK20, HMW-CK, CDX-2, TTF-1, and thyroglobulin"
+      }
+    },
+    {
+      "marker": "HMW-CK",
+      "examination_category": "Pathology",
+      "result": "Negative in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "negative for CK7, CK20, HMW-CK, CDX-2, TTF-1, and thyroglobulin"
+      }
+    },
+    {
+      "marker": "CDX-2",
+      "examination_category": "Pathology",
+      "result": "Negative in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "negative for CK7, CK20, HMW-CK, CDX-2, TTF-1, and thyroglobulin"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "negative for CK7, CK20, HMW-CK, CDX-2, TTF-1, and thyroglobulin"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative in both small-intestinal and esophageal tumors",
+      "src": {
+        "page": 3,
+        "quote": "negative for CK7, CK20, HMW-CK, CDX-2, TTF-1, and thyroglobulin"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "Within normal range",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The serum thyroglobulin level and thyroid function tests (thyroid-stimulating hormone, free thyroxine) were within normal ranges."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "Within normal range",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The serum thyroglobulin level and thyroid function tests (thyroid-stimulating hormone, free thyroxine) were within normal ranges."
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "Within normal range",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The serum thyroglobulin level and thyroid function tests (thyroid-stimulating hormone, free thyroxine) were within normal ranges."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral neck dissection for well-differentiated papillary thyroid carcinoma",
+      "dose_or_extent": "Total thyroidectomy with bilateral neck dissection",
+      "sessions": "1",
+      "rationale": "Treatment of well-differentiated papillary thyroid carcinoma",
+      "src": {
+        "page": 1,
+        "quote": "A 60-year-old man underwent total thyroidectomy with bilateral neck dissection in July 2004 for the treatment of well-differentiated papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "External radiation therapy to the local recurrence and femur metastasis",
+      "dose_or_extent": "Both regions; dose not reported",
+      "sessions": "not reported",
+      "rationale": "Administered as palliative therapy after the patient rejected resection and internal radiation therapy",
+      "src": {
+        "page": 1,
+        "quote": "Thus, only external radiation therapy to both regions was administered as a palliative therapy."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine suppressive therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "A trial of suppressive therapy with levothyroxine was also initiated."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Emergency exploratory laparotomy with complete excision of the intra-abdominal mass and partial small-intestinal resection",
+      "dose_or_extent": "Complete mass excision with partial resection of the small intestine",
+      "sessions": "1",
+      "rationale": "Worsening abdominal symptoms and an intra-abdominal mass involving the adjacent small bowel",
+      "src": {
+        "page": 2,
+        "quote": "The mass was completely excised together with partial resection of the small intestine."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "FOLFIRI regimen",
+      "dose_or_extent": "not reported",
+      "sessions": "Until March 2013",
+      "rationale": "Adjuvant chemotherapy following the pathological diagnosis of the small-intestinal tumor",
+      "src": {
+        "page": 2,
+        "quote": "Following the pathological results of the small intestinal tumor, we started adjuvant chemotherapy using FOLFIRI regimen until March 2013."
+      }
+    },
+    {
+      "type": "Endoscopic intervention",
+      "detail": "Endoscopic balloon dilation and placement of a self-expandable metal stent for esophageal stenosis",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To relieve stenosis of the esophagus",
+      "src": {
+        "page": 2,
+        "quote": "To relieve stenosis of the esophagus, endoscopic balloon dilation and the placement of a self-expandable metal stent were performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery after small-intestinal resection",
+        "result": "Uneventful postoperative course; discharged on postoperative day 12",
+        "src": {
+          "page": 2,
+          "quote": "The postoperative course was uneventful, and the patient was discharged on postoperative day 12."
+        }
+      },
+      {
+        "assessment": "Swallowing after endoscopic treatment",
+        "result": "The patient was able to swallow food",
+        "src": {
+          "page": 3,
+          "quote": "Although the patient was able to swallow food"
+        }
+      },
+      {
+        "assessment": "Overall outcome",
+        "result": "Death 9 days after endoscopic treatment due to dyspnea caused by tracheal stenosis",
+        "src": {
+          "page": 3,
+          "quote": "he died 9 days after endoscopic treatment due to dyspnea caused by tracheal stenosis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "9 days after endoscopic treatment until death",
+      "src": {
+        "page": 3,
+        "quote": "he died 9 days after endoscopic treatment"
+      }
+    },
+    "adverse_events": {
+      "value": "Dyspnea caused by tracheal stenosis",
+      "src": {
+        "page": 3,
+        "quote": "he died 9 days after endoscopic treatment due to dyspnea caused by tracheal stenosis."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

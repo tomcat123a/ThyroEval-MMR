@@ -1,0 +1,306 @@
+{
+  "case_id": "127",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "45 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution International 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Presented with painless anterior neck swelling present for one year, with recent rapid progression.",
+      "src": {
+        "page": 2,
+        "quote": "presented with anterior neck swelling for the past year. The swelling was painless... However, she noticed a rapid progression of the swelling recently."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography identified a left hypoechoic thyroid mass, and fine-needle aspiration cytology was suggestive of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "ultrasonography (US) examinations showed a left hypoechoic thyroid mass measured 20x13 mm... Using US guidance, fine-needle aspiration cytology from the left thyroid mass revealed PTC."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with bilateral neck lymph node dissection was performed; an incidental 4x2 cm mass arising from the esophageal wall was identified and resected.",
+      "src": {
+        "page": 2,
+        "quote": "total thyroidectomy with bilateral neck lymph node dissection was performed subsequently. Intraoperatively, there was no significant lymph node enlargement... Instead, we found another 4x2 cm mass on the left side of the neck-deep to the thyroid, arising from the esophageal wall"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative day 7",
+      "phase": "post-treatment",
+      "event": "Developed a small esophageal fistula, treated conservatively.",
+      "src": {
+        "page": 3,
+        "quote": "postoperatively, the patient developed a small esophageal fistula on the seventh day, which was treated conservatively for 8 weeks"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Histopathological examination confirmed papillary thyroid carcinoma and esophageal squamous cell carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The histopathological examination confirmed the diagnosis of PTC and SCC of esophageal mass."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Eight weeks after surgery",
+      "phase": "post-treatment",
+      "event": "Received radioactive iodine therapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient received radioactive iodine (radioiodine) 8 weeks following the surgery"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Sixteen weeks after surgery",
+      "phase": "post-treatment",
+      "event": "Adjuvant external beam radiation therapy was started at 50 to 75 Gy.",
+      "src": {
+        "page": 3,
+        "quote": "the adjuvant external beam radiation therapy with 50 to 75 gay started at 16 weeks following the surgery."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Within two years of follow-up",
+      "phase": "post-treatment",
+      "event": "Had acceptable conditions and only mild odynophagia.",
+      "src": {
+        "page": 3,
+        "quote": "Within two years of follow-up, the patient had acceptable conditions and only complained of mild odynophagia."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid",
+      "findings": "Left hypoechoic thyroid mass measuring 20x13 mm, located centrally and just to the left of the midline of the neck; no sizable cervical lymph node enlargement or other masses detected.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "ultrasonography (US) examinations showed a left hypoechoic thyroid mass measured 20x13 mm, located centrally and just to the left of the midline of the neck, no sizable cervical lymph nodes enlargement or other masses were detected."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scan of the neck and chest with oral and intravenous contrast",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck, chest, and esophageal defect",
+      "findings": "No residual esophageal or thyroidal masses and no enlarged lymph nodes; small 10-15 mm leak of contrast from the lateral esophageal defect, indicating a minor esophageal fistula.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "computed tomography (CT) scan for the neck and chest with oral and IV contrast, which revealed no residual esophageal, thyroidal masses, or enlarged lymph nodes. There was small leakage of contrast from the lateral esophageal defect (10-15 mm in size), indicating a minor esophageal fistula."
+      }
+    },
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Unremarkable.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient workup was unremarkable, including thyroid function tests, chest X-ray, electrocardiogram (ECG), and pulmonary function."
+      }
+    },
+    {
+      "specimen": "Left thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suggestive of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Using US guidance, fine-needle aspiration cytology from the left thyroid mass revealed PTC."
+      }
+    },
+    {
+      "specimen": "Resected thyroid mass",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Stroma organized in a coarse papillary pattern, with fibro-vascular cores and oncocytic cells with nuclear grooves and intranuclear inclusions; uneven nuclear contours, nuclear enlargement, overlapping, grooves, and nuclear pseudo-inclusions were observed. The examination confirmed papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The histopathology of the resected mass revealed a stroma organized in a coarse papillary pattern, with fibro-vascular cores and oncocytic cells with nuclear grooves and intranuclear inclusions. In addition to uneven nuclear contours, nuclear enlargement, overlapping, grooves, and nuclear pseudo-inclusions were seen (Figure 2)."
+      }
+    },
+    {
+      "specimen": "Resected esophageal mass",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Moderately differentiated squamous cell carcinoma extending to the submucosa.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Microscopic examination of the tumor identified a moderately differentiated SCC extending to the submucosa (Figure 3)."
+      }
+    },
+    {
+      "specimen": "Thyroid mass",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "Figure 2: histopathologic examination of thyroid mass consists with papillary thyroid carcinoma"
+      }
+    },
+    {
+      "specimen": "Resected esophageal mass",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Well-differentiated squamous cell carcinoma of the esophagus.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "Figure 3: histopathologic examination of resected mass revealed a well-differentiated squamous cell carcinoma of the esophagus"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Strong positivity in the tumor cells, indicating thyroid origin.",
+      "src": {
+        "page": 3,
+        "quote": "the tumor cells' immunohistochemical staining showed strong positivity for thyroglobulin, indicating thyroid origin."
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "unremarkable",
+      "unit": "not reported",
+      "interpretation": "Unremarkable",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient workup was unremarkable, including thyroid function tests"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral neck lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy and bilateral neck lymph node dissection",
+      "sessions": "1",
+      "rationale": "Performed for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was diagnosed with PTC, and total thyroidectomy with bilateral neck lymph node dissection was performed subsequently."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Local excision of an esophageal-wall mass with closure of the remaining esophageal wall over a nasogastric tube",
+      "dose_or_extent": "4x2 cm esophageal mass resected",
+      "sessions": "1",
+      "rationale": "The mass was found intraoperatively and was arising from the esophageal wall.",
+      "src": {
+        "page": 2,
+        "quote": "we found another 4x2 cm mass on the left side of the neck-deep to the thyroid, arising from the esophageal wall, with the assistance of a nasogastric tube (NG tube), local excision of the mass was done, and the remaining of esophageal wall was closed over the NG tube"
+      }
+    },
+    {
+      "type": "Conservative management",
+      "detail": "Management of postoperative esophageal fistula with nasogastric tube feeding, complete high-protein diet via nasogastric tube, hyperalimentation via intravenous route, skin care including debridement and wound dressing, and antibiotic therapy",
+      "dose_or_extent": "8 weeks",
+      "sessions": "not reported",
+      "rationale": "Treatment of the small postoperative esophageal fistula.",
+      "src": {
+        "page": 3,
+        "quote": "which was treated conservatively for 8 weeks (NG tube feeding, complete High protein diet via NG tube, hyperalimentation via intravenous route, skin care around the fistula including debridement and wound dressing, and proper antibiotic therapy)."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine (radioiodine)",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Adjuvant treatment after surgery; patient was referred for complete management of both cancers by radioiodine therapy and radiotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient received radioactive iodine (radioiodine) 8 weeks following the surgery"
+      }
+    },
+    {
+      "type": "External beam radiation therapy",
+      "detail": "Adjuvant external beam radiation therapy",
+      "dose_or_extent": "50 to 75 Gy",
+      "sessions": "not reported",
+      "rationale": "Adjuvant treatment after surgery; patient was referred for complete management of both cancers by radioiodine therapy and radiotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "the adjuvant external beam radiation therapy with 50 to 75 gay started at 16 weeks following the surgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative esophageal fistula",
+        "result": "Small fistula developed on postoperative day 7 and was treated conservatively.",
+        "src": {
+          "page": 3,
+          "quote": "postoperatively, the patient developed a small esophageal fistula on the seventh day, which was treated conservatively for 8 weeks"
+        }
+      },
+      {
+        "assessment": "Follow-up CT of the neck and chest",
+        "result": "No residual esophageal or thyroidal masses and no enlarged lymph nodes; a small contrast leak indicated a minor esophageal fistula.",
+        "src": {
+          "page": 3,
+          "quote": "which revealed no residual esophageal, thyroidal masses, or enlarged lymph nodes. There was small leakage of contrast from the lateral esophageal defect (10-15 mm in size), indicating a minor esophageal fistula."
+        }
+      },
+      {
+        "assessment": "Two-year clinical follow-up",
+        "result": "Acceptable condition with only mild odynophagia.",
+        "src": {
+          "page": 3,
+          "quote": "Within two years of follow-up, the patient had acceptable conditions and only complained of mild odynophagia."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Two years",
+      "src": {
+        "page": 3,
+        "quote": "Within two years of follow-up"
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative esophageal fistula and mild odynophagia",
+      "src": {
+        "page": 3,
+        "quote": "postoperatively, the patient developed a small esophageal fistula... Within two years of follow-up, the patient had acceptable conditions and only complained of mild odynophagia."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

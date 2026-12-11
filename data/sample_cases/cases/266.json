@@ -1,0 +1,235 @@
+{
+  "case_id": "266",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 41,
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonDerivative-NonCommercial-License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before the reported RFA treatment",
+      "phase": "pre-treatment",
+      "event": "The patient had undergone two surgeries for papillary thyroid carcinoma, including total thyroidectomy and central neck dissection.",
+      "src": {
+        "page": 1,
+        "quote": "The patient had a history of two surgeries, total thyroidectomy and neck node dissection for papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Post-surgery",
+      "phase": "post-treatment",
+      "event": "Post-surgical thyroglobulin was 0.02 ng/mL and anti-thyroglobulin was 20 IU/mL.",
+      "src": {
+        "page": 1,
+        "quote": "Postsurgery, the thyroglobulin (Tg) level was 0.02 ng/mL and the anti-Tg level was 20 IU/mL."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "14 months after the second surgery",
+      "phase": "post-treatment",
+      "event": "Follow-up ultrasound showed two abnormal right level VI lymph nodes, measuring 6 × 11 mm and 2.7 × 4.5 mm.",
+      "src": {
+        "page": 1,
+        "quote": "Follow-up ultrasound performed 14 months after the second surgery revealed two hypoechoic lymph nodes with loss of fatty hilum in the right level VI: 6 × 11 mm (first lymph node) and 2.7 × 4.5 mm (second lymph node; ►Fig. 1)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "14 months after the second surgery",
+      "phase": "pre-treatment",
+      "event": "Thyroglobulin was 0.04 ng/mL and anti-thyroglobulin was 30.1 IU/mL; both lymph nodes were confirmed as recurrent by cytological examination.",
+      "src": {
+        "page": 1,
+        "quote": "Her Tg level was 0.04 ng/mL and anti-Tg level was 30.1 IU/mL. Both lymph nodes were confirmed as recurrent by cytological examination."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After discussion of treatment options",
+      "phase": "pre-treatment",
+      "event": "The patient chose to undergo radiofrequency ablation.",
+      "src": {
+        "page": 1,
+        "quote": "After a careful discussion about the advantages and disadvantages of surgery, radioiodine ablation, and RFA therapy, the patient chose to undergo RFA."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During RFA",
+      "phase": "intra-operative",
+      "event": "Cold 5% dextrose solution was injected between the targeted lymph nodes and surrounding tissue to create a 10- to 15-mm barrier; an 18-gauge needle with a 7-mm active tip was used, with power between 20 and 30 W and a moving-shot technique.",
+      "src": {
+        "page": 2,
+        "quote": "We injected cold dextrose solution 5% (D5W) between the targeted lymph nodes and the surrounding tissue to make a 10- to 15-mm barrier. During ablation, if the distance was less than 10 mm, a repeat injection was performed. We used an 18-gauge needle for RFA (STARmed, Goyang, South Korea) with a 7-mm active tip and the power was between 20 and 30 W. Ablation was performed using the moving shot technique on both the metastatic lymph nodes and the surrounding normal tissue to prevent marginal recurrence."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "1 month after RFA",
+      "phase": "post-treatment",
+      "event": "Follow-up ultrasound assessment was performed.",
+      "src": {
+        "page": 3,
+        "quote": "Ultrasound images obtained at 1, 3, 18 months of follow-up."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "3 months after RFA",
+      "phase": "post-treatment",
+      "event": "Follow-up ultrasound assessment was performed.",
+      "src": {
+        "page": 3,
+        "quote": "Ultrasound images obtained at 1, 3, 18 months of follow-up."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "18 months after RFA",
+      "phase": "post-treatment",
+      "event": "The metastatic lymph nodes had disappeared completely at 18 months after RFA; for the first lymph node, the reported volume reduction rates were 86%, 90%, and 100% at 1, 3, and 18 months of follow-up, respectively.",
+      "src": {
+        "page": 1,
+        "quote": "Eighteen months after RFA, the metastasis lymph nodes disappeared completely."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right neck level VI",
+      "findings": "Two hypoechoic lymph nodes with loss of fatty hilum, measuring 6 × 11 mm and 2.7 × 4.5 mm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Ultrasound images show metastatic lymph nodes. (A) The first lymph node (arrows). (B) The second lymph node (arrows)."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Treated right central-compartment lymph nodes",
+      "findings": "Follow-up ultrasound images at 1, 3, and 18 months after RFA; the reported volume reduction rates were 86%, 90%, and 100%, respectively, at 1, 3, and 18 months of follow-up.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Ultrasound images obtained at 1, 3, 18 months of follow-up. The volume reduction rate (VRR) for each nodule was expressed as a percentage and calculated using the following equation: [(initial nodular volume − final nodular volume) × 100]/initial nodular volume. The VRR was 86, 90, 100%, respectively, (arrows) at 1, 3, 18 months of follow-up."
+      }
+    },
+    {
+      "specimen": "Both recurrent right level VI lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Both lymph nodes were confirmed as recurrent by cytological examination.",
+      "src": {
+        "page": 1,
+        "quote": "Both lymph nodes were confirmed as recurrent by cytological examination."
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.02,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Postsurgery, the thyroglobulin (Tg) level was 0.02 ng/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin (anti-Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 20,
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "the anti-Tg level was 20 IU/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.04,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Her Tg level was 0.04 ng/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin (anti-Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 30.1,
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "and anti-Tg level was 30.1 IU/mL."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Radiofrequency ablation",
+      "detail": "RFA of both recurrent metastatic right level VI lymph nodes using an 18-gauge needle with a 7-mm active tip and a moving-shot technique. Cold 5% dextrose solution was injected as a protective hydrodissection barrier between the lymph nodes and surrounding tissue.",
+      "dose_or_extent": "Power 20–30 W; 10- to 15-mm dextrose barrier; repeat injection if the distance was less than 10 mm",
+      "sessions": "not reported",
+      "rationale": "After discussion of the advantages and disadvantages of surgery, radioiodine ablation, and RFA, the patient chose RFA.",
+      "src": {
+        "page": 1,
+        "quote": "After a careful discussion about the advantages and disadvantages of surgery, radioiodine ablation, and RFA therapy, the patient chose to undergo RFA."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Ultrasound at 1, 3, and 18 months after RFA",
+        "result": "The reported volume reduction rates were 86%, 90%, and 100%, respectively, at 1, 3, and 18 months; at 18 months the metastatic lymph nodes had disappeared completely.",
+        "src": {
+          "page": 3,
+          "quote": "The VRR was 86, 90, 100%, respectively, (arrows) at 1, 3, 18 months of follow-up."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin and anti-thyroglobulin levels at 18 months after RFA",
+        "result": "Both levels were within the normal range.",
+        "src": {
+          "page": 2,
+          "quote": "At 18 months of follow-up, the Tg and anti-Tg levels were in the normal range."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "18 months after RFA",
+      "src": {
+        "page": 1,
+        "quote": "Eighteen months after RFA, the metastasis lymph nodes disappeared completely."
+      }
+    },
+    "adverse_events": {
+      "value": "No minor or major complications were observed after the procedure.",
+      "src": {
+        "page": 2,
+        "quote": "There were no minor or major complications after the procedure."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

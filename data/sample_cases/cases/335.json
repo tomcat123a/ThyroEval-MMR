@@ -1,0 +1,312 @@
+{
+  "case_id": "335",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": 41,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Referred with a left-sided thyroid nodule.",
+      "src": {
+        "page": 2,
+        "quote": "A 41-year-old Caucasian woman was referred with a left-sided thyroid nodule."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before initial surgery",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration revealed papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration revealed a diagnosis of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After initial surgery",
+      "phase": "post-treatment",
+      "event": "Underwent total thyroidectomy and left central nodal dissection; pathology showed multifocal papillary thyroid carcinoma and one positive lymph node, with epithelioid granulomas identified within the node.",
+      "src": {
+        "page": 2,
+        "quote": "The patient thus underwent a total thyroidectomy and left central nodal dissection. Pathology showed multifocal papillary thyroid carcinoma and one positive lymph node (AJCC Stage T1bN1aMx). In addition, epithelioid granulomas were identified within this node."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative remnant ablation assessment",
+      "phase": "post-treatment",
+      "event": "Tc-99m pertechnetate thyroid scanning and SPECT/CT were performed after intravenous administration of 370 MBq (10 mCi) Tc-99m pertechnetate.",
+      "src": {
+        "page": 2,
+        "quote": "In preparation for postoperative radioiodine remnant ablation, pre-ablation imaging was performed with Tc-99 m pertechnetate thyroid scanning. The patient was injected with 370 MBq (10 mCi) of Tc-99 m pertechnetate IV."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During postoperative scan evaluation",
+      "phase": "post-treatment",
+      "event": "Radionuclide imaging showed uptake-positive lesions along the left internal jugular chain, and total body iodine uptake was 7.4%; unstimulated TSH was 10.28 mU/L and serum thyroglobulin was 5.5 pmol/L.",
+      "src": {
+        "page": 2,
+        "quote": "The radionuclide imaging showed uptake-positive lesions along the left internal jugular chain, highly suggestive of metastases (Figure 1). At that time, total body 131I uptake was elevated at 7.4% (expected normal < 5%), and un-stimulated TSH 10.28 mU/L) serum thyroglobulin was 5.5 pmol/L."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After postoperative radionuclide imaging",
+      "phase": "post-treatment",
+      "event": "CT of the thorax showed mediastinal and bilateral pulmonary hilar lymphadenopathy; percutaneous biopsies of mediastinal and pulmonary nodes demonstrated sarcoidosis without coincident malignancy.",
+      "src": {
+        "page": 3,
+        "quote": "The CT of the thorax showed mediastinal and bilateral pulmonary hilar lymphadenopathy. Percutaneous biopsies of the mediastinal and pulmonary nodes demonstrated findings consistent with a diagnosis of sarcoidosis and no coincident malignancy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Subsequent surgical assessment",
+      "phase": "intra-operative",
+      "event": "Fine-needle aspiration biopsy of the scan-positive cervical nodes was considered; a left lateral neck dissection was then performed.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was presented with the option of fine-needle aspiration biopsy of the scan-positive cervical nodes as a means of confirming or discounting their metastatic etiology... Left lateral neck dissection was therefore performed without complication."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After left lateral neck dissection",
+      "phase": "post-treatment",
+      "event": "Final surgical pathology showed all level II, III, and IV nodes negative for malignancy and level IV nodes positive for granulomatous lymphadenitis compatible with sarcoidosis.",
+      "src": {
+        "page": 3,
+        "quote": "Final surgical pathology showed all level II, III, IV nodes negative for malignancy, and level IV nodes positive for granulomatous lymphadenitis compatible with sarcoidosis."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "October 2009",
+      "phase": "post-treatment",
+      "event": "Underwent radioiodine ablation.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent radioiodine ablation in October 2009."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Follow-up",
+      "phase": "post-treatment",
+      "event": "Follow-up whole-body imaging was normal, with no clinical evidence of malignancy relapse in the primary site or neck.",
+      "src": {
+        "page": 3,
+        "quote": "Follow-up imaging (131I whole body scanning) to date has been normal, and there has been no clinical evidence of malignancy relapse in the primary site or the neck."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Tc-99m pertechnetate thyroid scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "Uptake-positive lesions along the left internal jugular chain; cervical lesions demonstrated uptake, while mediastinal nodes had no appreciable uptake on the pertechnetate thyroid scan.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The radionuclide imaging showed uptake-positive lesions along the left internal jugular chain, highly suggestive of metastases (Figure 1)... Notably, unlike the cervical nodes, these mediastinal nodes had not shown appreciable uptake on the pertechnetate thyroid scan."
+      }
+    },
+    {
+      "modality": "SPECT/CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Corresponding abnormal foci of accumulation of 99mTcO4− were seen in a lymph node of the left jugular chain, ipsilateral to the known thyroid tumor.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Corresponding SPECT and fused SPECT/CT images showing concerning cervical lesions. SPECT coronal slice (left) and fused SPECT/CT image (right) demonstrating abnormal foci of accumulation of 99mTcO4− in a lymph node of the left jugular chain, ipsilateral to the known thyroid tumor."
+      }
+    },
+    {
+      "modality": "Plain CT-Neck",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "No appreciable uptake of 99mTcO4− was identified in the superior mediastinum; extensive nodal disease was identified on plain CT of the neck in the neck and mediastinum.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "No appreciable 99mTcO4− uptake is observed in the superior mediastinum; where extensive nodal disease was identified on plain CT-Neck."
+      }
+    },
+    {
+      "modality": "CT of the thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Mediastinum and lungs",
+      "findings": "Mediastinal and bilateral pulmonary hilar lymphadenopathy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The CT of the thorax showed mediastinal and bilateral pulmonary hilar lymphadenopathy."
+      }
+    },
+    {
+      "modality": "131I whole-body scanning",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Normal follow-up whole-body imaging.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Follow-up imaging (131I whole body scanning) to date has been normal."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration revealed a diagnosis of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Thyroid and central lymph nodes",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Multifocal papillary thyroid carcinoma and one positive lymph node; epithelioid granulomas were identified within the positive node.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathology showed multifocal papillary thyroid carcinoma and one positive lymph node (AJCC Stage T1bN1aMx). In addition, epithelioid granulomas were identified within this node."
+      }
+    },
+    {
+      "specimen": "Mediastinal and pulmonary lymph nodes",
+      "method": "Percutaneous biopsy",
+      "examination_category": "Pathology",
+      "findings": "Findings consistent with sarcoidosis and no coincident malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Percutaneous biopsies of the mediastinal and pulmonary nodes demonstrated findings consistent with a diagnosis of sarcoidosis and no coincident malignancy."
+      }
+    },
+    {
+      "specimen": "Left lateral cervical lymph nodes, levels II-IV",
+      "method": "Surgical pathology after left lateral neck dissection",
+      "examination_category": "Pathology",
+      "findings": "All level II, III, and IV nodes were negative for malignancy; level IV nodes were positive for granulomatous lymphadenitis compatible with sarcoidosis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Final surgical pathology showed all level II, III, IV nodes negative for malignancy, and level IV nodes positive for granulomatous lymphadenitis compatible with sarcoidosis."
+      }
+    },
+    {
+      "test": "Total body 131I uptake",
+      "examination_category": "Laboratory Testing",
+      "value": 7.4,
+      "unit": "%",
+      "interpretation": "Elevated; expected normal <5%",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At that time, total body 131I uptake was elevated at 7.4% (expected normal < 5%)."
+      }
+    },
+    {
+      "test": "Unstimulated TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 10.28,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "un-stimulated TSH 10.28 mU/L"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 5.5,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum thyroglobulin was 5.5 pmol/L."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and left central nodal dissection",
+      "dose_or_extent": "Total thyroidectomy; left central nodal dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient thus underwent a total thyroidectomy and left central nodal dissection."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left lateral neck dissection",
+      "dose_or_extent": "Left lateral neck dissection",
+      "sessions": "1",
+      "rationale": "The scan-positive cervical nodes were suspicious for metastatic disease, and a negative FNAB was considered insufficiently reassuring to justify no further surgery.",
+      "src": {
+        "page": 3,
+        "quote": "It was agreed that a negative FNAB would not be sufficiently reassuring to justify no further surgery, given the suspicious location, the absence of previous reports of convincing pertechnetate or radioiodine uptake by sarcoid tissue, and, moreover, the selective uptake of pertechnetate by the cervical nodes alone. Left lateral neck dissection was therefore performed without complication."
+      }
+    },
+    {
+      "type": "Radioiodine ablation",
+      "detail": "Postoperative radioiodine ablation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Postoperative remnant ablation",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent radioiodine ablation in October 2009."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "131I whole-body scanning",
+        "result": "Normal",
+        "src": {
+          "page": 3,
+          "quote": "Follow-up imaging (131I whole body scanning) to date has been normal."
+        }
+      },
+      {
+        "assessment": "Clinical assessment",
+        "result": "No clinical evidence of malignancy relapse in the primary site or the neck",
+        "src": {
+          "page": 3,
+          "quote": "There has been no clinical evidence of malignancy relapse in the primary site or the neck."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

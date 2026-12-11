@@ -1,0 +1,355 @@
+{
+  "case_id": "112",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "Italian",
+    "age": 41,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Routine follow-up for multinodular goiter",
+      "phase": "unspecified",
+      "event": "The patient presented with recent growth of a mass on the right side of her neck.",
+      "src": {
+        "page": 2,
+        "quote": "During routine follow-up for multinodular goiter, a 41-year-old Italian woman presented with a recent growth in the form of a mass on the right side of her neck."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial clinical examination",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a solid and partly exophytic right thyroid nodule; no lateral cervical or supraclavicular lymphadenopathies were detected.",
+      "src": {
+        "page": 2,
+        "quote": "Physical examination revealed a solid and partly exophytic nodule in the right lobe of the thyroid, mobile while swallowing and without associated pain, dysphonia, or dysphagia. No lateral cervical or supraclavicular lymphadenopathies were detected."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Laboratory tests, ultrasonography, computed tomography, and fine-needle aspiration cytology were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Further investigations with ultrasonography (US) and computed tomography (CT) confirmed the presence of a hypoechogenic and heterogeneous nodule of 3 cm in the right lobe of the thyroid... Fine-needle aspiration cytology (FNAC) was compatible with a TIR 3B nodule"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with central compartment lymphadenectomy (VI level) was performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy with central compartment lymphadenectomy (VI level)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Three days after surgery",
+      "phase": "post-treatment",
+      "event": "The postoperative course was uneventful and the patient was discharged.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative course was uneventful, and the patient was discharged three days after surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Two months after surgery",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was administered.",
+      "src": {
+        "page": 2,
+        "quote": "The patient received radioactive iodine (RAI) therapy (2.59 GBq) 2 months after surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right lobe of the thyroid",
+      "findings": "Hypoechogenic and heterogeneous nodule measuring 3 cm, protruding between the sternocleidomastoid muscle and the internal carotid artery.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Further investigations with ultrasonography (US) and computed tomography (CT) confirmed the presence of a hypoechogenic and heterogeneous nodule of 3 cm in the right lobe of the thyroid, protruding between the sternocleidomastoid muscle and the internal carotid artery."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right lobe of the thyroid and adjacent neck structures",
+      "findings": "Hypoechogenic and heterogeneous 3 cm thyroid nodule protruding between the sternocleidomastoid muscle and the internal carotid artery.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Further investigations with ultrasonography (US) and computed tomography (CT) confirmed the presence of a hypoechogenic and heterogeneous nodule of 3 cm in the right lobe of the thyroid, protruding between the sternocleidomastoid muscle and the internal carotid artery."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Compatible with a TIR 3B nodule according to the Italian Consensus for the Classification and Reporting of Thyroid Cytology (ICCRTC).",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology (FNAC) was compatible with a TIR 3B nodule according to the Italian Consensus for the Classification and Reporting of Thyroid Cytology (ICCRTC)"
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Macroscopic examination",
+      "examination_category": "Pathology",
+      "findings": "The left lobe measured 3.0 × 2.8 × 1.3 cm, the isthmus measured 1.5 cm, and the right lobe measured 4.0 × 3.2 × 1.8 cm. The specimen contained a fasciculated and whitish solid nodule of approximately 2.3 cm with an irregular margin, located between the upper and medium third of the right lobe and extending to the perithyroid soft tissues.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At macroscopic examination, the left lobe measured 3.0 × 2.8 × 1.3 cm, the isthmus measured 1.5 cm and the right lobe measured 4.0 × 3.2 × 1.8 cm. The cut sections of the specimen showed a fasciculated and whitish solid nodule of about 2.3 cm with an irregular margin, located between the upper and the medium third of the right lobe and extended to the peri-thyroid soft tissues."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Microscopic examination with hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor consisted of two components: a mesenchymal component representing 70% of the tumor with a desmoid stroma and fibromatosis/fasciitis-like aspect, and an epithelial component representing 30% of the tumor consistent with papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Microscopically, the tumor consisted of 2 components. The mesenchymal component, representing 70% of the tumor, was composed of desmoid stroma with fibromatosis/fasciitis-like aspect (Fig. 1). The epithelial component, representing 30% of the tumor, was consistent with papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The epithelial component showed a focus of papillary thyroid carcinoma and the stroma consisted of spindle-shaped cells arranged in fascicles.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Hematoxylin eosin stain showing two intermingled components of the tumor, the epithelial component (right) with a focus of papillary thyroid carcinoma and the stroma (left) consisting of spindle-shaped cells arranged in fascicles"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive in epithelial cells; negative in stromal cells.",
+      "src": {
+        "page": 3,
+        "quote": "The epithelial cells were positive for PAX8... and negatively for PAX-8 (Fig. 3)"
+      }
+    },
+    {
+      "marker": "Pan-cytokeratin AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive in epithelial cells; negative in stromal cells.",
+      "src": {
+        "page": 3,
+        "quote": "The epithelial cells were positive for PAX8, pancytokeratin (AE1/AE3), TTF-1 and membranous β-catenin."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in epithelial cells and negative in stromal cells.",
+      "src": {
+        "page": 3,
+        "quote": "The epithelial cells were positive for PAX8, pancytokeratin (AE1/AE3), TTF-1... and negatively for PAX-8 (Fig. 3), TTF-1 (Fig. 4)"
+      }
+    },
+    {
+      "marker": "β-catenin",
+      "examination_category": "Pathology",
+      "result": "Aberrant staining in nuclei and cytoplasm of stromal cells; membranous staining in epithelial cells.",
+      "src": {
+        "page": 3,
+        "quote": "The stromal cell component was stained positively for smooth muscle actin (SMA) and focally for desmin and for β-catenin both in the nuclei and cytoplasm (Fig. 2)"
+      }
+    },
+    {
+      "marker": "Smooth muscle actin (SMA)",
+      "examination_category": "Pathology",
+      "result": "Positive in stromal cells.",
+      "src": {
+        "page": 3,
+        "quote": "The stromal cell component was stained positively for smooth muscle actin (SMA)"
+      }
+    },
+    {
+      "marker": "Desmin",
+      "examination_category": "Pathology",
+      "result": "Focally positive in stromal cells.",
+      "src": {
+        "page": 3,
+        "quote": "and focally for desmin"
+      }
+    },
+    {
+      "marker": "BRAF V600E",
+      "examination_category": "Pathology",
+      "result": "Positive in the epithelial component and negative in the fibromatosis-like stroma.",
+      "src": {
+        "page": 3,
+        "quote": "Additional immunohistochemical stain demonstrated a BRAF V600E mutation only in the epithelial component, while CTNNB1 mutation was found in the fibromatosis like stroma."
+      }
+    },
+    {
+      "marker": "CTNNB1",
+      "examination_category": "Pathology",
+      "result": "Positive in the fibromatosis-like stroma and negative in the papillary thyroid carcinoma cells.",
+      "src": {
+        "page": 3,
+        "quote": "CTNNB1 mutation was found in the fibromatosis like stroma."
+      }
+    },
+    {
+      "test": "BRAF V600E",
+      "examination_category": "Other",
+      "result": "Mutation present in the epithelial component.",
+      "src": {
+        "page": 3,
+        "quote": "Additional immunohistochemical stain demonstrated a BRAF V600E mutation only in the epithelial component"
+      }
+    },
+    {
+      "test": "CTNNB1",
+      "examination_category": "Other",
+      "result": "Mutation present in the fibromatosis-like stroma.",
+      "src": {
+        "page": 3,
+        "quote": "while CTNNB1 mutation was found in the fibromatosis like stroma."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her laboratory blood tests, including thyroid-stimulating hormone (TSH)... were normal."
+      }
+    },
+    {
+      "test": "Free thyroxine (fT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her laboratory blood tests, including thyroid-stimulating hormone (TSH), serum free thyroxine (fT4) and serum free triiodothyronine (fT3), were normal."
+      }
+    },
+    {
+      "test": "Free triiodothyronine (fT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her laboratory blood tests, including thyroid-stimulating hormone (TSH), serum free thyroxine (fT4) and serum free triiodothyronine (fT3), were normal."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Additional examinations, such as thyroglobulin, calcitonin, thyroid peroxidase antibodies (TPOAb), and thyroglobulin antibodies (TgAb), were negative."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Additional examinations, such as thyroglobulin, calcitonin, thyroid peroxidase antibodies (TPOAb), and thyroglobulin antibodies (TgAb), were negative."
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibodies (TPOAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Additional examinations, such as thyroglobulin, calcitonin, thyroid peroxidase antibodies (TPOAb), and thyroglobulin antibodies (TgAb), were negative."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Additional examinations, such as thyroglobulin, calcitonin, thyroid peroxidase antibodies (TPOAb), and thyroglobulin antibodies (TgAb), were negative."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central compartment lymphadenectomy at level VI.",
+      "dose_or_extent": "Total thyroidectomy; central compartment lymphadenectomy (VI level).",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy with central compartment lymphadenectomy (VI level)."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine (RAI) therapy.",
+      "dose_or_extent": "2.59 GBq",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient received radioactive iodine (RAI) therapy (2.59 GBq) 2 months after surgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful; the patient was discharged three days after surgery.",
+        "src": {
+          "page": 2,
+          "quote": "The postoperative course was uneventful, and the patient was discharged three days after surgery."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "case_id": "345",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2014",
+    "country": "not reported",
+    "age": "51 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2004",
+      "phase": "pre-treatment",
+      "event": "Diagnosis of papillary thyroid carcinoma, follicular variant, involving the left thyroid lobe.",
+      "src": {
+        "page": 1,
+        "quote": "in 2004, following diagnosis of thyroid carcinoma... The histological examination revealed a papillary thyroid carcinoma, follicular variant, involving the left thyroid lobe."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2004",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy followed by radio-iodine metabolic adjuvant treatment with 120 mCi I131.",
+      "src": {
+        "page": 1,
+        "quote": "she underwent a total thyroidectomy in another hospital... She received a radio-iodine metabolic adjuvant treatment by administration of 120 mCi I131."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2004–December 2013",
+      "phase": "post-treatment",
+      "event": "No evidence of disease was detected during follow-up until December 2013.",
+      "src": {
+        "page": 1,
+        "quote": "No evidence of disease was detected during follow up until December 2013"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "December 2013",
+      "phase": "unspecified",
+      "event": "A left ovarian pelvic mass was detected on ultrasound during a routine check and evaluated by MRI.",
+      "src": {
+        "page": 1,
+        "quote": "In December 2013 a 51 years old woman presented... for the presence of a pelvic mass originating from the left ovary, occasionally detected in the ultrasound imaging during a routine check."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "December 2013",
+      "phase": "intra-operative",
+      "event": "Laparoscopic bilateral salpingo-oophorectomy was performed.",
+      "src": {
+        "page": 1,
+        "quote": "She underwent laparoscopic bilateral salpingo-oophorectomy."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "December 2013",
+      "phase": "post-treatment",
+      "event": "Histological examination of the left ovarian tumor showed papillary thyroid carcinoma involving the left ovary.",
+      "src": {
+        "page": 3,
+        "quote": "The histological exam showed a papillary thyroid carcinoma involving left ovary."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "March 2014",
+      "phase": "pre-treatment",
+      "event": "CT/PET detected left pelvic lymph-node recurrence and a paramedian nodular mass near the uterus.",
+      "src": {
+        "page": 3,
+        "quote": "In March 2014 the CT/PET detected a left pelvic lymph nodes recurrence (SUV 10.8) and a paramedian nodular mass in proximity of the uterus (SUV 10.6)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "March 2014",
+      "phase": "intra-operative",
+      "event": "Laparoscopic evaluation showed left pelvic peritoneal carcinomatosis and large left pelvic adenopathy; left pelvic lymphadenectomy and left pelvic peritonectomy were performed.",
+      "src": {
+        "page": 3,
+        "quote": "A laparoscopic evaluation showed left pelvic peritoneal carcinomatosis and a large left pelvic adenopathy. A left pelvic lymphadenectomy and a left pelvic peritonectomy were performed."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "March 2014",
+      "phase": "post-treatment",
+      "event": "Definitive histological examination showed metastasis from papillary thyroid carcinoma; the patient was undergoing biological treatment with multikinase inhibitors.",
+      "src": {
+        "page": 3,
+        "quote": "Definitive histological examination showed a metastasis from papillary thyroid carcinoma. Actually, the patient is undergoing biological treatment with multikinase inhibitors."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound imaging",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left ovary/pelvis",
+      "findings": "Pelvic mass originating from the left ovary detected during a routine check.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "a pelvic mass originating from the left ovary, occasionally detected in the ultrasound imaging during a routine check"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left ovary/pelvis",
+      "findings": "Left-sided ovarian mass measuring 76 × 46 × 62 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "the ovarian mass was revealed by ultrasound imaging and at the magnetic resonance it measured 76 × 46 × 62 mm (Figure 1)"
+      }
+    },
+    {
+      "modality": "CT/PET",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left pelvic lymph nodes and paramedian pelvic region near the uterus",
+      "findings": "Left pelvic lymph-node recurrence with SUV 10.8 and a paramedian nodular mass near the uterus with SUV 10.6.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In March 2014 the CT/PET detected a left pelvic lymph nodes recurrence (SUV 10.8) and a paramedian nodular mass in proximity of the uterus (SUV 10.6)."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, follicular variant, involving the left thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The histological examination revealed a papillary thyroid carcinoma, follicular variant, involving the left thyroid lobe."
+      }
+    },
+    {
+      "specimen": "Left ovarian tumor",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Ovarian parenchyma was nearly entirely occupied by a thyroid-type neoplasm characterized by round follicles of any size and papillae. Many follicles were lined by cuboidal epithelial cells with moderate amounts of cytoplasm and round to oval and ground glass nuclei that exhibited frequent mitotic figures. There was no evidence of benign struma ovary or other teratomatous component.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Microscopic examination showed that ovarian parenchyma was nearly entirely occupied by thyroid-type neoplasm (Figure 2A-B) characterized by round follicles of any size, and papillae (Figure 2C). Many follicles were lined by cuboidal, epithelial cells with moderate amounts of cytoplasm and round to oval and ground glass nuclei that exhibited frequent mitotic figures (Figure 2D). These cells were also positive to TTF-1 and Thyroglobulin antibodies (Figure 2E-F). Moreover, Keratin-19 (CK-19) e HBME-1 were positive while Galectin-3 (GAL-3) was negative (Figure 3A-B-C). This neoplasm was suggestive for a metastasis because there was no evidence of benign struma ovary and the others teratomatous component."
+      }
+    },
+    {
+      "specimen": "Left pelvic lymph nodes and pelvic peritoneum",
+      "method": "Definitive histological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastasis from papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Definitive histological examination showed a metastasis from papillary thyroid carcinoma."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive nuclear reaction.",
+      "src": {
+        "page": 2,
+        "quote": "F) Nuclear positive reaction of TTF-1 antibody (HE 100×)."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive reaction.",
+      "src": {
+        "page": 3,
+        "quote": "These cells were also positive to TTF-1 and Thyroglobulin antibodies (Figure 2E-F)."
+      }
+    },
+    {
+      "marker": "Keratin-19 (CK-19)",
+      "examination_category": "Pathology",
+      "result": "Positive reaction.",
+      "src": {
+        "page": 3,
+        "quote": "Moreover, Keratin-19 (CK-19) e HBME-1 were positive while Galectin-3 (GAL-3) was negative (Figure 3A-B-C)."
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Positive reaction.",
+      "src": {
+        "page": 3,
+        "quote": "Keratin-19 (CK-19) e HBME-1 were positive"
+      }
+    },
+    {
+      "marker": "Galectin-3 (GAL-3)",
+      "examination_category": "Pathology",
+      "result": "Negative reaction.",
+      "src": {
+        "page": 3,
+        "quote": "Galectin-3 (GAL-3) was negative"
+      }
+    },
+    {
+      "test": "CA125",
+      "examination_category": "Laboratory Testing",
+      "value": "23.9",
+      "unit": "UI/mL",
+      "interpretation": "Normal value",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Normal value resulted for Ca125 and HE4 (respectively 23.9 UI/ML and 100 pmol/L)"
+      }
+    },
+    {
+      "test": "HE4",
+      "examination_category": "Laboratory Testing",
+      "value": "100",
+      "unit": "pmol/L",
+      "interpretation": "Normal value",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Normal value resulted for Ca125 and HE4 (respectively 23.9 UI/ML and 100 pmol/L)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.2",
+      "unit": "ng/mL",
+      "interpretation": "Detectable",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "while thyroglobulin was detectable (0.2 ng/ml)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Treatment following diagnosis of thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "following diagnosis of thyroid carcinoma, she underwent a total thyroidectomy in another hospital"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radio-iodine metabolic adjuvant treatment",
+      "dose_or_extent": "120 mCi I131",
+      "sessions": "not reported",
+      "rationale": "Adjuvant treatment after total thyroidectomy.",
+      "src": {
+        "page": 1,
+        "quote": "She received a radio-iodine metabolic adjuvant treatment by administration of 120 mCi I131."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Laparoscopic bilateral salpingo-oophorectomy",
+      "dose_or_extent": "Bilateral salpingo-oophorectomy",
+      "sessions": "1",
+      "rationale": "Treatment of the ovarian mass.",
+      "src": {
+        "page": 1,
+        "quote": "She underwent laparoscopic bilateral salpingo-oophorectomy."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left pelvic lymphadenectomy and left pelvic peritonectomy",
+      "dose_or_extent": "Left pelvic lymph nodes and peritoneum",
+      "sessions": "1",
+      "rationale": "Treatment of pelvic recurrence, adenopathy and peritoneal carcinomatosis.",
+      "src": {
+        "page": 3,
+        "quote": "A left pelvic lymphadenectomy and a left pelvic peritonectomy were performed."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Biological treatment with multikinase inhibitors",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "Actually, the patient is undergoing biological treatment with multikinase inhibitors."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease status during follow-up after initial thyroid treatment",
+        "result": "No evidence of disease until December 2013.",
+        "src": {
+          "page": 1,
+          "quote": "No evidence of disease was detected during follow up until December 2013"
+        }
+      },
+      {
+        "assessment": "Postoperative histological assessment of the ovarian mass",
+        "result": "Papillary thyroid carcinoma metastasis involving the left ovary.",
+        "src": {
+          "page": 3,
+          "quote": "The histological exam showed a papillary thyroid carcinoma involving left ovary."
+        }
+      },
+      {
+        "assessment": "Postoperative assessment of pelvic recurrence",
+        "result": "Definitive histology showed metastasis from papillary thyroid carcinoma; the patient was undergoing biological treatment with multikinase inhibitors.",
+        "src": {
+          "page": 3,
+          "quote": "Definitive histological examination showed a metastasis from papillary thyroid carcinoma. Actually, the patient is undergoing biological treatment with multikinase inhibitors."
+        }
+      },
+      {
+        "assessment": "Index-patient follow-up and final status in Table 1",
+        "result": "Disease-free survival was 108 months; no 131I therapy was given after metastasectomy; final status was alive with disease at 111 months.",
+        "src": {
+          "page": 4,
+          "quote": "Our experience 2014 1 42 Total thyroidectomy Papillary Yes 108 Ovaries Laparoscopic bilateral oophorectomy No AWD, 111"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Disease-free survival was 108 months, with final status alive with disease at 111 months.",
+      "src": {
+        "page": 4,
+        "quote": "Our experience 2014 1 42 Total thyroidectomy Papillary Yes 108 Ovaries Laparoscopic bilateral oophorectomy No AWD, 111"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

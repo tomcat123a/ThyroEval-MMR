@@ -1,0 +1,247 @@
+{
+  "case_id": "149",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "25 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At age 25, shortly before graduation",
+      "phase": "pre-treatment",
+      "event": "The patient noticed a large right-sided neck mass while buttoning a collared shirt.",
+      "src": {
+        "page": 1,
+        "quote": "At 25 years of age, I was less than two weeks from graduating from my undergraduate institution... In preparation for a wedding, I found myself putting on a collared shirt that had fit very well just a few days prior. Upon securing the top button, I found myself struggling to breathe and released the button to take a closer look at my neck."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Two days after noticing the mass",
+      "phase": "pre-treatment",
+      "event": "The patient was evaluated by a local ENT physician, treated with prednisone, and scheduled for thyroid ultrasound and fine-needle aspiration after the mass did not decrease in size.",
+      "src": {
+        "page": 1,
+        "quote": "Two days later, I was seen by a local ENT who was conservative in his initial workup due to the acute onset of the mass, which made malignancy less likely. I was treated with a five-day course of prednisone with the intent of reducing the mass did not decrease in size. After no change was noted following the five-day course of steroids, thyroid function tests were ordered in the form of TSH and free T4 as indicated to rule out autoimmune or infectious etiologies that are common in thyroiditis. Thyroid ultrasound and fine-needle aspiration were also ordered for possible malignancy workup."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "The patient was informed that he had cancer and was scheduled for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "A week after not being able to button shirt, I was told I had cancer and was scheduled for surgery."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with elective right neck dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with elective right neck dissection was planned due to the advanced size of the primary tumor and suspected lymph node involvement"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "One week after hospital discharge",
+      "phase": "post-treatment",
+      "event": "The patient met with radiation oncology and was informed about treatment options and the treatment plan for radioactive iodine-131 ablation.",
+      "src": {
+        "page": 4,
+        "quote": "One week after being discharged from the hospital, I met with radiation oncology and was informed of the treatment options for my specific cancer as well as the current plan. The standard of care for radiation treatment following thyroidectomy in patients with advanced primary tumors or high-risk staging is with radioactive iodine-131 ablation."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Following radioactive iodine-131 treatment",
+      "phase": "post-treatment",
+      "event": "The patient followed a low-iodine diet, isolated for one week, and experienced transient ageusia lasting three weeks.",
+      "src": {
+        "page": 4,
+        "quote": "I was given instructions to avoid foods and additives that contained iodine for two weeks in order to starve my body of iodine, which would make the treatment more effective. Following treatment with I-131, I was instructed to isolate myself in my room for one week in order to avoid transmitting potential radiation effects to my roommates. During this time, I also suffered from a transient ageusia that lasted for three weeks."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative follow-up",
+      "phase": "post-treatment",
+      "event": "Levothyroxine was started, thyroid function tests were monitored every two weeks until TSH was suppressed with free T4 within normal limits, and thyroglobulin was monitored every three to six months for the first two postoperative years and then annually.",
+      "src": {
+        "page": 4,
+        "quote": "I was started on a low dose of levothyroxine and had thyroid function labs drawn every two weeks until my TSH was sufficiently suppressed with a T4 level that was within normal limits. To monitor for recurrence, I initially had thyroglobulin (Tg) levels checked every three to six months for the first two years postoperatively and now have the level checked every year as the primary literature indicates [10]."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "8.1 x 4.9 x 6.3 cm solid mass occupying essentially the entire right thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound findings included an 8.1 x 4.9 x 6.3 cm solid mass occupying essentially the entire right thyroid lobe for which FNA was indicated."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of right thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Histologically consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration of the mass was histologically consistent with papillary thyroid carcinoma and surgical intervention was indicated."
+      }
+    },
+    {
+      "specimen": "Resected thyroid and right neck dissection specimens",
+      "method": "Permanent sections",
+      "examination_category": "Pathology",
+      "findings": "All primary tumor margins were negative. Following right neck dissection, lymph nodes were sent to pathology and 31/56 were positive for metastatic papillary carcinoma; there was no immediate sign of extranodal extension.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "All margins of the primary tumor were noted to be negative. Following right neck dissection, lymph nodes were sent to pathology and 31/56 were positive for metastatic papillary carcinoma but there was no immediate sign of extranodal extension."
+      }
+    },
+    {
+      "specimen": "Resected thyroid",
+      "method": "Gross pathology",
+      "examination_category": "Pathology",
+      "findings": "Gross pathology sections of the resected thyroid papillary carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3: Gross Pathology Sections of the Resected Thyroid Papillary Carcinoma"
+      }
+    },
+    {
+      "test": "Molecular testing",
+      "examination_category": "Other",
+      "result": "Deferred because of the patient's young age and rather advanced disease.",
+      "src": {
+        "page": 3,
+        "quote": "Due to the extent of lymph node involvement, radioactive iodine treatment was indicated. Despite the young age of the patient and the rather advanced disease, molecular testing was deferred."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Results of TSH and free T4 blood tests were both within normal limits"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Results of TSH and free T4 blood tests were both within normal limits"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Medication",
+      "detail": "Prednisone",
+      "dose_or_extent": "not reported",
+      "sessions": "Five-day course",
+      "rationale": "To reduce the neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "I was treated with a five-day course of prednisone with the intent of reducing the mass"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with elective right neck dissection",
+      "dose_or_extent": "Total thyroidectomy and right neck dissection",
+      "sessions": "One operation",
+      "rationale": "Due to the advanced size of the primary tumor and suspected lymph node involvement.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with elective right neck dissection was planned due to the advanced size of the primary tumor and suspected lymph node involvement"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine-131 ablation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Due to the extent of lymph node involvement.",
+      "src": {
+        "page": 3,
+        "quote": "Due to the extent of lymph node involvement, radioactive iodine treatment was indicated."
+      }
+    },
+    {
+      "type": "Hormone replacement therapy",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "Low dose initially; exact dose not reported",
+      "sessions": "Ongoing",
+      "rationale": "Thyroid hormone replacement following thyroidectomy.",
+      "src": {
+        "page": 4,
+        "quote": "I was started on a low dose of levothyroxine"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Surgical margins",
+        "result": "All margins of the primary tumor were negative.",
+        "src": {
+          "page": 2,
+          "quote": "All margins of the primary tumor were noted to be negative."
+        }
+      },
+      {
+        "assessment": "Cervical lymph node pathology",
+        "result": "31 of 56 lymph nodes were positive for metastatic papillary carcinoma; no immediate sign of extranodal extension.",
+        "src": {
+          "page": 2,
+          "quote": "31/56 were positive for metastatic papillary carcinoma but there was no immediate sign of extranodal extension."
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid function monitoring",
+        "result": "TSH was sufficiently suppressed and T4 was within normal limits.",
+        "src": {
+          "page": 4,
+          "quote": "my TSH was sufficiently suppressed with a T4 level that was within normal limits."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin surveillance",
+        "result": "Thyroglobulin levels were checked every three to six months for the first two postoperative years and then annually.",
+        "src": {
+          "page": 4,
+          "quote": "To monitor for recurrence, I initially had thyroglobulin (Tg) levels checked every three to six months for the first two years postoperatively and now have the level checked every year as the primary literature indicates [10]."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "Transient ageusia lasting three weeks after radioactive iodine-131 treatment.",
+    "adherence_tolerability": "not reported"
+  }
+}

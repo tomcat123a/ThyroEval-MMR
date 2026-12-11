@@ -1,0 +1,352 @@
+{
+  "case_id": "088",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "Ukrainian",
+    "age": 40,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Medical checkup",
+      "phase": "pre-treatment",
+      "event": "A thyroid lesion was incidentally detected during a medical checkup and neck ultrasonography.",
+      "src": {
+        "page": 1,
+        "quote": "A 40-year-old Ukrainian woman had a lesion in the thyroid gland, which was accidentally diagnosed during medical checkup. Ultrasound (US) features were similar to the common suspicious nodule."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After ultrasonography",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration biopsy of the thyroid lesion was performed and classified as Bethesda category 6, malignant.",
+      "src": {
+        "page": 1,
+        "quote": "Fine-needle aspiration (FNA) of the lesion was done and the Bethesda system 6 result was obtained."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "One month after pathology detection",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy with central lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy (TT) with central lymph node dissection (CLND) one month after the pathology had been detected."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Histopathology showed Warthin-like papillary thyroid carcinoma with metastasis in one of five dissected lymph nodes; the diagnosis was confirmed as pT1aN1aM0, stage I.",
+      "src": {
+        "page": 2,
+        "quote": "Also, one of 5 dissected lymph nodes was diagnosed as metastatic. The diagnosis was confirmed as pT1aN1aM0 I stage."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "One month after surgery",
+      "phase": "post-treatment",
+      "event": "Thyroxine withdrawal was used to achieve hypothyroidism, followed by inpatient radioactive iodine ablation one month after surgery at a dose of 100 mCi.",
+      "src": {
+        "page": 2,
+        "quote": "One month after the surgery, inpatient radioactive iodine (RAI) ablation was conducted with a 100 mCi dosage. Thyroxine withdrawal was used to achieve hypothyroidism."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Five months after surgery",
+      "phase": "post-treatment",
+      "event": "Laboratory testing showed TSH 0.11 mU/L, thyroglobulin 0.2 ng/ml, and thyroglobulin antibodies 20 IU/ml; no recurrence or persistent disease was detected on neck ultrasound.",
+      "src": {
+        "page": 2,
+        "quote": "In 5 months after the surgery laboratory tests were as follows: TSH–0.11 mU/l ... Tg–0.2 ng/ml ... Tg Ab–20 IU/ml ... No proof of recurrence or persistence of the disease was detected on the US of the neck."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Five-year follow-up",
+      "phase": "post-treatment",
+      "event": "Five-year follow-up showed no recurrence, structural disease, or suspicious lymph node changes.",
+      "src": {
+        "page": 1,
+        "quote": "Up to the present time the five-year follow-up has not demonstrated any signs of recurrence relying on a level of Tg (< 0.04 ng/ml), Tg antibodies (< 14 IU/ml), neck US without any structural disease."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound (US) of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland and cervical lymph nodes",
+      "findings": "Heterogeneous thyroid echogenicity with hypo- and hyperechogenic areas; an 8 mm hypoechoic left-lobe nodule with irregular spiculated margins, microcalcifications, and a taller-than-wide shape; small bilateral lateral-compartment lymph nodes with nonspecific features; no suspicious central-compartment lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "US of the neck noted hetero echogenicity of the thyroid gland with distinct areas of hypo- and hyperechogenicity. ... a small hypoechoic 8 mm wide nodule with an irregular, spiculated margin and with microcalcifications was found in the left lobe. The nodule was taller than wide ... the US of the neck detected small lymph nodes (less than 10 mm) in the bilateral compartments"
+      }
+    },
+    {
+      "modality": "Ultrasound (US)",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Thyroid bed and neck",
+      "findings": "The right side of the thyroid bed was filled with connective tissue; additional thyroid remnants were not detected.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 US image of the patient’s neck 5 years after total thyroidectomy with central lymph node dissection. The right side of the thyroid bed is filled with connective tissue. Additional thyroid remnants were not detected"
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda category 6, malignant.",
+      "src": {
+        "page": 2,
+        "quote": "A fine-needle aspiration (FNA) biopsy was performed several days after the pathology had been found. The result belonged to Bethesda category 6 (malignant)."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor and dissected cervical lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Warthin-like papillary thyroid carcinoma with oxyphilic follicular cells lining papillary structures, infiltrative lymphocytic stroma, lymphatic invasion, and metastasis in one of five dissected lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology revealed typical features of the Warthin-like papillary thyroid carcinoma (ICD-O 8260/3): oxyphilic follicular cells which were lined out on the papillae structure; infiltrative lymphocytic stroma; with the lymphatic invasion of the tumor. Also, one of 5 dissected lymph nodes was diagnosed as metastatic."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Lymphoplasmacytic infiltration in the papillary stalks; tumor cells were polygonal oncocytes with nuclear enlargements and grooves.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1 Microscopic features of the patient’s WLV-PTC tumor. Lymphoplasmacytic infiltration in the papillary stalks is marked by a red arrow; Fig. 2 Microscopic features of the tumor’s cells: polygonal oncocytes (red arrows), nuclear enlargements (yellow arrows), and grooves (green spearheads)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.28,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid-stimulating hormone (TSH)—2.28 mU/L (reference 0.45–4.0)"
+      }
+    },
+    {
+      "test": "Free thyroxine (T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.7,
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine (T4)—0.7 ng/dL (reference 0.8–1.8)"
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibodies (TPO Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": 544,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid peroxidase antibodies (TPO Ab)—544 IU/ml (less than 9)"
+      }
+    },
+    {
+      "test": "Ionized calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 1.23,
+      "unit": "mmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "ionized calcium—1.23 mmol/L (reference 1.16–1.31)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 75.0,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "One month after TSH equaled 75.0 mU/L."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.11,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "In 5 months after the surgery laboratory tests were as follows: TSH–0.11 mU/l"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.2,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg–0.2 ng/ml (disease-free reference <0.2)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies (Tg Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": 20,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg Ab—20 IU/ml (reference <40)"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.04",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "a level of Tg (< 0.04 ng/ml)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies (Tg Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": "<14",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Tg antibodies (< 14 IU/ml)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy and central lymph node dissection",
+      "sessions": "1",
+      "rationale": "The choice was based on the cytology, presence of thyroiditis, and the patient's opinion.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy (TT) with central lymph node dissection (CLND) one month after the pathology had been detected."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Inpatient radioactive iodine ablation.",
+      "dose_or_extent": "100 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "One month after the surgery, inpatient radioactive iodine (RAI) ablation was conducted with a 100 mCi dosage."
+      }
+    },
+    {
+      "type": "Thyroid hormone management",
+      "detail": "Thyroxine withdrawal was used to achieve hypothyroidism before radioactive iodine ablation; L-thyroxine was subsequently prescribed to achieve a TSH level of 0.5–2.5 mU/L.",
+      "dose_or_extent": "TSH target 0.5–2.5 mU/L",
+      "sessions": "not reported",
+      "rationale": "To achieve hypothyroidism before radioactive iodine ablation and subsequently maintain the reported TSH target.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroxine withdrawal was used to achieve hypothyroidism. ... L-thyroxine was prescribed to achieve a 0.5–2.5 mU/L TSH level."
+      }
+    },
+    {
+      "type": "Supportive medication",
+      "detail": "Calcium and vitamin D were prescribed after surgery.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Medications with calcium and vitamin D were prescribed for 6 months."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative histopathology",
+        "result": "Warthin-like papillary thyroid carcinoma with lymphatic invasion and metastasis in one of five dissected lymph nodes.",
+        "src": {
+          "page": 2,
+          "quote": "Histopathology revealed typical features of the Warthin-like papillary thyroid carcinoma ... with the lymphatic invasion of the tumor. Also, one of 5 dissected lymph nodes was diagnosed as metastatic."
+        }
+      },
+      {
+        "assessment": "Five-month postoperative laboratory testing and neck ultrasound",
+        "result": "No proof of recurrence or persistent disease was detected on neck ultrasound; TSH was 0.11 mU/L, Tg was 0.2 ng/ml, and Tg Ab was 20 IU/ml.",
+        "src": {
+          "page": 2,
+          "quote": "No proof of recurrence or persistence of the disease was detected on the US of the neck. L-thyroxine was prescribed to achieve a 0.5–2.5 mU/L TSH level."
+        }
+      },
+      {
+        "assessment": "Five-year follow-up",
+        "result": "No signs of recurrence, structural disease, or suspicious changes in neck lymph nodes; Tg was <0.04 ng/ml and Tg antibodies were <14 IU/ml.",
+        "src": {
+          "page": 1,
+          "quote": "Up to the present time the five-year follow-up has not demonstrated any signs of recurrence relying on a level of Tg (< 0.04 ng/ml), Tg antibodies (< 14 IU/ml), neck US without any structural disease."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "five years",
+      "src": {
+        "page": 1,
+        "quote": "Up to the present time the five-year follow-up has not demonstrated any signs of recurrence"
+      }
+    },
+    "adverse_events": {
+      "value": "No other complications following radioactive iodine were detected.",
+      "src": {
+        "page": 2,
+        "quote": "No other complications following RAI were detected."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "case_id": "219",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 93,
+    "sex": "female",
+    "licence": "Creative Commons Attribution - Non Commercial (unported) 3.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "A 93-year-old woman with a rapidly growing left-sided neck mass and hoarseness was referred to the department.",
+      "src": {
+        "page": 1,
+        "quote": "A 93-year-old woman with a rapidly growing left-sided neck mass and hoarseness was referred to our department."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Baseline CT showed a 7.6 × 4.2 cm thyroid mass involving the trachea; laryngoscopy showed left vocal cord fixation.",
+      "src": {
+        "page": 2,
+        "quote": "Baseline computed tomography images showed a 7.6 × 4.2 cm thyroid mass involving the trachea... Laryngoscope indicated left vocal cord fixation."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided core-needle puncture followed by pathological and immunohistochemical examination established ATC with positive VEGFR-2 expression.",
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound-guided core-needle puncture followed by pathological examinations including immunohistochemical studies... revealed the diagnosis of ATC with positive expression of VEGFR-2"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before treatment",
+      "phase": "pre-treatment",
+      "event": "PET/CT showed a hypermetabolic thyroid mass and a left lateral neck lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "The staging was performed with a positron emission tomography/CT fusion image showing the hypermetabolic thyroid mass and a left lateral neck lymph node metastasis."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "January 2018",
+      "phase": "pre-treatment",
+      "event": "The patient started off-label Apatinib at 250 mg twice daily after ECOG performance status 3 was obtained.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was then started on 250 mg Apatinib twice a day as an off-label use with ethical permission and informed consent in January 2018."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Four weeks after treatment initiation",
+      "phase": "post-treatment",
+      "event": "The neck mass shrank notably four weeks after treatment initiation, as shown in photographs; the 19.7% decrease in longest diameter was documented on cervical CT at thirty weeks.",
+      "src": {
+        "page": 2,
+        "quote": "The mass shrank notably 4 weeks after the initiation of therapy"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Two weeks after treatment initiation",
+      "phase": "post-treatment",
+      "event": "Treatment-related adverse effects emerged, including hypertension, dental ulcer, hand-foot syndrome, fatigue, and anorexia.",
+      "src": {
+        "page": 2,
+        "quote": "some unpleasant side effects emerged after 2 weeks of treatment"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Four weeks after treatment initiation",
+      "phase": "post-treatment",
+      "event": "After adverse effects emerged at two weeks, amlodipine 5 mg daily and fluocinonide ointment twice daily were given immediately; Apatinib was reduced to 250 mg daily four weeks after treatment initiation.",
+      "src": {
+        "page": 4,
+        "quote": "a reduced dose of 250 mg daily 4 weeks after the beginning of the treatment was applied."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "More than 30 weeks of treatment",
+      "phase": "post-treatment",
+      "event": "The therapeutic response was sustained for more than 30 weeks, with cervical CT indicating stable disease.",
+      "src": {
+        "page": 4,
+        "quote": "The therapeutic response sustained more than 30 weeks when cervical CT illustrated a stable disease"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "41 weeks after treatment initiation",
+      "phase": "post-treatment",
+      "event": "The patient died from pneumonia and respiratory failure after a total Apatinib treatment duration of 41 weeks.",
+      "src": {
+        "page": 4,
+        "quote": "she died from pneumonia and respiratory failure when the total duration of Apatinib treatment was 41 weeks."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and neck",
+      "findings": "Primary thyroid lesion measuring 7.6 × 4.2 cm and involving the trachea; a left lateral neck metastatic lymph node measured 1.3 × 1.1 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Axial view of CT scans of the neck showing regression of the primary lesion and metastatic lymph node. (A) Before treatment, there was a 7.6 × 4.2 cm mass in the thyroid, (B) Before treatment, there was a 1.3 × 1.1 cm left lateral neck metastatic lymph node"
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid and neck",
+      "findings": "Thirty weeks after treatment, the primary thyroid mass shrank to 6.1 × 3.0 cm, demonstrating a 19.7% decrease in the longest diameter; the metastatic lymph node measured 0.9 × 0.7 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Thirty weeks after treatment, the mass shrank to 6.1 × 3.0 cm, demonstrating a 19.7% decrease in the longest diameter of the lesion, (D) Thirty weeks after treatment, the metastatic lymph node was 0.9 × 0.7 cm in size"
+      }
+    },
+    {
+      "modality": "18F-fluorodeoxyglucose PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid and left lateral neck",
+      "findings": "Hypermetabolic thyroid mass with SUVmax 17.8 and metastatic left neck lymph node with SUVmax 8.6; nonspecific inflammation of the small mediastinal lymph node, physiological uptake in the heart, liver, spleen, and radioactive excretion through the intestines and kidneys were also described.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "18F-fluorodeoxyglucose PET/CT showing a thyroid mass with SUVmax of 17.8 and a metastatic lymph node in the left neck with SUVmax of 8.6. Non-specific inflammation of the small mediastinal lymph node, physiological uptake in the heart, liver, and spleen, and radioactive excretion through the intestines and kidneys were verified."
+      }
+    },
+    {
+      "specimen": "Ultrasound-guided core-needle puncture tissue",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor cells lacked conventional papillary thyroid carcinoma nuclei and nested or papillary growth patterns.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells lack conventional papillary thyroid carcinoma nuclei and nested or papillary growth pattern."
+      }
+    },
+    {
+      "marker": "Epithelial Membrane Antigen",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 2,
+        "quote": "immunohistochemical studies with negative for Epithelial Membrane Antigen"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 2,
+        "quote": "immunohistochemical studies with negative for... Thyroglobulin"
+      }
+    },
+    {
+      "marker": "Thyroid Transcription Factor-1",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 2,
+        "quote": "immunohistochemical studies with negative for... Thyroid Transcription Factor-1"
+      }
+    },
+    {
+      "marker": "Cytokeratin 19",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 2,
+        "quote": "Cytokeratin (CK) 19"
+      }
+    },
+    {
+      "marker": "Cytokeratin 20",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 2,
+        "quote": "Cytokeratin (CK) 19, CK 20"
+      }
+    },
+    {
+      "marker": "Villin",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 2,
+        "quote": "and Villin"
+      }
+    },
+    {
+      "marker": "not reported",
+      "examination_category": "Pathology",
+      "result": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "negative for Epithelial Membrane Antigen, Thyroglobulin, Thyroid Transcription Factor-1, Cytokeratin (CK) 19, CK 20 and Villin, but positive for CKpan, Vimentin, CK 7, Ki 67 (60% +)"
+      }
+    },
+    {
+      "marker": "CKpan",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "but positive for CKpan"
+      }
+    },
+    {
+      "marker": "Vimentin",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "Vimentin"
+      }
+    },
+    {
+      "marker": "Cytokeratin 7",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "CK 7"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "60% positive",
+      "src": {
+        "page": 2,
+        "quote": "Ki 67 (60% +)"
+      }
+    },
+    {
+      "marker": "VEGFR-2",
+      "examination_category": "Pathology",
+      "result": "positive expression",
+      "src": {
+        "page": 2,
+        "quote": "which revealed the diagnosis of ATC with positive expression of VEGFR-2"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Targeted systemic therapy",
+      "detail": "Off-label Apatinib, targeting VEGFR-2",
+      "dose_or_extent": "250 mg twice daily initially; reduced to 250 mg daily after 4 weeks",
+      "sessions": "Continuous treatment for 41 weeks",
+      "rationale": "The patient was not amenable to conventional treatment options considering her old age and locally advanced disease at diagnosis.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was then started on 250 mg Apatinib twice a day as an off-label use with ethical permission and informed consent in January 2018."
+      }
+    },
+    {
+      "type": "Supportive treatment",
+      "detail": "Calcium ion antagonist amlodipine and external-use fluocinonide ointment",
+      "dose_or_extent": "Amlodipine 5 mg daily; fluocinonide ointment twice daily",
+      "sessions": "Not reported",
+      "rationale": "Management of treatment-related hypertension, dental ulcer, and hand-foot syndrome.",
+      "src": {
+        "page": 2,
+        "quote": "the patient immediately received a calcium ion antagonist (amlodipine, 5 mg daily) and an external use hormone ointment (fluocinonide ointment, twice a day)"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor response at 4 weeks",
+        "result": "The neck mass shrank notably four weeks after treatment initiation, as shown photographically.",
+        "src": {
+          "page": 2,
+          "quote": "The mass shrank notably 4 weeks after the initiation of therapy"
+        }
+      },
+      {
+        "assessment": "Cervical CT after more than 30 weeks",
+        "result": "Stable disease; best response was a 19.7% decrease in the longest diameter of the primary lesion with shrinkage of the metastatic lymph node.",
+        "src": {
+          "page": 4,
+          "quote": "The therapeutic response sustained more than 30 weeks when cervical CT illustrated a stable disease with a best response of 19.7% of baseline in the longest diameter of the primary lesion and shrinkage of metastatic lymph node according to Response Evaluation Criteria in Solid Tumors version 1.1"
+        }
+      },
+      {
+        "assessment": "Disease progression during Apatinib treatment",
+        "result": "No progression evidence was found during treatment.",
+        "src": {
+          "page": 4,
+          "quote": "No progression evidence was found during the Apatinib treatment."
+        }
+      },
+      {
+        "assessment": "Overall survival",
+        "result": "The patient died from pneumonia and respiratory failure after 41 weeks of Apatinib treatment.",
+        "src": {
+          "page": 4,
+          "quote": "she died from pneumonia and respiratory failure when the total duration of Apatinib treatment was 41 weeks."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "41 weeks",
+      "src": {
+        "page": 4,
+        "quote": "when the total duration of Apatinib treatment was 41 weeks"
+      }
+    },
+    "adverse_events": {
+      "value": "Hypertension with highest blood pressure 170/100 mmHg (grade 3), dental ulcer (grade 2), hand-foot syndrome (grade 3), fatigue (grade 3), anorexia (grade 3), pneumonia, and respiratory failure.",
+      "src": {
+        "page": 2,
+        "quote": "Hypertension first appeared with the highest blood pressure of 170/100 mmHg (grade 3)... A dental ulcer (grade 2) and hand-foot syndrome (grade 3)... Other adverse events included fatigue (grade 3) and anorexia (grade 3)."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient tolerated treatment well thereafter, except for refractory anorexia; adverse effects were managed with supportive treatment and dose reductions.",
+      "src": {
+        "page": 4,
+        "quote": "The patient tolerated treatment well thereafter, except for refractory anorexia... which were lightened with supportive treatment and dose reductions"
+      }
+    }
+  }
+}

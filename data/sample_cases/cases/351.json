@@ -1,0 +1,160 @@
+{
+  "case_id": "351",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2014",
+    "country": "not reported",
+    "age": 29,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initially",
+      "phase": "pre-treatment",
+      "event": "The patient was treated with total thyroidectomy, central and bilateral neck lymph node removal, followed by radioiodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "was initially treated with a total thyroidectomy, central and bilateral neck lymph node removal followed by a radioiodine therapy"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Subsequently",
+      "phase": "unspecified",
+      "event": "Evaluation indicated locoregional progressive disease and micrometastatic involvement in both lungs.",
+      "src": {
+        "page": 2,
+        "quote": "Following this, evaluation indicated locoregional progressive disease and micrometastatic involvement in both lungs."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After evaluation",
+      "phase": "unspecified",
+      "event": "Sorafenib was initiated at 200 mg orally every 12 hours.",
+      "src": {
+        "page": 2,
+        "quote": "Therapy was then initiated with 200 mg of oral sorafenib every 12 hours."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Four days after starting sorafenib",
+      "phase": "unspecified",
+      "event": "The patient developed cutaneous lesions of the foot and left hand with burning pain, palm and sole pain, intolerance to hot surfaces, and ambulatory limitation.",
+      "src": {
+        "page": 2,
+        "quote": "However, after 4 days the patient presented with cutaneous lesions in the sole of the foot and in the first finger of the left hand which was associated with a burning pain in soles and palms and an intolerance to contact with hot surfaces."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After the dermatological reaction was classified as grade 3",
+      "phase": "unspecified",
+      "event": "Sorafenib treatment was discontinued, and treatment with a topical steroid, oral antihistamines, and local management with ice packs around the lesions was initiated.",
+      "src": {
+        "page": 2,
+        "quote": "the dermatological reaction was classified as Grade 3 and the Sorafenib treatment was discontinued. We then initiated treatment with a topical steroid, oral antihistamines and local management with ice packs around the lesions"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Seven days after sorafenib discontinuation",
+      "phase": "post-treatment",
+      "event": "The beginning of recovery was observed.",
+      "src": {
+        "page": 2,
+        "quote": "observed the beginning of recovery seven days after the patient discontinued the drug therapy"
+      }
+    }
+  ],
+  "investigations": [],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central and bilateral neck lymph node removal",
+      "dose_or_extent": "Total thyroidectomy; central and bilateral neck lymph node removal",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "was initially treated with a total thyroidectomy, central and bilateral neck lymph node removal"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioiodine therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "followed by a radioiodine therapy"
+      }
+    },
+    {
+      "type": "Targeted systemic therapy",
+      "detail": "Oral sorafenib",
+      "dose_or_extent": "200 mg every 12 hours",
+      "sessions": "not reported",
+      "rationale": "Therapy was initiated after evaluation indicated locoregional progressive disease and micrometastatic involvement in both lungs.",
+      "src": {
+        "page": 2,
+        "quote": "Therapy was then initiated with 200 mg of oral sorafenib every 12 hours."
+      }
+    },
+    {
+      "type": "Drug discontinuation",
+      "detail": "Sorafenib treatment was discontinued",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The dermatological reaction was classified as grade 3.",
+      "src": {
+        "page": 2,
+        "quote": "the dermatological reaction was classified as Grade 3 and the Sorafenib treatment was discontinued"
+      }
+    },
+    {
+      "type": "Supportive treatment",
+      "detail": "Topical steroid, oral antihistamines, and local management with ice packs around the lesions",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of the grade 3 dermatological reaction after sorafenib discontinuation.",
+      "src": {
+        "page": 2,
+        "quote": "We then initiated treatment with a topical steroid, oral antihistamines and local management with ice packs around the lesions"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Cutaneous reaction after sorafenib discontinuation",
+        "result": "The reaction ceased after discontinuation of therapy.",
+        "src": {
+          "page": 1,
+          "quote": "After discontinuation of the therapy, this reaction ceased."
+        }
+      },
+      {
+        "assessment": "Clinical recovery",
+        "result": "The beginning of recovery was observed seven days after the patient discontinued drug therapy.",
+        "src": {
+          "page": 2,
+          "quote": "observed the beginning of recovery seven days after the patient discontinued the drug therapy"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Grade 3 hand-foot syndrome associated with sorafenib, including cutaneous lesions, burning pain, palm and sole pain, intolerance to hot surfaces, ambulatory limitation, and yellow blisters",
+      "src": {
+        "page": 2,
+        "quote": "Given these clinical findings the dermatological reaction was classified as Grade 3"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "case_id": "068",
+  "metadata": {
+    "subtype": "ATC,FTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "68 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 months before hospital admission",
+      "phase": "pre-treatment",
+      "event": "Gradual enlargement of the right cervical mass began.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was admitted ... due to the gradual enlargement of the right cervical mass for 3 months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At hospital admission",
+      "phase": "pre-treatment",
+      "event": "Clinical examination identified right thyroid and right cervical masses; thyroid function was normal.",
+      "src": {
+        "page": 2,
+        "quote": "Physical examination: We touched a palpable 2×2 cm mass on the right thyroid gland... We also found a palpable 3×2 cm mass in the right cervical region... Thyroid function is normal"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound, CT, and fine-needle aspiration cytology were performed; no suspicious primary squamous cell carcinoma lesion was identified outside the thyroid.",
+      "src": {
+        "page": 2,
+        "quote": "Cervical ultrasound showed that a 2.1×2.0 cm heterogeneous echoic nodule were seen in the right lobe of the thyroid gland... Enhanced computed tomography (CT) of the thyroid suggests malignant thyroid occupancy... Ultrasound-guided fine-needle aspiration of the right cervical region II lymph node suggests squamous carcinoma metastasis. Fine-needle aspiration cytology of the right thyroid lobe (multi-site sampling) confirmed follicular neoplasm. In addition to thyroid lesions, there were no suspicious primary squamous carcinomas lesion in head, neck or distant organs after comprehensive clinical, endoscopic and imaging examinations"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After multidisciplinary consultation",
+      "phase": "pre-treatment",
+      "event": "The patient underwent total thyroidectomy and partial right cervical lymph node dissection involving levels III, IV, VB and VI after preoperative preparation.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy and partial right cervical lymph node dissection (levels III, IV, V&VI) after perfect preoperative preparation."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Because the involved lymph nodes were fused around the carotid artery and complete separation and total removal were difficult, palliative resection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, a palliative resection was carried out."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Pathology confirmed follicular carcinoma with moderately differentiated squamous cell carcinoma of the right thyroid gland, lymphatic vessel invasion, and nodular goiter on the left thyroid gland.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathology report confirmed follicular carcinoma with moderately differentiated squamous cell carcinoma of the right thyroid gland, with lymphatic vessel invasion, nodular goiter on the left thyroid gland"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "TSH-suppressive therapy and calcium supplementation were given; iodine-131 treatment and systemic chemotherapy with neck 3D intensity-modulated radiotherapy were planned.",
+      "src": {
+        "page": 3,
+        "quote": "Thyroid-stimulating hormone (TSH) suppressive therapy and calcium supplementation were given after operation. Further treatment plans include iodine-131 treatment for the follicular component of the thyroid tumor, and systemic chemotherapy combined with neck"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "The patient completed two cycles of 5-fluorouracil plus cisplatin chemotherapy followed by neck radiotherapy.",
+      "src": {
+        "page": 4,
+        "quote": "The patient completed 2 cycles (1/25d) of 5-fluorouracil(750 mg/m2 d1-5) combined with cisplatin(30 mg d1-3) chemotherapy followed by neck radiotherapy."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After the fourth cycle of radiotherapy",
+      "phase": "post-treatment",
+      "event": "Radiotherapy-related nausea and vomiting occurred; the radiotherapy dose was changed to a palliative dose of 5000 cGy/25f in the fifth cycle after consultation with the patient and family.",
+      "src": {
+        "page": 4,
+        "quote": "At a later stage, but our patient experienced severe side-reactions such as nausea and vomiting after completing the 4th cycle of radiotherapy and was given a palliative radiotherapy dose of 5000 cGy/25f in the 5th cycle after consultation with the patient and her family."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After palliative resection",
+      "phase": "post-treatment",
+      "event": "The patient abandoned subsequent iodine-131 treatment; residual cervical lymph node squamous cell carcinoma metastasis extensively invaded the neck tissues.",
+      "src": {
+        "page": 4,
+        "quote": "The patient abandoned subsequent iodine-131 treatment. Residual lymph node squamous cell carcinoma metastasis in region II of the cervical after palliative resection invaded the right neck tissue extensively"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "7 months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient died.",
+      "src": {
+        "page": 4,
+        "quote": "combine with cachexia, the patient died 7 months after surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Cervical ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and right cervical region",
+      "findings": "A 2.1 × 2.0 cm heterogeneous hypoechoic nodule in the right thyroid lobe, classified as TI-RADS grade 4a, several hypoechoic nodules of different sizes in the left thyroid lobe, and an enlarged right cervical lymph node approximately 3.1 × 2.6 cm with unclear boundary between cortex and medulla and disappearance of the lymphatic hilum.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Cervical ultrasound showed that a 2.1×2.0 cm heterogeneous echoic nodule were seen in the right lobe of the thyroid gland (TI-RADS grade: 4a) and several hypoechoic nodules of different sizes were found in the left lobe of the thyroid gland, simultaneously there was an enlarged lymph node in right cervical region II about 3.1×2.6 cm, unclear boundary between the cortex and medulla, and disappearance of lymphatic hilum."
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and right cervical region",
+      "findings": "Malignant thyroid occupancy in the right lobe, multiple small nodules in the left lobe, multiple enlarged lymph nodes in the right cervical space, some fused together, measuring approximately 3.32 × 3.14 cm; the trachea was mildly compressed and deviated to the left.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Enhanced computed tomography(CT) of the thyroid suggests malignant thyroid occupancy in the right lobe, multiple small nodules in the left lobe, multiple enlarged lymph nodes in the right cervical space, some of which were fused to each other and measure approximately 3.32×3.14 cm. The trachea mildly compressed and deviated to the left."
+      }
+    },
+    {
+      "modality": "Enhanced CT of the thyroid gland",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and right cervical lymph nodes",
+      "findings": "The figure legend describes a malignant tumor in the right thyroid lobe with multiple enlarged and fused lymph nodes in the right cervical region.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Enhanced CT of the thyroid gland. This picture suggests a malignant tumor right lobe of thyroid gland, with multiple enlarged and fused lymph nodes in the right cervical region."
+      }
+    },
+    {
+      "specimen": "Right cervical region level II lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Squamous carcinoma metastasis",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine-needle aspiration of the right cervical region II lymph node suggests squamous carcinoma metastasis."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe, multiple sites",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Follicular neoplasm",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology of the right thyroid lobe (multi-site sampling) confirmed follicular neoplasm."
+      }
+    },
+    {
+      "specimen": "Right thyroid tumor tissue",
+      "method": "Postoperative histopathology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Moderately differentiated squamous cell carcinoma of the thyroid gland with lymphatic vessel invasion; follicular carcinoma was also confirmed in the thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 Postoperative pathology of right thyroid tumour tissue suggestive of squamous cell carcinoma of the thyroid gland with lymphatic vessel invasion. (hematoxylin-eosin stain, A:×4; B:×10; C:×40)"
+      }
+    },
+    {
+      "specimen": "Right cervical lymph nodes",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Five of 13 lymph nodes removed from the lateral right neck showed metastasis of squamous carcinoma; no metastasis was found in the central right neck lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "There was no metastasis of the lymph nodes in the central region of the right neck. Of the 13 lymph nodes removed from the lateral neck region, 5 showed metastasis of squamous carcinoma."
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for PAX-8"
+      }
+    },
+    {
+      "marker": "P53",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for ... P53"
+      }
+    },
+    {
+      "marker": "P40",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for ... P40"
+      }
+    },
+    {
+      "marker": "P63",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for ... P63"
+      }
+    },
+    {
+      "marker": "CEA",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for PAX-8(Fig. 3A), P53, P40(Fig. 3B), P63(Fig. 3C), CEA, AE1/AE3 and CK19(Fig. 3D), negative in thyroglobulin (Tg)(Fig. 3E), TTF-1(Fig. 3F) and Bcl-2"
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for PAX-8(Fig. 3A), P53, P40(Fig. 3B), P63(Fig. 3C), CEA, AE1/AE3 and CK19(Fig. 3D), negative in thyroglobulin (Tg)(Fig. 3E), TTF-1(Fig. 3F) and Bcl-2"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the squamous cancer cells showed positive staining for PAX-8(Fig. 3A), P53, P40(Fig. 3B), P63(Fig. 3C), CEA, AE1/AE3 and CK19(Fig. 3D), negative in thyroglobulin (Tg)(Fig. 3E), TTF-1(Fig. 3F) and Bcl-2"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "negative in thyroglobulin (Tg)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "negative in ... TTF-1(Fig. 3F)"
+      }
+    },
+    {
+      "marker": "Bcl-2",
+      "examination_category": "Pathology",
+      "result": "Negative in squamous carcinoma tissue",
+      "src": {
+        "page": 3,
+        "quote": "negative in ... Bcl-2"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Labeling index 40%",
+      "src": {
+        "page": 3,
+        "quote": "the Ki-67 labeling index was 40%."
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "Positive in the squamous carcinoma tissue area",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Immunohistochemical profile in the squamous carcinoma tissue area. A PAX-8-positive"
+      }
+    },
+    {
+      "marker": "P40",
+      "examination_category": "Pathology",
+      "result": "Positive in the squamous carcinoma tissue area",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Immunohistochemical profile in the squamous carcinoma tissue area. ... B P40-positive"
+      }
+    },
+    {
+      "marker": "P63",
+      "examination_category": "Pathology",
+      "result": "Positive in the squamous carcinoma tissue area",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Immunohistochemical profile in the squamous carcinoma tissue area. ... C P63-positive"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive in the squamous carcinoma tissue area",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Immunohistochemical profile in the squamous carcinoma tissue area. ... D CK-19-positive"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative in the squamous carcinoma tissue area",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Immunohistochemical profile in the squamous carcinoma tissue area. ... E Tg-negative"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative in the squamous carcinoma tissue area",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Immunohistochemical profile in the squamous carcinoma tissue area. ... F TTF-1-negative"
+      }
+    },
+    {
+      "test": "BRAF V600E mutation",
+      "examination_category": "Other",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "BRAF V600E mutation negative."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and partial right cervical lymph node dissection involving levels III, IV, V and VI; palliative resection of involved cervical disease.",
+      "dose_or_extent": "Total thyroidectomy; partial right cervical lymph node dissection; palliative resection",
+      "sessions": "1 operation",
+      "rationale": "The lymph nodes were fused around the carotid artery, making complete separation and total removal difficult.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy and partial right cervical lymph node dissection (levels III, IV, V&VI)... fusion of metastatic lymph nodes into a mass encircling the carotid artery making it difficult to achieve complete separation and total removal, therefore a palliative resection was carried out."
+      }
+    },
+    {
+      "type": "Hormone suppression and supplementation",
+      "detail": "Thyroid-stimulating hormone suppressive therapy and calcium supplementation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Hormone replacement and TSH-suppressive therapy after total thyroidectomy.",
+      "src": {
+        "page": 5,
+        "quote": "the patient underwent a total thyroidectomy to remove the follicular carcinoma. Levothyroxine which follows, aimed at hormone replacement and TSH suppressive therapy."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "5-fluorouracil combined with cisplatin.",
+      "dose_or_extent": "5-fluorouracil 750 mg/m2 on days 1–5 combined with cisplatin 30 mg on days 1–3",
+      "sessions": "2 cycles",
+      "rationale": "Treatment for the squamous carcinoma component; the authors used a regimen reported for squamous carcinoma of the head and neck because PSCC was not considered an ATC subtype at the time of treatment.",
+      "src": {
+        "page": 4,
+        "quote": "The patient completed 2 cycles (1/25th) of 5-fluorouracil(750 mg/m2 d1-5) combined with cisplatin(30 mg d1-3) chemotherapy followed by neck radiotherapy."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Neck 3D intensity-modulated radiation therapy.",
+      "dose_or_extent": "Initial dose 600 cGy/3f, planned dose 6000 cGy/30f; subsequently palliative dose 5000 cGy/25f",
+      "sessions": "4 cycles completed before dose change; fifth cycle at palliative dose",
+      "rationale": "Treatment of the neck area invaded by carcinoma; dose was changed after severe nausea and vomiting.",
+      "src": {
+        "page": 4,
+        "quote": "The initial radiotherapy dose was 600 cGy/3f, with a gradual increase to a planned dose of 6000 cGy/30f, but our patient experienced severe side-reactions such as nausea and vomiting after completing the 4th cycle of radiotherapy and was given a palliative radiotherapy dose of 5000 cGy/25f in the 5th cycle"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 treatment was planned for the follicular component of the thyroid tumor but was subsequently abandoned.",
+      "dose_or_extent": "not reported",
+      "sessions": "0 completed; abandoned",
+      "rationale": "Planned treatment for the follicular carcinoma component.",
+      "src": {
+        "page": 3,
+        "quote": "Further treatment plans include iodine-131 treatment for the follicular component of the thyroid tumor"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative pathology",
+        "result": "Confirmed follicular carcinoma with moderately differentiated squamous cell carcinoma of the right thyroid gland, lymphatic vessel invasion, and metastatic squamous carcinoma in 5 of 13 lateral right neck lymph nodes.",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative pathology report confirmed follicular carcinoma with moderately differentiated squamous cell carcinoma of the right thyroid gland, with lymphatic vessel invasion... Of the 13 lymph nodes removed from the lateral neck region, 5 showed metastasis of squamous carcinoma."
+        }
+      },
+      {
+        "assessment": "Treatment toxicity",
+        "result": "Severe nausea and vomiting after the fourth cycle of radiotherapy.",
+        "src": {
+          "page": 4,
+          "quote": "our patient experienced severe side-reactions such as nausea and vomiting after completing the 4th cycle of radiotherapy"
+        }
+      },
+      {
+        "assessment": "Disease status after palliative resection",
+        "result": "Residual cervical lymph node squamous cell carcinoma metastasis extensively invaded the right neck tissues, with localized skin fistula and cachexia.",
+        "src": {
+          "page": 4,
+          "quote": "Residual lymph node squamous cell carcinoma metastasis in region II of the cervical after palliative resection invaded the right neck tissue extensively with localized skin fester, combine with cachexia"
+        }
+      },
+      {
+        "assessment": "Survival outcome",
+        "result": "The patient died 7 months after surgery.",
+        "src": {
+          "page": 4,
+          "quote": "the patient died 7 months after surgery."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "7 months after surgery",
+      "src": {
+        "page": 4,
+        "quote": "the patient died 7 months after surgery."
+      }
+    },
+    "adverse_events": {
+      "value": "Severe nausea and vomiting during radiotherapy; later localized skin fistula and cachexia were reported with residual neck disease.",
+      "src": {
+        "page": 4,
+        "quote": "our patient experienced severe side-reactions such as nausea and vomiting after completing the 4th cycle of radiotherapy... invaded the right neck tissue extensively with localized skin fester, combine with cachexia"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Radiotherapy was poorly tolerated because of severe nausea and vomiting; the patient abandoned subsequent iodine-131 treatment and refused targeted therapy/immunotherapy, including lenvatinib and PD-L1-directed treatment, for financial reasons.",
+      "src": {
+        "page": 5,
+        "quote": "Unfortunately, the patient refused to try the above treatments for financial reasons."
+      }
+    }
+  }
+}

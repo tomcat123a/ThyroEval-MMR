@@ -1,0 +1,262 @@
+{
+  "case_id": "306",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2016",
+    "country": "Cameroon, North West Region",
+    "age": 37,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "12 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Palpitations began and were initially associated with moderate exertion, later occurring at rest.",
+      "src": {
+        "page": 2,
+        "quote": "she reported being well until 12 months prior to presentation when she suddenly became aware of her heartbeat, initially on moderate exertion and then even at rest."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "12 months before presentation",
+      "phase": "pre-treatment",
+      "event": "She began taking irregular and alternate daily regimens of propranolol 40 mg and digoxin 0.25 mg.",
+      "src": {
+        "page": 2,
+        "quote": "she was prescribed irregular and alternate daily regimens of 40 mg propranolol and 0.25 mg digoxin which she had been taking for 12 months"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "6 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Heat intolerance and profuse sweating developed, with spontaneous resting hand tremors.",
+      "src": {
+        "page": 2,
+        "quote": "About 6 months prior to presentation, she complained of heat intolerance and profuse sweating... In addition, she noticed spontaneous resting tremors of her hands"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "3 months before presentation",
+      "phase": "pre-treatment",
+      "event": "A painless neck lump was noticed and progressively enlarged.",
+      "src": {
+        "page": 2,
+        "quote": "Three months prior to presentation at our hospital, she noticed a painless lump on her neck that progressively increased in size."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "She attended the district hospital for a propranolol refill; features of hyperthyroidism were identified and she was referred for thyroid assessment.",
+      "src": {
+        "page": 1,
+        "quote": "She came to our district hospital for her propranolol medication refill. We fortuitously identified features of HT and found a left uniodular goiter with no cervical lymphadenopathy. She was referred for thyroid assessment"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Initial hospital assessment",
+      "phase": "pre-treatment",
+      "event": "Propranolol was restarted at 40 mg twice daily, and the patient was referred to a regional hospital for diagnostic tests.",
+      "src": {
+        "page": 2,
+        "quote": "we placed her on propranolol, 40 mg twice daily. Our hospital was not equipped with the necessary diagnostic tools, so we referred the patient to a regional hospital"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "At the referred hospital, 4 weeks before lobectomy",
+      "phase": "pre-treatment",
+      "event": "Methimazole 60 mg daily was started.",
+      "src": {
+        "page": 3,
+        "quote": "we referred the patient to a hospital which is over 30 km from our locality for initiation of a course of methimazole. She was placed on 60 mg methimazole daily, 4 weeks after which she underwent a left lobectomy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After 4 weeks of methimazole",
+      "phase": "intra-operative",
+      "event": "Left lobectomy was performed and the resected lobe was sent for histopathology.",
+      "src": {
+        "page": 3,
+        "quote": "4 weeks after which she underwent a left lobectomy. The resected lobe was sent for histopathology."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "The postoperative course was uneventful.",
+      "src": {
+        "page": 3,
+        "quote": "The postoperative course was uneventful."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "2 weeks after lobectomy",
+      "phase": "post-treatment",
+      "event": "The anterior neck incision was assessed.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 4 shows the Incision site on the anterior aspect of the neck 2 weeks after lobectomy."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "1 month postoperatively",
+      "phase": "post-treatment",
+      "event": "Heat intolerance regressed and weight increased from 58 kg to 68 kg.",
+      "src": {
+        "page": 3,
+        "quote": "the heat intolerance regressed and 1 month postoperatively, her weight increased from 58 to 68 kg."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound scan",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland",
+      "findings": "The left thyroid lobe appeared enlarged and heterogeneous, with a fairly iso-echoic, well-defined homogeneous solid mass measuring 3.6 × 1.8 × 2.9 cm. The right lobe appeared normal. No cervical lymphadenopathy was observed.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The left thyroid lobe appeared enlarged, heterogeneous, with a fairly iso-echoic, well-defined homogeneous solid mass (3.6 × 1.8 × 2.9 cm in size). The right lobe was without particularity. No cervical lymphadenopathy was observed."
+      }
+    },
+    {
+      "specimen": "Resected left thyroid lobe",
+      "method": "Gross and microscopic histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The lobe weighed 33.5 g and was received in formalin as two grey-tan soft tissue fragments. A large fragment measured 6.5 × 5 × 3.5 cm and a small fragment measured 3 × 1.5 × 1 cm. Cutting demonstrated a red tan cut surface with a 3 × 2.3 × 2 cm nodule inside the bigger piece. Microscopic examination of representative sections of the large fragment with a full thickness section of the nodular structure revealed a nodular proliferation of enlarged pale cells with marginated chromatin and overlapping nuclei. Pink “bubble gum”-like colloid was focally noted. The lesion was partially encapsulated and displayed areas with fibrosis and more follicular appearance of the aggregates. Based on these, a histological diagnosis of papillary thyroid carcinoma, pT2N0M0, was made.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The lobe weighed 33.5 g and was received in formalin as two grey-tan soft tissue fragments... Microscopic examination of representative sections of the large fragment with a full thickness section of the nodular structure revealed a nodular proliferation of enlarged pale cells with marginated chromatin and overlapping nuclei. Pink “bubble gum”-like colloid was focally noted. The lesion was partially encapsulated and displayed areas with fibrosis and more follicular appearance of the aggregates. Based on these, a histological diagnosis of PTC (pT2N0M0) was made."
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": ">5.0",
+      "unit": "ng/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "T3 >5.0 (0.8–2.0) ng/mL Elevated"
+      }
+    },
+    {
+      "test": "T4",
+      "examination_category": "Laboratory Testing",
+      "value": "23.3",
+      "unit": "mg/dL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "T4 23.3 (5.0–13.0) mg/dL Elevated"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.13",
+      "unit": "µIU/mL",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TSH 0.13 (0.4–7.0) µIU/mL Low"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Beta-blocker",
+      "detail": "Propranolol",
+      "dose_or_extent": "40 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "Restarted for the presumptive diagnosis of hyperthyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "we placed her on propranolol, 40 mg twice daily."
+      }
+    },
+    {
+      "type": "Antithyroid medication",
+      "detail": "Methimazole",
+      "dose_or_extent": "60 mg daily",
+      "sessions": "not reported",
+      "rationale": "Initiated at the referred hospital for treatment of hyperthyroidism.",
+      "src": {
+        "page": 3,
+        "quote": "we referred the patient to a hospital which is over 30 km from our locality for initiation of a course of methimazole. She was placed on 60 mg methimazole daily"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left lobectomy",
+      "dose_or_extent": "Left thyroid lobe resection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "4 weeks after which she underwent a left lobectomy. The resected lobe was sent for histopathology."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful.",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative course was uneventful."
+        }
+      },
+      {
+        "assessment": "Hyperthyroid symptoms",
+        "result": "Progressive decline in hyperthyroid symptoms and signs; palpitations, diarrhoea, polyphagia, and heat intolerance regressed.",
+        "src": {
+          "page": 3,
+          "quote": "We observed a progressive decline in hyperthyroid symptoms and signs: the palpitations regressed as well as the diarrhoea and polyphagia; the heat intolerance regressed"
+        }
+      },
+      {
+        "assessment": "Body weight",
+        "result": "Weight increased from 58 kg to 68 kg one month postoperatively.",
+        "src": {
+          "page": 3,
+          "quote": "1 month postoperatively, her weight increased from 58 to 68 kg."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 1 month postoperatively; incision assessed 2 weeks after lobectomy.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 4 shows the Incision site on the anterior aspect of the neck 2 weeks after lobectomy... 1 month postoperatively, her weight increased from 58 to 68 kg."
+      }
+    },
+    "adverse_events": {
+      "value": "No adverse events reported; postoperative course was uneventful.",
+      "src": {
+        "page": 3,
+        "quote": "The postoperative course was uneventful."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

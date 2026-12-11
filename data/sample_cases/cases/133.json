@@ -1,0 +1,356 @@
+{
+  "case_id": "133",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 49,
+    "sex": "male",
+    "licence": "Creative Commons Attribution (CC BY) 4.0 license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "event": "Underwent total thyroidectomy and cervical lymphadenectomy for suspected differentiated thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "A 49-year-old man with suspected differentiated thyroid cancer (DTC) underwent total thyroidectomy and cervical lymphadenectomy."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After thyroidectomy and lymphadenectomy",
+      "phase": "post-treatment",
+      "event": "Adjuvant radioactive iodine therapy with 3700 MBq of 131I was administered.",
+      "src": {
+        "page": 2,
+        "quote": "Adjuvant radioactive iodine (RAI) therapy with 3700 MBq of 131I was administered."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At the time of RAI administration",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin was 61 ng/dL and TSH was 48.9 UI/mL.",
+      "src": {
+        "page": 2,
+        "quote": "At the time of RAI administration, serum thyroglobulin was 61 ng/dL, and TSH was 48.9 UI/mL."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "One week after RAI therapy",
+      "phase": "post-treatment",
+      "event": "Planar whole-body scan showed 131I uptake in the neck region; neurological symptoms developed and neurological examination identified right-sided pyramidal weakness and left T6 sensory impairment.",
+      "src": {
+        "page": 2,
+        "quote": "One week after RAI therapy, a planar whole-body scan (WBS) was performed (Figure 1) showing 131I uptake in the neck region. Interestingly, at the same time, he developed an insidious onset of left-sided paresthesia... a degree of pyramidal weakness of the right side... and a left impaired sensation at the T6 sensory level were discovered on neurological examination."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After onset of neurological symptoms",
+      "phase": "pre-treatment",
+      "event": "Referred for MR evaluation of the spine.",
+      "src": {
+        "page": 2,
+        "quote": "Due to neurological symptoms, the patient was referred to MR evaluation of the spine"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Pre-surgical evaluation",
+      "phase": "pre-treatment",
+      "event": "MR demonstrated a well-circumscribed intramedullary lesion centered at C5/C6.",
+      "src": {
+        "page": 2,
+        "quote": "MR... showed a well-circumscribed intramedullary 12 mm diameter lesion centered in the neck at the C5/C6 intersomatic disc level."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After MR identification of the lesion",
+      "phase": "intra-operative",
+      "event": "Referred to neurosurgery for lesion resection because of neurological impairment; histopathological examination of the 12 mm tissue confirmed metastatic papillary carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was referred to neurosurgery for the lesion resection due to neurological impairment, and surprisingly the histopathological diagnosis on 12 mm tissue was a metastasis of papillary carcinoma"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After spinal surgery",
+      "phase": "post-treatment",
+      "event": "Post-intervention MR showed cervical spinal cord surgery signs at C5/C6 and restoration of normal spinal cord thickness.",
+      "src": {
+        "page": 4,
+        "quote": "Post-intervention MR showed cervical spinal cord surgery signs at C5/C6 level and normal thickness restoration"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After spinal surgery",
+      "phase": "post-treatment",
+      "event": "18F-FDG PET/computed tomography of the chest, abdomen, and pelvis demonstrated no other secondary localizations.",
+      "src": {
+        "page": 4,
+        "quote": "He was referred to a subsequent 18F-fluorodeoxyglucose (FDG) positron emission tomography (PET)/computed tomography (CT) study of chest, abdomen, and pelvis that demonstrated no other secondary localizations"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After surgery during tyrosine-suppressive therapy",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin was 0.2 ng/dL and TSH was 0.05 UI/mL.",
+      "src": {
+        "page": 5,
+        "quote": "Serum thyroglobulin was 0.2 ng/dL and TSH was 0.05 UI/mL under tyrosine-suppressive therapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Planar whole-body scan (WBS) with 131I",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Neck region",
+      "findings": "Pathological 131I uptake in the neck region.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Whole-body scan after RAI therapy showing pathological uptake in the neck region (Blue arrows)."
+      }
+    },
+    {
+      "modality": "MR",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Cervical spinal cord at the C5/C6 intersomatic disc level",
+      "findings": "Well-circumscribed 12 mm intramedullary lesion centered at C5/C6; spinal cord expansion at the same level; post-contrast enhancement; subtle surrounding T2 hyperintensity suggestive of vasogenic edema; sign of early syrinx; no necrosis or cyst formation identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "MR... showed a well-circumscribed intramedullary 12 mm diameter lesion centered in the neck at the C5/C6 intersomatic disc level. The spinal cord was expanded at the same level, and the lesion showed post-contrast enhancement. Such a finding was associated with subtle surrounding T2 hyper intensity suggestive of vasogenic edema. There was a sign of an early syrinx within the cord, but neither necrosis nor cyst formation was identified."
+      }
+    },
+    {
+      "modality": "Pre-surgical MR",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Cervical spinal cord at C5/C6",
+      "findings": "Intramedullary lesion centered at the C5/C6 disc level on axial and sagittal T2-weighted images and sagittal post-gadolinium T1-weighted image.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Pre-surgical MR (axial and sagittal T2 weighted images and sagittal post gadolinium T1 weighted image) depicting an intramedullary lesion centered at the C5/C6 disc level (Blue arrows)."
+      }
+    },
+    {
+      "modality": "Post-surgical MR",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Cervical spinal cord at C5/C6",
+      "findings": "Cervical spinal cord surgery signs at C5/C6 and restoration of normal spinal cord thickness.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 3. Post-surgical MR (axial and sagittal T2 weighted images and sagittal post gadolinium T1 weighted image) shows cervical spinal cord surgery signs at the C5/C6 level and normal thickness restoration (Blue arrows)."
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Chest, abdomen, and pelvis",
+      "findings": "No pathological uptake and no other secondary localizations.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 4. Post-surgical PET/CT with 18F-FDG does not show pathological uptake."
+      }
+    },
+    {
+      "specimen": "Thyroid and cervical lymphadenectomy specimens",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary carcinoma with Hürthle cell component, infiltrating perithyroidal tissue, and lymph-vascular embolization; reported as pT1bN1bMx.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathological diagnosis confirmed papillary carcinoma with Hurtle cell component, infiltrating perithyroidal tissue, and lymph-vascular embolization (pT1bN1bMx)."
+      }
+    },
+    {
+      "specimen": "12 mm cervical spinal cord lesion tissue",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastasis of papillary carcinoma, follicular variant.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "the histopathological diagnosis on 12 mm tissue was a metastasis of papillary carcinoma (follicular variant"
+      }
+    },
+    {
+      "marker": "AE1/3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "papillary carcinoma (follicular variant (AE1/3, TTF-1, thyroglobulin positive, Ki67 10%)."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "papillary carcinoma (follicular variant (AE1/3, TTF-1, thyroglobulin positive, Ki67 10%)."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "papillary carcinoma (follicular variant (AE1/3, TTF-1, thyroglobulin positive, Ki67 10%)."
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "10%",
+      "src": {
+        "page": 3,
+        "quote": "papillary carcinoma (follicular variant (AE1/3, TTF-1, thyroglobulin positive, Ki67 10%)."
+      }
+    },
+    {
+      "test": "BRAF gene mutation analysis",
+      "examination_category": "Other",
+      "result": "V600E mutation present; mutation c.1799 T > A.",
+      "src": {
+        "page": 2,
+        "quote": "Molecular biology examination showed the presence of V600E mutation of BRAF gene (mutation c. 1799 T > A)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 61,
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At the time of RAI administration, serum thyroglobulin was 61 ng/dL"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 48.9,
+      "unit": "UI/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and TSH was 48.9 UI/mL."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 0.2,
+      "unit": "ng/dL",
+      "interpretation": "Under tyrosine-suppressive therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Serum thyroglobulin was 0.2 ng/dL"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.05,
+      "unit": "UI/mL",
+      "interpretation": "Under tyrosine-suppressive therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "and TSH was 0.05 UI/mL under tyrosine-suppressive therapy."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and cervical lymphadenectomy.",
+      "dose_or_extent": "Total thyroidectomy with cervical lymphadenectomy",
+      "sessions": "not reported",
+      "rationale": "Treatment of suspected differentiated thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "A 49-year-old man with suspected differentiated thyroid cancer (DTC) underwent total thyroidectomy and cervical lymphadenectomy."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Adjuvant radioactive iodine therapy with 131I.",
+      "dose_or_extent": "3700 MBq of 131I",
+      "sessions": "not reported",
+      "rationale": "Adjuvant therapy after thyroidectomy and cervical lymphadenectomy.",
+      "src": {
+        "page": 2,
+        "quote": "Adjuvant radioactive iodine (RAI) therapy with 3700 MBq of 131I was administered."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Neurosurgical resection of the intramedullary cervical spinal cord lesion.",
+      "dose_or_extent": "Resection of a 12 mm lesion at C5/C6",
+      "sessions": "not reported",
+      "rationale": "The lesion was resected due to neurological impairment.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was referred to neurosurgery for the lesion resection due to neurological impairment"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-surgical cervical spine MR",
+        "result": "Cervical spinal cord surgery signs at C5/C6 with restoration of normal spinal cord thickness.",
+        "src": {
+          "page": 4,
+          "quote": "Post-intervention MR showed cervical spinal cord surgery signs at C5/C6 level and normal thickness restoration"
+        }
+      },
+      {
+        "assessment": "18F-FDG PET/CT of chest, abdomen, and pelvis",
+        "result": "No pathological uptake and no other secondary localizations.",
+        "src": {
+          "page": 4,
+          "quote": "18F-fluorodeoxyglucose (FDG) positron emission tomography (PET)/computed tomography (CT) study of chest, abdomen, and pelvis that demonstrated no other secondary localizations"
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin and TSH under tyrosine-suppressive therapy",
+        "result": "Serum thyroglobulin 0.2 ng/dL and TSH 0.05 UI/mL.",
+        "src": {
+          "page": 5,
+          "quote": "Serum thyroglobulin was 0.2 ng/dL and TSH was 0.05 UI/mL under tyrosine-suppressive therapy."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

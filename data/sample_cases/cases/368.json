@@ -1,0 +1,754 @@
+{
+  "case_id": "368",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2013",
+    "country": "Korean",
+    "age": "30 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before referral to the reporting hospital",
+      "phase": "pre-treatment",
+      "event": "Diagnosed with suspicious papillary thyroid carcinoma by fine needle aspiration at a local medical clinic.",
+      "src": {
+        "page": 1,
+        "quote": "She was diagnosed with suspicious papillary thyroid carcinoma (PTC) by fine needle aspiration at a local medical clinic."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Three weeks before operation",
+      "phase": "pre-treatment",
+      "event": "Computed tomography scan with contrast was performed; no abnormal finding was noted.",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography scan using contrast agent was done three weeks before operation. No abnormal finding was noted."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative",
+      "phase": "pre-treatment",
+      "event": "Repeat ultrasound-guided fine needle aspiration was performed, and cytology was diagnosed as suspicious papillary thyroid carcinoma; BRAF V600E mutation testing was performed using FNA cytology material.",
+      "src": {
+        "page": 2,
+        "quote": "US-guided FNA was performed again on that nodule at our hospital, and FNA cytology was diagnosed as suspicious PTC. We also examined BRAF V600E mutation using FNA cytology materials."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative",
+      "phase": "pre-treatment",
+      "event": "Preoperative thyroid function tests were within normal limits.",
+      "src": {
+        "page": 2,
+        "quote": "On laboratory examination, the preoperative laboratory test was performed one month before operation and was within normal limits."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Operation",
+      "phase": "intra-operative",
+      "event": "Endoscopic left thyroid lobectomy was performed via a transaxillary approach; the right thyroid was not manipulated.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a left thyroid lobectomy by endoscopic thyroidectomy via a transaxillary approach for the thyroid tumor. The right thyroid was not manipulated during operation."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative day 1",
+      "phase": "post-treatment",
+      "event": "Thyroid function testing revealed hyperthyroidism.",
+      "src": {
+        "page": 1,
+        "quote": "On postoperative day 1, a thyroid function test revealed hyperthyroidism"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative day 8",
+      "phase": "post-treatment",
+      "event": "Repeat thyroid function testing again revealed hyperthyroidism; thyroid scintigraphy showed faint visualization of the right thyroid lobe, suggesting destructive thyroiditis.",
+      "src": {
+        "page": 2,
+        "quote": "Tc-99m scintigraphy showed faint visualization of the right thyroid lobes, and 24-hour radioactive uptake of 131I was 0.7% (Figure 3b), which suggested destructive thyroiditis."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative day 48",
+      "phase": "post-treatment",
+      "event": "Thyroid function tests revealed euthyroidism.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid function tests showed euthyroid on postoperative day 48"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative day 86",
+      "phase": "post-treatment",
+      "event": "The patient complained of fatigue and weakness; thyroid function testing revealed hypothyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "On POD 86, she complained of fatigue and weakness. A TFT revealed hypothyroidism"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative day 140",
+      "phase": "post-treatment",
+      "event": "Follow-up thyroid function testing revealed mild hyperthyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "On POD 140, follow-up TFT revealed mild hyperthyroidism"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Diffusely enlarged thyroid gland with a 0.4 × 0.3 cm hypoechoic nodule in the left thyroid lobe; the background parenchyma was isoechoic and non-coarsened.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 (a) The transverse thyroid sonogram shows a diffusely enlarged thyroid gland with isoechoic and non-coarsened background parenchyma. (b) A 0.4 × 0.3cm sized hypoechoic nodule (arrow) in the left thyroid."
+      }
+    },
+    {
+      "modality": "Computed tomography scan using contrast agent",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and neck",
+      "findings": "No abnormal finding was noted.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography scan using contrast agent was done three weeks before operation. No abnormal finding was noted."
+      }
+    },
+    {
+      "modality": "Tc-99m scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Normal uptake of the tracer.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3 (a) Preoperative Tc-99m scintigraphy checked at a local medical clinic shows normal uptake of the tracer."
+      }
+    },
+    {
+      "modality": "Tc-99m scintigraphy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Faint visualization of the right thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3 (b) Postoperative Tc-99m scintigraphy shows faint visualization of the right thyroid lobe."
+      }
+    },
+    {
+      "modality": "I-131 radioactive iodine uptake",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid",
+      "findings": "The 24-hour radioactive iodine uptake was 0.7%.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Tc-99m scintigraphy showed faint visualization of the right thyroid lobes, and 24-hour radioactive uptake of 131I was 0.7% (Figure 3b), which suggested destructive thyroiditis."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe nodule obtained by fine needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "US-guided FNA was performed again on that nodule at our hospital, and FNA cytology was diagnosed as suspicious PTC."
+      }
+    },
+    {
+      "specimen": "Resected left thyroid lobe",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary carcinoma; other portions of the thyroid parenchyma showed lymphocytic patches predominantly in peripheral portions, with rarely occurring lymphoid follicles with germinal centers.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Pathologic finding revealed a papillary carcinoma, and other portions of the thyroid parenchyma revealed lymphocytic patches predominantly in peripheral portions. There were rarely lymphoid follicles with germinal center (Figure 2)."
+      }
+    },
+    {
+      "specimen": "Thyroid parenchyma",
+      "method": "Hematoxylin and eosin staining, ×400",
+      "examination_category": "Pathology",
+      "findings": "Papillary carcinoma and lymphocytic patches predominantly in peripheral portions of the thyroid parenchyma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2 Pathological finding reveals a papillary carcinoma. (a) ×400, hematoxylin and eosin stain and lymphocytic patches predominantly in peripheral portions of the thyroid parenchyma"
+      }
+    },
+    {
+      "test": "BRAF V600E mutation assay using FNA cytology material",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation was identified by multiplex real-time polymerase chain reaction assay.",
+      "src": {
+        "page": 2,
+        "quote": "BRAF V600E mutation was identified by multiplex real time polymerase chain reaction assay using Anyplex™ BRAF V600E Real Time Detection (V2.0)"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "72.27",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... T3 (ng/dL): Pre-OP 72.27"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "109.9",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... T3 (ng/dL): POD 1 109.9"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "141.54",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... T3 (ng/dL): POD 8 141.54"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "76.38",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... T3 (ng/dL): POD 48 76.38"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "74.51",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... T3 (ng/dL): POD 86 74.51"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "74.05",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... T3 (ng/dL): POD 140 74.05"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.171",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TSH (μIU/mL): Pre-OP 1.171"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.015",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TSH (μIU/mL): POD 1 0.015"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.011",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TSH (μIU/mL): POD 8 0.011"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.059",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TSH (μIU/mL): POD 48 0.059"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "130.467",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TSH (μIU/mL): POD 86 130.467"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.127",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TSH (μIU/mL): POD 140 0.127"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.15",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... FT4 (ng/dL): Pre-OP 1.15"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "3.71",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... FT4 (ng/dL): POD 1 3.71"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "3.63",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... FT4 (ng/dL): POD 8 3.63"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.86",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... FT4 (ng/dL): POD 48 0.86"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.36",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... FT4 (ng/dL): POD 86 0.36"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.64",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... FT4 (ng/dL): POD 140 1.64"
+      }
+    },
+    {
+      "test": "Tg",
+      "examination_category": "Laboratory Testing",
+      "value": "54.48",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Tg (ng/mL): Pre-OP 54.48"
+      }
+    },
+    {
+      "test": "Tg",
+      "examination_category": "Laboratory Testing",
+      "value": "390.0",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Tg (ng/mL): POD 1 390.0"
+      }
+    },
+    {
+      "test": "Tg",
+      "examination_category": "Laboratory Testing",
+      "value": "63.78",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Tg (ng/mL): POD 8 63.78"
+      }
+    },
+    {
+      "test": "Tg",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Tg (ng/mL): POD 48 ND"
+      }
+    },
+    {
+      "test": "Tg",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Tg (ng/mL): POD 86 ND"
+      }
+    },
+    {
+      "test": "Anti-Tg Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "139.0",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-Tg Ab (U/mL): Pre-OP 139.0"
+      }
+    },
+    {
+      "test": "Anti-Tg Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "210.8",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-Tg Ab (U/mL): POD 1 210.8"
+      }
+    },
+    {
+      "test": "Anti-Tg Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "259.8",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-Tg Ab (U/mL): POD 8 259.8"
+      }
+    },
+    {
+      "test": "Anti-Tg Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-Tg Ab (U/mL): POD 48 ND"
+      }
+    },
+    {
+      "test": "Anti-Tg Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "69.9",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-Tg Ab (U/mL): POD 86 69.9"
+      }
+    },
+    {
+      "test": "Anti-MS Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "172.1",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-MS Ab (U/mL): Pre-OP 172.1"
+      }
+    },
+    {
+      "test": "Anti-MS Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-MS Ab (U/mL): POD 1 ND"
+      }
+    },
+    {
+      "test": "Anti-MS Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "228.7",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-MS Ab (U/mL): POD 8 228.7"
+      }
+    },
+    {
+      "test": "Anti-MS Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-MS Ab (U/mL): POD 48 ND"
+      }
+    },
+    {
+      "test": "Anti-MS Ab",
+      "examination_category": "Laboratory Testing",
+      "value": "707.3",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... Anti-MS Ab (U/mL): POD 86 707.3"
+      }
+    },
+    {
+      "test": "TBII",
+      "examination_category": "Laboratory Testing",
+      "value": "< 1",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TBII (IU/L): Pre-OP < 1"
+      }
+    },
+    {
+      "test": "TBII",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TBII (IU/L): POD 1 ND"
+      }
+    },
+    {
+      "test": "TBII",
+      "examination_category": "Laboratory Testing",
+      "value": "< 1",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TBII (IU/L): POD 8 < 1"
+      }
+    },
+    {
+      "test": "TBII",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TBII (IU/L): POD 48 ND"
+      }
+    },
+    {
+      "test": "TBII",
+      "examination_category": "Laboratory Testing",
+      "value": "not done",
+      "unit": "not applicable",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1 ... TBII (IU/L): POD 86 ND"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Endoscopic left thyroid lobectomy via a transaxillary approach",
+      "dose_or_extent": "Left thyroid lobe; the right thyroid was not manipulated",
+      "sessions": "1",
+      "rationale": "For the thyroid tumor",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a left thyroid lobectomy by endoscopic thyroidectomy via a transaxillary approach for the thyroid tumor. The right thyroid was not manipulated during operation."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "For symptoms of hypothyroidism",
+      "src": {
+        "page": 2,
+        "quote": "The patient was treated with levothyroxine for her symptoms of hypothyroidism."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Follow-up treatment for mild hyperthyroidism was not further specified",
+      "src": {
+        "page": 2,
+        "quote": "On POD 140, follow-up TFT revealed mild hyperthyroidism (Table 1). The patient was treated with levothyroxine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative thyroid function on day 1",
+        "result": "Hyperthyroidism",
+        "src": {
+          "page": 1,
+          "quote": "On postoperative day 1, a thyroid function test revealed hyperthyroidism"
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid function on day 8",
+        "result": "Hyperthyroidism with decreased radioactive iodine uptake",
+        "src": {
+          "page": 1,
+          "quote": "on postoperative day 8, a thyroid function test again revealed hyperthyroidism with decreased radioactive iodine uptake."
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid function on day 48",
+        "result": "Euthyroidism",
+        "src": {
+          "page": 1,
+          "quote": "Thyroid function tests showed euthyroid on postoperative day 48"
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid function on day 86",
+        "result": "Hypothyroidism; patient complained of fatigue and weakness",
+        "src": {
+          "page": 2,
+          "quote": "On POD 86, she complained of fatigue and weakness. A TFT revealed hypothyroidism"
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid function on day 140",
+        "result": "Mild hyperthyroidism",
+        "src": {
+          "page": 2,
+          "quote": "On POD 140, follow-up TFT revealed mild hyperthyroidism"
+        }
+      }
+    ],
+    "follow_up_duration": "140 postoperative days",
+    "adverse_events": "Transient postoperative hyperthyroidism followed by euthyroidism, hypothyroidism, and mild hyperthyroidism",
+    "adherence_tolerability": "not reported"
+  }
+}

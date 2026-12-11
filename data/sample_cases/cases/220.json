@@ -1,0 +1,260 @@
+{
+  "case_id": "220",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "34 years",
+    "sex": "female",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Two weeks before referral",
+      "phase": "pre-treatment",
+      "event": "The patient noticed a small anterior midline neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 34-year old female was referred to a regional surgical clinic after noticing a small anterior midline neck mass over the last two weeks."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial assessment",
+      "phase": "pre-treatment",
+      "event": "Ultrasound of the neck identified a well-defined cystic anterior midline neck lesion, and clinical findings were considered consistent with a thyroglossal duct cyst.",
+      "src": {
+        "page": 1,
+        "quote": "An ultrasound (US) of the neck demonstrated a well-defined 16 × 12 × 7 mm avascular thin walled cystic lesion with few internal debris (Fig. 1). ... The clinical and radiological findings at this stage were consistent with a thyroglossal cyst."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After initial assessment",
+      "phase": "pre-treatment",
+      "event": "A Sistrunk procedure was performed without complications, and the patient was discharged the next day.",
+      "src": {
+        "page": 1,
+        "quote": "A sistrunk procedure was performed without any complications. Intraoperatively, the appearance and location of the cystic structure was consistent with a TDC given its close proximity adjacent to the mid hyoid bone. The patient recovered well postoperatively and was discharged the next day."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Post-Sistrunk histopathological review",
+      "phase": "post-treatment",
+      "event": "Review of the resected specimen demonstrated nodal tissue with metastatic papillary thyroid carcinoma and a cystic component.",
+      "src": {
+        "page": 1,
+        "quote": "Histological review of the resected specimen demonstrated nodal tissue with metastatic papillary thyroid carcinoma (Fig. 2). A cystic component was also identified"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Subsequent staging workup",
+      "phase": "pre-treatment",
+      "event": "Staging investigations were organized; CT of the neck showed an unremarkable thyroid gland, while repeat ultrasound identified a 5 × 5 mm nodule in the upper pole of the left thyroid gland.",
+      "src": {
+        "page": 2,
+        "quote": "Staging investigations were organised to exclude a primary thyroid gland malignancy and other regional metastases. CT neck demonstrated an unremarkable thyroid gland (Fig. 3). It was noted that two small nodes within the left jugular chain demonstrated some minor peripheral enhancement, however they were not enlarged. Repeat US thyroid demonstrated a small 5 × 5 mm nodule within the upper pole of the left thyroid gland."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After repeat thyroid ultrasound",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided fine needle aspiration biopsy of a jugular chain lymph node was performed; cytology reported a benign reactive lymph node with no evidence of malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "An US guided fine needle aspirate biopsy of the jugular chain lymph node was performed. The histology demonstrated a benign reactive lymph node with no evidence of malignancy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Definitive surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and level two, three, and six neck dissection were performed without intraoperative or acute postoperative concerns.",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy and level two, three, and six neck dissection was performed without any intraoperative or acute postoperative concerns."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "No adjuvant therapy was required according to the reported histology; the patient recovered well on thyroid hormone supplementation.",
+      "src": {
+        "page": 2,
+        "quote": "Adjuvant therapy was not required given the favourable histology. The patient recovered well post operatively and was commenced on thyroid hormone supplementation."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Anterior midline neck",
+      "findings": "Well-defined 16 × 12 × 7 mm avascular thin-walled cystic structure with few internal debris.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. An ultrasound scan of the anterior midline neck mass. A well-defined 16 × 12 × 7 mm avascular thin walled cystic structure is demonstrated."
+      }
+    },
+    {
+      "modality": "Contrast CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland and neck",
+      "findings": "No obvious pathology in the thyroid gland. Two small left jugular chain lymph nodes showed minor peripheral enhancement but were not enlarged.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3. A contrast CT axial scan of the thyroid gland demonstrating no obvious pathology."
+      }
+    },
+    {
+      "modality": "Repeat ultrasound of the thyroid",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Upper pole of the left thyroid gland",
+      "findings": "Small 5 × 5 mm nodule.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Repeat US thyroid demonstrated a small 5 × 5 mm nodule within the upper pole of the left thyroid gland."
+      }
+    },
+    {
+      "specimen": "Jugular chain lymph node aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Benign reactive lymph node with no evidence of malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "An US guided fine needle aspirate biopsy of the jugular chain lymph node was performed. The histology demonstrated a benign reactive lymph node with no evidence of malignancy."
+      }
+    },
+    {
+      "specimen": "Resected anterior midline cystic lesion",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Nodal tissue with metastatic papillary thyroid carcinoma and a cystic component; the article states that it was unclear whether the cystic component originated from a thyroglossal duct cyst or represented a cystic lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Histological review of the resected specimen demonstrated nodal tissue with metastatic papillary thyroid carcinoma (Fig. 2). A cystic component was also identified - however it is unclear whether this originated from a TDC, or is due to a cystic lymph node metastasis."
+      }
+    },
+    {
+      "specimen": "Resected cystic structure",
+      "method": "Hematoxylin and eosin histology",
+      "examination_category": "Pathology",
+      "findings": "Cystic structure containing papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2. An annotated hematoxylin and eosin histological slide demonstrating a cystic structure containing papillary thyroid carcinoma (PTC)."
+      }
+    },
+    {
+      "specimen": "Thyroid gland",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Four papillary microcarcinomas ranging between 0.45 mm and 4.5 mm. The largest lesion, 4.5 mm, anatomically correlated with the left upper lobe lesion visualized on repeat ultrasound. All lesions were intrathyroidal with clear surgical margins and without high-risk histology.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histology of the thyroid gland demonstrated four papillary microcarcinomas ranging between 0.45 mm and 4.5 mm. The largest lesion (4.5 mm) anatomically correlated with the left upper lobe lesion visualised on the repeat ultrasound. All lesions were intrathyroidal with clear surgical margins, and without any high-risk histology."
+      }
+    },
+    {
+      "specimen": "Neck dissection lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "A total of 31 lymph nodes were removed; all nodes were negative for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A total of 31 lymph nodes were removed. All nodes were negative for malignancy."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Sistrunk procedure",
+      "detail": "Excision of the anterior midline cystic structure with associated central hyoid region tissue",
+      "dose_or_extent": "Sistrunk procedure",
+      "sessions": "1",
+      "rationale": "The appearance and location of the cystic structure were consistent with a thyroglossal duct cyst.",
+      "src": {
+        "page": 1,
+        "quote": "A sistrunk procedure was performed without any complications. Intraoperatively, the appearance and location of the cystic structure was consistent with a TDC given its close proximity adjacent to the mid hyoid bone."
+      }
+    },
+    {
+      "type": "Total thyroidectomy",
+      "detail": "Removal of the thyroid gland",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Further surgery was recommended to exclude a primary thyroid gland neoplasm.",
+      "src": {
+        "page": 2,
+        "quote": "Further surgery was recommended to exclude a primary thyroid gland neo-plasm. A total thyroidectomy and level two, three, and six neck dissection was performed"
+      }
+    },
+    {
+      "type": "Neck dissection",
+      "detail": "Level II, III, and VI neck dissection",
+      "dose_or_extent": "Levels II, III, and VI",
+      "sessions": "1",
+      "rationale": "Further surgery was recommended to exclude a primary thyroid gland neoplasm and other regional metastases.",
+      "src": {
+        "page": 2,
+        "quote": "Further surgery was recommended to exclude a primary thyroid gland neo-plasm. A total thyroidectomy and level two, three, and six neck dissection was performed"
+      }
+    },
+    {
+      "type": "Thyroid hormone supplementation",
+      "detail": "Postoperative thyroid hormone supplementation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient recovered well post operatively and was commenced on thyroid hormone supplementation."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "The patient recovered well postoperatively and was discharged the day after the Sistrunk procedure.",
+        "src": {
+          "page": 1,
+          "quote": "The patient recovered well postoperatively and was discharged the next day."
+        }
+      },
+      {
+        "assessment": "Adjuvant treatment requirement",
+        "result": "Adjuvant therapy was not required given the favourable histology.",
+        "src": {
+          "page": 2,
+          "quote": "Adjuvant therapy was not required given the favourable histology."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "No complications or acute postoperative concerns were reported.",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy and level two, three, and six neck dissection was performed without any intraoperative or acute postoperative concerns."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "case_id": "004",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "29 years",
+    "sex": "male",
+    "licence": "Creative Commons Non Commercial CC BY-NC"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Over 3 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Progressive pharyngeal foreign body sensation developed, accompanied by intermittent dysphagia.",
+      "src": {
+        "page": 1,
+        "quote": "A 29-year-old male presented with progressive pharyngeal foreign body sensation over 3 years, accompanied by intermittent dysphagia."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Laryngoscopy, CT, MRI, and thyroid ultrasound evaluated the retropharyngeal mass and orthotopic thyroid.",
+      "src": {
+        "page": 2,
+        "quote": "Laryngoscopy identified a smooth submucosal mass on the left posterior pharyngeal wall... Neck computed tomography (CT) and magnetic resonance imaging (MRI) revealed a mass in the left retropharyngeal space... Thyroid ultrasound showed a colloid nodule (TI-RADS 2) in the right lobe"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Intraoperative",
+      "phase": "intra-operative",
+      "event": "Transoral CO2 laser microsurgery completely excised a well-encapsulated, lobulated left retropharyngeal mass near the pyriform fossa.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent transoral CO2 laser microsurgery, revealing a well-encapsulated, lobulated mass (3.5 × 3.0 cm) in the left retropharyngeal space near the pyriform fossa. The lesion, located deep to the muscular layer, was completely excised."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intraoperative frozen section",
+      "phase": "intra-operative",
+      "event": "Frozen section analysis suggested a benign fibrohyperplastic nodule with cystic changes and inflammatory infiltrates.",
+      "src": {
+        "page": 2,
+        "quote": "Intraoperative frozen section analysis suggested a benign fibrohyperplastic nodule with cystic changes and inflammatory infiltrates."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative definitive pathology",
+      "phase": "post-treatment",
+      "event": "Definitive histopathology revealed classic papillary thyroid carcinoma with capsular invasion.",
+      "src": {
+        "page": 2,
+        "quote": "However, definitive histopathology, however, revealed classic papillary thyroid carcinoma (1.5 × 1.3 cm) exhibiting capsular invasion."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative evaluation",
+      "phase": "post-treatment",
+      "event": "Postoperative contrast-enhanced CT showed scattered right thyroid nodules and a left level VI lymph node; thyroid hormone tests were normal.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid hormone tests were normal. Contrast-enhanced CT showed scattered right thyroid nodules and a left level VI lymph node (0.65 × 0.27 cm)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Definitive thyroid surgery",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy with isthmus resection and bilateral level VI lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with isthmus resection and bilateral level VI lymph node dissection confirmed multinodular goiter (bilateral thyroid) and metastatic involvement"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Follow-up for 36 months",
+      "phase": "post-treatment",
+      "event": "Following radioactive iodine-131 ablation, serial laryngoscopy, ultrasonography, and thyroglobulin/thyroid function evaluations showed no recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "Following radioactive iodine-131 ablation, serial evaluations (laryngoscopy, ultrasonography, and thyroglobulin/thyroid function) over 36 months showed no recurrence."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left retropharyngeal space",
+      "findings": "Complex cystic-solid lesion with heterogeneous attenuation",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Axial CT (A) demonstrated a mass in the left retropharyngeal space, showing a complex cystic-solid lesion with heterogeneous attenuation."
+      }
+    },
+    {
+      "modality": "T2-weighted MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left retropharyngeal space",
+      "findings": "Multinodular hypointense septations and heterogeneous signal, predominantly T2 hyperintense",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Axial T2-weighted MRI (B) and sagittal T2-weighted MRI (C) showed a left retropharyngeal mass with multinodular hypointense septations and heterogeneous signal, predominantly T2 hyperintense."
+      }
+    },
+    {
+      "modality": "Laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left posterior pharyngeal wall",
+      "findings": "Smooth submucosal mass adjacent to the pyriform sinus; vocal cord mobility was preserved and epiglottic morphology was normal",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Laryngoscopy identified a smooth submucosal mass on the left posterior pharyngeal wall, with preserved vocal cord mobility and normal epiglottic morphology."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Orthotopic thyroid",
+      "findings": "Colloid nodule, TI-RADS 2, in the right lobe; left lobe unremarkable; no significant cervical lymphadenopathy",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound showed a colloid nodule (TI-RADS 2) in the right lobe, with an unremarkable left lobe and no significant cervical lymphadenopathy."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Orthotopic thyroid and left level VI cervical region",
+      "findings": "Scattered right thyroid nodules and a left level VI lymph node measuring 0.65 × 0.27 cm",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced CT showed scattered right thyroid nodules and a left level VI lymph node (0.65 × 0.27 cm)."
+      }
+    },
+    {
+      "modality": "1-month surveillance ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Left level VI cervical region",
+      "findings": "Suspicious left level VI lymphadenopathy measuring 0.65 × 0.27 cm; metastasis suspected",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative levothyroxine suppression therapy and 1-month surveillance ultrasonography identified suspicious left level VI lymphadenopathy (0.65 × 0.27 cm, metastasis suspected)."
+      }
+    },
+    {
+      "specimen": "Retropharyngeal mass",
+      "method": "Definitive histopathology",
+      "examination_category": "Pathology",
+      "findings": "Classic papillary thyroid carcinoma measuring 1.5 × 1.3 cm with capsular invasion",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Definitive histopathology, however, revealed classic papillary thyroid carcinoma (1.5 × 1.3 cm) exhibiting capsular invasion."
+      }
+    },
+    {
+      "specimen": "Orthotopic thyroid",
+      "method": "Histopathology after total thyroidectomy",
+      "examination_category": "Pathology",
+      "findings": "Multinodular goiter without malignancy",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Orthotopic thyroid exhibited nodular goiter without malignancy."
+      }
+    },
+    {
+      "specimen": "Left level VI cervical lymph nodes",
+      "method": "Histopathology after lymph node dissection",
+      "examination_category": "Pathology",
+      "findings": "Metastatic involvement reported in 1 of 10 left level VI lymph nodes",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "metastatic involvement (1/10 left level VI nodes; 0/8 right)."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry confirmed thyroid differentiation (TTF-1+, thyroglobulin+, calcitonin−)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry confirmed thyroid differentiation (TTF-1+, thyroglobulin+, calcitonin−)"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry confirmed thyroid differentiation (TTF-1+, thyroglobulin+, calcitonin−)"
+      }
+    },
+    {
+      "marker": "BRAF V600E",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "further supported by molecular evidence of BRAF V600E positivity"
+      }
+    },
+    {
+      "test": "BRAF mutation analysis",
+      "examination_category": "Other",
+      "result": "BRAF c.1799T>A mutation detected",
+      "src": {
+        "page": 2,
+        "quote": "further supported by molecular evidence of BRAF c.1799T >A mutation."
+      }
+    },
+    {
+      "test": "Thyroid hormone tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid hormone tests were normal."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Transoral CO2 laser microsurgery",
+      "detail": "Complete excision of the left retropharyngeal ectopic mass",
+      "dose_or_extent": "Completely excised; mass measured 3.5 × 3.0 cm intraoperatively",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent transoral CO2 laser microsurgery, revealing a well-encapsulated, lobulated mass (3.5 × 3.0 cm) in the left retropharyngeal space near the pyriform fossa. The lesion, located deep to the muscular layer, was completely excised."
+      }
+    },
+    {
+      "type": "Total thyroidectomy",
+      "detail": "Total thyroidectomy with isthmus resection",
+      "dose_or_extent": "Total thyroidectomy with isthmus resection",
+      "sessions": "not reported",
+      "rationale": "To exclude concurrent thyroid malignancy and enable postoperative radioactive iodine therapy to facilitate recurrence monitoring",
+      "src": {
+        "page": 3,
+        "quote": "We recommend total thyroidectomy for these patients, given the potential for residual thyroid tissue elsewhere and unclear metastatic patterns. This approach serves 2 purposes: (1) exclude occult orthotopic thyroid pathology, and (2) enable postoperative radioactive iodine therapy to facilitate recurrence monitoring."
+      }
+    },
+    {
+      "type": "Central neck lymph node dissection",
+      "detail": "Bilateral level VI lymph node dissection",
+      "dose_or_extent": "Bilateral level VI dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with isthmus resection and bilateral level VI lymph node dissection confirmed multinodular goiter (bilateral thyroid) and metastatic involvement"
+      }
+    },
+    {
+      "type": "Levothyroxine suppression therapy",
+      "detail": "Postoperative levothyroxine suppression therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative levothyroxine suppression therapy and 1-month surveillance ultrasonography identified suspicious left level VI lymphadenopathy"
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Radioactive iodine-131 ablation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To facilitate recurrence monitoring",
+      "src": {
+        "page": 2,
+        "quote": "Following radioactive iodine-131 ablation, serial evaluations (laryngoscopy, ultrasonography, and thyroglobulin/thyroid function) over 36 months showed no recurrence."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Serial laryngoscopy, ultrasonography, and thyroglobulin/thyroid function evaluations",
+        "result": "No recurrence during 36 months of follow-up",
+        "src": {
+          "page": 2,
+          "quote": "Following radioactive iodine-131 ablation, serial evaluations (laryngoscopy, ultrasonography, and thyroglobulin/thyroid function) over 36 months showed no recurrence."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "36 months",
+      "src": {
+        "page": 1,
+        "quote": "No recurrence was observed during 36 months of follow-up."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

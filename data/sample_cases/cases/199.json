@@ -1,0 +1,299 @@
+{
+  "case_id": "199",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "32 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "36 weeks of pregnancy",
+      "phase": "pre-treatment",
+      "event": "Admission to the emergency department with severe headache, vomiting, and left hemiparesis associated with drowsiness",
+      "src": {
+        "page": 1,
+        "quote": "A 32-year-old female, 36 weeks pregnant, was admitted to the ER with complaints of severe headache, vomiting, and left hemiparesis associated with drowsiness."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Cranial computed tomography demonstrated an expansive lesion in the right fronto-temporo-insular region with mass effect",
+      "src": {
+        "page": 1,
+        "quote": "The patient was submitted to a cranial tomography that showed an image suggestive of an expansive lesion in the right front-temporo-insular region with an important mass effect."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During in-hospital investigation",
+      "phase": "pre-treatment",
+      "event": "Intravenous dexamethasone was administered, followed two days later by seizure and decreased consciousness",
+      "src": {
+        "page": 2,
+        "quote": "Venous corticosteroid (dexamethasone 4 mg, four times a day) was administered with significant decrease in pain and nausea ... After two days of in-hospital investigation, the patient developed a seizure, followed by a lower level of consciousness"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After seizure",
+      "phase": "pre-treatment",
+      "event": "Emergency skull CT showed worsening edema and increased tumor mass effect",
+      "src": {
+        "page": 2,
+        "quote": "Emergency skull CT scan showed worsening of the edema with increased tumor mass effect."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During neurological surgical emergency",
+      "phase": "intra-operative",
+      "event": "Emergency cesarean section and decompressive craniectomy with tumor excision were performed concurrently",
+      "src": {
+        "page": 2,
+        "quote": "Due to the neurological surgical urgency, it was decided to call an obstetrics team to perform an emergency cesarean section followed by decompressive craniectomy associated with excision of the tumor."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Two red blood cell transfusions were required; complete tumor excision was performed with decompressive craniectomy",
+      "src": {
+        "page": 2,
+        "quote": "It was necessary for two red blood cell transfusions during surgery. Complete exceresis was performed together with decompressive craniectomy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Seven days after surgery",
+      "phase": "post-treatment",
+      "event": "Improvement in level of consciousness in the intensive care unit and transfer to the ward",
+      "src": {
+        "page": 2,
+        "quote": "The patient evolved with an improvement in the level of consciousness in the ICU after seven days, being discharged to the ward."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Two days after transfer to the ward",
+      "phase": "post-treatment",
+      "event": "Discharge while conscious and oriented, with incomplete strength deficit in the left dimidium",
+      "src": {
+        "page": 2,
+        "quote": "She was discharged after two days, conscious and oriented, but still with an incomplete strength deficit in the left dimidium."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Clinical follow-up",
+      "phase": "post-treatment",
+      "event": "Radiotherapy was requested after MRI demonstrated a left frontal subcortical enhancing nodule with perilesional edema",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent clinical follow-up with an oncology team. Radiotherapy was requested after the MRI showed a nodular area of enhancement in the left frontal subcortical region, with a maximum diameter of 0.5 cm, promoting perilesional edema"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "cranial tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "right fronto-temporo-insular region",
+      "findings": "Image suggestive of an expansive lesion with important mass effect",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The patient was submitted to a cranial tomography that showed an image suggestive of an expansive lesion in the right front-temporo-insular region with an important mass effect."
+      }
+    },
+    {
+      "modality": "Skull CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "skull/brain",
+      "findings": "Worsening edema with increased tumor mass effect",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Emergency skull CT scan showed worsening of the edema with increased tumor mass effect."
+      }
+    },
+    {
+      "modality": "cranial resonance",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "left frontal subcortical region",
+      "findings": "Nodular area of enhancement with a maximum diameter of 0.5 cm, promoting perilesional edema",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Radiotherapy was requested after the MRI showed a nodular area of enhancement in the left frontal subcortical region, with a maximum diameter of 0.5 cm, promoting perilesional edema"
+      }
+    },
+    {
+      "modality": "tomography of the upper and lower abdomen and chest",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "chest, upper abdomen, and lower abdomen",
+      "findings": "No secondary lesions identified",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient was submitted to imaging exams for etiological investigation (cranial resonance, tomography of upper, lower abdomen and chest). CT scans showed no suspected primary site lesions."
+      }
+    },
+    {
+      "modality": "Skull CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "right fronto-temporo-insular region",
+      "findings": "Right fronto-temporo-insular lesion",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Skull CT with right front-temporo-insular lesion."
+      }
+    },
+    {
+      "specimen": "Supratentorial lesion biopsy/excision specimen",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Fragments of neoplasia with a follicular architectural pattern and cuboidal epithelial cells; immunohistochemistry was compatible with metastasis of follicular thyroid carcinoma",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The result of the biopsy with immunohistochemistry was compatible with metastasis of FTC ... Histological sections of supratentorial lesion reveal fragments of neoplasia with a follicular architectural pattern, presence of cuboidal epithelial cells"
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "Expressed",
+      "src": {
+        "page": 2,
+        "quote": "with expression of paired box gene 8 (PAX-8), thyroglobulin, and thyroid transcription factor 1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Expressed",
+      "src": {
+        "page": 2,
+        "quote": "with expression of paired box gene 8 (PAX-8), thyroglobulin, and thyroid transcription factor 1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Expressed",
+      "src": {
+        "page": 2,
+        "quote": "with expression of paired box gene 8 (PAX-8), thyroglobulin, and thyroid transcription factor 1 (TTF-1)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Corticosteroid therapy",
+      "detail": "Venous dexamethasone",
+      "dose_or_extent": "4 mg four times a day",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Venous corticosteroid (dexamethasone 4 mg, four times a day) was administered with significant decrease in pain and nausea"
+      }
+    },
+    {
+      "type": "Obstetric surgery",
+      "detail": "Emergency cesarean section",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Due to the neurological surgical urgency, an obstetrics team was called to perform an emergency cesarean section",
+      "src": {
+        "page": 2,
+        "quote": "Due to the neurological surgical urgency, it was decided to call an obstetrics team to perform an emergency cesarean section"
+      }
+    },
+    {
+      "type": "Neurosurgery",
+      "detail": "Decompressive craniectomy with complete excision of the tumor",
+      "dose_or_extent": "Complete excision with decompressive craniectomy",
+      "sessions": "1",
+      "rationale": "Neurological surgical urgency with worsening edema and increased tumor mass effect",
+      "src": {
+        "page": 2,
+        "quote": "Due to the neurological surgical urgency, it was decided to call an obstetrics team to perform an emergency cesarean section followed by decompressive craniectomy associated with excision of the tumor."
+      }
+    },
+    {
+      "type": "Blood transfusion",
+      "detail": "Red blood cell transfusions during surgery",
+      "dose_or_extent": "2 red blood cell transfusions",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "It was necessary for two red blood cell transfusions during surgery."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Radiotherapy was requested during oncology follow-up",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "MRI showed a left frontal subcortical enhancing nodule with perilesional edema",
+      "src": {
+        "page": 2,
+        "quote": "Radiotherapy was requested after the MRI showed a nodular area of enhancement in the left frontal subcortical region, with a maximum diameter of 0.5 cm, promoting perilesional edema"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Pain and nausea after dexamethasone",
+        "result": "Significant decrease in pain and nausea",
+        "src": {
+          "page": 2,
+          "quote": "Venous corticosteroid (dexamethasone 4 mg, four times a day) was administered with significant decrease in pain and nausea"
+        }
+      },
+      {
+        "assessment": "Neurological status seven days after surgery",
+        "result": "Improvement in level of consciousness in the ICU and transfer to the ward",
+        "src": {
+          "page": 2,
+          "quote": "The patient evolved with an improvement in the level of consciousness in the ICU after seven days, being discharged to the ward."
+        }
+      },
+      {
+        "assessment": "Status at discharge from the ward",
+        "result": "Conscious and oriented, with incomplete strength deficit in the left dimidium",
+        "src": {
+          "page": 2,
+          "quote": "She was discharged after two days, conscious and oriented, but still with an incomplete strength deficit in the left dimidium."
+        }
+      },
+      {
+        "assessment": "Oncology follow-up MRI",
+        "result": "Left frontal subcortical enhancing nodule measuring up to 0.5 cm with perilesional edema; radiotherapy requested",
+        "src": {
+          "page": 2,
+          "quote": "Radiotherapy was requested after the MRI showed a nodular area of enhancement in the left frontal subcortical region, with a maximum diameter of 0.5 cm, promoting perilesional edema"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

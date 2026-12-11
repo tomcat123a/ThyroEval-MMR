@@ -1,0 +1,536 @@
+{
+  "case_id": "206",
+  "metadata": {
+    "subtype": "PTC,SCC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "42 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 License (https://creativecommons.org/licenses/by-nc/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Referred for a 15 mm cervical midline mass associated with right-neck lymph nodal metastases.",
+      "src": {
+        "page": 1,
+        "quote": "A 42-year-old Caucasian woman was referred to us for a cervical midline mass of 15 mm associated to lymph nodal metastases from SCC and PTC in her right neck."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial work-up",
+      "phase": "pre-treatment",
+      "event": "Neck sonography demonstrated enlarged lymph nodes, a normal thyroid gland, and a 15 mm median nodule.",
+      "src": {
+        "page": 1,
+        "quote": "The initial work-up included a sonography of the neck that confirmed the presence of enlarged lymph nodes on the jugular (max diameter 16 mm with calcifications) and accessory lymphatic chains, a normal thyroid gland and a 15 mm median"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative diagnostic evaluation",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology of two lymph nodes identified PTC metastasis in one node and poorly differentiated SCC metastasis in another.",
+      "src": {
+        "page": 2,
+        "quote": "The fine-needle aspiration cytology (FNAC) on a calcified lymph node at level II revealed a PTC metastasis (immuno-phenotype TTF1+, TG+ and CK7+), while the sample on a lymph node at level III revealed a scarcely differentiated SCC metastasis (immuno-phenotype p63+, p16- and EBV/LMP-)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative staging work-up",
+      "phase": "pre-treatment",
+      "event": "ENT evaluation with fiberoptic transnasal laryngoscopy was negative for other head and neck primary tumors. CT showed a 15 × 8 mm lymph node without apparent cleavage from the common jugular vein and the deep surface of the sternocleidomastoid muscle, other enlarged lymph nodes at levels IIA, III, IV, VA, VB and VII, and a separate 15 mm pseudo-nodular lump attached to the central portion of the hyoid bone; no thoracic or abdominal abnormalities were detected.",
+      "src": {
+        "page": 2,
+        "quote": "Ear, nose and throat (ENT) evaluation with fiberoptic transnasal laryngoscopy was negative for other head and neck primary tumors. She also performed a computed tomographic scan of neck, thorax and abdomen that confirmed a 15 × 8 mm lymph node without apparent cleavage from the common jugular vein and the deep surface of the sterno-cleido-mastoid muscle, and other enlarged lymph nodes at levels IIA, III, IV, VA, VB and VII (maximum diameter from 10 to 18 mm), and a 15 mm pseudo-nodular lump attached to the central portion of the hyoid bone. No abnormalities were detected in her thorax and abdomen."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Definitive surgery",
+      "phase": "intra-operative",
+      "event": "Underwent Sistrunk procedure, total thyroidectomy, right lateral neck dissection, and en bloc resection of the jugular vein.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a Sistrunk operation, total thyroidectomy, and right lateral neck dissection (levels II-VII) with an en-block resection of the jugular vein."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative histopathological assessment",
+      "phase": "post-treatment",
+      "event": "Histology confirmed a 2 cm classical-type PTC in the thyroglossal duct remnant and a moderately differentiated SCC infiltrating surrounding muscles, with lymphatic emboli.",
+      "src": {
+        "page": 2,
+        "quote": "Histology confirmed a 2 cm PTC of the TGDR, classical type, infiltrating the surrounding soft tissues and the hyoid bone ... 1 cm moderately differentiated SCC ... infiltrating the surrounding muscles, with diffuse lymphatic embolism."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative treatment planning",
+      "phase": "post-treatment",
+      "event": "Multidisciplinary discussion led to suppressive thyroid hormone treatment and adjuvant chemoradiation planning.",
+      "src": {
+        "page": 2,
+        "quote": "She started suppressive thyroid hormone treatment. A multidisciplinary discussion of the case indicated an evaluation with a magnetic resonance imaging (MRI) of the head and neck and a PET-FDG of the whole body ... followed by adjuvant chemo-radiation treatment."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative imaging",
+      "phase": "post-treatment",
+      "event": "MRI of the head and neck and whole-body PET-FDG were negative for suspicious findings.",
+      "src": {
+        "page": 2,
+        "quote": "both of them negative for suspicious findings"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Adjuvant treatment",
+      "phase": "post-treatment",
+      "event": "Received cisplatin 40 mg/m² every week for 7 cycles and 60 Gy external beam radiation in 30 fractions.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent Cisplatin 40 mg/m² qw (7 cycles) and 60 Gy external beam radiation fractionated in 30 seats with tolerable side effects."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "8 months after treatment",
+      "phase": "post-treatment",
+      "event": "PET-FDG scan did not reveal suspicious hypermetabolic spots.",
+      "src": {
+        "page": 2,
+        "quote": "After 8 months, a new PET-FDG scan did not reveal any suspicious hypermetabolic spots."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "1 year after surgery",
+      "phase": "post-treatment",
+      "event": "Reported dry mouth and neck stiffness.",
+      "src": {
+        "page": 2,
+        "quote": "One year after the operation, she complained of dry mouth and neck stiffness."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "18 months after surgery",
+      "phase": "post-treatment",
+      "event": "MRI was negative; the multidisciplinary team recommended surveillance.",
+      "src": {
+        "page": 2,
+        "quote": "The MRI at 18 months from surgery was negative and the multidisciplinary team recommended surveillance."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "2-year follow-up",
+      "phase": "post-treatment",
+      "event": "Alive with no evidence of disease.",
+      "src": {
+        "page": 3,
+        "quote": "last follow-up at 2 years from the operation"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck sonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Enlarged jugular lymph node up to 16 mm with calcifications, enlarged accessory lymphatic-chain nodes, normal thyroid gland, and a 15 mm median nodule.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The initial work-up included a sonography of the neck that confirmed the presence of enlarged lymph nodes on the jugular (max diameter 16 mm with calcifications) and accessory lymphatic chains, a normal thyroid gland and a 15 mm median"
+      }
+    },
+    {
+      "modality": "Computed tomographic scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, thorax and abdomen",
+      "findings": "A 15 × 8 mm lymph node without apparent cleavage from the common jugular vein and the deep surface of the sternocleidomastoid muscle; other enlarged lymph nodes at levels IIA, III, IV, VA, VB and VII, measuring 10 to 18 mm; and a separate 15 mm pseudo-nodular lump attached to the central portion of the hyoid bone. No abnormalities were detected in the thorax and abdomen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "She also performed a computed tomographic scan of neck, thorax and abdomen that confirmed a 15 × 8 mm lymph node without apparent cleavage from the common jugular vein and the deep surface of the sterno-cleido-mastoid muscle, and other enlarged lymph nodes at levels IIA, III, IV, VA, VB and VII (maximum diameter from 10 to 18 mm), and a 15 mm pseudo-nodular lump attached to the central portion of the hyoid bone. No abnormalities were detected in her thorax and abdomen."
+      }
+    },
+    {
+      "modality": "Fiberoptic transnasal laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Upper aerodigestive tract",
+      "findings": "Negative for other head and neck primary tumors.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ear, nose and throat (ENT) evaluation with fiberoptic transnasal laryngoscopy was negative for other head and neck primary tumors."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Head and neck",
+      "findings": "Negative for suspicious findings postoperatively and negative at 18 months after surgery.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "an evaluation with a magnetic resonance imaging (MRI) of the head and neck ... both of them negative for suspicious findings ... The MRI at 18 months from surgery was negative"
+      }
+    },
+    {
+      "modality": "PET-FDG",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Negative for suspicious findings postoperatively; repeat scan at 8 months showed no suspicious hypermetabolic spots.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a PET-FDG of the whole body (both of them negative for suspicious findings) ... After 8 months, a new PET-FDG scan did not reveal any suspicious hypermetabolic spots."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspirate from calcified level II lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Metastasis from papillary thyroid carcinoma; immunophenotype TTF1+, TG+ and CK7+.",
+      "src": {
+        "page": 2,
+        "quote": "The fine-needle aspiration cytology (FNAC) on a calcified lymph node at level II revealed a PTC metastasis (immuno-phenotype TTF1+, TG+ and CK7+)"
+      }
+    },
+    {
+      "specimen": "Fine-needle aspirate from level III lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Scarcely differentiated squamous cell carcinoma metastasis; immunophenotype p63+, p16- and EBV/LMP-.",
+      "src": {
+        "page": 2,
+        "quote": "the sample on a lymph node at level III revealed a scarcely differentiated SCC metastasis (immuno-phenotype p63+, p16- and EBV/LMP-)"
+      }
+    },
+    {
+      "specimen": "Thyroglossal duct remnant mass",
+      "method": "Histology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "2 cm papillary thyroid carcinoma of classical type infiltrating surrounding soft tissues and the hyoid bone.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histology confirmed a 2 cm PTC of the TGDR, classical type, infiltrating the surrounding soft tissues and the hyoid bone"
+      }
+    },
+    {
+      "specimen": "Adjacent thyroglossal duct remnant lesion",
+      "method": "Histology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "1 cm moderately differentiated squamous cell carcinoma infiltrating surrounding muscles, with diffuse lymphatic emboli.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "and adjacent 1 cm moderately differentiated SCC ... infiltrating the surrounding muscles, with diffuse lymphatic embolism."
+      }
+    },
+    {
+      "specimen": "Accessory chain lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Five lymph nodes with metastasis from squamous cell carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The accessory chain harbored 5 lymph nodes with metastasis from SCC"
+      }
+    },
+    {
+      "specimen": "Right lateral neck lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Twenty-five lymph nodes with massive metastasis from squamous cell carcinoma and two lymph nodes with mixed metastases from squamous cell carcinoma and papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the right lateral compartment also contained 25 lymph nodes with massive metastasis from SCC ... and 2 lymph nodes with mixed metastases from SCC and PTC."
+      }
+    },
+    {
+      "specimen": "Jugular-vein lymph node",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "An 18 mm lymph node with papillary thyroid carcinoma metastasis infiltrating soft tissues.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The 18 mm lymph node on the jugular vein was a metastasis from PTC ... infiltrating the soft tissues."
+      }
+    },
+    {
+      "specimen": "Thyroglossal duct remnant lesion",
+      "method": "Histology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary structures.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (a) Papillary structure (20× magnification, hematoxylin-eosin staining)."
+      }
+    },
+    {
+      "specimen": "Papillary thyroid carcinoma component",
+      "method": "Histology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid cancer nuclear features including pleomorphism, elongation, and grooves.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (b) Papillary thyroid cancer nuclear features (pleomorphism, elongation, grooves) (40× magnification, hematoxylin-eosin staining)."
+      }
+    },
+    {
+      "specimen": "Squamous cell carcinoma component",
+      "method": "Histology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Islands of moderately differentiated squamous cell carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (c) Islands of moderately differentiated squamous cell carcinoma (20× magnification, hematoxylin-eosin staining)."
+      }
+    },
+    {
+      "specimen": "Squamous cell carcinoma component",
+      "method": "Histology, hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Large squamous cells with polygonal shape and large cytoplasms.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (d) In detail large squamous cells with polygonal shape and large cytoplasms (40× magnification, hematoxylin-eosin staining)."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Positive in the level II lymph-node metastasis identified as papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "PTC metastasis (immuno-phenotype TTF1+, TG+ and CK7+)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin (TG)",
+      "examination_category": "Pathology",
+      "result": "Positive in the level II lymph-node metastasis identified as papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "PTC metastasis (immuno-phenotype TTF1+, TG+ and CK7+)"
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive in the level II lymph-node metastasis identified as papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "PTC metastasis (immuno-phenotype TTF1+, TG+ and CK7+)"
+      }
+    },
+    {
+      "marker": "p63",
+      "examination_category": "Pathology",
+      "result": "Positive in the level III lymph-node metastasis identified as squamous cell carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "SCC metastasis (immuno-phenotype p63+, p16- and EBV/LMP-)"
+      }
+    },
+    {
+      "marker": "p16",
+      "examination_category": "Pathology",
+      "result": "Negative in the level III lymph-node metastasis identified as squamous cell carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "SCC metastasis (immuno-phenotype p63+, p16- and EBV/LMP-)"
+      }
+    },
+    {
+      "marker": "EBV/LMP",
+      "examination_category": "Pathology",
+      "result": "Negative in the level III lymph-node metastasis identified as squamous cell carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "SCC metastasis (immuno-phenotype p63+, p16- and EBV/LMP-)"
+      }
+    },
+    {
+      "marker": "P40",
+      "examination_category": "Pathology",
+      "result": "Expression in metastasis from squamous cell carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. (d) P40 expression of metastasis from squamous cell carcinoma (10× magnification, hematoxylin-eosin staining)."
+      }
+    },
+    {
+      "test": "EBV test (InformEBER Probe, Roche-Ventana)",
+      "examination_category": "Other",
+      "result": "Positive on the squamous cell carcinoma of the thyroglossal duct remnant and on a metastatic lymph node.",
+      "src": {
+        "page": 3,
+        "quote": "EBV tests (InformEBER Probe, Roche-Ventana) on the SCC of the TGDR and on a metastatic lymph node were positive"
+      }
+    },
+    {
+      "test": "Human papillomavirus test (INFORM HPV III Family 16 Probe and INFORM HPV III Family 6 Probe)",
+      "examination_category": "Other",
+      "result": "Negative.",
+      "src": {
+        "page": 3,
+        "quote": "while human papillomavirus (HPV) tests (INFORM HPV III Family 16 Probe and INFORM HPV III Family 6 Probe) were negative."
+      }
+    },
+    {
+      "test": "Thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.7",
+      "unit": "ng/mL",
+      "interpretation": "Low",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "She did not yet undergo 131-Iodine radio-metabolic treatment, as her TG level is low (0.7 ng/mL)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Sistrunk operation, total thyroidectomy, right lateral neck dissection of levels II–VII, and en bloc resection of the jugular vein",
+      "dose_or_extent": "Sistrunk operation; total thyroidectomy; right lateral neck dissection levels II–VII; en bloc jugular-vein resection",
+      "sessions": "single operation",
+      "rationale": "The reported diagnostic hypothesis was synchronous SCC and PTC arising from the thyroglossal duct remnant.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent a Sistrunk operation, total thyroidectomy, and right lateral neck dissection (levels II-VII) with an en-block resection of the jugular vein."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Suppressive thyroid hormone treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She started suppressive thyroid hormone treatment."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Cisplatin",
+      "dose_or_extent": "40 mg/m² weekly",
+      "sessions": "7 cycles",
+      "rationale": "Adjuvant treatment for invasive SCC after multidisciplinary discussion.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent Cisplatin 40 mg/m² qw (7 cycles) ... A multidisciplinary discussion of the case indicated ... followed by adjuvant chemo-radiation treatment."
+      }
+    },
+    {
+      "type": "External beam radiotherapy",
+      "detail": "External beam radiation",
+      "dose_or_extent": "60 Gy in 30 fractions",
+      "sessions": "30 fractions",
+      "rationale": "Adjuvant treatment for invasive SCC; the squamous component was predominant.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent Cisplatin 40 mg/m² qw (7 cycles) and 60 Gy external beam radiation fractionated in 30 seats with tolerable side effects."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful; discharged without apparent nervous deficits or fluid collections.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative course was uneventful, and she was discharged without apparent nervous deficits or fluid collections."
+        }
+      },
+      {
+        "assessment": "Treatment tolerability",
+        "result": "Chemoradiation was associated with tolerable side effects.",
+        "src": {
+          "page": 2,
+          "quote": "60 Gy external beam radiation fractionated in 30 seats with tolerable side effects."
+        }
+      },
+      {
+        "assessment": "PET-FDG at 8 months",
+        "result": "No suspicious hypermetabolic spots.",
+        "src": {
+          "page": 2,
+          "quote": "After 8 months, a new PET-FDG scan did not reveal any suspicious hypermetabolic spots."
+        }
+      },
+      {
+        "assessment": "Symptoms at 1 year",
+        "result": "Dry mouth and neck stiffness.",
+        "src": {
+          "page": 2,
+          "quote": "One year after the operation, she complained of dry mouth and neck stiffness."
+        }
+      },
+      {
+        "assessment": "MRI at 18 months",
+        "result": "Negative; surveillance recommended by the multidisciplinary team.",
+        "src": {
+          "page": 2,
+          "quote": "The MRI at 18 months from surgery was negative and the multidisciplinary team recommended surveillance."
+        }
+      },
+      {
+        "assessment": "Disease status at 2 years",
+        "result": "Alive with no evidence of disease.",
+        "src": {
+          "page": 4,
+          "quote": "the subject is currently alive without disease 2 years after surgery"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 years after surgery",
+      "src": {
+        "page": 3,
+        "quote": "last follow-up at 2 years from the operation"
+      }
+    },
+    "adverse_events": {
+      "value": "Dry mouth and neck stiffness at 1 year after surgery",
+      "src": {
+        "page": 2,
+        "quote": "One year after the operation, she complained of dry mouth and neck stiffness."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Chemoradiation had tolerable side effects; no adherence issue was reported.",
+      "src": {
+        "page": 2,
+        "quote": "60 Gy external beam radiation fractionated in 30 seats with tolerable side effects."
+      }
+    }
+  }
+}

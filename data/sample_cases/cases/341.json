@@ -1,0 +1,822 @@
+{
+  "case_id": "341",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2014",
+    "country": "Japan",
+    "age": 61,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "2001",
+        "src": {
+          "page": 1,
+          "quote": "He had undergone a total thyroidectomy in 2001 for well-differentiated papillary thyroid carcinoma"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Total thyroidectomy performed for well-differentiated papillary thyroid carcinoma; no evidence of anaplastic transformation was reported.",
+        "src": {
+          "page": 1,
+          "quote": "He had undergone a total thyroidectomy in 2001 for well-differentiated papillary thyroid carcinoma that showed no evidence of anaplastic transformation."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "2001-2003",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Radioactive iodine-131 treatment for multiple lung nodules diagnosed as thyroid carcinoma metastases.",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003 for multiple lung nodules that were diagnosed as metastases of thyroid carcinoma."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "April 2011",
+        "src": {
+          "page": 1,
+          "quote": "A 61-year-old Japanese man who had a 1-month history of progressive dyspnea was referred to our hospital in April 2011."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Referral to hospital for progressive dyspnea.",
+        "src": {
+          "page": 1,
+          "quote": "A 61-year-old Japanese man who had a 1-month history of progressive dyspnea was referred to our hospital in April 2011."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "2011",
+        "src": {
+          "page": 1,
+          "quote": "A chest X-ray obtained upon his admission to our hospital revealed a massive left-sided pleural effusion"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Admission evaluation showed massive left pleural effusion and slowly enlarging multiple lung nodules; serum thyroglobulin and pro-gastrin-releasing peptide were elevated, while other tumor markers were negative.",
+        "src": {
+          "page": 1,
+          "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively), whereas other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "2011",
+        "src": {
+          "page": 2,
+          "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Thoracentesis of the left pleural effusion was performed; cytology was positive for adenocarcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "The pleural fluid cytology was positive for adenocarcinoma"
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "2011",
+        "src": {
+          "page": 2,
+          "quote": "A cell block made from the effusion also showed evidence of adenocarcinoma"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Pleural fluid cell block showed adenocarcinoma with papillary cell clusters; tumor cells were TTF-1 positive and negative for surfactant apoprotein A and thyroglobulin.",
+        "src": {
+          "page": 2,
+          "quote": "The pleural fluid cytology was positive for adenocarcinoma ... the tumor cells were positive for thyroid transcription factor 1 (TTF-1) but negative for surfactant apoprotein A and thyroglobulin on immunohistochemistry."
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "October 2011",
+        "src": {
+          "page": 2,
+          "quote": "he died in October 2011"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient died after his general condition worsened due to pneumonia and hemoptysis; autopsy was performed.",
+        "src": {
+          "page": 2,
+          "quote": "The patient could not undergo any systemic chemotherapy, because his general condition worsened due to pneumonia and hemoptysis, and he died in October 2011. During the autopsy"
+        }
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "Autopsy",
+        "src": {
+          "page": 2,
+          "quote": "During the autopsy, multiple nodules were found in both lungs"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Autopsy identified multiple bilateral lung nodules, including tumors directly invading the pericardium and pleura, with metastatic lesions in multiple additional sites.",
+        "src": {
+          "page": 2,
+          "quote": "During the autopsy, multiple nodules were found in both lungs, and some of the tumors in the left lung directly invaded the pericardium and the pleura. Furthermore, metastatic lesions were found in the peritoneum, liver, pancreas, spleen, both adrenal glands, para-aortic lymph nodes and bone marrow."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Chest X-ray",
+        "src": {
+          "page": 2,
+          "quote": "Chest X-ray obtained on admission in 2011 shows a massive left-sided pleural effusion."
+        }
+      },
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Chest and left pleural space",
+        "src": {
+          "page": 2,
+          "quote": "Chest X-ray obtained on admission in 2011 shows a massive left-sided pleural effusion."
+        }
+      },
+      "findings": {
+        "value": "Massive left-sided pleural effusion.",
+        "src": {
+          "page": 2,
+          "quote": "Chest X-ray obtained on admission in 2011 shows a massive left-sided pleural effusion."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Clinical findings of the case. (A) Chest X-ray obtained on admission in 2011 shows a massive left-sided pleural effusion."
+      }
+    },
+    {
+      "modality": {
+        "value": "Computed tomography",
+        "src": {
+          "page": 2,
+          "quote": "Multiple lung nodules (yellow arrows) are visible on computed tomographic scans obtained in 2003 (left images) and in 2011 (right images, after drainage of pleural effusion)."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Both lungs",
+        "src": {
+          "page": 2,
+          "quote": "Multiple lung nodules (yellow arrows) are visible on computed tomographic scans obtained in 2003 and in 2011."
+        }
+      },
+      "findings": {
+        "value": "Multiple lung nodules visible in 2003 and 2011; the nodules had increased in size very slowly.",
+        "src": {
+          "page": 1,
+          "quote": "Multiple lung nodules had increased in size very slowly as visualized by computed tomography since 2003"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Clinical findings of the case. (B) Multiple lung nodules (yellow arrows) are visible on computed tomographic scans obtained in 2003 (left images) and in 2011 (right images, after drainage of pleural effusion)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Left pleural effusion",
+        "src": {
+          "page": 2,
+          "quote": "The pleural fluid cytology was positive for adenocarcinoma"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Adenocarcinoma; cell clusters with peripherally located irregular nuclei and cord-like structures; papillary cell clusters were observed.",
+        "src": {
+          "page": 2,
+          "quote": "A cell block made from the effusion also showed evidence of adenocarcinoma, which included papillary cell clusters with peripherally located irregular nuclei and cord-like structures"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Clinical findings of the case. (C) Cytological findings of the pleural effusion. Cell clusters with peripherally located irregular nuclei (red arrows) are shown."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Lung metastatic tumors at autopsy",
+        "src": {
+          "page": 3,
+          "quote": "Microscopic findings of the lung metastatic tumor at autopsy."
+        }
+      },
+      "method": {
+        "value": "Autopsy histological examination with hematoxylin and eosin staining",
+        "src": {
+          "page": 3,
+          "quote": "The histological examination revealed that the lung nodules in both lungs partly contained typical papillary thyroid carcinoma morphology with a papillary pattern, ground-glass nuclei and nuclear inclusions."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Lung nodules in both lungs partly contained typical papillary thyroid carcinoma morphology with papillary pattern, ground-glass nuclei and nuclear inclusions. Most of the tumors showed a pleomorphic and undifferentiated component without follicular structures that was negative for thyroglobulin. Transitional zones were present between differentiated and undifferentiated areas.",
+        "src": {
+          "page": 3,
+          "quote": "The histological examination revealed that the lung nodules in both lungs partly contained typical papillary thyroid carcinoma morphology with a papillary pattern, ground-glass nuclei and nuclear inclusions. However, the largest part of the tumors showed a pleomorphic and undifferentiated component, without follicular structures, that was negative for thyroglobulin. These two different histological areas showed transitional zones between them"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The histological examination revealed that the lung nodules in both lungs partly contained typical papillary thyroid carcinoma morphology with a papillary pattern, ground-glass nuclei and nuclear inclusions."
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 3,
+          "quote": "The differentiated tumor cells consisted of thyroglobulin-positive and thyroglobulin-negative components, and the undifferentiated tumor cells were negative for thyroglobulin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Differentiated tumor cells included thyroglobulin-positive and thyroglobulin-negative components; undifferentiated tumor cells were negative.",
+        "src": {
+          "page": 3,
+          "quote": "The differentiated tumor cells consisted of thyroglobulin-positive and thyroglobulin-negative components, and the undifferentiated tumor cells were negative for thyroglobulin"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining for thyroglobulin. Differentiated papillary carcinoma positive (B, arrowheads) and negative (C) for thyroglobulin and an undifferentiated component negative for thyroglobulin (D) are shown."
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroid transcription factor 1 (TTF-1)",
+        "src": {
+          "page": 3,
+          "quote": "TTF-1 was partially positive in both differentiated and undifferentiated areas"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Partially positive in both differentiated and undifferentiated areas.",
+        "src": {
+          "page": 3,
+          "quote": "TTF-1 was partially positive in both differentiated and undifferentiated areas"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining for thyroid transcription factor 1. Differentiated carcinoma positive for thyroid transcription factor 1 (E) and undifferentiated component positive for thyroid transcription factor 1 (F) are shown."
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroid transcription factor 1 (TTF-1)",
+        "src": {
+          "page": 2,
+          "quote": "the tumor cells were positive for thyroid transcription factor 1 (TTF-1)"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in pleural effusion tumor cells.",
+        "src": {
+          "page": 2,
+          "quote": "the tumor cells were positive for thyroid transcription factor 1 (TTF-1)"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the tumor cells were positive for thyroid transcription factor 1 (TTF-1) but negative for surfactant apoprotein A and thyroglobulin on immunohistochemistry."
+      }
+    },
+    {
+      "marker": {
+        "value": "Surfactant apoprotein A",
+        "src": {
+          "page": 2,
+          "quote": "negative for surfactant apoprotein A"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in pleural effusion tumor cells.",
+        "src": {
+          "page": 2,
+          "quote": "the tumor cells were positive for thyroid transcription factor 1 (TTF-1) but negative for surfactant apoprotein A and thyroglobulin on immunohistochemistry."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the tumor cells were positive for thyroid transcription factor 1 (TTF-1) but negative for surfactant apoprotein A and thyroglobulin on immunohistochemistry."
+      }
+    },
+    {
+      "test": {
+        "value": "Serum thyroglobulin",
+        "src": {
+          "page": 1,
+          "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 93.2,
+      "unit": "ng/mL",
+      "interpretation": {
+        "value": "Elevated",
+        "src": {
+          "page": 1,
+          "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively)"
+      }
+    },
+    {
+      "test": {
+        "value": "Pro-gastrin-releasing peptide",
+        "src": {
+          "page": 1,
+          "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 75.2,
+      "unit": "pg/mL",
+      "interpretation": {
+        "value": "Elevated",
+        "src": {
+          "page": 1,
+          "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Serum thyroglobulin and pro-gastrin-releasing peptide were elevated (93.2 ng/mL and 75.2 pg/mL, respectively)"
+      }
+    },
+    {
+      "test": {
+        "value": "Carcinoembryonic antigen (CEA)",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including carcinoembryonic antigen (CEA) ... were all negative"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+      }
+    },
+    {
+      "test": {
+        "value": "Carbohydrate antigen 19-9 (CA19-9)",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including ... carbohydrate antigen 19-9 (CA19-9) ... were all negative"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+      }
+    },
+    {
+      "test": {
+        "value": "Sialyl Lewis X",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including ... sialyl Lewis X ... were all negative"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+      }
+    },
+    {
+      "test": {
+        "value": "Neuron-specific enolase",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including ... neuron-specific enolase, were all negative"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 1,
+          "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "other tumor markers, including carcinoembryonic antigen (CEA), carbohydrate antigen 19-9 (CA19-9), sialyl Lewis X and neuron-specific enolase, were all negative."
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid total protein",
+        "src": {
+          "page": 2,
+          "quote": "total protein 4.6g/dL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 4.6,
+      "unit": "g/dL",
+      "interpretation": {
+        "value": "Pleural fluid was described as a bloody exudate.",
+        "src": {
+          "page": 2,
+          "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate (total protein 4.6g/dL, albumin 2.8g/dL, lactate dehydrogenase 191U/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate (total protein 4.6g/dL, albumin 2.8g/dL, lactate dehydrogenase 191U/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid albumin",
+        "src": {
+          "page": 2,
+          "quote": "albumin 2.8g/dL"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 2.8,
+      "unit": "g/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate (total protein 4.6g/dL, albumin 2.8g/dL, lactate dehydrogenase 191U/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid lactate dehydrogenase",
+        "src": {
+          "page": 2,
+          "quote": "lactate dehydrogenase 191U/L"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 191,
+      "unit": "U/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate (total protein 4.6g/dL, albumin 2.8g/dL, lactate dehydrogenase 191U/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid thyroglobulin",
+        "src": {
+          "page": 2,
+          "quote": "with an increase in thyroglobulin (198.9ng/mL)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 198.9,
+      "unit": "ng/mL",
+      "interpretation": {
+        "value": "Increased",
+        "src": {
+          "page": 2,
+          "quote": "with an increase in thyroglobulin (198.9ng/mL)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with an increase in thyroglobulin (198.9ng/mL)"
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid carcinoembryonic antigen (CEA)",
+        "src": {
+          "page": 2,
+          "quote": "CEA ... were negative in the pleural fluid"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 2,
+          "quote": "CEA, CA19-9 and adenosine deaminase were negative in the pleural fluid."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA, CA19-9 and adenosine deaminase were negative in the pleural fluid."
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid carbohydrate antigen 19-9 (CA19-9)",
+        "src": {
+          "page": 2,
+          "quote": "CA19-9 ... were negative in the pleural fluid"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 2,
+          "quote": "CEA, CA19-9 and adenosine deaminase were negative in the pleural fluid."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA, CA19-9 and adenosine deaminase were negative in the pleural fluid."
+      }
+    },
+    {
+      "test": {
+        "value": "Pleural fluid adenosine deaminase",
+        "src": {
+          "page": 2,
+          "quote": "adenosine deaminase were negative in the pleural fluid"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Negative",
+        "src": {
+          "page": 2,
+          "quote": "CEA, CA19-9 and adenosine deaminase were negative in the pleural fluid."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA, CA19-9 and adenosine deaminase were negative in the pleural fluid."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 1,
+          "quote": "He had undergone a total thyroidectomy in 2001"
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy for well-differentiated papillary thyroid carcinoma.",
+        "src": {
+          "page": 1,
+          "quote": "He had undergone a total thyroidectomy in 2001 for well-differentiated papillary thyroid carcinoma"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy",
+        "src": {
+          "page": 1,
+          "quote": "He had undergone a total thyroidectomy in 2001"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Treatment of well-differentiated papillary thyroid carcinoma.",
+        "src": {
+          "page": 1,
+          "quote": "He had undergone a total thyroidectomy in 2001 for well-differentiated papillary thyroid carcinoma"
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "He had undergone a total thyroidectomy in 2001 for well-differentiated papillary thyroid carcinoma"
+      }
+    },
+    {
+      "type": {
+        "value": "Radioactive iodine therapy",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003"
+        }
+      },
+      "detail": {
+        "value": "Radioactive iodine-131 treatment for multiple lung nodules diagnosed as thyroid carcinoma metastases.",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003 for multiple lung nodules that were diagnosed as metastases of thyroid carcinoma."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Radioactive iodine-131; dose not reported",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003"
+        }
+      },
+      "sessions": {
+        "value": "Until 2003",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003"
+        }
+      },
+      "rationale": {
+        "value": "Treatment of multiple lung nodules diagnosed as thyroid carcinoma metastases.",
+        "src": {
+          "page": 1,
+          "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003 for multiple lung nodules that were diagnosed as metastases of thyroid carcinoma."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "He had then been treated with radioactive iodine-131 (131I) until 2003 for multiple lung nodules that were diagnosed as metastases of thyroid carcinoma."
+      }
+    },
+    {
+      "type": {
+        "value": "Thoracentesis",
+        "src": {
+          "page": 2,
+          "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate"
+        }
+      },
+      "detail": {
+        "value": "Thoracentesis of the left pleural effusion.",
+        "src": {
+          "page": 2,
+          "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Evaluation and drainage of the left pleural effusion.",
+        "src": {
+          "page": 2,
+          "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Examination of the left pleural effusion by thoracentesis revealed bloody exudate"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Systemic chemotherapy",
+          "src": {
+            "page": 2,
+            "quote": "The patient could not undergo any systemic chemotherapy"
+          }
+        },
+        "result": {
+          "value": "Not administered because his general condition worsened due to pneumonia and hemoptysis.",
+          "src": {
+            "page": 2,
+            "quote": "The patient could not undergo any systemic chemotherapy, because his general condition worsened due to pneumonia and hemoptysis"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Survival outcome",
+          "src": {
+            "page": 2,
+            "quote": "he died in October 2011"
+          }
+        },
+        "result": {
+          "value": "Died in October 2011.",
+          "src": {
+            "page": 2,
+            "quote": "he died in October 2011"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Autopsy",
+          "src": {
+            "page": 2,
+            "quote": "During the autopsy, multiple nodules were found in both lungs"
+          }
+        },
+        "result": {
+          "value": "Confirmed bilateral lung tumors with differentiated papillary thyroid carcinoma morphology and an undifferentiated component, along with metastatic lesions at multiple sites.",
+          "src": {
+            "page": 2,
+            "quote": "During the autopsy, multiple nodules were found in both lungs ... metastatic lesions were found in the peritoneum, liver, pancreas, spleen, both adrenal glands, para-aortic lymph nodes and bone marrow."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": "From referral in April 2011 until death in October 2011",
+    "adverse_events": {
+      "value": "Pneumonia and hemoptysis; progressive malignant pleural effusion.",
+      "src": {
+        "page": 2,
+        "quote": "The patient could not undergo any systemic chemotherapy, because his general condition worsened due to pneumonia and hemoptysis"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

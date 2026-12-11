@@ -1,0 +1,506 @@
+{
+  "case_id": "012",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "Zhejiang, China",
+    "age": 78,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2003",
+      "phase": "pre-treatment",
+      "event": "Underwent surgery for a right thyroid tumor; pathology diagnosed papillary thyroid carcinoma with cervical lymph node metastasis (7/42).",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent surgery for a right thyroid tumor in 2003 and was pathologically diagnosed with papillary thyroid carcinoma with cervical lymph node metastasis (7/42)."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After the 2003 operation",
+      "phase": "post-treatment",
+      "event": "Received three oral radioactive iodine treatments with reported doses of 60, 100, and 150 mg.",
+      "src": {
+        "page": 4,
+        "quote": "The patient received three times of oral 131I therapy (60,100,150 mg, respectively) after PTC operation in 2003."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "December 29, 2020",
+      "phase": "unspecified",
+      "event": "Multiple pulmonary nodules were discovered on lung CT; puncture examination of the right lung tumor showed lung metastasis from typical PTC.",
+      "src": {
+        "page": 2,
+        "quote": "On December 29, 2020, owing to the discovery of multiple pulmonary nodules on lung CT examination, puncture examination of the right lung tumor was performed... Pathological examination revealed lung metastasis through a typical PTC"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "December 2020",
+      "phase": "post-treatment",
+      "event": "Started dabrafenib capsules because of a BRAF-V600E mutation and received two additional 131I doses of 200 mg each.",
+      "src": {
+        "page": 4,
+        "quote": "At the diagnosis of lung metastasis in December 2020, she was started on dabrafenib capsules (50–100 mg, bid) due to a Braf-V600E mutation, along with two additional doses of oral 131I (200 mg each)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2023",
+      "phase": "post-treatment",
+      "event": "Anlotinib capsule 8 mg once daily was added, but the patient did not take it regularly.",
+      "src": {
+        "page": 4,
+        "quote": "Anlotinib capsule (8 mg once daily) was added in 2023, but the patient did not take it regularly."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Approximately two weeks before admission in January 2025",
+      "phase": "unspecified",
+      "event": "Developed chest tightness, shortness of breath, cough, white phlegm, and hoarseness.",
+      "src": {
+        "page": 2,
+        "quote": "Two weeks prior, the patient had no obvious cause of chest tightness, shortness of breath, cough, white phlegm, or hoarseness"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "January 5, 2025",
+      "phase": "pre-treatment",
+      "event": "Low-dose CT of the lung revealed right-lung consolidation with a large pleural effusion; right pleural effusion was punctured and drained, and the effusion was submitted for cytological examination.",
+      "src": {
+        "page": 2,
+        "quote": "On January 5, 2025, a low-dose computed tomography (CT) scan of the lung revealed right lung consolidation with a large pleural effusion. Puncture and drainage of the right pleural effusion were performed on January 5, 2025, and the pleural effusion was sent to the pathology department for cytological examination."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "January 11, 2025",
+      "phase": "pre-treatment",
+      "event": "Enhanced chest CT revealed a mass in the lower lobe of the right lung involving the right pulmonary hilum and right pleura, multiple small nodules in both lungs, and a small amount of pleural effusion.",
+      "src": {
+        "page": 2,
+        "quote": "On January 11, 2025, enhanced chest CT (Figures 1a, b) revealed a mass in the lower lobe of the right lung, involving the right pulmonary hilum and right pleura, and multiple small nodules in both lungs with a small amount of pleural effusion."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After three months of follow-up",
+      "phase": "post-treatment",
+      "event": "Died of respiratory failure due to the unresolvable tumor and increasing pleural effusion.",
+      "src": {
+        "page": 4,
+        "quote": "After 3 months of follow-up, the patient died of respiratory failure due to the unresolvable tumor and increasing pleural effusion."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Low-dose computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs and pleural space",
+      "findings": "Right lung consolidation with a large pleural effusion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On January 5, 2025, a low-dose computed tomography (CT) scan of the lung revealed right lung consolidation with a large pleural effusion."
+      }
+    },
+    {
+      "modality": "Enhanced chest CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right lung, right pulmonary hilum, right pleura, left hilar lung, and both lungs",
+      "findings": "A mass in the lower lobe of the right lung involving the right pulmonary hilum and right pleura, multiple small nodules in both lungs, a small amount of pleural effusion, and a mass in the left hilar lung.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On January 11, 2025, enhanced chest CT (Figures 1a, b) revealed a mass in the lower lobe of the right lung, involving the right pulmonary hilum and right pleura, and multiple small nodules in both lungs with a small amount of pleural effusion. Mass in the left hilar lung."
+      }
+    },
+    {
+      "specimen": "Right pleural effusion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypical cells in the smear showed single or nest-like structures with different cell sizes, large nuclei, a high nucleus-to-plasma ratio, and small nucleoli.",
+      "src": {
+        "page": 2,
+        "quote": "Under the microscope, the atypical cells in the smear showed single or nest-like structures with different cell sizes, large nuclei, a high nucleocytoplasmic ratio, and small nucleoli."
+      }
+    },
+    {
+      "specimen": "Cell wax block from pleural effusion",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor was nested, papillary, and single-cell in structure. Epithelioid cells showed obvious atypia, large size, round or oval shape, high nucleus-to-plasma ratio, and coarse chromatin; no nuclear grooves or intranuclear pseudoinclusion bodies were observed.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 HE characteristics of pleural effusion cytology and cell wax block examination. (c) The cell wax block showed that the tumor was nested, papillary, and single-cell structure... (d) Epithelioid cells had obvious atypia, large size, round or oval shape, high nucleus-to-plasma ratio, and coarse chromatin"
+      }
+    },
+    {
+      "marker": "CK5/6",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "Envision immunohistochemical analysis showed that CK5/6 (Figure 3a), calretinin (Figure 3b), CK7, CA125 were positive"
+      }
+    },
+    {
+      "marker": "Calretinin",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "Envision immunohistochemical analysis showed that CK5/6 (Figure 3a), calretinin (Figure 3b), CK7, CA125 were positive"
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "Envision immunohistochemical analysis showed that CK5/6 (Figure 3a), calretinin (Figure 3b), CK7, CA125 were positive"
+      }
+    },
+    {
+      "marker": "CA125",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 2,
+        "quote": "Envision immunohistochemical analysis showed that CK5/6 (Figure 3a), calretinin (Figure 3b), CK7, CA125 were positive"
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "partly positive",
+      "src": {
+        "page": 2,
+        "quote": "and PAX-8 (Figure 3c) and HBME1 were partly"
+      }
+    },
+    {
+      "marker": "HBME1",
+      "examination_category": "Pathology",
+      "result": "partly positive",
+      "src": {
+        "page": 2,
+        "quote": "and PAX-8 (Figure 3c) and HBME1 were partly"
+      }
+    },
+    {
+      "marker": "TG",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "p40",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "Napsin A",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "WT-1",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "D2-40",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "PR",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "ER",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "CK20",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "CDX-2",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "Villin",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "CEA",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 3,
+        "quote": "TG (Figure 3d), TTF-1, p40, Napsin A, WT-1, D2-40, PR, ER, CK20, CDX-2, Villin, and CEA were negative"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "proliferation index 30%",
+      "src": {
+        "page": 3,
+        "quote": "The pathological proliferation index was 30% (Figure 3e)."
+      }
+    },
+    {
+      "marker": "Braf-V600E",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "Additional Braf-V600E positive (Figure 4a)"
+      }
+    },
+    {
+      "marker": "Ber-EP4",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 3,
+        "quote": "and Ber-EP4 was positive (Figure 4b)."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation",
+      "examination_category": "Other",
+      "result": "positive",
+      "src": {
+        "page": 4,
+        "quote": "she was started on dabrafenib capsules (50–100 mg, bid) due to a Braf-V600E mutation"
+      }
+    },
+    {
+      "test": "Alpha-fetoprotein",
+      "examination_category": "Laboratory Testing",
+      "value": "<2.00",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Alpha-fetoprotein <2.00 ng/mL (normal range 0.89–8.78 ng/mL)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "2.72",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "carcinoembryonic antigen 2.72 ng/mL (normal range 0.00–5.00 ng/mL)"
+      }
+    },
+    {
+      "test": "Glycated antigen 19-9",
+      "examination_category": "Laboratory Testing",
+      "value": ">1200.00",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "glycated antigen 19-9>1200.00 U/mL (normal range 0.00-37.00 U/mL)"
+      }
+    },
+    {
+      "test": "Glycated antigen 125",
+      "examination_category": "Laboratory Testing",
+      "value": "236.50",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Glycated antigen 125 is 236.50 U/mL (normal range 0.00-35.00 U/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "265.90",
+      "unit": "μg/mL",
+      "interpretation": "above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the serologic testing of thyroglobulin was 265.90 μg/mL (normal range 3.50-77.00 μg/L, patients usually are lower than 20 μg/mL)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Surgery for right thyroid tumor with cervical lymph node dissection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent surgery for a right thyroid tumor in 2003 and was pathologically diagnosed with papillary thyroid carcinoma with cervical lymph node metastasis (7/42)."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Oral 131I therapy",
+      "dose_or_extent": "60, 100, and 150 mg initially; two additional doses of 200 mg each; total reported dose 400 mg in the later treatment course",
+      "sessions": "5 reported treatments",
+      "rationale": "Received after PTC operation and subsequently in the setting of lung metastasis; whole-body scan later showed no iodine uptake and the tumor did not shrink.",
+      "src": {
+        "page": 4,
+        "quote": "The patient received three times of oral 131I therapy (60,100,150 mg, respectively) after PTC operation in 2003... along with two additional doses of oral 131I (200 mg each)... After the patient took a total of 400mg of 131I, the whole body scan (WBS) showed no iodine uptake, and the tumor did not shrink"
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Dabrafenib capsules",
+      "dose_or_extent": "50–100 mg twice daily initially; 50 mg twice daily at the reported current treatment",
+      "sessions": "not reported",
+      "rationale": "Given due to a BRAF-V600E mutation.",
+      "src": {
+        "page": 4,
+        "quote": "she was started on dabrafenib capsules (50–100 mg, bid) due to a Braf-V600E mutation... the patient is currently receiving dabrafenib capsules (50mg, twice daily)"
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Anlotinib capsule",
+      "dose_or_extent": "8 mg once daily initially; 8 mg once daily at the reported current treatment",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "Anlotinib capsule (8 mg once daily) was added in 2023, but the patient did not take it regularly... The patient is currently receiving... anlotinib capsules (8mg, once daily)."
+      }
+    },
+    {
+      "type": "Pleural procedure",
+      "detail": "Puncture and drainage of the right pleural effusion",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Puncture and drainage of the right pleural effusion were performed on January 5, 2025"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Response to radioactive iodine therapy",
+        "result": "Whole-body scan showed no iodine uptake, and the tumor did not shrink.",
+        "src": {
+          "page": 4,
+          "quote": "After the patient took a total of 400mg of 131I, the whole body scan (WBS) showed no iodine uptake, and the tumor did not shrink"
+        }
+      },
+      {
+        "assessment": "Outcome after dabrafenib and anlotinib combination therapy",
+        "result": "The tumor remained unresolvable, pleural effusion increased, and the patient died of respiratory failure after three months of follow-up.",
+        "src": {
+          "page": 4,
+          "quote": "After 3 months of follow-up, the patient died of respiratory failure due to the unresolvable tumor and increasing pleural effusion."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months",
+      "src": {
+        "page": 4,
+        "quote": "After 3 months of follow-up"
+      }
+    },
+    "adverse_events": {
+      "value": "Respiratory failure associated with the unresolvable tumor and increasing pleural effusion",
+      "src": {
+        "page": 4,
+        "quote": "the patient died of respiratory failure due to the unresolvable tumor and increasing pleural effusion."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient did not take anlotinib regularly.",
+      "src": {
+        "page": 4,
+        "quote": "Anlotinib capsule (8 mg once daily) was added in 2023, but the patient did not take it regularly."
+      }
+    }
+  }
+}

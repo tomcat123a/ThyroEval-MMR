@@ -1,0 +1,479 @@
+{
+  "case_id": "300",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": "50-year-old",
+    "sex": "Female",
+    "licence": "Creative Commons Attribution-ShareAlike License 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "July 2012",
+      "phase": "pre-treatment",
+      "event": "Right thyroidectomy and regional lymph node dissection for papillary thyroid carcinoma in the right thyroid lobe with regional lymph node metastasis",
+      "src": {
+        "page": 1,
+        "quote": "underwent right thyroidectomy and regional lymph node dissection in July of 2012"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Postoperative period after July 2012 surgery",
+      "phase": "post-treatment",
+      "event": "Pathology revealed multifocal papillary thyroid carcinomas with maximum diameter 0.8 cm, extrathyroidal extension, and lymph node metastasis",
+      "src": {
+        "page": 1,
+        "quote": "The postsurgery pathology report revealed multifocal PTCs (the maximum diameter was 0.8cm) with extra thyroidal extension invasive and lymph node metastasis"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Three years later",
+      "phase": "pre-treatment",
+      "event": "Local recurrence in the left neck lymph nodes",
+      "src": {
+        "page": 1,
+        "quote": "Three years later, she had a local recurrence in the left neck lymph nodes."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "March 2015",
+      "phase": "intra-operative",
+      "event": "Left thyroidectomy with cervical central lymph node dissection",
+      "src": {
+        "page": 2,
+        "quote": "She received left thyroidectomy plus the cervical central lymph node dissection in March of 2015."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "March 2015 postoperative period",
+      "phase": "post-treatment",
+      "event": "Pathology showed solid variant papillary thyroid carcinoma and cervical central lymph node metastasis",
+      "src": {
+        "page": 2,
+        "quote": "The postsurgery pathology report showed SVPTC and cervical central lymph node metastasis"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "May 2015",
+      "phase": "post-treatment",
+      "event": "Received 100 mCi radioactive iodine therapy",
+      "src": {
+        "page": 2,
+        "quote": "She was treated with 100 mCi RAI in May of 2015."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "January 2016",
+      "phase": "pre-treatment",
+      "event": "Presented with acute headache, vomiting, and right-sided paralysis; CT identified a hemorrhagic left parietal lesion",
+      "src": {
+        "page": 2,
+        "quote": "In January of 2016, she presented with the acute onset of headache, vomiting, and paralysis on the right side. Computed tomography (CT) showed a hemorrhagic lesion in the left parietal lobe with a mass effect and surrounding oedema"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "January 2016",
+      "phase": "intra-operative",
+      "event": "Gross total resection of the brain lesion",
+      "src": {
+        "page": 2,
+        "quote": "Immediately following, the patient underwent gross total resection of the brain lesion."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "February 2016",
+      "phase": "pre-treatment",
+      "event": "18F-FDG PET/CT showed suprasternal fossa lymph metastasis and multifocal lung nodules",
+      "src": {
+        "page": 2,
+        "quote": "In February of 2016, 18F-FDG PET/CT imaging showed lymph metastasis (max SUV value was 14.0) in the suprasternal fossa and multifocal nodules in lung"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "April 2016",
+      "phase": "pre-treatment",
+      "event": "After discontinuation of levothyroxine for 19 days, laboratory testing showed TSH 72.3 μIU/mL, thyroglobulin <0.2 ng/mL, and anti-thyroglobulin antibody <20 IU/mL; 5 mCi 131I was administered and whole-body scanning showed no abnormal 131I uptake sites",
+      "src": {
+        "page": 2,
+        "quote": "In April of 2016, following the discontinuation of levothyroxine for 19 days, laboratory testing showed that her TSH was 72.3 μIU/mL, her Tg level was <0.2 ng/mL, and her anti-Tg antibody level was <20 IU/mL. Two days after she took 5 mCi 131I, WBS revealed no additional sites of abnormal 131I uptake"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Hemorrhagic lesion in the left parietal lobe with mass effect and surrounding edema extending to the anterior part of the lateral ventricles bilaterally",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) showed a hemorrhagic lesion in the left parietal lobe with a mass effect and surrounding oedema that extended to the anterior part of the lateral ventricles bilaterally."
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Suprasternal fossa and lungs",
+      "findings": "Lymph metastasis in the suprasternal fossa with maximum SUV 14.0 and multifocal lung nodules with maximum SUV values 2.1–2.7; some nodules demonstrated abnormal FDG uptake",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "18F-FDG PET/CT imaging showed lymph metastasis (max SUV value was 14.0) in the suprasternal fossa and multifocal nodules in lung (the max SUV value was 2.1–2.7), and some of the nodules demonstrated abnormal FDG uptake on imaging"
+      }
+    },
+    {
+      "modality": "Postablative 131I whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Showed thyroid remnant in May 2015 after 100 mCi 131I treatment; in April 2016, showed no abnormal sites of 131I uptake",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Postablation WBS after 131I treatment. A, WBS showed particle remnant thyroid in May of 2015, after treated with 100 mCi of 131I-iodine. B, WBS showed thyroid remnant activity was disappeared after 5 mCi 131I, and no additional sites of abnormal 131I uptake, especially lymph nodes, lung and brain metastases in April of 2016."
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Suprasternal fossa and lung",
+      "findings": "PET/CT showed lymph metastasis in the suprasternal fossa and multifocal nodules in the lung",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. PET/CT scans. A and B, 18F-FDG PET/CT showed lymph metastase in the suprasternal suprasternal fossa. C, 18F-FDG PET/CT showed multifocal nodules in lung."
+      }
+    },
+    {
+      "specimen": "Post-thyroidectomy thyroid and lymph node specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Multifocal papillary thyroid carcinomas, maximum diameter 0.8 cm, with extrathyroidal extension and lymph node metastasis",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The postsurgery pathology report revealed multifocal PTCs (the maximum diameter was 0.8cm) with extra thyroidal extension invasive and lymph node metastasis"
+      }
+    },
+    {
+      "specimen": "Left thyroidectomy and cervical central lymph node specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Solid variant papillary thyroid carcinoma and cervical central lymph node metastasis",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The postsurgery pathology report showed SVPTC and cervical central lymph node metastasis"
+      }
+    },
+    {
+      "specimen": "Brain lesion",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma metastasis",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The postsurgery pathology revealed a PTC brain metastasis"
+      }
+    },
+    {
+      "specimen": "Thyroid and brain lesion sections",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Figure legend identifies classic PTC, solid variant PTC, and brain lesion PTC metastasis",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Histological variants of PTC. A, Classic PTC. Hematoxylin and eosin (H&E) stain: ×400. B, Papillary thyroid carcinoma with central lymph node metastasis and part of the tumor as solid variants. H&E stain: ×400. C, Brain lesion was PTC metastatic. H&E stain: ×400."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Diffusely positive in the brain metastasis tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were diffusely positive for TTF-1, CK7, Tg, Ki-67, and G-CDFP."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Diffusely positive in the brain metastasis tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were diffusely positive for TTF-1, CK7, Tg, Ki-67, and G-CDFP."
+      }
+    },
+    {
+      "marker": "Tg",
+      "examination_category": "Pathology",
+      "result": "Diffusely positive in the brain metastasis tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were diffusely positive for TTF-1, CK7, Tg, Ki-67, and G-CDFP."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Diffusely positive in the brain metastasis tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were diffusely positive for TTF-1, CK7, Tg, Ki-67, and G-CDFP."
+      }
+    },
+    {
+      "marker": "G-CDFP",
+      "examination_category": "Pathology",
+      "result": "Diffusely positive in the brain metastasis tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were diffusely positive for TTF-1, CK7, Tg, Ki-67, and G-CDFP."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "3.99 (0.51–4.85)",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory testing showed that thyroid-stimulating hormone (TSH) level was 3.99 (0.51–4.85) mIU/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "3.21 (1.15–130.7)",
+      "unit": "μg/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Tg level was 3.21 (1.15–130.7) ug/L"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.92 (0–4.1)",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-Tg antibody level was <0.92 (0–4.1) IU/mL"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "<2 (0–5)",
+      "unit": "ng/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "calcitonin (CT) level was <2 (0–5) ng/L"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "136.786 (0.3–5.0)",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "after discontinuation of levothyroxine for 3 weeks, laboratory testing showed that her TSH level was 136.786 (0.3–5.0) μIU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.21 (0–55)",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her Tg level was 0.21 (0–55) ng/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<20",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and her anti-Tg antibody level was <20 (0–40) IU/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "72.3",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "laboratory testing showed that her TSH was 72.3 μIU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.2",
+      "unit": "ng/mL",
+      "interpretation": "Very low serum thyroglobulin",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her Tg level was <0.2 ng/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<20",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her anti-Tg antibody level was <20 IU/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroidectomy with regional lymph node dissection",
+      "dose_or_extent": "Right thyroidectomy and regional lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment of papillary thyroid carcinoma with regional lymph node metastasis",
+      "src": {
+        "page": 1,
+        "quote": "underwent right thyroidectomy and regional lymph node dissection in July of 2012"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left thyroidectomy with cervical central lymph node dissection",
+      "dose_or_extent": "Left thyroidectomy and cervical central lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment of local recurrence in the left neck lymph nodes",
+      "src": {
+        "page": 1,
+        "quote": "Three years later, she had a local recurrence in the left neck lymph nodes."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine treatment",
+      "dose_or_extent": "100 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She was treated with 100 mCi RAI in May of 2015."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine therapy with TSH suppression",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "TSH suppressive therapy was restarted after laboratory testing",
+      "src": {
+        "page": 2,
+        "quote": "Next, after her TSH suppressive therapy was restarted"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Gross total resection of brain lesion",
+      "dose_or_extent": "Gross total resection",
+      "sessions": "1",
+      "rationale": "Treatment of the hemorrhagic left parietal brain lesion",
+      "src": {
+        "page": 2,
+        "quote": "Immediately following, the patient underwent gross total resection of the brain lesion."
+      }
+    },
+    {
+      "type": "Diagnostic radioactive iodine administration",
+      "detail": "131I administration before whole-body scan",
+      "dose_or_extent": "5 mCi",
+      "sessions": "1",
+      "rationale": "Whole-body scanning for abnormal 131I uptake",
+      "src": {
+        "page": 2,
+        "quote": "Two days after she took 5 mCi 131I, WBS revealed no additional sites of abnormal 131I uptake"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postablative whole-body scan in May 2015",
+        "result": "Showed thyroid remnant",
+        "src": {
+          "page": 3,
+          "quote": "WBS showed particle remnant thyroid in May of 2015, after treated with 100 mCi of 131I-iodine."
+        }
+      },
+      {
+        "assessment": "Post-treatment whole-body scan in April 2016",
+        "result": "No additional abnormal 131I uptake, including in the lungs and brain",
+        "src": {
+          "page": 3,
+          "quote": "WBS showed thyroid remnant activity was disappeared after 5 mCi 131I, and no additional sites of abnormal 131I uptake, especially lymph nodes, lung and brain metastases in April of 2016."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin during metastatic disease evaluation",
+        "result": "Very low, <0.2 ng/mL",
+        "src": {
+          "page": 2,
+          "quote": "her Tg level was <0.2 ng/mL"
+        }
+      },
+      {
+        "assessment": "18F-FDG PET/CT",
+        "result": "Suprasternal fossa lymph metastasis and multifocal lung nodules",
+        "src": {
+          "page": 2,
+          "quote": "18F-FDG PET/CT imaging showed lymph metastasis ... in the suprasternal fossa and multifocal nodules in lung"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

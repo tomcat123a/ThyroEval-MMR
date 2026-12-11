@@ -1,0 +1,307 @@
+{
+  "case_id": "029",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "15 years",
+    "sex": "female",
+    "licence": "Creative Commons Non Commercial CC BY-NC: This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1 month before presentation",
+      "phase": "pre-treatment",
+      "event": "The patient developed or was noted to have an asymptomatic neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "An otherwise healthy 15-year-old female presented to her local hospital with a 1-month history of an asymptomatic neck mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a right-sided thyroid nodule approximately 2 × 2 cm without palpable cervical lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "Physical examination revealed a right-sided thyroid nodule, which was approximately 2 × 2 cm, with no overlying skin changes. There was no palpable cervical lymphadenopathy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing, ultrasound, CT, and fine needle aspiration were performed; fine needle aspiration revealed medullary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests revealed an elevated calcitonin ... A computed tomography (CT) scan of the neck showed a 2 × 2 × 3 cm heterogeneous nodule ... The patient and her family were counseled on treatment options and elected to proceed with surgical management."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with both central and right lateral neck dissections, including right neck levels II-IV, was performed.",
+      "src": {
+        "page": 2,
+        "quote": "In the operating room, the patient underwent total thyroidectomy with both central and right lateral neck dissections (levels II-IV)"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "The postoperative course was uneventful; parathyroid hormone and calcium were normal, and the patient was taking levothyroxine.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had an uneventful postoperative course with normal parathyroid hormone and calcium. She was evaluated in clinic 1 month after surgery and was found to be well with strong voice, no dysphagia, and only taking levothyroxine medication."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "1 month after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was well with a strong voice and no dysphagia; postoperative calcitonin was normalized.",
+      "src": {
+        "page": 2,
+        "quote": "She was evaluated in clinic 1 month after surgery and was found to be well with strong voice, no dysphagia, and only taking levothyroxine medication. Postoperative labs were notable for normalized calcitonin (5.5 pg/mL)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and right neck level II",
+      "findings": "Heterogeneous thyroid nodule with both cystic and solid components and coarse internal calcifications; a less than 1 cm calcified nodule in right neck level II concerning for metastasis.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan of the neck showed a 2 × 2 × 3 cm heterogeneous nodule with both cystic and solid components in the right thyroid lobe with coarse internal calcifications, which was also illustrated on ultrasound (Figure 1). ... an ultrasound showed a <1 cm calcified nodule in right neck level II concerning for metastasis."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scan of the neck",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "A 2 × 2 × 3 cm heterogeneous nodule with both cystic and solid components in the right thyroid lobe and coarse internal calcifications; no CT evidence of metastatic disease in the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan of the neck showed a 2 × 2 × 3 cm heterogeneous nodule with both cystic and solid components in the right thyroid lobe with coarse internal calcifications ... There was no CT evidence of metastatic disease in the neck"
+      }
+    },
+    {
+      "modality": "CT scans of the chest and abdomen",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and abdomen",
+      "findings": "No evidence of metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Further CT scans of the chest and abdomen revealed no evidence of metastasis."
+      }
+    },
+    {
+      "specimen": "Thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine needle aspiration highlighted medullary thyroid cancer.",
+      "src": {
+        "page": 1,
+        "quote": "Fine needle aspiration highlighted medullary thyroid cancer."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy and neck dissection specimens",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "T2N1b medullary thyroid cancer with negative margins; largest focus measured 3.3 cm. No tumor necrosis, angioinvasion, lymphatic invasion, or extrathyroidal extension. Central neck dissection yielded 5 lymph nodes, all negative for malignancy; right level II neck dissection yielded 18 lymph nodes, 1 involved by MTC; right level III neck dissection yielded 6 lymph nodes, 2 involved by MTC; right level IV neck dissection yielded 7 lymph nodes, all negative for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathology showed T2N1b MTC with negative margins, with the largest focus measuring 3.3 cm. There was no evidence of tumor necrosis, angioinvasion, lymphatic invasion, or extrathyroidal extension. Central neck dissection yielded 5 lymph nodes that were all negative for malignancy; right level II neck dissection yielded 18 lymph nodes, 1 of which was involved by MTC; right level III neck dissection yielded 6 lymph nodes, 2 of which were involved with MTC; right level IV neck dissection yielded 7 lymph nodes that were all negative for malignancy."
+      }
+    },
+    {
+      "test": "RET genetic testing",
+      "examination_category": "Other",
+      "result": "Pathological variant of the RET gene (Cys634Ser mutation), consistent with a predisposition to RET-related conditions such as multiple endocrine neoplasia type 2A (MEN2A).",
+      "src": {
+        "page": 2,
+        "quote": "Genetic testing revealed a pathological variant of the RET gene (Cys634Ser mutation), consistent with a predisposition to RET-related conditions such as multiple endocrine neoplasia 2a (MEN2a)."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "9597",
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests revealed an elevated calcitonin (9597 pg/mL)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.18",
+      "unit": "mcIU/mL",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "but normal TSH (1.18 mCU/mL)"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.0",
+      "unit": "ng/dL",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free T4 (1.0 ng/dL)"
+      }
+    },
+    {
+      "test": "Thyroid peroxidase",
+      "examination_category": "Laboratory Testing",
+      "value": "<3",
+      "unit": "IU/mL",
+      "interpretation": "Not elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid peroxidase (<3 IU/mL)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating immunoglobulins",
+      "examination_category": "Laboratory Testing",
+      "value": "<89",
+      "unit": "% basal activity",
+      "interpretation": "Not elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and thyroid-stimulating immunoglobulins (<89% basal activity)"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "5.5",
+      "unit": "pg/mL",
+      "interpretation": "Normalized",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative labs were notable for normalized calcitonin (5.5 pg/mL)."
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient had an uneventful postoperative course with normal parathyroid hormone and calcium."
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient had an uneventful postoperative course with normal parathyroid hormone and calcium."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with both central and right lateral neck dissections, including right neck levels II-IV.",
+      "dose_or_extent": "Total thyroidectomy; bilateral central and right lateral neck dissections, levels II-IV",
+      "sessions": "1",
+      "rationale": "The patient and her family were counseled on treatment options and elected to proceed with surgical management.",
+      "src": {
+        "page": 2,
+        "quote": "The patient and her family were counseled on treatment options and elected to proceed with surgical management. In the operating room, the patient underwent total thyroidectomy with both central and right lateral neck dissections (levels II-IV) due to her elevated calcitonin levels and ultrasound findings of a metastatic lymph node in right level II."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful postoperative course with normal parathyroid hormone and calcium.",
+        "src": {
+          "page": 2,
+          "quote": "The patient had an uneventful postoperative course with normal parathyroid hormone and calcium."
+        }
+      },
+      {
+        "assessment": "1-month postoperative clinical status",
+        "result": "The patient was well with a strong voice and no dysphagia.",
+        "src": {
+          "page": 2,
+          "quote": "She was evaluated in clinic 1 month after surgery and was found to be well with strong voice, no dysphagia"
+        }
+      },
+      {
+        "assessment": "Postoperative calcitonin",
+        "result": "5.5 pg/mL; normalized.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative labs were notable for normalized calcitonin (5.5 pg/mL)."
+        }
+      },
+      {
+        "assessment": "Adjuvant therapy",
+        "result": "No adjuvant therapy was indicated.",
+        "src": {
+          "page": 2,
+          "quote": "No adjuvant therapy was indicated."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 month after surgery",
+      "src": {
+        "page": 2,
+        "quote": "She was evaluated in clinic 1 month after surgery"
+      }
+    },
+    "adverse_events": {
+      "value": "No adverse events reported; postoperative course was uneventful.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had an uneventful postoperative course"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "At 1-month follow-up, the patient was taking levothyroxine medication.",
+      "src": {
+        "page": 2,
+        "quote": "was found to be well with strong voice, no dysphagia, and only taking levothyroxine medication."
+      }
+    }
+  }
+}

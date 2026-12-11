@@ -1,0 +1,423 @@
+{
+  "case_id": "132",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "46 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "unspecified",
+      "event": "Presented with abdominal pain for a few months, lethargy, and dark coloured urine; examination showed a tender abdomen.",
+      "src": {
+        "page": 1,
+        "quote": "A 46-year-old male patient presented with a complaint of abdominal pain for a few months. He had been taking over-the-counter pain medicine but the pain did not subside. He also complained of lethargy and dark coloured urine. He presented to an urologist, where on examination, he had a tender abdomen."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "CT identified a large left renal mass; workup for renal cell carcinoma was started.",
+      "src": {
+        "page": 1,
+        "quote": "A CT scan was performed that revealed a large heterogeneously enhancing soft tissue density mass that was involving the upper and mid pole of the left kidney... Since there were typical signs and symptoms CT scan presentation, the workup for renal cell carcinoma was started and a CT chest and abdomen was done to rule out lung metastasis."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After renal imaging",
+      "phase": "pre-treatment",
+      "event": "Left-sided nephrectomy was performed and the renal mass specimen was submitted for histopathological examination.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the findings a left-sided nephrectomy was performed and the sample was sent for histopathological examination."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After nephrectomy pathology",
+      "phase": "pre-treatment",
+      "event": "Histopathology and immunohistochemistry established metastatic papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the morphological and histopathological features, a definitive diagnosis of papillary thyroid carcinoma was established."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Subsequent thyroid and skeletal evaluation",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound showed a heterogeneous lesion replacing the right thyroid lobe; bone scan showed skeletal lesions.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, a thyroid ultrasound was done and it revealed a heterogeneous mass lesion completely replacing the right lobe of the thyroid gland... A bone scan was done which showed metastases involving the lateral border of the left scapula, the proximal end of the left clavicle, D9 and L2 vertebrae and the mid-shaft of the right femur."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After identification of thyroid primary",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy was performed; pathology showed papillary thyroid carcinoma with metastatic deposits in 10 of 52 lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy was performed. Histopathology of the specimen revealed papillary thyroid carcinoma. The size of the tumor was 9.5×5×2 cm. Ten out of the 52 lymph nodes showed metastatic deposits."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "Radioiodine therapy was administered with 7.4 GBq (200 mCi) of I-131; a post-treatment whole-body I-131 scan was performed after 10 days.",
+      "src": {
+        "page": 3,
+        "quote": "Radioiodine therapy was administered post-operatively with a dose of 7.4 GBq (200 mCi) of I-131. A whole-body I-131 scan was done after 10 days."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Eleven months after radioiodine therapy",
+      "phase": "post-treatment",
+      "event": "The patient was symptom-free for eleven months, then developed headache and confusion; MRI demonstrated a right frontal brain mass.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was symptom-free for eleven months but subsequently developed headache and confusion. MRI was done which showed a lobulated solid cystic mass in the right frontal parasagittal region with internal haemorrhages and surrounding moderate oedema."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After detection of cerebral lesion",
+      "phase": "post-treatment",
+      "event": "Radiotherapy was given for cerebral metastasis; further radioactive iodine therapy was being considered.",
+      "src": {
+        "page": 3,
+        "quote": "Keeping in view the history of metastatic thyroid cancer, a diagnosis of cerebral metastasis from the primary was made. Presently the patient is getting radiation therapy for cerebral metastasis. His latest thyroglobulin level is 1108 ng/ml and the thyroglobulin antibody level is 33.81 IU/ml. Further therapy with radioactive iodine is being considered."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left kidney and abdomen",
+      "findings": "Large heterogeneously enhancing soft tissue density mass involving the upper and mid pole of the left kidney; destruction of the right pedicle of the D12 vertebra; enlarged right hilar lymph node measuring approximately 1.7×1.6 cm; tumour thrombus in the left renal vein with sparing of the inferior vena cava; no pulmonary consolidation or significant metastatic deposits.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "This CT scan showed no pulmonary consolidation or significant metastatic deposits. However, an enlarged right hilar lymph node was seen which measured approximately 1.7×1.6 cm. Tumour thrombus was noted in the left renal vein however inferior vena cava was spared. Destructive bony lesion involving the left glenoid labrum, right transverse process and pedicle of D12 vertebra were also noted."
+      }
+    },
+    {
+      "modality": "CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left kidney",
+      "findings": "Left renal mass along with destruction of the right pedicle of the D12 vertebra.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. CT scan showing left renal mass along with the destruction of the right pedicle of the D12 vertebra"
+      }
+    },
+    {
+      "modality": "CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left kidney",
+      "findings": "Renal left mass involving the upper and mid pole.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Coronal section of the CT showing renal left mass involving upper and middle pole"
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Heterogeneous mass lesion completely replacing the right lobe of the thyroid gland; a few enlarged lymph nodes were also seen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, a thyroid ultrasound was done and it revealed a heterogeneous mass lesion completely replacing the right lobe of the thyroid gland. A few enlarged lymph nodes were also seen."
+      }
+    },
+    {
+      "modality": "Bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Skeleton",
+      "findings": "Metastases involving the lateral border of the left scapula, proximal end of the left clavicle, D9 and L2 vertebrae, and mid-shaft of the right femur.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 4. The whole-body 99mTc-MDP bone scan of the patient revealing metastasis in the proximal end of the left clavicle, lateral border of the left scapula, D9 and L2 vertebrae and mid-shaft of right femur"
+      }
+    },
+    {
+      "modality": "Whole-body I-131 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Residual functioning thyroid tissue in the thyroid bed with multiple iodine-avid foci on the right posterior skull, bilateral shoulders and chest, mid and lower spine, and left side of the pelvis posteriorly.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 5. Post therapeutic whole body I-131 scan of the patient revealing multiple iodine avid metastases"
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Lobulated solid cystic mass in the right frontal parasagittal region with internal haemorrhages and surrounding moderate oedema; the mass measured 6.1×5.0×5.3 cm, caused midline shift, compressed the right lateral ventricle, and showed enhancement on post-contrast images.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "MRI was done which showed a lobulated solid cystic mass in the right frontal parasagittal region with internal haemorrhages and surrounding moderate oedema. This mass measured 6.1×5.0×5.3 cm causing midline shift, compression over the right lateral ventricle and showing enhancement on post-contrast images."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Right frontal lobe",
+      "findings": "Large metastatic lesion in the right frontal lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 6. MRI revealing a large metastatic lesion in the right frontal lobe"
+      }
+    },
+    {
+      "specimen": "Left renal mass",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Mass specimen measured 11×7×6 cm; neoplastic cells with nuclear enlargement, clearing, overlapping, and grooving.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The mass specimen was 11×7×6 cm in diameter. On histopathological examination, neoplastic cells were seen, nuclear enlargement, clearing, overlapping and grooving."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma; tumour measured 9.5×5×2 cm; 10 of 52 lymph nodes showed metastatic deposits.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology of the specimen revealed papillary thyroid carcinoma. The size of the tumor was 9.5×5×2 cm. Ten out of the 52 lymph nodes showed metastatic deposits."
+      }
+    },
+    {
+      "specimen": "Renal mass",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Neoplastic lesion composed of colloid-filled follicles lined with neoplastic cells displaying overlapping nuclei with grooves.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. A renal mass with neoplastic lesion composed of colloid filled follicles lined with neoplastic cells displaying overlapping nuclei with grooves (A)."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immuno-histochemical studies by DAKO envision method was undertaken and CK 7, TTF-1 and thyroglobulin were found to be positive, while synaptophysin was found to be negative"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immuno-histochemical studies by DAKO envision method was undertaken and CK 7, TTF-1 and thyroglobulin were found to be positive, while synaptophysin was found to be negative"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive; strong staining reported in the renal mass lesion",
+      "src": {
+        "page": 2,
+        "quote": "CK 7, TTF-1 and thyroglobulin were found to be positive, while synaptophysin was found to be negative (Figure 3)."
+      }
+    },
+    {
+      "marker": "Synaptophysin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK 7, TTF-1 and thyroglobulin were found to be positive, while synaptophysin was found to be negative"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1250",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "His thyroglobulin level was 1250 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "16.91",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the thyroglobulin antibody level was 16.91 IU/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1108",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "His latest thyroglobulin level is 1108 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "33.81",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the thyroglobulin antibody level is 33.81 IU/ml"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left-sided nephrectomy",
+      "dose_or_extent": "Left kidney removed",
+      "sessions": "1",
+      "rationale": "Performed based on the renal imaging findings during the workup for a presumed renal malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the findings a left-sided nephrectomy was performed and the sample was sent for histopathological examination."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy was performed."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "I-131 radioiodine therapy",
+      "dose_or_extent": "7.4 GBq (200 mCi) of I-131",
+      "sessions": "1 reported administration",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "Radioiodine therapy was administered post-operatively with a dose of 7.4 GBq (200 mCi) of I-131."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Radiation therapy for cerebral metastasis",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Cerebral metastasis from the primary was diagnosed.",
+      "src": {
+        "page": 3,
+        "quote": "Presently the patient is getting radiation therapy for cerebral metastasis."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Symptoms after radioiodine therapy",
+        "result": "Symptom-free for eleven months.",
+        "src": {
+          "page": 3,
+          "quote": "The patient was symptom-free for eleven months"
+        }
+      },
+      {
+        "assessment": "Neurological symptoms",
+        "result": "Subsequently developed headache and confusion.",
+        "src": {
+          "page": 3,
+          "quote": "but subsequently developed headache and confusion."
+        }
+      },
+      {
+        "assessment": "Post-treatment whole-body I-131 scan",
+        "result": "Residual functioning thyroid tissue in the thyroid bed with multiple iodine-avid metastases.",
+        "src": {
+          "page": 3,
+          "quote": "A whole-body I-131 scan was done after 10 days which revealed residual functioning thyroid tissue in the thyroid bed along with multiple iodine avid metastases"
+        }
+      },
+      {
+        "assessment": "Brain MRI",
+        "result": "Large right frontal metastatic lesion with haemorrhage, oedema, midline shift, and right lateral ventricular compression.",
+        "src": {
+          "page": 3,
+          "quote": "This mass measured 6.1×5.0×5.3 cm causing midline shift, compression over the right lateral ventricle and showing enhancement on post-contrast images."
+        }
+      },
+      {
+        "assessment": "Latest disease markers",
+        "result": "Thyroglobulin 1108 ng/ml and thyroglobulin antibody 33.81 IU/ml.",
+        "src": {
+          "page": 3,
+          "quote": "His latest thyroglobulin level is 1108 ng/ml and the thyroglobulin antibody level is 33.81 IU/ml."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Eleven months symptom-free after radioiodine therapy; subsequent follow-up duration not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient was symptom-free for eleven months but subsequently developed headache and confusion."
+      }
+    },
+    "adverse_events": {
+      "value": "Headache and confusion associated with subsequent cerebral metastasis",
+      "src": {
+        "page": 3,
+        "quote": "but subsequently developed headache and confusion. MRI was done which showed a lobulated solid cystic mass in the right frontal parasagittal region"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

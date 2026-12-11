@@ -1,0 +1,483 @@
+{
+  "case_id": "260",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": "58 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 3.0 (CC BY 3.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1970s",
+      "phase": "unspecified",
+      "event": "Papillary thyroid cancer was first detected.",
+      "src": {
+        "page": 2,
+        "quote": "a history of recurrent papillary thyroid cancer first detected in the 1970s"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before the reported hospitalization",
+      "phase": "pre-treatment",
+      "event": "The patient underwent several surgical resections, repeated radioactive-iodine therapy, and external beam radiation therapy for recurrent thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "throughout her course underwent several surgical resections, repeated therapy with radioactive-iodine, and external beam radiation therapy (EBRT)"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before the reported hospitalization",
+      "phase": "pre-treatment",
+      "event": "She was hospitalized for unexplained fevers, failure to thrive, and symptomatic management of disease progression; an extensive infectious workup did not identify a clear etiology, and empiric antibiotics were discontinued.",
+      "src": {
+        "page": 2,
+        "quote": "She was hospitalized for unexplained fevers, failure to thrive, and symptomatic management of disease progression. Prior to this hospitalization, she had undergone an extensive infectious disease workup with an attempt to isolate the cause of her fevers up to 104 degrees Fahrenheit over the preceding three months. No clear etiology was identified. Empiric antibiotics were eventually discontinued"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At discharge before lenvatinib initiation",
+      "phase": "pre-treatment",
+      "event": "She followed up in oncology to start lenvatinib for radioiodine-refractory thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "On discharge, she followed up in the oncology clinic to start lenvatinib, a TKI approved for radioiodine-refractory thyroid cancer."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Hours after first dose of lenvatinib",
+      "phase": "post-treatment",
+      "event": "She developed two witnessed generalized tonic-clonic seizures and was transferred to another medical center.",
+      "src": {
+        "page": 2,
+        "quote": "Hours after her first dose of lenvatinib, she was taken to the hospital due to two witnessed generalized tonic-clonic seizures."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Immediately prior to transfer",
+      "phase": "post-treatment",
+      "event": "Blood pressure was 158/99 mmHg.",
+      "src": {
+        "page": 3,
+        "quote": "her blood pressure was noted to be 158/99 mmHg immediately prior to her transfer."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Hospital day 1",
+      "phase": "post-treatment",
+      "event": "She was admitted to the medical intensive care unit, required intubation for airway protection because of persistent seizures, and underwent lumbar puncture to evaluate meningitis or systemic vasculitis.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was admitted to the medical intensive care unit, and given persistent seizures, required intubation for airway protection... Given her fevers and altered mental status... she underwent lumbar puncture on hospital day 1 to evaluate for signs of meningitis or systemic vasculitis."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Hospital day 2",
+      "phase": "post-treatment",
+      "event": "She required norepinephrine for mixed distributive and cardiogenic shock; echocardiography showed an ejection fraction of 36% with regional wall-motion abnormalities, and findings were considered consistent with stress cardiomyopathy or reverse Takotsubo cardiomyopathy.",
+      "src": {
+        "page": 3,
+        "quote": "On hospital day 2, she required norepinephrine due to mixed distributive and cardiogenic shock. A transthoracic echocardiogram (TTE) showed an ejection fraction (EF) of 36%, decreased from 62% one month prior, with regional wall motion abnormalities... These findings were consistent with stress cardiomyopathy or reverse Takotsubo cardiomyopathy."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Hospital day 4",
+      "phase": "post-treatment",
+      "event": "She was weaned off vasopressors and successfully extubated.",
+      "src": {
+        "page": 3,
+        "quote": "She was weaned off vasopressors and extubated successfully on day 4."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "One week after initial MRI",
+      "phase": "post-treatment",
+      "event": "Repeat MRI showed marked improvement in supratentorial T2/FLAIR abnormalities and near-complete resolution of the abnormal cerebellar signal; repeat TTE showed EF 56% without wall-motion abnormalities.",
+      "src": {
+        "page": 3,
+        "quote": "A repeat MRI one week later showed marked improvement in the size and number of areas of T2/FLAIR signal hyperintensity in the supratentorial cortex and near-complete resolution of the abnormal T2/FLAIR signal in the cerebellar hemispheres... Repeat TTE at that time showed improvement of systolic function with an EF of 56% and no wall-motion abnormalities."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After clinical recovery from the acute events",
+      "phase": "post-treatment",
+      "event": "She was advised not to take lenvatinib, continued lacosamide, and remained hemodynamically stable on the oncology ward.",
+      "src": {
+        "page": 3,
+        "quote": "She was continued on lacosamide and advised to follow up with neurology for epilepsy management. She was advised to not take lenvatinib. She remained hemodynamically stable on the oncology ward"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "One week after discharge",
+      "phase": "post-treatment",
+      "event": "She was discharged and ultimately died under hospice care one week later.",
+      "src": {
+        "page": 3,
+        "quote": "the patient was discharged and ultimately died under hospice-care one week later."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Brain MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Multifocal white-matter edema affecting the occipital and parietal lobes, with patchy gadolinium enhancement in a predominantly posterior distribution and frontal lobe lesions with associated vasogenic edema and patchy enhancement. A small acute infarct in the left centrum semiovale was also identified.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Brain MRI revealed multifocal white matter edema affecting the occipital and parietal lobes with patchy gadolinium enhancement, in a predominantly posterior distribution, but also with frontal lobe lesions with associated vasogenic edema and patchy enhancement... A small, acute infarct in the left centrum semiovale on diffusion weighted imaging was also noted."
+      }
+    },
+    {
+      "modality": "Brain MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Repeat MRI one week later showed marked improvement in the size and number of supratentorial cortical T2/FLAIR hyperintensities and near-complete resolution of abnormal cerebellar T2/FLAIR signal.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A repeat MRI one week later showed marked improvement in the size and number of areas of T2/FLAIR signal hyperintensity in the supratentorial cortex and near-complete resolution of the abnormal T2/FLAIR signal in the cerebellar hemispheres"
+      }
+    },
+    {
+      "modality": "Brain MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Diffuse hyperintensities in the frontal and parieto-occipital cortices, with localized edema around the right frontal lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 1: Brain MRI images consistent with PRES or posterior reversible leukoencephalopathy syndrome after lenvatinib treatment. (A–C) demonstrate diffuse hyperintensities in the frontal and parieto-occipital cortices. (D–F) demonstrate localized edema around the right frontal lesion."
+      }
+    },
+    {
+      "modality": "Neck CT angiogram",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck/cerebral vasculature",
+      "findings": "No hemodynamically significant stenosis was demonstrated.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Additionally, head and neck CT angiogram did not demonstrate any hemodynamically significant stenosis."
+      }
+    },
+    {
+      "modality": "Transthoracic echocardiogram (TTE)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Heart",
+      "findings": "Ejection fraction was 36%, decreased from 62% one month prior, with regional wall-motion abnormalities, moderate-to-severe hypokinesis in all basal to mid-ventricular segments, and hyperdynamic apical segments.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A transthoracic echocardiogram (TTE) showed an ejection fraction (EF) of 36%, decreased from 62% one month prior, with regional wall motion abnormalities, moderate to severe hypokinesis in all basal to mid-ventricular segments, and hyperdynamic apical segments."
+      }
+    },
+    {
+      "modality": "Repeat transthoracic echocardiogram (TTE)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Heart",
+      "findings": "Ejection fraction improved to 56% with no wall-motion abnormalities.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Repeat TTE at that time showed improvement of systolic function with an EF of 56% and no wall-motion abnormalities."
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid white blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "1–4",
+      "unit": "white blood cells/µL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Her CSF studies were not consistent with those diagnoses, with 1–4 white blood cells per UL"
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "0–41",
+      "unit": "red blood cells/µL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "1–4 white blood cells per UL, 0–41 red blood cells per UL"
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid glucose",
+      "examination_category": "Laboratory Testing",
+      "value": "65",
+      "unit": "mg/dL",
+      "interpretation": "within reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "glucose of 65 mg/dL (normal 40–70 mg/dL)"
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid protein",
+      "examination_category": "Laboratory Testing",
+      "value": "46",
+      "unit": "mg/dL",
+      "interpretation": "slightly above the reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "protein of 46 mg/dL (normal 15–45 mg/dL)"
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid gram stain and culture",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "negative for growth",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "gram stain and culture which was negative for growth."
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid oligoclonal bands",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CSF was also negative for oligoclonal bands"
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid herpes simplex virus, Epstein-Barr virus, John Cunningham virus, cytomegalovirus, and varicella zoster virus",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "negative for oligoclonal bands, herpes simplex virus, Epstein-Barr virus, John Cunningham (JC) virus, cytomegalovirus, varicella zoster virus"
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid mycobacteria",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "negative for growth",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and negative for growth of mycobacteria."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Several surgical resections for recurrent papillary thyroid cancer",
+      "dose_or_extent": "not reported",
+      "sessions": "several",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "throughout her course underwent several surgical resections"
+      }
+    },
+    {
+      "type": "Radioactive-iodine therapy",
+      "detail": "Repeated radioactive-iodine therapy",
+      "dose_or_extent": "Cumulative radioactive-iodine dose unavailable",
+      "sessions": "repeated",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "repeated therapy with radioactive-iodine... original history, cumulative radioiodine dose... unavailable"
+      }
+    },
+    {
+      "type": "External beam radiation therapy",
+      "detail": "External beam radiation therapy",
+      "dose_or_extent": "External beam radiation dose unavailable",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "external beam radiation therapy (EBRT) (original history, cumulative radioiodine dose and EBRT dose unavailable)"
+      }
+    },
+    {
+      "type": "Systemic anticancer therapy",
+      "detail": "Lenvatinib for radioiodine-refractory thyroid cancer",
+      "dose_or_extent": "not reported",
+      "sessions": "First dose reported",
+      "rationale": "Lenvatinib was started because it was approved for radioiodine-refractory thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "she followed up in the oncology clinic to start lenvatinib, a TKI approved for radioiodine-refractory thyroid cancer."
+      }
+    },
+    {
+      "type": "Antibiotic therapy",
+      "detail": "Vancomycin and cefepime for right lower lobe pneumonia",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of right lower lobe pneumonia identified during infectious workup.",
+      "src": {
+        "page": 3,
+        "quote": "right lower lobe pneumonia that was treated with vancomycin and cefepime."
+      }
+    },
+    {
+      "type": "Airway support",
+      "detail": "Intubation for airway protection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Persistent seizures.",
+      "src": {
+        "page": 3,
+        "quote": "given persistent seizures, required intubation for airway protection."
+      }
+    },
+    {
+      "type": "Anticonvulsant",
+      "detail": "Lorazepam administered for a witnessed seizure",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Termination of the witnessed seizure.",
+      "src": {
+        "page": 2,
+        "quote": "she had another witnessed seizure that resolved under therapy with lorazepam."
+      }
+    },
+    {
+      "type": "Vasopressor",
+      "detail": "Norepinephrine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Mixed distributive and cardiogenic shock.",
+      "src": {
+        "page": 3,
+        "quote": "she required norepinephrine due to mixed distributive and cardiogenic shock."
+      }
+    },
+    {
+      "type": "Cardiac medication",
+      "detail": "Captopril and metoprolol",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Stress cardiomyopathy with tachycardia.",
+      "src": {
+        "page": 3,
+        "quote": "For her stress cardiomyopathy with tachycardia, she was started on captopril and metoprolol."
+      }
+    },
+    {
+      "type": "Anticonvulsant",
+      "detail": "Lacosamide continued after the acute hospitalization",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Epilepsy management after seizures.",
+      "src": {
+        "page": 3,
+        "quote": "She was continued on lacosamide and advised to follow up with neurology for epilepsy management."
+      }
+    },
+    {
+      "type": "Treatment discontinuation",
+      "detail": "Lenvatinib was stopped and the patient was advised not to take it",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "She was advised to not take lenvatinib."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurologic MRI response",
+        "result": "One week later, MRI showed marked improvement in supratentorial abnormalities and near-complete resolution of the abnormal cerebellar signal, further consistent with PRES.",
+        "src": {
+          "page": 3,
+          "quote": "A repeat MRI one week later showed marked improvement in the size and number of areas of T2/FLAIR signal hyperintensity in the supratentorial cortex and near-complete resolution of the abnormal T2/FLAIR signal in the cerebellar hemispheres, further consistent with PRES."
+        }
+      },
+      {
+        "assessment": "Cardiac function",
+        "result": "Ejection fraction improved from 36% to 56%, with no wall-motion abnormalities.",
+        "src": {
+          "page": 3,
+          "quote": "Repeat TTE at that time showed improvement of systolic function with an EF of 56% and no wall-motion abnormalities."
+        }
+      },
+      {
+        "assessment": "Respiratory and hemodynamic support",
+        "result": "She was weaned off vasopressors and successfully extubated on hospital day 4.",
+        "src": {
+          "page": 3,
+          "quote": "She was weaned off vasopressors and extubated successfully on day 4."
+        }
+      },
+      {
+        "assessment": "Disposition",
+        "result": "She was discharged, remained hemodynamically stable on the oncology ward before discharge, and ultimately died under hospice care one week later.",
+        "src": {
+          "page": 3,
+          "quote": "She remained hemodynamically stable on the oncology ward, however she had a non-resolving lactic acidosis... the patient was discharged and ultimately died under hospice-care one week later."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "One week after discharge to death under hospice care",
+      "src": {
+        "page": 3,
+        "quote": "the patient was discharged and ultimately died under hospice-care one week later."
+      }
+    },
+    "adverse_events": {
+      "value": "Posterior reversible encephalopathy syndrome with seizures and mixed distributive/cardiogenic shock associated with stress or reverse Takotsubo cardiomyopathy after lenvatinib",
+      "src": {
+        "page": 6,
+        "quote": "Two rare adverse effects, PRES and TC, were demonstrated in this patient treated with lenvatinib"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Lenvatinib was not tolerated; it was discontinued after the first dose because of the reported adverse events.",
+      "src": {
+        "page": 3,
+        "quote": "She was advised to not take lenvatinib."
+      }
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "case_id": "396",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2009",
+    "country": "not reported",
+    "age": 75,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Five days before presentation",
+      "phase": "pre-treatment",
+      "event": "Dizziness, headache and vomiting began.",
+      "src": {
+        "page": 2,
+        "quote": "A 75-year old female presented at the emergency room with dizziness, headache and vomiting for five days."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "One year before presentation",
+      "phase": "pre-treatment",
+      "event": "Hoarseness of voice was present.",
+      "src": {
+        "page": 2,
+        "quote": "hoarseness of voice of one-year duration"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial neurological assessment",
+      "phase": "pre-treatment",
+      "event": "Brain CT showed a left posterior fossa mass of high density causing compression on the basal cistern and obstructive hydrocephalus; brain MRI showed a hemorrhagic mass lesion involving the medial aspect of the left cerebellum.",
+      "src": {
+        "page": 2,
+        "quote": "a computerized tomography (CT) of the brain showed a left posterior fossa mass of high density, causing compression on the basal cistern and obstructive hydrocephalus. Brain Magnetic Resonance Imaging (MRI) showed a hemorrhagic mass lesion involving the medial aspect of the left cerebellum"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After neurological imaging",
+      "phase": "pre-treatment",
+      "event": "Left occipital craniotomy and excision of the cerebellar tumor were performed; the tumor showed metastasis consistent with a thyroid primary.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a left occipital craniotomy and excision of the cerebellar tumor that showed metastasis consistent with thyroid primary."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Subsequent neck workup",
+      "phase": "pre-treatment",
+      "event": "Neck ultrasound confirmed a posterior right thyroid lobe nodule; follow-up contrast-enhanced neck CT showed an enlarged homogeneous thyroid gland with multiple calcifications and one calcified right jugulodigastric lymph node.",
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasound (US) confirmed the presence of an ill-defined nodule located posteriorly in the right thyroid lobe. A follow-up neck CT with contrast showed an enlarged homogeneous thyroid gland with multiple calcifications; only one calcified lymph node could be identified in the right jugulodigastric chain."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After neck workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided fine needle aspiration from the thyroid nodule was performed and rendered a diagnosis suggestive of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A US-guided fine needle aspiration from the right lobe was performed and rendered a diagnosis suggestive of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After diagnosis of papillary thyroid carcinoma",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and right lymph node neck dissection were performed; right recurrent laryngeal nerve involvement was noted.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy, during which an involvement of the right recurrent laryngeal nerve was noted and right lymph nodes neck dissection."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "The postoperative course was uneventful and the patient was treated with radioiodine.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative course was uneventful, and the patient was treated with radioiodine."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Brain CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Left posterior fossa mass of high density causing compression on the basal cistern and obstructive hydrocephalus.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a computerized tomography (CT) of the brain showed a left posterior fossa mass of high density, causing compression on the basal cistern and obstructive hydrocephalus."
+      }
+    },
+    {
+      "modality": "Brain MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left cerebellum",
+      "findings": "Hemorrhagic mass involving the medial aspect of the left cerebellum and crossing the midline to the right hemisphere.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Brain MRI showed hemorrhagic mass involving the medial aspect of the left cerebellum and crossing the midline to the right hemisphere."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Ill-defined nodule located posteriorly in the right thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasound (US) confirmed the presence of an ill-defined nodule located posteriorly in the right thyroid lobe."
+      }
+    },
+    {
+      "modality": "Neck CT with contrast",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and right jugulodigastric chain",
+      "findings": "Enlarged homogeneous thyroid gland with multiple calcifications; one calcified lymph node was identified in the right jugulodigastric chain.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A follow-up neck CT with contrast (Figure 2) showed an enlarged homogeneous thyroid gland with multiple calcifications; only one calcified lymph node could be identified in the right jugulodigastric chain."
+      }
+    },
+    {
+      "specimen": "Fine needle aspirate from the thyroid gland",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Individual cells and clusters of tumor with fibrovascular core; tumor cells exhibited nuclear grooving and intracellular inclusion bodies consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The aspirated materials comprised of individual cells and cluster of tumor with fibro-vascular core. The tumor cells exhibited nuclear grooving and intracellular inclusion bodies consistent with papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Brain resection",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary fronds with fibrovascular core lined by columnar-to-cuboidal tumor cells, with occasional nuclear inclusion and grooving and abundant cytoplasms, consistent with metastatic papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Tumor showed papillary fronds with fibrovascular core lined by columnar-to-cuboidal tumor cells, with occasional nuclear inclusion and grooving and abundant cytoplasms consistent with metastatic papillary thyroid carcinoma"
+      }
+    },
+    {
+      "specimen": "Thyroid resection",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Gross examination of the thyroid revealed a well-circumscribed, light-tan and friable 2.5-cm nodule in the right lobe. The tumor manifested papillary formation lined by columnar cells with clear and oncocytic cytoplasmic features and nuclear characteristics consistent with papillary thyroid carcinoma, tall cell variant. Of the 13 lymph nodes dissected, only one was positive for papillary carcinoma. The thyroid tumor showed identical features with the brain lesion.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The tumor manifested papillary formation lined by columnar cells with clear and oncocytic cytoplasmic features and nuclear characteristics consistent with thyroid carcinoma, tall cell variant. Of the 13 lymph nodes dissected, only one was positive for papillary carcinoma. The thyroid tumor showed identical features with the brain lesion."
+      }
+    },
+    {
+      "marker": "Epithelial membrane antigen",
+      "examination_category": "Pathology",
+      "result": "Tumor cells reacted to epithelial membrane antigen.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells reacted to epithelial membrane antigen, cytokeratin, thyroid transcription factor (TTF1) and focally to thyroglobulin antibodies."
+      }
+    },
+    {
+      "marker": "Cytokeratin",
+      "examination_category": "Pathology",
+      "result": "Tumor cells reacted to cytokeratin.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells reacted to epithelial membrane antigen, cytokeratin, thyroid transcription factor (TTF1) and focally to thyroglobulin antibodies."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1 (TTF1)",
+      "examination_category": "Pathology",
+      "result": "Strong nuclear staining in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "A thyroid transcriptional factor immunostaining of the brain metastasis revealing strong nuclear staining in tumor cells."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Focal reaction to thyroglobulin antibodies.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells reacted to epithelial membrane antigen, cytokeratin, thyroid transcription factor (TTF1) and focally to thyroglobulin antibodies."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Neurosurgery",
+      "detail": "Left occipital craniotomy and excision of the cerebellar tumor.",
+      "dose_or_extent": "Excision of cerebellar tumor; extent of resection not otherwise reported.",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a left occipital craniotomy and excision of the cerebellar tumor"
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy with right lymph node neck dissection.",
+      "dose_or_extent": "Total thyroidectomy; right lymph node neck dissection.",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy, during which an involvement of the right recurrent laryngeal nerve was noted and right lymph nodes neck dissection."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Treatment with radioiodine after surgery.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative course was uneventful, and the patient was treated with radioiodine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful.",
+        "src": {
+          "page": 2,
+          "quote": "The postoperative course was uneventful"
+        }
+      },
+      {
+        "assessment": "Postoperative adjuvant treatment",
+        "result": "The patient was treated with radioiodine.",
+        "src": {
+          "page": 2,
+          "quote": "the patient was treated with radioiodine."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "case_id": "118",
+  "metadata": {
+    "subtype": "DTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 52,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 1 year before dual-tracer imaging",
+      "phase": "pre-treatment",
+      "event": "Serum thyroglobulin and the number of pulmonary lesions gradually increased, and hemoptysis developed.",
+      "src": {
+        "page": 2,
+        "quote": "In the last year, the patient's serum Tg (sTg) level and number of pulmonary lesions gradually increased, and he developed hemoptysis"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before dual-tracer imaging",
+      "phase": "pre-treatment",
+      "event": "The patient received oral sorafenib 0.4 g twice daily for radioiodine-refractory differentiated thyroid cancer with progressive lung metastases.",
+      "src": {
+        "page": 2,
+        "quote": "A 52-year-old man with RAIR-DTC and progressive lung metastasis received oral sorafenib 0.4 g twice daily."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After sorafenib treatment",
+      "phase": "pre-treatment",
+      "event": "Sorafenib lost clinical benefit and the therapeutic response was evaluated as progressive disease.",
+      "src": {
+        "page": 1,
+        "quote": "After TKI treatment [sorafenib] lost its clinical benefits, the patient's therapeutic response was evaluated as progressive disease."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "December 20, 2020",
+      "phase": "pre-treatment",
+      "event": "TSH-inhibited serum thyroglobulin was 17.2 ng/mL before PET/CT examination.",
+      "src": {
+        "page": 3,
+        "quote": "The sTg value with thyroid stimulating hormone inhibition was 17.2 ng/mL before PET/CT examination."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "December 2020",
+      "phase": "pre-treatment",
+      "event": "18F-FDG PET/CT and 99mTc-3PRGD2 SPECT/CT were performed with an interval of 2 days.",
+      "src": {
+        "page": 3,
+        "quote": "He underwent both 18F-FDG PET/CT and 99mTc-3PRGD2 SPECT/CT with an interval of 2 days."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After dual-tracer imaging",
+      "phase": "intra-operative",
+      "event": "A needle biopsy was performed on the pulmonary lesion with RGD uptake; radiofrequency ablation was performed for the lesion positive for both RGD and FDG.",
+      "src": {
+        "page": 4,
+        "quote": "Radiofrequency ablation (RFA) was performed for only the lesion with RGD and FDG positivity. A needle biopsy of the lesion was performed prior to RFA"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After radiofrequency ablation",
+      "phase": "post-treatment",
+      "event": "The sorafenib treatment regimen was maintained.",
+      "src": {
+        "page": 4,
+        "quote": "After RFA, the sorafenib treatment regimen was maintained."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "January 18, 2021 to January 20, 2022",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin and CT examinations were performed during follow-up.",
+      "src": {
+        "page": 4,
+        "quote": "Timeline of the diagnostic and therapeutic procedures during follow-up"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "Multiple pulmonary lesions with increased 18F-FDG uptake; uptake was moderate to intense, with average SUV 5.4, SUVmax range 4.3–10.5, and lesion diameters of 0.5–1.8 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "18F-FDG PET/CT showed multiple lesions with increased FDG uptake in the lung. Multiple lesions with moderate to intense hypermetabolism (average standard uptake value [SUV]: 5.4, SUVmax: 4.3–10.5, maximum diameter of lesion: 0.5–1.8 cm) were detected on the axial 18F-FDG lung images."
+      }
+    },
+    {
+      "modality": "99mTc-3PRGD2 SPECT/CT",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Right middle pulmonary lobe",
+      "findings": "Only one lesion showed arginine-glycine-aspartic uptake; SUVmax was 3.8 and maximum lesion diameter was 1.8 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "99mTc-3PRGD2 SPECT/CT showed only 1 lesion with arginine-glycine-aspartic (RGD) uptake. There was moderate RGD uptake (SUVmax: 3.8, maximum diameter of lesion: 1.8 cm) in the middle lobe of the right lung"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "Progression of lung lesions between January 20, 2020 and October 15, 2020.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Progression of lung lesions (red arrows) after the administration of TKI [sorafenib]."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Lungs",
+      "findings": "Some lung nodules were reduced in size at follow-up.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "At follow-up, some lung nodules were reduced in size (red arrow)."
+      }
+    },
+    {
+      "modality": "99mTc-3PRGD2 SPECT/CT",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Right middle pulmonary lobe",
+      "findings": "No RGD uptake was seen in the right middle pulmonary lobe after radiofrequency ablation.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "The 99mTc-3PRGD2 scan showed no RGD uptake in the right middle pulmonary lobe"
+      }
+    },
+    {
+      "specimen": "Needle biopsy specimen from the pulmonary lesion with RGD uptake",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Adenocarcinoma was confirmed.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Hematoxylin-eosin staining of the lesion with RGD uptake confirmed adenocarcinoma."
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive (++++).",
+      "src": {
+        "page": 4,
+        "quote": "IHC found the following: PAX8 (++++)"
+      }
+    },
+    {
+      "marker": "NapSAinA",
+      "examination_category": "Pathology",
+      "result": "Negative (-).",
+      "src": {
+        "page": 4,
+        "quote": "NapSAinA (-)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive (+++).",
+      "src": {
+        "page": 4,
+        "quote": "Tg (+++)"
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Positive (++++).",
+      "src": {
+        "page": 4,
+        "quote": "TTF1 (++++)"
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "3%.",
+      "src": {
+        "page": 4,
+        "quote": "Ki67 (3%)."
+      }
+    },
+    {
+      "marker": "Integrin αvβ3/CD61",
+      "examination_category": "Pathology",
+      "result": "Weakly positive (+).",
+      "src": {
+        "page": 4,
+        "quote": "Supplementary IHC showed weakly positive (+) staining for the anti-integrin αvβ3 antibody, or CD61"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 4.88,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2020/1/20 4.88"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 5.41,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2020/3/15 5.41"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 6.66,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2020/5/24 6.66"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 7.43,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2020/7/19 7.43"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 11.38,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2020/8/20 11.38"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 12.87,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2020/10/15 12.87"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 17.2,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The sTg value with thyroid stimulating hormone inhibition was 17.2 ng/mL before PET/CT examination."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.8,
+      "unit": "ng/mL",
+      "interpretation": "Decreased by 83.7% from baseline.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "His sTg level decreased by 83.7% (the Tg value was 2.8 ng/mL)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.63,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "2021/4/20 2.63"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.84,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "2021/7/15 2.84"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.72,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "2021/10/21 2.72"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TSH-inhibited)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.87,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "2022/1/20 2.87"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.01",
+      "unit": "mIU/L",
+      "interpretation": "TSH suppression was maintained.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "The thyroid stimulating hormone value was <0.01 mIU/L."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Tyrosine kinase inhibitor therapy",
+      "detail": "Oral sorafenib treatment was administered and maintained after radiofrequency ablation.",
+      "dose_or_extent": "0.4 g twice daily",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A 52-year-old man with RAIR-DTC and progressive lung metastasis received oral sorafenib 0.4 g twice daily."
+      }
+    },
+    {
+      "type": "Radiofrequency ablation",
+      "detail": "Radiofrequency ablation was performed on the pulmonary lesion positive for both RGD and FDG.",
+      "dose_or_extent": "One pulmonary lesion",
+      "sessions": "not reported",
+      "rationale": "The lesion showed both RGD and FDG positivity.",
+      "src": {
+        "page": 4,
+        "quote": "Radiofrequency ablation (RFA) was performed for only the lesion with RGD and FDG positivity."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Serum thyroglobulin after radiofrequency ablation",
+        "result": "Serum thyroglobulin decreased by 83.7% from baseline; the reported Tg value was 2.8 ng/mL.",
+        "src": {
+          "page": 4,
+          "quote": "His sTg level decreased by 83.7% (the Tg value was 2.8 ng/mL)."
+        }
+      },
+      {
+        "assessment": "TSH-inhibited serum thyroglobulin",
+        "result": "TSH-inhibited Tg levels were stable after radiofrequency ablation.",
+        "src": {
+          "page": 4,
+          "quote": "TSH-inhibited Tg levels were stable after RFA."
+        }
+      },
+      {
+        "assessment": "Follow-up CT",
+        "result": "Some lung nodules were reduced in size.",
+        "src": {
+          "page": 4,
+          "quote": "At follow-up, some lung nodules were reduced in size"
+        }
+      },
+      {
+        "assessment": "Therapeutic response",
+        "result": "Partial response was achieved rapidly.",
+        "src": {
+          "page": 1,
+          "quote": "The patient quickly achieved partial response."
+        }
+      },
+      {
+        "assessment": "Hemoptysis",
+        "result": "Hemoptysis disappeared.",
+        "src": {
+          "page": 4,
+          "quote": "The patient's hemoptysis disappeared."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": ">12 months",
+      "src": {
+        "page": 4,
+        "quote": "The patient's therapeutic response was evaluated as PR and follow-up (>12 months) (Fig. 4)."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

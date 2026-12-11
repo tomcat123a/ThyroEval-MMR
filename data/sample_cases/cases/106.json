@@ -1,0 +1,503 @@
+{
+  "case_id": "106",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "47 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2002",
+      "phase": "pre-treatment",
+      "event": "Thyroid mass identified; total thyroidectomy and central neck lymph node dissection performed.",
+      "src": {
+        "page": 2,
+        "quote": "In 2002, the patient was found to have a thyroid mass, and then underwent a total thyroidectomy and central neck lymph node dissection."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2002",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology showed classic papillary carcinoma in the right thyroid mass; three lymph node metastases were identified.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology revealed that the right thyroid mass was classic papillary carcinoma... Three lymph node metastases were identified and did not receive postoperative iodine 131 therapy after the operation."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2008",
+      "phase": "post-treatment",
+      "event": "Tumor recurrence occurred and right neck lateral lymph node dissection was performed; 4 of 11 dissected lymph nodes showed metastatic carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s review indicated tumor recurrence in 2008 and she received right neck lateral lymph node dissection. A total of 4/11 lymph nodes dissected during surgery were diagnosed with metastatic carcinoma."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2013",
+      "phase": "post-treatment",
+      "event": "Tumor recurrence was found on reexamination; four sessions of radioactive iodine-131 therapy were administered, with a dose of 150 to 200 mCi per session.",
+      "src": {
+        "page": 2,
+        "quote": "Unfortunately, the reexamination of the patient in 2013 showed tumor recurrence and she was given four sessions of radioiodine therapy with iodine-131. The dose ranged from 150 to 200 mCi per session."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2016",
+      "phase": "post-treatment",
+      "event": "The patient consulted a hospital in Shanghai; right lateral cervical lymph node dissection was performed and oral Chinese medicine was given after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The patient went to a hospital in Shanghai for consultation on treatment in 2016, and right lateral cervical lymph node dissection was performed. The patient was treated with oral Chinese medicine after surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2019",
+      "phase": "unspecified",
+      "event": "A mass appeared again in the right neck and gradually increased rapidly in size.",
+      "src": {
+        "page": 2,
+        "quote": "In 2019, the patient again had a mass in the right neck, which gradually increased rapidly in size."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "June 2021",
+      "phase": "pre-treatment",
+      "event": "The right neck mass ruptured and bled locally, with approximately 100 mL of bleeding per day and severe anemia.",
+      "src": {
+        "page": 2,
+        "quote": "The patient presented to our hospital with a large, locally ruptured and bleeding thyroid mass in June 2021. The bleeding volume of the mass was approximately 100 ml per day, resulting in severe anemia."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Before June 2021 presentation",
+      "phase": "pre-treatment",
+      "event": "Core needle biopsy confirmed undifferentiated thyroid carcinoma; immunohistochemistry and molecular testing were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Pathological results of core needle biopsy confirmed that the right neck mass was undifferentiated thyroid carcinoma... The results of genetic testing showed that BRAF V600E was negative and TERT gene was positive."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "June 2021",
+      "phase": "pre-treatment",
+      "event": "Surgery was considered unsuitable because of multiple previous neck surgeries and the tumor's involvement with blood vessels; radiotherapy was recommended.",
+      "src": {
+        "page": 2,
+        "quote": "The surgeon considered that the patient had undergone several previous neck surgeries and that complete resection of the tumor would be difficult with reoperation. Radiotherapy was recommended for the patient."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "July 2021",
+      "phase": "post-treatment",
+      "event": "Radiotherapy was delivered to the right neck mass and tumor boost volume.",
+      "src": {
+        "page": 2,
+        "quote": "The patient received radiation therapy with a prescription of 4500 cGy in 15 fractions to the right neck mass and 6750 cGy in 15 fractions to the tumor boost area."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "From July 2021",
+      "phase": "post-treatment",
+      "event": "Tislelizumab immunotherapy was administered at 200 mg every 3 weeks.",
+      "src": {
+        "page": 2,
+        "quote": "The patient has been treated with tislelizumab at a dose of 200 mg every three weeks from July 2021."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "July 2022",
+      "phase": "post-treatment",
+      "event": "The neck mass had shrunk after radiotherapy and immunotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "After radiotherapy and immunotherapy, the patient’s neck mass shrank, as shown above in July 2022."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "October 2022",
+      "phase": "post-treatment",
+      "event": "Serial CT follow-up included an image of the right neck lymph node in October 2022.",
+      "src": {
+        "page": 4,
+        "quote": "(F) CT image of the right neck lymph node in October 2022."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Serial CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right neck lymph node/mass",
+      "findings": "CT images showed a right neck lymph node recurrence in June 2021, followed by a smaller lesion in July 2021 after radiotherapy, further shrinkage in October 2021 after tislelizumab immunotherapy, continued shrinkage in March 2022, and imaging follow-up in July and October 2022.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "The serial CT images of the patient before and after treatment with radiotherapy and tislelizumab immunotherapy. (A) CT image of right neck lymph node recurrence in June 2021 (baseline). (B) CT image of the right neck lymph node in July 2021 after radiotherapy. (C) CT image of the right neck lymph node in October after tislelizumab immunotherapy. (D) CT image of the right neck lymph node in March 2022. It showed the tumor shrank. (E) CT image of the right neck lymph node in July 2022. (F) CT image of the right neck lymph node in October 2022."
+      }
+    },
+    {
+      "modality": "Radiotherapy target-volume map",
+      "examination_category": "Other",
+      "phase": "treatment planning",
+      "site": "Right neck mass and tumor boost volume",
+      "findings": "The radiotherapy target volume included a red part receiving 6750 cGy (GTVboost) and a yellow part receiving 4500 cGy (GTV).",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The map of the patient’s radiotherapy target volume. (A) transverse position (B) sagittal position (C) coronal position. The dose was 6750 cGy in the red part (GTVboost) and 4500 cGy (GTV) in the yellow part."
+      }
+    },
+    {
+      "specimen": "Right thyroid mass",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Classic papillary carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology revealed that the right thyroid mass was classic papillary carcinoma."
+      }
+    },
+    {
+      "specimen": "Right neck mass",
+      "method": "Core needle biopsy",
+      "examination_category": "Pathology",
+      "findings": "Undifferentiated thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathological results of core needle biopsy confirmed that the right neck mass was undifferentiated thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Right neck mass",
+      "method": "Histopathology shown in Figure 1",
+      "examination_category": "Pathology",
+      "findings": "The initial specimen showed well-differentiated thyroid papillary carcinoma. The recurrent specimen showed anaplastic change from papillary carcinoma; the anaplastic carcinoma was composed of tumor cells in a nested pattern with markedly enlarged, pleomorphic and hyperchromatic nuclei and an eosinophilic cytoplasm. Typical papillary carcinoma-like nuclear features were absent and the stroma was infiltrated with inflammatory cells.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 The pathology of the patient. (A) Well-differentiated thyroid papillary carcinoma at initial. (B) Anaplastic change from papillary carcinoma of the right neck lymph node. The anaplastic carcinoma is composed of tumor cells in a nested pattern with markedly enlarged pleomorphic and hyperchromatic nuclei and an eosinophilic cytoplasm. Typical papillary carcinoma-like nuclear features (ground glass and grooving) are absent. The stroma is infiltrated with inflammatory cells."
+      }
+    },
+    {
+      "marker": "CK",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Focally positive",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "TG",
+      "examination_category": "Pathology",
+      "result": "Focally positive",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "CD117",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "CgA",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "Syn",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "PTH",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "P63",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "60%",
+      "src": {
+        "page": 2,
+        "quote": "CK(+), TTF-1(focal +), TG(focal +), PAX8(+), CD117(-), CD5(-), CgA(-), Syn(-), Calcitonin(-), PTH(-), P63(-), Ki-67 60%."
+      }
+    },
+    {
+      "marker": "PD-L1",
+      "examination_category": "Pathology",
+      "result": "Positive, 22C3, CPS=10",
+      "src": {
+        "page": 2,
+        "quote": "The immune index PDL1 was positive (PDL1 22C3, CPS=10)."
+      }
+    },
+    {
+      "test": "BRAF V600E",
+      "examination_category": "Other",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "The results of genetic testing showed that BRAF V600E was negative"
+      }
+    },
+    {
+      "test": "TERT gene mutation",
+      "examination_category": "Other",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "and TERT gene was positive."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "48",
+      "unit": "g/L",
+      "interpretation": "Severe anemia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Routine blood tests showed hemoglobin 48 g/L."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "97",
+      "unit": "g/L",
+      "interpretation": "The hemoglobin level gradually increased",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The blood test revealed that the hemoglobin level gradually increased (97 g/L)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and central neck lymph node dissection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "In 2002, the patient was found to have a thyroid mass, and then underwent a total thyroidectomy and central neck lymph node dissection."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right neck lateral lymph node dissection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of tumor recurrence",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s review indicated tumor recurrence in 2008 and she received right neck lateral lymph node dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine-131 therapy",
+      "dose_or_extent": "150-200 mCi per session in 2013",
+      "sessions": "Four sessions in 2013 only",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient refused iodine-131 therapy due to financial problems... she was given four sessions of radioiodine therapy with iodine-131. The dose ranged from 150 to 200 mCi per session."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right lateral cervical lymph node dissection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient went to a hospital in Shanghai for consultation on treatment in 2016, and right lateral cervical lymph node dissection was performed."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Oral Chinese medicine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was treated with oral Chinese medicine after surgery."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Intensity-modulated radiotherapy with image-guided radiotherapy and simultaneous integrated boost",
+      "dose_or_extent": "4500 cGy to the right neck mass and 6750 cGy to the tumor boost area",
+      "sessions": "15 fractions to each volume",
+      "rationale": "Surgery was considered difficult because of multiple previous neck surgeries and tumor encasement of blood vessels; radiotherapy was recommended.",
+      "src": {
+        "page": 2,
+        "quote": "The surgeon considered that the patient had undergone several previous neck surgeries and that complete resection of the tumor would be difficult with reoperation. Radiotherapy was recommended for the patient. The patient received radiation therapy with a prescription of 4500 cGy in 15 fractions to the right neck mass and 6750 cGy in 15 fractions to the tumor boost area."
+      }
+    },
+    {
+      "type": "Immunotherapy",
+      "detail": "Tislelizumab",
+      "dose_or_extent": "200 mg every 3 weeks",
+      "sessions": "From July 2021; total number not reported",
+      "rationale": "Recommended as a treatment choice after radiotherapy.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, tislelizumab immunotherapy was recommended as a treatment choice. The patient has been treated with tislelizumab at a dose of 200 mg every three weeks from July 2021."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Right neck mass after radiotherapy and immunotherapy",
+        "result": "The mass gradually reduced in size.",
+        "src": {
+          "page": 2,
+          "quote": "Her neck mass was gradually reduced in size after radiotherapy and tislelizumab immunotherapy."
+        }
+      },
+      {
+        "assessment": "Serial CT assessment",
+        "result": "The right neck lesion shrank on follow-up imaging.",
+        "src": {
+          "page": 4,
+          "quote": "CT image of the right neck lymph node in March 2022. It showed the tumor shrank."
+        }
+      },
+      {
+        "assessment": "Lung metastatic lesions",
+        "result": "The lung metastatic lesions were smaller than before.",
+        "src": {
+          "page": 2,
+          "quote": "The lung metastatic lesions were smaller than before"
+        }
+      },
+      {
+        "assessment": "Overall tumor response",
+        "result": "Partial response.",
+        "src": {
+          "page": 2,
+          "quote": "the efficacy evaluation was partial response."
+        }
+      },
+      {
+        "assessment": "Tumor recurrence",
+        "result": "No tumor recurrence had been observed at the time of reporting.",
+        "src": {
+          "page": 2,
+          "quote": "To date, no tumor recurrence has been observed."
+        }
+      },
+      {
+        "assessment": "Hemoglobin",
+        "result": "Hemoglobin increased to 97 g/L and the patient no longer had bleeding.",
+        "src": {
+          "page": 2,
+          "quote": "The blood test revealed that the hemoglobin level gradually increased (97 g/L). At present, the patient can move the neck freely and no longer bleeds."
+        }
+      },
+      {
+        "assessment": "Functional status and symptoms",
+        "result": "Fatigue and neck pain disappeared; the patient felt energetic and was able to work normally.",
+        "src": {
+          "page": 2,
+          "quote": "The patient’s physical discomfort such as fatigue and neck pain disappeared. She felt energetic and was able to go to work as normally."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "Almost no adverse reactions were observed.",
+    "adherence_tolerability": "Tislelizumab immunotherapy was well tolerated; the patient was motivated to receive maintenance treatment and follow-up."
+  }
+}

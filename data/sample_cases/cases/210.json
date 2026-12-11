@@ -1,0 +1,329 @@
+{
+  "case_id": "210",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "12 years",
+    "sex": "male",
+    "licence": "CC BY-NC-ND"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Developed mild cough, runny nose, and fatigue.",
+      "src": {
+        "page": 1,
+        "quote": "He had developed a mild cough, runny nose, and fatigue 3 months prior"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before emergency-room presentation",
+      "phase": "pre-treatment",
+      "event": "Symptoms persisted despite Singulair and antibiotics; experienced a 2-pound weight loss over the last year.",
+      "src": {
+        "page": 1,
+        "quote": "that has been persistent despite starting Singular, and antibiotics. He had a 2-pound weight loss over the last year."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Night before emergency-room presentation",
+      "phase": "pre-treatment",
+      "event": "Woke from sleep with worsening cough, dyspnea, and a feeling of a 'tickle' and fluid in the throat.",
+      "src": {
+        "page": 1,
+        "quote": "The night before he was brought to the ER, he woke up from sleep with worsening cough, dyspnea and feeling a “tickle” and fluid in his throat."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Found to have oxygen saturation of 74%; chest radiograph showed diffuse bilateral pulmonary nodules.",
+      "src": {
+        "page": 1,
+        "quote": "He was found to be hypoxic at 74% saturation, and chest x-ray (CXR) showed diffuse bilateral pulmonary nodules"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "CT further confirmed diffuse bilateral pulmonary nodules in a miliary pattern.",
+      "src": {
+        "page": 1,
+        "quote": "CT further confirmed diffuse bilateral pulmonary nodules in a miliary pattern of distribution"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Underwent wedge biopsy of the lung; specimen was sent to pathology and cultures were obtained to rule out infectious etiologies.",
+      "src": {
+        "page": 1,
+        "quote": "A wedge biopsy of the lung was performed, and the specimen was sent to Pathology for histologic evaluation and cultures were ruled out infectious etiologies including fungal infections and tuberculosis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After lung biopsy",
+      "phase": "pre-treatment",
+      "event": "Histologic evaluation identified an infiltrative tumor composed of sheets and groups of epithelial cells with occasional papillary formations; psammoma bodies were identified.",
+      "src": {
+        "page": 1,
+        "quote": "On histologic evaluation, an infiltrative tumor was identified composed of sheets and groups of epithelial cells with occasional papillary formations (Fig. 3). Psammoma bodies were readily identified (Fig. 4)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After diagnostic pathology",
+      "phase": "pre-treatment",
+      "event": "Immunohistochemistry showed diffuse strong positivity for TTF-1 and TROP2, while Napsin was negative.",
+      "src": {
+        "page": 1,
+        "quote": "Immunochemical stain against TTF-1 was diffusely and strongly positive (Fig. 5) and Napsin was negative in tumor cells. TROP 2 stain was diffusely positive"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Definitive treatment",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy; pathology showed papillary thyroid carcinoma with no regional nodal involvement.",
+      "src": {
+        "page": 4,
+        "quote": "Our patient underwent total thyroidectomy that showed papillary thyroid carcinoma with no regional nodal involvement."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine (131 I) treatment was started.",
+      "src": {
+        "page": 4,
+        "quote": "Radioactive iodine (131 I) was started."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "6-month follow-up",
+      "phase": "post-treatment",
+      "event": "Had bilateral multiple nodules in the lung and developed nodal metastases in the neck.",
+      "src": {
+        "page": 4,
+        "quote": "On follow-up at 6 months, he continued to have bilateral multiple nodules in the lung and developed nodal metastases in his neck."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest radiograph (CXR)",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Diffuse bilateral pulmonary nodules.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "chest x-ray (CXR) showed diffuse bilateral pulmonary nodules"
+      }
+    },
+    {
+      "modality": "AP chest radiograph",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Diffuse opacity of multiple nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 – AP view of chest showing diffuse opacity of multiple nodules."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) of chest with contrast",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and lungs",
+      "findings": "Diffuse bilateral pulmonary nodules in a miliary pattern; axial image showed bilateral miliary nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2 – Axial CT of chest with contrast showing bilateral miliary nodules."
+      }
+    },
+    {
+      "modality": "Chest radiograph",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Chest",
+      "findings": "Bilateral diffuse miliary-type nodules at 6-month follow-up.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 6 – AP view of chest (6 months follow-up)."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) of chest with contrast",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Chest and lungs",
+      "findings": "Multiple bilateral pulmonary nodules at 6-month follow-up.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 7 – CT of chest with contrast (6 month follow-up)."
+      }
+    },
+    {
+      "specimen": "Wedge biopsy of lung",
+      "method": "Histologic evaluation",
+      "examination_category": "Pathology",
+      "findings": "Infiltrative tumor composed of sheets and groups of epithelial cells with occasional papillary formations; psammoma bodies were identified. Cells exhibited high nuclear-to-cytoplasmic ratios with clearing of nuclear chromatin and rare nuclear grooves. Intranuclear inclusions were not apparent.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "On histologic evaluation, an infiltrative tumor was identified composed of sheets and groups of epithelial cells with occasional papillary formations (Fig. 3). Psammoma bodies were readily identified (Fig. 4). The cells exhibited high NC ratios with clearing of nuclear chromatin and rare nuclear grooves. Intranuclear inclusions were not apparent."
+      }
+    },
+    {
+      "specimen": "Wedge biopsy of lung",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary tumor consistent with thyroid primary.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 3 – Wedge biopsy of lung showing papillary tumor consistent with thyroid primary (H&E x20) magnification."
+      }
+    },
+    {
+      "specimen": "Wedge biopsy of lung",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Tumor with psammomatous-type calcifications.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 4 – Tumor with psammomatous type calcifications (H&E x20 magnification)."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with no regional nodal involvement.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Our patient underwent total thyroidectomy that showed papillary thyroid carcinoma with no regional nodal involvement."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Diffuse and strong positivity in tumor cells.",
+      "src": {
+        "page": 1,
+        "quote": "Immunochemical stain against TTF-1 was diffusely and strongly positive"
+      }
+    },
+    {
+      "marker": "Napsin",
+      "examination_category": "Pathology",
+      "result": "Negative in tumor cells.",
+      "src": {
+        "page": 1,
+        "quote": "Napsin was negative in tumor cells."
+      }
+    },
+    {
+      "marker": "TROP2",
+      "examination_category": "Pathology",
+      "result": "Diffuse positivity, confirming a diagnosis of metastatic thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "TROP 2 stain was diffusely positive confirming a diagnosis of metastatic thyroid carcinoma."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Immunohistochemistry stain shown at ×20 magnification.",
+      "src": {
+        "page": 2,
+        "quote": "Fig. 5 – TTF-1 immunohistochemistry (IHC) stain x20 magnification."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "Our patient underwent total thyroidectomy that showed papillary thyroid carcinoma with no regional nodal involvement."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine treatment",
+      "dose_or_extent": "131 I",
+      "sessions": "not reported",
+      "rationale": "Radioactive iodine treatment was described as allowing complete radiographic resolution and long-term survival benefit to patients.",
+      "src": {
+        "page": 4,
+        "quote": "The primary modality for thyroid cancer metastases in the lung includes radioactive iodine treatment which allows complete radiographic resolution and long-term survival benefit to the patients."
+      }
+    },
+    {
+      "type": "Metastasectomy",
+      "detail": "Not performed",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Metastasectomy was considered unsuitable because of the miliary pattern of disease.",
+      "src": {
+        "page": 4,
+        "quote": "In view of often miliary pattern of disease presentation in thyroid cancers in the lung, metastasectomy is not suitable."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Chest imaging at 6 months",
+        "result": "Continued bilateral multiple pulmonary nodules.",
+        "src": {
+          "page": 4,
+          "quote": "On follow-up at 6 months, he continued to have bilateral multiple nodules in the lung"
+        }
+      },
+      {
+        "assessment": "Neck status at 6 months",
+        "result": "Developed nodal metastases in the neck.",
+        "src": {
+          "page": 4,
+          "quote": "and developed nodal metastases in his neck."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 4,
+        "quote": "On follow-up at 6 months"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

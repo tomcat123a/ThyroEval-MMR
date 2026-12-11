@@ -1,0 +1,316 @@
+{
+  "case_id": "048",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "54 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Referred to the Endocrinology/Thyroid Outpatient Clinic because of an enlarged thyroid.",
+      "src": {
+        "page": 2,
+        "quote": "In 2015, he was referred to our Endocrinology/Thyroid Outpatient Clinic due to an enlarged thyroid"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Ultrasound identified a solid hypoechoic right-lobe nodule classified as EU-TIRADS 4; additional nodules were reported in the left lobe and isthmus.",
+      "src": {
+        "page": 2,
+        "quote": "the ultrasound showed a solid hypoechoic nodule, measuring 45 mm of largest diameter, located at the junction of the right lobe and the isthmus, and classified as European Thyroid Imaging Reporting and Data System 4 (EU-TIRADS 4). Additionally, there were nodules in the left lobe, one at the transition with the isthmus measuring 26 mm of largest diameter and another at the inferior pole measuring 37 mm of largest diameter"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Thyroid function was normal, with TSH measured at 1.50 μIU/mL; anti-thyroglobulin and anti-thyroid peroxidase antibodies were negative.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function revealed a thyroid-stimulating hormone (TSH) level of 1.50 μIU/mL (reference range 0.30 - 3.18), and anti-thyroglobulin and anti-thyroid peroxidase antibodies were both negative."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "First fine-needle aspiration cytology of the dominant right-isthmus nodule was nondiagnostic, Bethesda I.",
+      "src": {
+        "page": 2,
+        "quote": "A fine-needle aspiration cytology (FNAC) of the dominant right-isthmus was performed, yielding a nondiagnostic result (Bethesda I)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Two months later",
+      "phase": "pre-treatment",
+      "event": "Repeat fine-needle aspiration cytology again yielded a nondiagnostic Bethesda I result.",
+      "src": {
+        "page": 2,
+        "quote": "Following two months, FNAC was repeated, resulting in the same category."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After the second nondiagnostic FNAC",
+      "phase": "pre-treatment",
+      "event": "The patient was maintained under active surveillance because he had no compressive symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "Upon discussion with the patient and considering the lack of compressive symptoms, he was maintained under active surveillance."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Four years later",
+      "phase": "pre-treatment",
+      "event": "Follow-up examination documented neck compressive symptoms and further thyroid enlargement.",
+      "src": {
+        "page": 2,
+        "quote": "After four years, during a follow-up examination, neck compressive symptoms with the notion of further thyroid enlargement were reported."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Four years after initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound showed growth of the right-lobe nodule to 59×33 mm; CT showed thyroid enlargement with retrosternal extension and tracheal compression.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid US revealed thyroid nodule growth, with the largest in the right lobe measuring 59×33 mm... A computed tomography (CT) scan, an enlarged thyroid was observed, causing a mass effect on adjacent structures along with evident compression of the trachea"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After CT evaluation",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed because of progressive thyroid enlargement and the onset of compressive symptoms.",
+      "src": {
+        "page": 3,
+        "quote": "Given this progressive thyroid enlargement and the onset of compressive symptoms, the patient underwent a total thyroidectomy."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Histopathological examination identified diffuse thyroid lipomatosis, amyloid deposition, and multiple foci of bilateral papillary thyroid microcarcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "The histopathological examination revealed parenchyma with diffuse areas of adipose tissue and acellular, amorphous, and eosinophilic material... In addition, multiple foci of bilateral papillary thyroid microcarcinoma were identified"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Post-treatment follow-up",
+      "phase": "post-treatment",
+      "event": "Levothyroxine therapy was started with a target TSH range of 0.5-2.0 μIU/mL.",
+      "src": {
+        "page": 4,
+        "quote": "Assuming a very low risk of recurrence, levothyroxine therapy was started, with the goal of maintaining TSH levels in the 0.5-2.0 μIU/mL range."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "At last follow-up",
+      "phase": "post-treatment",
+      "event": "The patient demonstrated excellent biochemical and structural response, with no evidence of recurrent amyloid disease.",
+      "src": {
+        "page": 4,
+        "quote": "On follow-up, the patient demonstrated an excellent biochemical and structural response with no evidence of residual malignant thyroid disease. Regarding the amyloid goiter, he underwent extensive investigation, but other potential sources of amyloidosis, besides gout, returned negative. No other organs have been manifestations, and the patient has not demonstrated any evidence of recurrent amyloid disease."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Solid hypoechoic nodule measuring 45 mm in largest diameter at the junction of the right lobe and isthmus, classified as EU-TIRADS 4; additional nodules measured 26 mm at the left lobe-isthmus transition and 37 mm at the inferior pole of the left lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the ultrasound showed a solid hypoechoic nodule, measuring 45 mm of largest diameter, located at the junction of the right lobe and the isthmus, and classified as European Thyroid Imaging Reporting and Data System 4 (EU-TIRADS 4). Additionally, there were nodules in the left lobe, one at the transition with the isthmus measuring 26 mm of largest diameter and another at the inferior pole measuring 37 mm of largest diameter"
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Notable nodule measuring 45×28 mm initially and 59×33 mm after four years.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: The thyroid ultrasound revealed a notable nodule (EU-TIRADS 4) measuring 45x28 mm in the right lobe (A), and its evolution after four years (B), measuring 59x33 mm."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cervical-thoracic region and thyroid",
+      "findings": "Enlarged thyroid with retrosternal goiter and tracheal compression.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: Cervical-thoracic CT scan reveals thyroid enlargement, denoting retrosternal goiter (red arrows) and tracheal compression (red 'asterisk' - trachea)."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration cytology of the dominant right-isthmus thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Nondiagnostic, Bethesda I; repeat aspiration two months later yielded the same category.",
+      "src": {
+        "page": 2,
+        "quote": "A fine-needle aspiration cytology (FNAC) of the dominant right-isthmus was performed, yielding a nondiagnostic result (Bethesda I). Following two months, FNAC was repeated, resulting in the same category."
+      }
+    },
+    {
+      "specimen": "Excised thyroid gland",
+      "method": "Histopathological examination with hematoxylin and eosin staining and Congo red staining under polarized light",
+      "examination_category": "Pathology",
+      "findings": "Parenchyma with diffuse areas of adipose tissue and acellular, amorphous, eosinophilic material that was Congo red positive and demonstrated apple-green birefringence under polarized light, consistent with amyloid deposition. Multiple bilateral foci of papillary thyroid microcarcinoma, classical subtype, were identified; the largest measured 2 mm, with some papillary areas and typical nuclear features associated with dystrophic calcification. There was no lymphovascular invasion or microscopic extrathyroidal extension.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The histopathological examination revealed parenchyma with diffuse areas of adipose tissue and acellular, amorphous, and eosinophilic material (Figure 3) that were also congophilic by Congo red staining and showed apple-green under polarized light, revealing amyloid deposition (Figure 4). In addition, multiple foci of bilateral papillary thyroid microcarcinoma (pT1a multifocal in accordance with the 8th edition of the TNM Staging System for Differentiated Thyroid Cancer) were identified, with the largest measuring 2 mm in diameter, with some papillary areas and typical papillary nuclear features associated with dystrophic calcification and no evidence of lymphovascular invasion or microscopic extrathyroidal extension (Figure 5)."
+      }
+    },
+    {
+      "specimen": "Excised thyroid gland",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Areas of mature adipose tissue and acellular, amorphous, eosinophilic material in the thyroid parenchyma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: Histopathological features of the excised thyroid gland. Photomicrographs of parenchyma with areas of mature adipose tissue and acellular, amorphous, eosinophilic material (A and B: Hematoxylin and Eosin)."
+      }
+    },
+    {
+      "specimen": "Excised thyroid gland",
+      "method": "Congo red staining under polarized light",
+      "examination_category": "Pathology",
+      "findings": "Acellular, amorphous, eosinophilic material was congophilic and showed apple-green birefringence under polarized light.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 4: Histopathological features of the excised thyroid gland. Photomicrographs of parenchyma with areas of adipose tissue and acellular, amorphous, and eosinophilic material that is also congophilic by the Congo red stain (A: Congo red stain) and birefringence apple-green under polarized light (B: Congo red stain under polarized light). Objective magnification: x40."
+      }
+    },
+    {
+      "specimen": "Excised thyroid gland",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Foci of papillary carcinoma of the classical subtype, with papillary areas associated with dystrophic calcification and papillary cells with cellular nuclear features of papillary carcinoma, namely, large size with crowding, chromatin margination (Orphan Annie-eye), and irregular contours and grooves; no intranuclear pseudo-inclusions are seen in this image (B).",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 5: Histopathological features of the excised thyroid gland. Photomicrographs demonstrating one of the foci of papillary carcinoma of the classical subtype, with papillary areas associated with dystrophic calcification and papillary cells with cellular nuclear features of papillary carcinoma, namely, large size with crowding, chromatin margination (Orphan Annie-eye), and irregular contours and grooves (A, B). No intranuclear pseudo-inclusions are seen in this image (B) (A and B: Hematoxylin and Eosin)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.50",
+      "unit": "μIU/mL",
+      "interpretation": "Within the reported reference range of 0.30-3.18 μIU/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function revealed a thyroid-stimulating hormone (TSH) level of 1.50 μIU/mL (reference range 0.30 - 3.18)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin and anti-thyroid peroxidase antibodies were both negative"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin and anti-thyroid peroxidase antibodies were both negative"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy; excised thyroid gland weighed 125 g and measured 9.5×6.0×4.5 cm for the right lobe, 8.0×5.0×3.0 cm for the left lobe, and 3.0×2.0×0.5 cm for the isthmus.",
+      "sessions": "1",
+      "rationale": "Progressive thyroid enlargement and onset of compressive symptoms",
+      "src": {
+        "page": 3,
+        "quote": "Given this progressive thyroid enlargement and the onset of compressive symptoms, the patient underwent a total thyroidectomy."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine therapy",
+      "dose_or_extent": "Dose not reported; target TSH 0.5-2.0 μIU/mL",
+      "sessions": "not reported",
+      "rationale": "Very low risk of recurrence",
+      "src": {
+        "page": 4,
+        "quote": "Assuming a very low risk of recurrence, levothyroxine therapy was started, with the goal of maintaining TSH levels in the 0.5-2.0 μIU/mL range."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Biochemical and structural response",
+        "result": "Excellent biochemical and structural response with no evidence of residual malignant thyroid disease.",
+        "src": {
+          "page": 4,
+          "quote": "On follow-up, the patient demonstrated an excellent biochemical and structural response with no evidence of residual malignant thyroid disease."
+        }
+      },
+      {
+        "assessment": "Amyloid disease recurrence",
+        "result": "No evidence of recurrent amyloid disease.",
+        "src": {
+          "page": 4,
+          "quote": "the patient has not demonstrated any evidence of recurrent amyloid disease"
+        }
+      },
+      {
+        "assessment": "Evaluation for other amyloidosis sources",
+        "result": "Other potential sources of amyloidosis, besides gout, returned negative.",
+        "src": {
+          "page": 4,
+          "quote": "he underwent extensive investigation, but other potential sources of amyloidosis, besides gout, returned negative"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "case_id": "388",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2010",
+    "country": "not reported",
+    "age": "40 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Hospital admission for diarrhea and unintentional 5-kg weight loss over 6 months.",
+      "src": {
+        "page": 1,
+        "quote": "A 40-year-old man was admitted to the hospital with complaints of diarrhea and an unintentional weight loss of 5 kg over the past 6 months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial examination",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified thyroid swelling and an enlarged cervical node.",
+      "src": {
+        "page": 1,
+        "quote": "The patient was in good condition and had a physical examination that was normal, with the exception of thyroid swelling, and an enlarged cervical node that was revealed during examination of the neck."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid laboratory testing, ultrasonography, scintigraphy, and fine-needle aspiration were performed.",
+      "src": {
+        "page": 1,
+        "quote": "Tests of thyroid function indicated a thyroid-stimulating hormone level of 1.05 uIU/mL ... Thyroid ultrasonography showed a hypoechoic 3 cm mass in the right lobe of the thyroid. Scintigraphy revealed an enlarged right lobe that showed no concentration of radiotracer. A fine-needle aspiration from the thyroid mass revealed that cells had an outlining glandular arrangement and were consistent with malignant epithelial tumor cells."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial treatment",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with bilateral neck dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a total thyroidectomy with bilateral neck dissection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Histopathology identified medullary thyroid carcinoma with cervical lymph-node metastases; immunohistochemistry detected expression of antithyroglobulin, anticacitonin, and antichromogranin A.",
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination revealed a thyroid medullary carcinoma with metastasis to cervical lymph nodes in levels II, III, and IV. Immunohistochemical analyses detected expression of antithyroglobulin, anticalcitonin, and antichromogranin A."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative follow-up",
+      "phase": "post-treatment",
+      "event": "Calcitonin and CEA levels decreased postoperatively; additional thyroid ultrasonography showed a persistent hypoechoic mass in the right thyroid bed.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, calcitonin levels decreased to 382 pg/mL and CEA levels decreased to 309 ng/mL. An additional thyroid ultrasonography was performed, and a persistent hypoechoic 2.1 cm mass was detected in the right lobe of the thyroid."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "One month after surgery",
+      "phase": "post-treatment",
+      "event": "The patient underwent 25 sessions of radiotherapy of the cervical and upper mediastinum.",
+      "src": {
+        "page": 2,
+        "quote": "One month after surgery, the patient underwent 25 sessions of radiotherapy of the cervical and upper mediastinum."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Within 6 months from start of therapy",
+      "phase": "post-treatment",
+      "event": "CEA and calcitonin levels decreased to 243 ng/mL and 214 pg/mL, respectively; the patient failed to attend control visits.",
+      "src": {
+        "page": 2,
+        "quote": "Within 6 months from the start of the therapy, the levels of CEA and calcitonin slowly decreased to 243 ng/mL and 214 pg/mL, respectively. The patient failed to attend the control visits."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Two years after treatment",
+      "phase": "post-treatment",
+      "event": "The patient returned with wasting syndrome and chronic diarrhea; laboratory tests showed elevated calcitonin and CEA, chest radiography showed a diffuse micronodular pattern, and CT showed multiple pulmonary nodules suggestive of metastases.",
+      "src": {
+        "page": 2,
+        "quote": "The patient went to the hospital two years after the treatment with complaints of wasting syndrome and chronic diarrhea (10 episodes/day). The laboratory tests showed calcitonin levels of 32.137 pg/mL and CEA levels of 658.8 ng/mL. A plain chest radiograph showed a diffuse micronodular pattern in both lung fields ... A CT of the thorax revealed multiple pulmonary nodules that were suggestive of metastases."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Two years after treatment",
+      "phase": "post-treatment",
+      "event": "Abdominal ultrasonography detected metastatic liver disease consisting of two hyperechogenic nodules measuring 10 mm and 9 mm in segments VII and VIII.",
+      "src": {
+        "page": 2,
+        "quote": "When an abdominal ultrasound was performed, metastatic disease in the liver was detected that consisted of two hyperechogenic nodules, a 10 mm nodule in segment VII and a 9 mm nodule in segment VIII."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "One month after recurrence admission",
+      "phase": "post-treatment",
+      "event": "The patient was discharged and prescribed octreotide, Puran T4, calcium carbonate, and vitamin D3.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was discharged one month later and was given octreotide (Sandostatin LAR), Puran T4, CaCO3, and vitamin D3 to take for treatment."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Three months after discharge",
+      "phase": "post-treatment",
+      "event": "During ambulatory follow-up, the patient had weight gain, reduced diarrhea incidence, normal laboratory tests, and significant improvement in overall quality of life.",
+      "src": {
+        "page": 2,
+        "quote": "Three months after discharge, the patient is undergoing ambulatory follow-up and has a satisfactory clinical response with weight gain, a reduced incidence of diarrhea, and normal laboratory tests resulting in a significant improvement in the patient’s overall quality of life."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "A hypoechoic 3 cm mass in the right lobe of the thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Thyroid ultrasonography showed a hypoechoic 3 cm mass in the right lobe of the thyroid."
+      }
+    },
+    {
+      "modality": "Thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Enlarged right lobe with no concentration of radiotracer.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Scintigraphy revealed an enlarged right lobe that showed no concentration of radiotracer."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Abdomen",
+      "findings": "Normal abdominal CT scan.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "computed tomography (CT) scan, normal plasma catecholamine levels and excretion of metanephrine and normetanephrine in a urine sample collected after 24 hours."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Right thyroid bed",
+      "findings": "Persistent hypoechoic 2.1 cm mass in the right lobe of the thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An additional thyroid ultrasonography was performed, and a persistent hypoechoic 2.1 cm mass was detected in the right lobe of the thyroid."
+      }
+    },
+    {
+      "modality": "Plain chest radiography",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Both lungs",
+      "findings": "Infiltration by small nodules disseminated within both lungs.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Chest radiographs in anteroposterior (a) and lateral (b) incidences showing infiltration by small nodules disseminated within both lungs."
+      }
+    },
+    {
+      "modality": "High-resolution computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Both lungs",
+      "findings": "Small nodules distributed randomly throughout the lungs; the nodules are larger in the lung bases.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: High-resolution CT scans at four different levels showing small nodules distributed randomly through the lungs. Note that the nodules are larger in the lung bases."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thorax",
+      "findings": "Multiple pulmonary nodules suggestive of metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A CT of the thorax revealed multiple pulmonary nodules that were suggestive of metastases."
+      }
+    },
+    {
+      "modality": "Abdominal ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Liver",
+      "findings": "Two hyperechogenic nodules, measuring 10 mm in segment VII and 9 mm in segment VIII, described as metastatic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "When an abdominal ultrasound was performed, metastatic disease in the liver was detected that consisted of two hyperechogenic nodules, a 10 mm nodule in segment VII and a 9 mm nodule in segment VIII."
+      }
+    },
+    {
+      "modality": "Octreoscan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Not reported",
+      "findings": "Positive expression of somatostatin receptors was detected.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The decision to start octreotide was based on positive expression of somatostatin receptors detected on an octreoscan."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration from thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cells had an outlining glandular arrangement and were consistent with malignant epithelial tumor cells.",
+      "src": {
+        "page": 1,
+        "quote": "A fine-needle aspiration from the thyroid mass revealed that cells had an outlining glandular arrangement and were consistent with malignant epithelial tumor cells."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen and cervical lymph nodes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Thyroid medullary carcinoma with metastasis to cervical lymph nodes in levels II, III, and IV.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination revealed a thyroid medullary carcinoma with metastasis to cervical lymph nodes in levels II, III, and IV."
+      }
+    },
+    {
+      "marker": "Antithyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Expression detected",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analyses detected expression of antithyroglobulin, anticalcitonin, and antichromogranin A."
+      }
+    },
+    {
+      "marker": "Anticalcitonin",
+      "examination_category": "Pathology",
+      "result": "Expression detected",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analyses detected expression of antithyroglobulin, anticalcitonin, and antichromogranin A."
+      }
+    },
+    {
+      "marker": "Antichromogranin A",
+      "examination_category": "Pathology",
+      "result": "Expression detected",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analyses detected expression of antithyroglobulin, anticalcitonin, and antichromogranin A."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "1.05",
+      "unit": "uIU/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Tests of thyroid function indicated a thyroid-stimulating hormone level of 1.05 uIU/mL (reference range: 0.4–4.0 uIU/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "16.0",
+      "unit": "ng/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "thyroglobulin of 16.0 ng/mL (reference range: 5–50 ng/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "8.0",
+      "unit": "U/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "thyroglobulin antibody of 8.0 U/mL (reference range: 1–10 U/mL)"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "1.6",
+      "unit": "ng/dL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "free tyrosine of 1.6 ng/dL (reference range: 0.8–1.9 ng/dL)"
+      }
+    },
+    {
+      "test": "Triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "118",
+      "unit": "ng/dL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "triiodothyronine 118 ng/dL (reference range: 60–181 ng/dL)"
+      }
+    },
+    {
+      "test": "Antiperoxidase",
+      "examination_category": "Laboratory Testing",
+      "value": "12.4",
+      "unit": "U/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "antiperoxidase of 12.4 U/mL (reference range: under 15 U/mL)"
+      }
+    },
+    {
+      "test": "Sedimentation rate",
+      "examination_category": "Laboratory Testing",
+      "value": "6",
+      "unit": "mm3/hour",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "sedimentation rate of 6 mm3/hour (reference range: 0–15 mm3/hour)"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "22.450",
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum preoperative calcitonin level was significantly elevated at 22.450 pg/mL (reference range: 0–42 pg/mL)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "574",
+      "unit": "g/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and carcinoembryogenic antigen (CEA) level was 574 g/mL (reference range 0–3 ng/mL)."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "382",
+      "unit": "pg/mL",
+      "interpretation": "Decreased postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, calcitonin levels decreased to 382 pg/mL"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "309",
+      "unit": "ng/mL",
+      "interpretation": "Decreased postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and CEA levels decreased to 309 ng/mL."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "243",
+      "unit": "ng/mL",
+      "interpretation": "Slowly decreased during therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the levels of CEA and calcitonin slowly decreased to 243 ng/mL and 214 pg/mL, respectively."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "214",
+      "unit": "pg/mL",
+      "interpretation": "Slowly decreased during therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the levels of CEA and calcitonin slowly decreased to 243 ng/mL and 214 pg/mL, respectively."
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "32.137",
+      "unit": "pg/mL",
+      "interpretation": "Elevated at recurrence",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The laboratory tests showed calcitonin levels of 32.137 pg/mL and CEA levels of 658.8 ng/mL."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "658.8",
+      "unit": "ng/mL",
+      "interpretation": "Elevated at recurrence",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The laboratory tests showed calcitonin levels of 32.137 pg/mL and CEA levels of 658.8 ng/mL."
+      }
+    },
+    {
+      "test": "Bronchoalveolar lavage and culture for mycobacteria and fungi",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": "not reported",
+      "interpretation": "No mycobacteria or fungi identified",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A bronchoscopy performed was normal and the bronchoalveolar lavage and culture for mycobacteria and fungi were negative."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral neck dissection",
+      "dose_or_extent": "Total thyroidectomy; bilateral neck dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a total thyroidectomy with bilateral neck dissection."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Radiotherapy of the cervical and upper mediastinum",
+      "dose_or_extent": "not reported",
+      "sessions": "25 sessions",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "One month after surgery, the patient underwent 25 sessions of radiotherapy of the cervical and upper mediastinum."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Octreotide (Sandostatin LAR)",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Positive expression of somatostatin receptors detected on an octreoscan",
+      "src": {
+        "page": 2,
+        "quote": "The decision to start octreotide was based on positive expression of somatostatin receptors detected on an octreoscan."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Puran T4, calcium carbonate, and vitamin D3",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was discharged one month later and was given octreotide (Sandostatin LAR), Puran T4, CaCO3, and vitamin D3 to take for treatment."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative biochemical response",
+        "result": "Calcitonin decreased to 382 pg/mL and CEA decreased to 309 ng/mL.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, calcitonin levels decreased to 382 pg/mL and CEA levels decreased to 309 ng/mL."
+        }
+      },
+      {
+        "assessment": "Biochemical follow-up within 6 months of therapy",
+        "result": "CEA and calcitonin slowly decreased to 243 ng/mL and 214 pg/mL, respectively.",
+        "src": {
+          "page": 2,
+          "quote": "Within 6 months from the start of the therapy, the levels of CEA and calcitonin slowly decreased to 243 ng/mL and 214 pg/mL, respectively."
+        }
+      },
+      {
+        "assessment": "Disease status two years after treatment",
+        "result": "The patient had elevated calcitonin and CEA, a diffuse micronodular pattern in both lung fields, multiple pulmonary nodules suggestive of metastases, and liver lesions described as metastatic disease.",
+        "src": {
+          "page": 2,
+          "quote": "The laboratory tests showed calcitonin levels of 32.137 pg/mL and CEA levels of 658.8 ng/mL. A plain chest radiograph showed a diffuse micronodular pattern in both lung fields... A CT of the thorax revealed multiple pulmonary nodules that were suggestive of metastases... metastatic disease in the liver was detected"
+        }
+      },
+      {
+        "assessment": "Clinical response three months after discharge",
+        "result": "Satisfactory clinical response with weight gain, reduced incidence of diarrhea, normal laboratory tests, and significant improvement in overall quality of life.",
+        "src": {
+          "page": 2,
+          "quote": "Three months after discharge, the patient is undergoing ambulatory follow-up and has a satisfactory clinical response with weight gain, a reduced incidence of diarrhea, and normal laboratory tests resulting in a significant improvement in the patient’s overall quality of life."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Three months after discharge",
+      "src": {
+        "page": 2,
+        "quote": "Three months after discharge, the patient is undergoing ambulatory follow-up"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "The patient failed to attend control visits before later returning for treatment of recurrent/metastatic disease.",
+      "src": {
+        "page": 2,
+        "quote": "The patient failed to attend the control visits."
+      }
+    }
+  }
+}

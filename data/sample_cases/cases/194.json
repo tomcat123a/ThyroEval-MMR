@@ -1,0 +1,516 @@
+{
+  "case_id": "194",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "62 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Thyroid nodules were incidentally discovered by ultrasound; examination found a hard painless left thyroid nodule without palpable lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "A 62-year-old woman was incidentally discovered with thyroid nodules by ultrasound. Neck examination revealed a hard painless nodule in the left lobe of thyroid with no palpable lymphadenopathy."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before first operation",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration of the thyroid nodule demonstrated indeterminate cytology; preoperative serum calcitonin was 41.10 pg/ml and CEA was 12.45 ng/ml.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) on thyroid prevailing nodule demonstrated indeterminate cytology. The pre-operative basal serum Ctn level was 41.10 pg/ml ... and CEA level was 12.45 ng/ml."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "First operation",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and central compartment nodal dissection were performed; intraoperative frozen-section examination led to consideration of medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy and central compartment nodal dissection were performed. Intraoperatively, a 1.2*1cm hard mass was identified in the lower part of the left thyroid lobe, left hemithyroidectomy and isthmus resection was performed first and MTC was considered by fast-frozen section. Then completed thyroidectomy with lymphadenectomy of the central compartment was performing."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After first operation",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology confirmed medullary thyroid carcinoma with central lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathological findings revealed medullary carcinoma with no capsular invasion in the left lobe, and without any histological features of other malignant thyroid tumors. ... There was 1 out of 5 lymph node metastasis which originated from the primary lesions and had the same histomorphological pattern of the lesions in the central compartment."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Three months after first surgery",
+      "phase": "post-treatment",
+      "event": "Levothyroxine sodium was administered at 100 μg daily; serum calcitonin was 4.25 pg/ml and serum CEA was 9.96 ng/ml.",
+      "src": {
+        "page": 2,
+        "quote": "Levothyroxine was administrated 100 μg daily after the operation to keep normal thyroid function. Three months after surgery (05/01/2017), the serum Ctn level was 4.25 pg/ml and the serum CEA level was 9.96 ng/ml."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "One and a half years after first surgery",
+      "phase": "post-treatment",
+      "event": "A left cervical lymph node was detected; aspiration fluid testing showed CEA 315.70 ng/ml and calcitonin over 2,000 pg/ml. Blood tests on 24/06/2019 showed CEA 57.15 ng/ml and calcitonin 4.98 pg/ml.",
+      "src": {
+        "page": 2,
+        "quote": "Until one and a half years after the operation, ultrasonography revealed a lymph node with a size of 0.8*0.4cm in the left cervical region. FNA was performed and aspiration fluids were tested for CEA and Ctn. Laboratory results indicated CEA was 315.70 ng/ml and Ctn was over 2,000 pg/ml. Blood tests (24/06/2019) showed serum CEA was 57.15 ng/ml and Ctn was 4.98 pg/ml."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Second operation",
+      "phase": "intra-operative",
+      "event": "Left cervical lymph node dissection was performed; a hard lymph node at left neck level IV was observed during surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Cervical lymph node metastasis was considered and the patient was admitted for the re-operation. Cervical lymph node dissection was performed and a hard lymph node in the left neck-level IV was seen during operation."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After second operation",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology showed lymph node metastatic neuroendocrine tumor consistent with the primary lesion; immunohistochemistry was positive for Syn, CgA, CK19, and Galectin-3 and negative for calcitonin and TPO.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathological results showed lymph node metastatic neuroendocrine tumor (1/18) in level IV, which was consistent with the histopathological results of the primary lesions. Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Four months after second operation",
+      "phase": "post-treatment",
+      "event": "Whole-body 18F-FDG PET-CT was repeated because of elevated CEA and revealed a left scapular bone lesion with local bone destruction.",
+      "src": {
+        "page": 2,
+        "quote": "Four months later, local bone destruction to the left scapula was found by total body 18F-FDG PET-CT, considering the possibility of distant metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and neck",
+      "findings": "A solid, hypoechoic nodule in the left thyroid lobe, about 1.0*0.8*0.9 cm, with irregular margins and calcified lesions inside; aspect ratio less than 1, visible blood-flow signal less than 1, and no lymphadenopathy; TI-RADS 4a. Another cystic nodule about 0.81*0.42 cm with regular margins and medium echo was seen in the deep lower layer of the right lobe; TI-RADS 3.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography revealed the thyroid nodule located in the deep outer layer of the left lobe, about 1.0*0.8*0.9cm in size, solid, hypoechoic nodule with irregular margins and calcified lesions inside, the aspect ratio of the nodule with visible blood flow signal was less than 1, and no lymphadenopathy, TI-RADS 4a; another cystic nodule of about 0.81*0.42 cm with regular margins and medium echo were seen in the deep lower layer of the right lobe, TI-RADS 3."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and abdomen",
+      "findings": "No other extrathyroid lesions were found.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Preoperative computed tomography of the chest and abdomen revealed no other extrathyroid lesions."
+      }
+    },
+    {
+      "modality": "Repeated neck ultrasonography, computed tomography of the neck, chest and abdomen, pelvic MRI, gastrointestinal endoscopy, and whole-body 18F-FDG PET-CT",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Neck, chest, abdomen, pelvis, gastrointestinal tract, and whole body",
+      "findings": "No positive results were found before an abnormal left cervical lymph node was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Due to the increased CEA levels, the patient underwent repeated neck ultrasonography, computed tomography of the neck, chest, and abdomen, pelvic MRI, gastrointestinal endoscopy, and total body 18F-FDG PET-CT. However, no positive results were found in all tests. Until one and a half years after the operation, ultrasonography revealed a lymph node..."
+      }
+    },
+    {
+      "modality": "18F-FDG PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Left scapula",
+      "findings": "Local bone destruction with a SUVmax of 3.6.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A local bone destruction with a SUVmax of 3.6 in the left scapula was found by whole body 18F-FDG PET-CT."
+      }
+    },
+    {
+      "modality": "18F-FDG PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Metastatic lesions in the left scapula were revealed on repeat whole-body PET-CT after the second operation.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Four months after the second operation, whole body 18F-FDG PET-CT has performed again due to elevated CEA, metastatic lesions in the left scapula were revealed."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Indeterminate cytology.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) on thyroid prevailing nodule demonstrated indeterminate cytology."
+      }
+    },
+    {
+      "specimen": "Primary left thyroid lesion and central compartment lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Medullary carcinoma without capsular invasion in the left lobe and without histological features of other malignant thyroid tumors; one of five central compartment lymph nodes showed metastasis with the same histomorphological pattern as the primary lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 1 | Definitive pathology of the thyroid tissue and lymph nodes of the first operation with the microscopy and immunohistochemistry evaluation: (A) The nests of neoplastic cells were separated by thick septa of fibrous tissue; (B) Amyloid deposits around the cell nest; (F) Central lymph node metastasis."
+      }
+    },
+    {
+      "specimen": "Left level IV cervical lymph node",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Lymph node metastatic neuroendocrine tumor consistent with the histopathological findings of the primary lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3 | Definitive pathology of lymph nodes of the second operation with the microscopy and immunochemistry evaluation: (A) Recurrence of lateral cervical lymph nodes."
+      }
+    },
+    {
+      "marker": "Chromogranin A (CgA)",
+      "examination_category": "Pathology",
+      "result": "Widely positive in the primary tumor; positive in the recurrent lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Tumor cells were widely positive for CgA, Syn, CEA, Galectin-3, CK19, Ctn in immunohistochemistry. Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "marker": "Synaptophysin (Syn)",
+      "examination_category": "Pathology",
+      "result": "Widely positive in the primary tumor; positive in the recurrent lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Tumor cells were widely positive for CgA, Syn, CEA, Galectin-3, CK19, Ctn in immunohistochemistry. Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Pathology",
+      "result": "Widely positive in the primary tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Tumor cells were widely positive for CgA, Syn, CEA, Galectin-3, CK19, Ctn in immunohistochemistry."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Widely positive in the primary tumor; negative in the recurrent lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Tumor cells were widely positive for CgA, Syn, CEA, Galectin-3, CK19, Ctn in immunohistochemistry. Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Widely positive in the primary tumor and positive in the recurrent lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Tumor cells were widely positive for CgA, Syn, CEA, Galectin-3, CK19, Ctn in immunohistochemistry. Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "marker": "Thyroglobulin (Tg)",
+      "examination_category": "Pathology",
+      "result": "Partially positive in the primary tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Partially positive for Tg, the Ki-67 index was about 1%."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Index about 1%.",
+      "src": {
+        "page": 2,
+        "quote": "the Ki-67 index was about 1%"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Widely positive in the primary tumor; positive in the recurrent lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Tumor cells were widely positive for CgA, Syn, CEA, Galectin-3, CK19, Ctn in immunohistochemistry. Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "marker": "Thyroid peroxidase (TPO)",
+      "examination_category": "Pathology",
+      "result": "Negative in the recurrent lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining showed positive for Syn, CgA, CK19, Galectin-3, and negative for Ctn and TPO."
+      }
+    },
+    {
+      "test": "Preoperative basal serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "41.10",
+      "unit": "pg/ml",
+      "interpretation": "Elevated relative to the reported normal value of <5 pg/ml.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The pre-operative basal serum Ctn level was 41.10 pg/ml (normal values <5 pg/ml)"
+      }
+    },
+    {
+      "test": "Preoperative serum CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "12.45",
+      "unit": "ng/ml",
+      "interpretation": "Elevated relative to the reported normal value of <5 ng/ml.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and CEA level was 12.45 ng/ml (normal values <5 ng/ml)"
+      }
+    },
+    {
+      "test": "Serum calcitonin three months after first surgery",
+      "examination_category": "Laboratory Testing",
+      "value": "4.25",
+      "unit": "pg/ml",
+      "interpretation": "Reported as lower than the preoperative value.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Three months after surgery (05/01/2017), the serum Ctn level was 4.25 pg/ml"
+      }
+    },
+    {
+      "test": "Serum CEA three months after first surgery",
+      "examination_category": "Laboratory Testing",
+      "value": "9.96",
+      "unit": "ng/ml",
+      "interpretation": "Reported as lower than the preoperative value.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and the serum CEA level was 9.96 ng/ml, both of them were lower than that of preoperation."
+      }
+    },
+    {
+      "test": "CEA in cervical lymph node aspiration fluid",
+      "examination_category": "Laboratory Testing",
+      "value": "315.70",
+      "unit": "ng/ml",
+      "interpretation": "Elevated in aspiration fluid.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory results indicated CEA was 315.70 ng/ml"
+      }
+    },
+    {
+      "test": "Calcitonin in cervical lymph node aspiration fluid",
+      "examination_category": "Laboratory Testing",
+      "value": ">2,000",
+      "unit": "pg/ml",
+      "interpretation": "Elevated in aspiration fluid.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and Ctn was over 2,000 pg/ml."
+      }
+    },
+    {
+      "test": "Serum CEA on 24/06/2019",
+      "examination_category": "Laboratory Testing",
+      "value": "57.15",
+      "unit": "ng/ml",
+      "interpretation": "Elevated.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests (24/06/2019) showed serum CEA was 57.15 ng/ml"
+      }
+    },
+    {
+      "test": "Serum calcitonin on 24/06/2019",
+      "examination_category": "Laboratory Testing",
+      "value": "4.98",
+      "unit": "pg/ml",
+      "interpretation": "Reported as normal.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and Ctn was 4.98 pg/ml."
+      }
+    },
+    {
+      "test": "Serum CEA one day after second surgery",
+      "examination_category": "Laboratory Testing",
+      "value": "36.24",
+      "unit": "ng/ml",
+      "interpretation": "Decreased after surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The CEA values on days 1, 4, and 6 after the surgery was 36.24, 34.92, and 25.55 ng/ml, respectively."
+      }
+    },
+    {
+      "test": "Serum CEA four days after second surgery",
+      "examination_category": "Laboratory Testing",
+      "value": "34.92",
+      "unit": "ng/ml",
+      "interpretation": "Decreased after surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The CEA values on days 1, 4, and 6 after the surgery was 36.24, 34.92, and 25.55 ng/ml, respectively."
+      }
+    },
+    {
+      "test": "Serum CEA six days after second surgery",
+      "examination_category": "Laboratory Testing",
+      "value": "25.55",
+      "unit": "ng/ml",
+      "interpretation": "Decreased after surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The CEA values on days 1, 4, and 6 after the surgery was 36.24, 34.92, and 25.55 ng/ml, respectively."
+      }
+    },
+    {
+      "test": "Serum CEA one month after second surgery",
+      "examination_category": "Laboratory Testing",
+      "value": "57.64",
+      "unit": "ng/ml",
+      "interpretation": "Increased after the initial postoperative decrease.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "One month after the second surgery CEA levels raised to 57.64 ng/ml."
+      }
+    },
+    {
+      "test": "Latest serum CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "78.95",
+      "unit": "ng/ml",
+      "interpretation": "Elevated.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The latest CEA values of the patient without any symptoms were 78.95 ng/ml."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central compartment lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy and central compartment nodal dissection",
+      "sessions": "1",
+      "rationale": "Surgical treatment for the thyroid lesion and central compartment disease; medullary thyroid carcinoma was considered intraoperatively.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy and central compartment nodal dissection were performed."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine sodium.",
+      "dose_or_extent": "100 μg daily",
+      "sessions": "Ongoing daily administration reported",
+      "rationale": "To keep normal thyroid function after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Levothyroxine was administrated 100 μg daily after the operation to keep normal thyroid function."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left cervical lymph node dissection for cervical lymph node metastasis.",
+      "dose_or_extent": "Left cervical lymph node dissection; level IV lymph node identified intraoperatively",
+      "sessions": "1",
+      "rationale": "Cervical lymph node metastasis was considered based on the abnormal lymph node and marker findings.",
+      "src": {
+        "page": 2,
+        "quote": "Cervical lymph node metastasis was considered and the patient was admitted for the re-operation. Cervical lymph node dissection was performed and a hard lymph node in the left neck-level IV was seen during operation."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical status during follow-up",
+        "result": "The patient remained asymptomatic.",
+        "src": {
+          "page": 2,
+          "quote": "The patient was asymptomatic during the follow-up."
+        }
+      },
+      {
+        "assessment": "Postoperative complications after first surgery",
+        "result": "No surgery-related complications occurred.",
+        "src": {
+          "page": 2,
+          "quote": "Serum calcium and parathyroid hormone values were normal after surgery and no surgery-related complications happened."
+        }
+      },
+      {
+        "assessment": "Postoperative complications after second surgery",
+        "result": "The patient recovered evenly without complications.",
+        "src": {
+          "page": 2,
+          "quote": "The patient recovered evenly without any other complications"
+        }
+      },
+      {
+        "assessment": "Serum tumor markers after first surgery",
+        "result": "Serum calcitonin decreased to 4.25 pg/ml and serum CEA decreased to 9.96 ng/ml at three months, but CEA subsequently increased while calcitonin remained normal.",
+        "src": {
+          "page": 2,
+          "quote": "Three months after surgery ... the serum Ctn level was 4.25 pg/ml and the serum CEA level was 9.96 ng/ml... However, six months after the first operation, serum CEA levels increased consistently whereas Ctn levels remained normal as showed above."
+        }
+      },
+      {
+        "assessment": "Disease recurrence/metastasis",
+        "result": "Lateral cervical lymph node metastasis and a left scapular bone lesion were identified during follow-up.",
+        "src": {
+          "page": 1,
+          "quote": "The patient was asymptomatic during one and half year follow-up until lateral lymph node metastasis was revealed. However, the CEA level raised again after lateral neck lymph node dissection and bone metastases were found by 18F-FDG PET-CT."
+        }
+      }
+    ],
+    "follow_up_duration": "At least one and a half years after the first operation; the exact total duration was not reported.",
+    "adverse_events": "No surgery-related complications were reported; serum calcium and parathyroid hormone values remained normal after the first surgery.",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "case_id": "196",
+  "metadata": {
+    "subtype": "ATC,Sclerosing mucoepidermoid carcinoma with eosinophilia",
+    "year": "2020",
+    "country": "not reported",
+    "age": "67 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "6 months before presentation",
+      "phase": "unspecified",
+      "event": "A painless mass of the left neck was present.",
+      "src": {
+        "page": 1,
+        "quote": "The patient presented with a 6-month history of a painless mass of the left neck."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography identified a 3.8-cm well-defined hypoechoic nodule at the left thyroid region with abundant blood-flow signal; cervical enhanced CT confirmed tumors in the left lobe and isthmus, and malignant lesions were suspected.",
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography revealed a 3.8 cm well-defined hypoechoic nodule at the left thyroid region with abundant blood flow signal. Cervical enhanced computed tomography (CT) confirmed tumors in the left lobe and isthmus of thyroid, and thus malignant lesions were suspected."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid fine-needle aspiration cytology was performed and confirmed a diagnosis of thyroid papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent preoperative thyroid fine needle aspiration cytology examination. Cytology tests confirmed a diagnosis of thyroid papillary carcinoma."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intraoperative",
+      "phase": "intra-operative",
+      "event": "Intraoperative frozen-section examination confirmed a malignant tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Intraoperative frozen section examination was also performed, which confirmed the diagnosis of a malignant tumor."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Treatment",
+      "phase": "intra-operative",
+      "event": "Radical thyroidectomy was performed for thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Thus, the patient underwent radical thyroidectomy for thyroid carcinoma."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative pathological assessment",
+      "phase": "post-treatment",
+      "event": "Histopathological, immunohistochemical, and molecular examinations of the resected specimen established a diagnosis of anaplastic thyroid carcinoma combined with sclerosing mucoepidermoid carcinoma with eosinophilia.",
+      "src": {
+        "page": 3,
+        "quote": "A definitive diagnosis of ATC combined with sclerosing mucoepidermoid carcinoma with eosinophilia was made."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "1 year and 3 months after surgery",
+      "phase": "post-treatment",
+      "event": "No evidence of local recurrence or metastases was observed during follow-up.",
+      "src": {
+        "page": 3,
+        "quote": "There was no evidence of local recurrence or metastases during the 1 year and 3 months follow-up after the surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid region",
+      "findings": "A 3.8-cm well-defined hypoechoic nodule with branching blood-flow signal.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography revealed a 3.8 cm well-defined hypoechoic nodule at the left thyroid region with abundant blood flow signal."
+      }
+    },
+    {
+      "modality": "Cervical enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and isthmus",
+      "findings": "Tumors were present in the left lobe and isthmus of the thyroid; malignant lesions were suspected.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Cervical enhanced computed tomography (CT) confirmed tumors in the left lobe and isthmus of thyroid, and thus malignant lesions were suspected."
+      }
+    },
+    {
+      "modality": "Emission CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and remainder of examined region",
+      "findings": "No other nodules were found.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "No other nodules were found in further Emission CT examination."
+      }
+    },
+    {
+      "modality": "Systemic E-CT examination",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Systemic examination",
+      "findings": "No primary bone lesions were found.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In this case, no primary lesions of bone were found after systemic E-CT examination"
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cytology confirmed a diagnosis of thyroid papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Cytology tests confirmed a diagnosis of thyroid papillary carcinoma."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "A gray-white and gray-red solid nodule measuring 3.5 cm was identified. The tumor was relatively well demarcated without a capsule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The tumor was relatively well demarcated without a capsule. Under macroscopic examination, the tumor exhibited 3 different morphological regions. Figure 1. The tumor showing solid mass with gray-white and gray-red in color and 3.5 cm in diameter."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Three morphological regions were identified: a solid nodule with scattered osteoclast giant cell-like multinucleated cells and polygonal thyroid carcinoma cells; a region with monocyte-like cells and scattered osteoclast giant cell-like multinucleated cells resembling a giant cell tumor of bone; and an infiltrative region with lumens and nests of cells in sclerotic stroma infiltrated by eosinophils, small lymphocytes, and plasma cells. The lumens contained colloid-like material and mucin. The nuclei showed mild to moderate pleomorphism and small nucleoli.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "There were multiple nodules which consisted of monocyte-like cells and scattered osteoclast giant cell-like multinucleated cells, resembling giant cell tumor of bone (Fig. 2A). Obviously nuclei and mitotic figures were easily seen in the monocyte-like cells (Fig. 2B). Typical papillary thyroid carcinoma (PTC) was seen at the inner edge of the nodule and outside the nodule (Fig. 2A). Outside the above tumor area, another morphological area was found, which accounted for about 30% of the total lesion. This lesion in this area displayed an infiltrative pattern and composed of lumens and nests of cells lying in a sclerotic stroma infiltrated by eosinophils, small lymphocytes and plasma cells (Fig. 2C). The lumens contained colloid-like material and mucin (Fig. 2D). The nuclei exhibited mild to moderate nuclear pleomorphism and small nucleoli."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor showed a solid nodule with scattered osteoclast giant cell-like multinucleated cells and papillary thyroid carcinoma cells.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Morphologic features of thyroid mass on hematoxylin-eosin stain. (A) The tumor shows solid nodule with scatter osteoclast giant cell-like multinucleated cells and papillary thyroid carcinoma cells on the left (original magnification ×100)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor was composed of monocyte-like cells with mitosis and scattered osteoclast giant cell-like cells.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. (B) The tumor is composed of monocyte-like cells with mitosis and scatter osteoclast giant cell-like cells (original magnification ×400)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Another tumor area showed lumens and nests with mixed inflammatory cell infiltration in a sclerotic stroma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. (C) Another area of the tumor shows lumens and nests with mixed inflammatory cell infiltration in a sclerotic stroma (original magnification ×200)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor showed much secretion in the lumens and eosinophils.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. (D) The tumors show much secretion in the lumens and eosinophils (original magnification ×200)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Alcian Blue staining",
+      "examination_category": "Pathology",
+      "findings": "Positive staining for mucous secretion in the lumens.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. Sclerosing mucoepidermoid carcinoma with eosinophilia stained with Alcian Blue staining (original magnification ×400) shows positive staining for the mucus secretion in the lumens."
+      }
+    },
+    {
+      "marker": "p63",
+      "examination_category": "Pathology",
+      "result": "Monocyte-like cells were diffusely positive; the outer layer cells of the sclerosing mucoepidermoid carcinoma with eosinophilia were positive.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical examination confirmed that monocyte-like cells were diffuse, with abundant expression of p63 and SATB2... The outer layer cells expressed p63, p40 and CK5/6."
+      }
+    },
+    {
+      "marker": "SATB2",
+      "examination_category": "Pathology",
+      "result": "Monocyte-like cells showed abundant expression.",
+      "src": {
+        "page": 3,
+        "quote": "monocyte-like cells were diffuse, with abundant expression of p63 and SATB2"
+      }
+    },
+    {
+      "marker": "CD163",
+      "examination_category": "Pathology",
+      "result": "Monocyte-like cells were negative; osteoclast giant cell-like multinucleated cells were positive.",
+      "src": {
+        "page": 3,
+        "quote": "but were negative for CD163... The osteoclast giant cell-like multinucleated cells only expressed CD163"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative in monocyte-like cells and the sclerosing mucoepidermoid carcinoma with eosinophilia component; positive in papillary thyroid carcinoma cells.",
+      "src": {
+        "page": 3,
+        "quote": "but were negative for CD163, TTF-1, thyroglobulin (TG), AEl/AE3, cytokeratin (CK) 8, EMA and H3.3 G34W. The neoplastic cells of PTC expressed AE1/AE3, TTF-1, and PAX-8."
+      }
+    },
+    {
+      "marker": "Thyroglobulin (TG)",
+      "examination_category": "Pathology",
+      "result": "Negative in monocyte-like cells and persistently negative in the sclerosing mucoepidermoid carcinoma with eosinophilia component.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical examination confirmed that monocyte-like cells were diffuse, with abundant expression of p63 and SATB2 but were negative for CD163, TTF-1, thyroglobulin (TG), AEl/AE3, cytokeratin (CK) 8, EMA and H3.3 G34W... TG was persistently negative."
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Negative in monocyte-like cells; positive in papillary thyroid carcinoma cells.",
+      "src": {
+        "page": 3,
+        "quote": "but were negative for CD163, TTF-1, thyroglobulin (TG), AEl/AE3... The neoplastic cells of PTC expressed AE1/AE3"
+      }
+    },
+    {
+      "marker": "Cytokeratin 8 (CK8)",
+      "examination_category": "Pathology",
+      "result": "Negative in monocyte-like cells; the inner layer cells of the sclerosing mucoepidermoid carcinoma with eosinophilia component were positive.",
+      "src": {
+        "page": 3,
+        "quote": "but were negative for CD163, TTF-1, thyroglobulin (TG), AEl/AE3, cytokeratin (CK) 8... Immunostaining of CK7, CK8, p63, p40, and CK5/6 revealed a double-layer structure of the lumens and nests, that is, the inner layer cells expressed CK7 and CK8"
+      }
+    },
+    {
+      "marker": "EMA",
+      "examination_category": "Pathology",
+      "result": "Negative in monocyte-like cells.",
+      "src": {
+        "page": 3,
+        "quote": "but were negative for CD163, TTF-1, thyroglobulin (TG), AEl/AE3, cytokeratin (CK) 8, EMA and H3.3 G34W."
+      }
+    },
+    {
+      "marker": "H3.3 G34W",
+      "examination_category": "Pathology",
+      "result": "Negative in monocyte-like cells and the giant cell tumor-like component.",
+      "src": {
+        "page": 3,
+        "quote": "but were negative for CD163, TTF-1, thyroglobulin (TG), AEl/AE3, cytokeratin (CK) 8, EMA and H3.3 G34W. The specific H3.3 G34W mutant antibody in this case was negative"
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "Positive in papillary thyroid carcinoma cells and the third component; negative for TTF-1 in the third component.",
+      "src": {
+        "page": 3,
+        "quote": "The neoplastic cells of PTC expressed AE1/AE3, TTF-1, and PAX-8. The neoplastic cells of the third component were positive for PAX8 and negative for TTF-1."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive in the inner layer cells of the lumens and nests.",
+      "src": {
+        "page": 3,
+        "quote": "the inner layer cells expressed CK7 and CK8"
+      }
+    },
+    {
+      "marker": "p40",
+      "examination_category": "Pathology",
+      "result": "Positive in the outer layer cells of the lumens and nests.",
+      "src": {
+        "page": 3,
+        "quote": "the outer cells expressed p63, p40 and CK5/6."
+      }
+    },
+    {
+      "marker": "CK5/6",
+      "examination_category": "Pathology",
+      "result": "Positive in the outer layer cells of the lumens and nests.",
+      "src": {
+        "page": 3,
+        "quote": "the outer cells expressed p63, p40 and CK5/6."
+      }
+    },
+    {
+      "marker": "H3.3 G34W immunostaining",
+      "examination_category": "Pathology",
+      "result": "The giant cell tumor-like component was negative.",
+      "src": {
+        "page": 3,
+        "quote": "The specific H3.3 G34W mutant antibody in this case was negative, and was different from that of giant cell tumor of bone."
+      }
+    },
+    {
+      "test": "ARMS PCR for BRAF mutation",
+      "examination_category": "Other",
+      "result": "Both the papillary thyroid carcinoma component and the component resembling giant cell tumor of bone had a BRAF mutation; the third component did not.",
+      "src": {
+        "page": 3,
+        "quote": "ARMS PCR confirmed that both PTC and the component resembling giant cell tumor of bone had BRAF mutation, but not the third component."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation analysis",
+      "examination_category": "Other",
+      "result": "Both the ATC and PTC components had a BRAF V600E mutation.",
+      "src": {
+        "page": 4,
+        "quote": "In the current case, both ATC and PTC components had BRAF V600E mutation"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Radical thyroidectomy for thyroid carcinoma",
+      "dose_or_extent": "Radical thyroidectomy",
+      "sessions": "1",
+      "rationale": "The patient underwent radical surgery for thyroid cancer.",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent radical surgery for thyroid cancer."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative complications",
+        "result": "No complications were observed.",
+        "src": {
+          "page": 1,
+          "quote": "No complications, local recurrence or metastases were observed during a 1 year and 3 months follow-up after surgery."
+        }
+      },
+      {
+        "assessment": "Local recurrence",
+        "result": "No local recurrence was observed during 1 year and 3 months of follow-up after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "There was no evidence of local recurrence or metastases during the 1 year and 3 months follow-up after the surgery."
+        }
+      },
+      {
+        "assessment": "Metastases",
+        "result": "No metastases were observed during 1 year and 3 months of follow-up after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "There was no evidence of local recurrence or metastases during the 1 year and 3 months follow-up after the surgery."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year and 3 months",
+      "src": {
+        "page": 3,
+        "quote": "during the 1 year and 3 months follow-up after the surgery"
+      }
+    },
+    "adverse_events": {
+      "value": "No complications were observed.",
+      "src": {
+        "page": 1,
+        "quote": "No complications, local recurrence or metastases were observed during a 1 year and 3 months follow-up after surgery."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

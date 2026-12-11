@@ -1,0 +1,418 @@
+{
+  "case_id": "151",
+  "metadata": {
+    "subtype": "FTC,PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 43,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2021",
+      "phase": "pre-treatment",
+      "event": "The patient noticed swelling at the right side of the neck.",
+      "src": {
+        "page": 2,
+        "quote": "In 2021, she noticed a swelling at the right side of the neck."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound and fine-needle aspiration cytology were performed, indicating right-sided papillary thyroid carcinoma with lateral lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound revealed a 2.9 x 2.3 x 2.1 cm nodule in the right thyroid lobe as well as an enlarged right-sided lymph node in region IV. The subsequent fine-needle aspiration cytology (FNAC) examination of the primary lesion showed epithelial cells with nuclear grooves and pseudo-inclusions, consistent with PTC... FNAC from the lateral lymph node displayed epithelial cells with nuclear grooves and pseudo-inclusions, positive for TTF-1, consistent with metastatic PTC."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "The patient underwent total thyroidectomy, central node resection, and right-sided region II-IV modified neck dissection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was planned for a total thyroidectomy with central node resection (region VI) along with a right-sided region II-IV modified neck dissection."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative histopathological examination",
+      "phase": "post-treatment",
+      "event": "Histopathology confirmed multifocal tall cell variant papillary thyroid carcinoma and minimally invasive follicular thyroid carcinoma, with separate papillary and follicular-patterned lymph node metastases.",
+      "src": {
+        "page": 4,
+        "quote": "The final histopathology report was signed out as multifocal TCV-PTC, largest focus 30 mm with a synchronous 12 mm miFTC in the ipsilateral lobe, both with lateral lymph node metastases."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative molecular investigation",
+      "phase": "post-treatment",
+      "event": "Targeted next-generation sequencing was performed on representative paraffin blocks to determine the nature of the 15 mm lateral lymph node focus and its relation to the minimally invasive follicular thyroid carcinoma; a p.Q61R missense NRAS mutation was identified in both.",
+      "src": {
+        "page": 3,
+        "quote": "To determine the nature of this 15 mm focus and its relation to the miFTC from a molecular standpoint, we extracted DNA from representative paraffin blocks and performed a targeted next-generation sequencing (NGS) analysis using the Oncomine Childhood Cancer Research Assay... The NGS analysis pinpointed a p.Q61R missense NRAS mutation in both the primary miFTC as well as the lateral lymph node deposit."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient was discussed at a postoperative multidisciplinary conference, where radioactive iodine treatment was recommended.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was subsequently discussed at a postoperative multidisciplinary conference. According to the Swedish national guidelines for thyroid cancer, the patient should have been offered 3.7 GBq radioactive iodine (RAI) as an ablation dose, due to the N1b status. However, the conference suggested the patient to receive 5.4 GBq RAI"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Following radioactive iodine treatment",
+      "phase": "post-treatment",
+      "event": "The patient underwent radioactive iodine treatment; a subsequent whole-body scan was negative.",
+      "src": {
+        "page": 4,
+        "quote": "Following RAI, an ensuing whole-body scan was negative"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Current follow-up",
+      "phase": "post-treatment",
+      "event": "The patient was prescribed levothyroxine and was alive and well under endocrinological monitoring.",
+      "src": {
+        "page": 4,
+        "quote": "The patient is currently prescribed 125 μg levothyroxine daily... The patient is currently alive and well, although monitored by our endocrinologists."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and right lateral neck, region IV",
+      "findings": "A 2.9 x 2.3 x 2.1 cm nodule in the right thyroid lobe and an enlarged right-sided lymph node in region IV.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound revealed a 2.9 x 2.3 x 2.1 cm nodule in the right thyroid lobe as well as an enlarged right-sided lymph node in region IV."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Right-sided cervical lymph node",
+      "findings": "Remaining right-sided lymph node enlargement was visualized.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The patient was post-operatively investigated for a remaining right-sided lymph node enlargement visualized via ultrasound investigation"
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the primary right thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Epithelial cells with nuclear grooves and pseudo-inclusions, consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The subsequent fine-needle aspiration cytology (FNAC) examination of the primary lesion showed epithelial cells with nuclear grooves and pseudo-inclusions, consistent with PTC"
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the right lateral lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Epithelial cells with nuclear grooves and pseudo-inclusions, positive for TTF-1, consistent with metastatic papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "FNAC from the lateral lymph node displayed epithelial cells with nuclear grooves and pseudo-inclusions, positive for TTF-1, consistent with metastatic PTC."
+      }
+    },
+    {
+      "specimen": "Postoperative cytological investigation of the remaining right-sided lymph node enlargement",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Negative.",
+      "src": {
+        "page": 4,
+        "quote": "the ensuing cytological investigation was negative."
+      }
+    },
+    {
+      "specimen": "Right thyroid gland",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Right-sided multifocal tumor with predominantly papillary growth; largest focus 30 mm. Most tumor cells had eosinophilic cytoplasm, cells approximately three times taller than wide, enlarged nuclei, nuclear grooves, and pseudo-inclusions. No vascular invasion or extrathyroidal extension was noted.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histological examination of the thyroid gland revealed a right-sided, multifocal tumor with predominant papillary growth, with the largest focus measuring 30 mm... No vascular invasion or extrathyroidal extension was noted."
+      }
+    },
+    {
+      "specimen": "Ipsilateral thyroid lobe follicular tumor",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "12 mm follicular tumor with areas of capsular invasion, diagnosed as minimally invasive follicular thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a 12 mm follicular tumor was observed in the ipsilateral lobe containing areas with capsular invasion, and the lesion was diagnosed as a minimally invasive FTC (miFTC)."
+      }
+    },
+    {
+      "specimen": "Central compartment lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Thirteen lymph nodes were identified; two contained metastatic papillary thyroid carcinoma foci. The largest metastatic deposit measured 4 mm and no extranodal extension was noted. Less than 5% of cells expressed thyroglobulin.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In the central compartment, 13 lymph nodes were identified, two of them containing metastatic PTC foci. The largest metastatic deposit measured 4 mm, and no extranodal extension was noted. Less than 5% of the cells expressed thyroglobulin."
+      }
+    },
+    {
+      "specimen": "Lateral compartment lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Twelve lymph nodes were found; one contained a 1 mm metastatic papillary thyroid carcinoma focus. In a separate lymph node, a 15 mm area of microfollicular-patterned cells with central colloid was observed, with no extranodal extension.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In the lateral compartment, 12 lymph nodes were found, of which one displayed a metastatic PTC focus measuring 1 mm. In a separate lymph node, a 15 mm area with micro-follicular patterned cells with central colloid was observed... No extranodal extension was observed."
+      }
+    },
+    {
+      "specimen": "15 mm lateral lymph node deposit",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicular-patterned cells with central colloid; small, round nuclei with enlarged nucleoli; no papillary thyroid carcinoma-associated nuclear changes. The deposit was diagnosed as a lateral lymph node metastasis of follicular thyroid carcinoma after molecular analysis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The nuclei were small, round and showed evident nucleoli, but lacked PTC associated nuclear changes... the final diagnosis was a 15 mm lateral lymph node metastasis of FTC."
+      }
+    },
+    {
+      "specimen": "Right thyroid gland follicular hyperplastic nodule",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "A 6 mm follicular hyperplastic nodule was present.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Moreover, a 6 mm follicular hyperplastic nodule was seen"
+      }
+    },
+    {
+      "specimen": "Right thyroid gland NIFTP",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "A 3 mm non-invasive follicular thyroid neoplasm with papillary-like nuclear features (NIFTP) was present.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "as well as a 3 mm non-invasive follicular thyroid neoplasm with papillary-like nuclear features (NIFTP) (data not shown)."
+      }
+    },
+    {
+      "marker": "BRAF V600E mutation-specific antibody (BRAF1)",
+      "examination_category": "Pathology",
+      "result": "Positive in the papillary thyroid carcinoma; negative in the minimally invasive follicular thyroid carcinoma and the 15 mm lateral lymph node deposit.",
+      "src": {
+        "page": 2,
+        "quote": "The tumor was positive for the V600 mutation-specific BRAF antibody (BRAF1)... the lesion was negative for BRAF1"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Approximately 50% of tumor cells in the papillary tumor showed thyroglobulin immunoreactivity; less than 5% of cells in the central metastatic deposits expressed thyroglobulin; thyroglobulin immunoreactivity was widespread in the 15 mm lateral lymph node deposit.",
+      "src": {
+        "page": 2,
+        "quote": "Approximately 50% of tumor cells showed thyroglobulin immunoreactivity"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Proliferation index 5.6% in the papillary tumor; 3% in the minimally invasive follicular thyroid carcinoma; less than 1% in the 15 mm lateral lymph node deposit.",
+      "src": {
+        "page": 2,
+        "quote": "the Ki-67 index was 5.6%... The Ki-67 index was 3%"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in the preoperative lateral lymph node fine-needle aspiration specimen.",
+      "src": {
+        "page": 2,
+        "quote": "FNAC from the lateral lymph node displayed epithelial cells with nuclear grooves and pseudo-inclusions, positive for TTF-1"
+      }
+    },
+    {
+      "test": "Targeted next-generation sequencing using the Oncomine Childhood Cancer Research Assay",
+      "examination_category": "Other",
+      "result": "A p.Q61R missense NRAS mutation was identified in both the primary minimally invasive follicular thyroid carcinoma and the lateral lymph node deposit.",
+      "src": {
+        "page": 3,
+        "quote": "The NGS analysis pinpointed a p.Q61R missense NRAS mutation in both the primary miFTC as well as the lateral lymph node deposit"
+      }
+    },
+    {
+      "test": "Digital droplet PCR for TERT promoter mutations",
+      "examination_category": "Other",
+      "result": "Wildtype at both C228 and C250.",
+      "src": {
+        "page": 4,
+        "quote": "the miFTC was wildtype at both position C228 and C250 of the TERT promoter."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin, unstimulated",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.2",
+      "unit": "µg/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "both unstimulated and TSH-stimulated measurements of serum thyroglobulin were <0.2 μg/L"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin, TSH-stimulated",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.2",
+      "unit": "µg/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "both unstimulated and TSH-stimulated measurements of serum thyroglobulin were <0.2 μg/L"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<20",
+      "unit": "kU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "serum thyroglobulin antibody levels were <20 kU/L"
+      }
+    },
+    {
+      "test": "Serum thyroxine (T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 25,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "serum T4 levels at 25 pmol/L (ref: 12–22 pmol/L)"
+      }
+    },
+    {
+      "test": "Serum triiodothyronine (T3)",
+      "examination_category": "Laboratory Testing",
+      "value": 5.8,
+      "unit": "pmol/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "T3 at 5.8 pmol/L (3.1–6.8 pmol/L)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.2,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH at 0.2 mU/L (ref: 0.3–4.2 mU/L)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central node resection and right-sided region II-IV modified neck dissection.",
+      "dose_or_extent": "Total thyroidectomy; central compartment region VI resection; right-sided region II-IV modified neck dissection",
+      "sessions": "1",
+      "rationale": "Planned management for the preoperative diagnosis of right-sided papillary thyroid carcinoma with ipsilateral lateral lymph node metastases.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was planned for a total thyroidectomy with central node resection (region VI) along with a right-sided region II-IV modified neck dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine treatment",
+      "detail": "Radioactive iodine ablation treatment was administered after postoperative multidisciplinary discussion.",
+      "dose_or_extent": "The Swedish national guidelines indicated 3.7 GBq; the multidisciplinary conference suggested 5.4 GBq.",
+      "sessions": "not reported",
+      "rationale": "Recommended because of N1b status and the ability of both thyroid cancer components to metastasize; the authors state that the BRAF-mutated tall cell PTC further supported radioactive iodine treatment.",
+      "src": {
+        "page": 4,
+        "quote": "According to the Swedish national guidelines for thyroid cancer, the patient should have been offered 3.7 GBq radioactive iodine (RAI) as an ablation dose, due to the N1b status. However, the conference suggested the patient to receive 5.4 GBq RAI... the fact that both thyroid cancer components had shown ability to metastasize... the BRAF mutated tall cell variant... further supporting the administration of RAI"
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine prescribed daily.",
+      "dose_or_extent": "125 μg daily",
+      "sessions": "daily",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "The patient is currently prescribed 125 μg levothyroxine daily"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-radioactive iodine whole-body scan",
+        "result": "Negative.",
+        "src": {
+          "page": 4,
+          "quote": "Following RAI, an ensuing whole-body scan was negative"
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin and thyroglobulin antibody monitoring",
+        "result": "Unstimulated and TSH-stimulated serum thyroglobulin were <0.2 μg/L; serum thyroglobulin antibody was <20 kU/L.",
+        "src": {
+          "page": 4,
+          "quote": "both unstimulated and TSH-stimulated measurements of serum thyroglobulin were <0.2 μg/L; and serum thyroglobulin antibody levels were <20 kU/L"
+        }
+      },
+      {
+        "assessment": "Clinical status",
+        "result": "Alive and well under endocrinological monitoring.",
+        "src": {
+          "page": 4,
+          "quote": "The patient is currently alive and well, although monitored by our endocrinologists."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

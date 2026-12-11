@@ -1,0 +1,361 @@
+{
+  "case_id": "119",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "Chinese",
+    "age": "34 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Thyroid nodules and an enlarged right level VI cervical lymph node were detected by neck ultrasonography during physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "Neck ultrasonography revealed a 33.4 mm × 14.5 mm × 21.2 mm solid mass in the middle-upper right lobe of the thyroid gland and an enlarged right cervical lymph node (12 × 6 mm) in level VI."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Blood thyroid function tests showed a significant increase in thyroglobulin, a decrease in calcitonin, normal thyroid-stimulating hormone, free thyroxine, and free triiodothyronine levels; FNAC suggested papillary thyroid carcinoma with Hashimoto's thyroiditis and BRAF V600E mutation.",
+      "src": {
+        "page": 2,
+        "quote": "Blood thyroid function tests showed a significant increase in thyroglobulin, a decrease in calcitonin, normal thyroid stimulating hormone, free thyroxine, and free triiodothyronine levels. The FNAC suggested PTC with Hashimoto’s thyroiditis and BRAF V600E mutation."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Definitive surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and lymph node dissection were performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy and lymph node dissection of the right lobe."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative pathological examination",
+      "phase": "post-treatment",
+      "event": "Histopathological examination demonstrated concurrent Langerhans cell histiocytosis and classical papillary thyroid carcinoma in the thyroid, with Langerhans cell histiocytosis involving a cervical lymph node.",
+      "src": {
+        "page": 1,
+        "quote": "Histopathological examination suggests that LCH was concurrent with classical PTC, accompanied by LCH cervical lymph node metastasis."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Three-month follow-up",
+      "phase": "post-treatment",
+      "event": "The patient was reported as disease-free at 3 months after surgery.",
+      "src": {
+        "page": 6,
+        "quote": "Current patient ... Follow up (months): DF (3)"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Middle and upper pole of the right thyroid lobe",
+      "findings": "Solid mass measuring 33.4 mm × 14.5 mm × 21.2 mm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1. Cervical B-ultrasound. (A) Solid mass in the middle and upper pole of the right lobe of the thyroid gland, 33.4 × 14.5 × 21.2 mm (red circle)."
+      }
+    },
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right level VI cervical lymph node",
+      "findings": "Enlarged right cervical lymph node measuring up to 12 × 6 mm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1. Cervical B-ultrasound. ... (B) The right cervical lymph node showed enlargement, up to 12 × 6 mm (blue circle)."
+      }
+    },
+    {
+      "modality": "Chest CT",
+      "examination_category": "CT",
+      "phase": "not reported",
+      "site": "Both lungs",
+      "findings": "Sporadic subpleural nodules in both lungs.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The current patient’s chest CT showed sporadic subpleural nodules in both lungs, which might suggest LCH involving the lungs."
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suggested papillary thyroid carcinoma with Hashimoto’s thyroiditis and BRAF V600E mutation.",
+      "src": {
+        "page": 2,
+        "quote": "The FNAC suggested PTC with Hashimoto’s thyroiditis and BRAF V600E mutation."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathological examination with hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Gross examination revealed a hard and poorly circumscribed nodule measuring 35 × 30 × 9 mm in the middle-upper right lobe of the thyroid gland. Two regions of the thyroid lesion showed Langerhans cell histiocytosis and papillary thyroid carcinoma. The papillary thyroid carcinoma consisted of slender, branched papillary structures and scattered gravel bodies. Langerhans cells had abundant pink cytoplasm, mildly eosinophilic and pale cytoplasm, large irregular nuclei, slight atypia, and vacuolated or coffee-bean appearance. The remaining thyroid tissue showed Hashimoto’s thyroiditis with lymphoid follicle formation and atrophic changes in thyroid follicles.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A gross examination of the thyroid revealed a hard and poorly circumscribed nodule (35 × 30 × 9 mm) in the middle-upper right lobe of the thyroid gland. In the low-power HE section, two regions of the thyroid lesions showed LCH and PTC."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "method": "Histopathological examination with hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Langerhans cell histiocytosis was identified in the subcapsular sinus; the cells had abundant eosinophilic cytoplasm, large irregular nuclei, slight atypia, diverse morphology, vacuolated or coffee-bean-like appearance, and scattered eosinophils. No papillary thyroid carcinoma metastasis was found in the lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The LCH metastasis was identified in the subcapsular sinus of the lymph node ... No PTC metastasis was found in the lymph nodes."
+      }
+    },
+    {
+      "marker": "CD1a",
+      "examination_category": "Pathology",
+      "result": "Positive in Langerhans cells",
+      "src": {
+        "page": 2,
+        "quote": "IHC examination determined that Langerin + LCH cells were present in the papillary stroma of PTC ... CD1a +, langerin +, and S-100 + LCH cells were determined in the LCH region."
+      }
+    },
+    {
+      "marker": "Langerin",
+      "examination_category": "Pathology",
+      "result": "Positive in Langerhans cells",
+      "src": {
+        "page": 2,
+        "quote": "IHC examination determined that Langerin + LCH cells were present in the papillary stroma of PTC ... CD1a +, langerin +, and S-100 + LCH cells were determined in the LCH region."
+      }
+    },
+    {
+      "marker": "S-100",
+      "examination_category": "Pathology",
+      "result": "Positive in Langerhans cells",
+      "src": {
+        "page": 2,
+        "quote": "CD1a +, langerin +, and S-100 + LCH cells were determined in the LCH region."
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive in papillary thyroid carcinoma cells",
+      "src": {
+        "page": 2,
+        "quote": "In PTC section, IHC determined AE1/AE3 +, TTF-1 +, CK19 +, HBME-1 +, Ki67 (10%) +, and CD56- PTC cells."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in papillary thyroid carcinoma cells",
+      "src": {
+        "page": 2,
+        "quote": "In PTC section, IHC determined AE1/AE3 +, TTF-1 +, CK19 +, HBME-1 +, Ki67 (10%) +, and CD56- PTC cells."
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive in papillary thyroid carcinoma cells",
+      "src": {
+        "page": 2,
+        "quote": "In PTC section, IHC determined AE1/AE3 +, TTF-1 +, CK19 +, HBME-1 +, Ki67 (10%) +, and CD56- PTC cells."
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Positive in papillary thyroid carcinoma cells",
+      "src": {
+        "page": 2,
+        "quote": "In PTC section, IHC determined AE1/AE3 +, TTF-1 +, CK19 +, HBME-1 +, Ki67 (10%) +, and CD56- PTC cells."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "10% positive in papillary thyroid carcinoma cells",
+      "src": {
+        "page": 2,
+        "quote": "In PTC section, IHC determined AE1/AE3 +, TTF-1 +, CK19 +, HBME-1 +, Ki67 (10%) +, and CD56- PTC cells."
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Negative in papillary thyroid carcinoma cells",
+      "src": {
+        "page": 2,
+        "quote": "In PTC section, IHC determined AE1/AE3 +, TTF-1 +, CK19 +, HBME-1 +, Ki67 (10%) +, and CD56- PTC cells."
+      }
+    },
+    {
+      "marker": "Cyclin D1",
+      "examination_category": "Pathology",
+      "result": "Positive in Langerhans cell histiocytosis",
+      "src": {
+        "page": 2,
+        "quote": "The expression of cyclin D1 and p53 helps to exclude reactive hyperplasia Langerhans cells, which was more supportive of LCH."
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Scattered positive staining in Langerhans cell histiocytosis",
+      "src": {
+        "page": 4,
+        "quote": "Cyclin D1 (+) and p53 (scattered +) supported the diagnosis of LCH in this case."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "40% positive in Langerhans cell histiocytosis areas",
+      "src": {
+        "page": 2,
+        "quote": "LCH areas showed a Ki-67 index of 40%."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation testing",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation detected in the papillary thyroid carcinoma; no BRAF mutation detected in the Langerhans cell histiocytosis region of the lymph nodes.",
+      "src": {
+        "page": 1,
+        "quote": "The patient has thyroid nodules and cervical lymph node enlargement detected by neck ultrasound during physical examination. Fine needle aspiration cytology (FNAC) showed PTC with Hashimoto’s thyroiditis and BRAF V600E mutation after thyroidectomy and lymph node dissection. ... No BRAF, HRAS, and TERT promoter mutations were detected in LCH metastatic lesions."
+      }
+    },
+    {
+      "test": "PCR molecular testing of the Langerhans cell histiocytosis region",
+      "examination_category": "Other",
+      "result": "No BRAF, TERT (C228T/C250T) promoter, or HRAS mutations detected.",
+      "src": {
+        "page": 2,
+        "quote": "We performed PCR molecular testing for the LCH region in the lymph nodes, which did not detect BRAF, TERT (C228T/C250T) promoter, or HRAS mutations."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "increased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood thyroid function tests showed a significant increase in thyroglobulin"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "decreased",
+      "unit": "not reported",
+      "interpretation": "decreased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "a decrease in calcitonin"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "normal thyroid stimulating hormone"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine levels"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and right-sided lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy with right lobe lymph node dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total thyroidectomy and lymph node dissection of the right lobe."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease status at 3 months after surgery",
+        "result": "Disease-free",
+        "src": {
+          "page": 6,
+          "quote": "Current patient ... Follow up (months): DF (3)"
+        }
+      },
+      {
+        "assessment": "Clinical condition at report",
+        "result": "Stable clinical condition",
+        "src": {
+          "page": 1,
+          "quote": "The patient is in stable clinical condition currently."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months",
+      "src": {
+        "page": 6,
+        "quote": "Follow up (months): DF (3)"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

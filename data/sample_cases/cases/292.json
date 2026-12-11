@@ -1,0 +1,441 @@
+{
+  "case_id": "292",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": "58 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-Noncommercial (unported, v3.0) License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 41 years",
+      "phase": "pre-treatment",
+      "event": "Prophylactic total hysterectomy.",
+      "src": {
+        "page": 2,
+        "quote": "prophylactic total hysterectomy (at age 41 years)"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Age 47 years",
+      "phase": "unspecified",
+      "event": "Synchronous thyroid and colorectal malignancies were detected.",
+      "src": {
+        "page": 2,
+        "quote": "Synchronous thyroid and colorectal malignancies were detected at 47 years."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Age 47 years",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy and neck dissection were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy and neck dissection showed a 22×20×18 mm papillary thyroid carcinoma (PTC)"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Age 51 years",
+      "phase": "post-treatment",
+      "event": "Metastatic papillary thyroid carcinoma was detected in locoregional cervical nodes, and modified radical neck dissection was undertaken.",
+      "src": {
+        "page": 2,
+        "quote": "At 51 years, metastatic PTC was detected in locoregional cervical nodes, and modified radical neck dissection was undertaken."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Age 53 years",
+      "phase": "diagnostic assessment",
+      "event": "PET surveillance showed breast fluorodeoxyglucose uptake; biopsy showed ER+/PR−/HER2− breast carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography (PET) surveillance at 53 years showed breast fluorodeoxyglucose (FDG)-uptake. Biopsy showed an ER+/PR−/HER2− breast carcinoma."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Age 53 years",
+      "phase": "post-treatment",
+      "event": "A pT2N1a grade 2 infiltrating ductal carcinoma was excised and followed by adjuvant radiotherapy and tamoxifen.",
+      "src": {
+        "page": 2,
+        "quote": "A pT2N1a grade 2 infiltrating ductal carcinoma was excised and followed by adjuvant radiotherapy and tamoxifen."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Age 56 years",
+      "phase": "diagnostic assessment",
+      "event": "A 2-FDG-avid lytic acromial lesion was identified; biopsy showed poorly differentiated thyroid cancer, and acromial irradiation was undertaken.",
+      "src": {
+        "page": 2,
+        "quote": "At 56 years, a 2-FDG-avid lytic acromial lesion was identified. Biopsy showed poorly differentiated thyroid cancer. Acromial irradiation was undertaken."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After 15 months",
+      "phase": "post-treatment",
+      "event": "Axillary lymph node tumor burden became evident; biopsy confirmed metastatic breast cancer. Exemestane and everolimus were commenced.",
+      "src": {
+        "page": 2,
+        "quote": "After 15 months, axillary lymph node tumor burden was evident; biopsy confirmed metastatic breast cancer. Consequently, exemestane and everolimus were commenced"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Age 57 years",
+      "phase": "diagnostic assessment",
+      "event": "A bone scan demonstrated metastatic bone disease with increased tracer uptake in the sternum, right fifth and sixth ribs, left scapula, right anterior superior iliac spine, and intertrochanteric region of proximal left femur.",
+      "src": {
+        "page": 2,
+        "quote": "A bone scan performed at 57 years demonstrated metastatic bone disease with increased tracer uptake in the sternum, right 5th and 6th ribs, left scapula, right anterior superior iliac spine and intertrochanteric region of proximal left femur."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Unspecified",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine treatment was administered; sorafenib was commenced after the reported radioactive iodine dose.",
+      "src": {
+        "page": 3,
+        "quote": "As some of the metastatic burden was thyroid cancer related, 5.6 GBq I131 was administered; the unstimulated thyroglobulin level after 4 weeks was 221 µg/L (Figure 1A). The tyrosine kinase inhibitor sorafenib was then commenced."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "3 months after sorafenib commencement",
+      "phase": "post-treatment",
+      "event": "The patient died from disseminated leptomeningeal metastases.",
+      "src": {
+        "page": 3,
+        "quote": "The patient died after 3 months from disseminated leptomeningeal metastases."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Positron emission tomography (PET)",
+      "examination_category": "PET",
+      "phase": "diagnostic assessment",
+      "site": "Breast",
+      "findings": "Fluorodeoxyglucose uptake in the breast.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography (PET) surveillance at 53 years showed breast fluorodeoxyglucose (FDG)-uptake."
+      }
+    },
+    {
+      "modality": "Bone scan",
+      "examination_category": "Bone scan",
+      "phase": "diagnostic assessment",
+      "site": "Bone",
+      "findings": "Metastatic bone disease with increased tracer uptake in the sternum, right fifth and sixth ribs, left scapula, right anterior superior iliac spine, and intertrochanteric region of proximal left femur.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A bone scan performed at 57 years demonstrated metastatic bone disease with increased tracer uptake in the sternum, right 5th and 6th ribs, left scapula, right anterior superior iliac spine and intertrochanteric region of proximal left femur."
+      }
+    },
+    {
+      "modality": "2-FDG imaging",
+      "examination_category": "PET",
+      "phase": "diagnostic assessment",
+      "site": "Acromion",
+      "findings": "Lytic acromial lesion with 2-FDG avidity.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At 56 years, a 2-FDG-avid lytic acromial lesion was identified."
+      }
+    },
+    {
+      "modality": "I131 scan",
+      "examination_category": "Nuclear medicine",
+      "phase": "diagnostic assessment",
+      "site": "Thyroid cancer disease",
+      "findings": "Two initial scans showed tracer uptake and four subsequent scans showed no tracer uptake.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "radioactive iodine therapy doses (RAI, 5.5 GBq each dose), I131 scan intervals and results (+ indicating tracer uptake and N no tracer uptake)"
+      }
+    },
+    {
+      "specimen": "Thyroid and neck dissection specimens",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "22×20×18 mm papillary thyroid carcinoma with lymphovascular and striated muscle invasion and 2/2 lymph node metastases; reported as pT2N1aMx.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy and neck dissection showed a 22×20×18 mm papillary thyroid carcinoma (PTC) with lymphovascular and striated muscle invasion and 2/2 lymph node metastases (pT2N1aMx)."
+      }
+    },
+    {
+      "specimen": "Cecal carcinoma",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Cecal carcinoma, pT3pN0, measuring 55×60×40 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The cecal carcinoma (pT3pN0, 55×60×40 mm) showed absent expression of MSH2 and MSH6 protein in immunohistochemistry"
+      }
+    },
+    {
+      "specimen": "Breast lesion",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Grade 2 infiltrating ductal carcinoma, pT2N1a.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A pT2N1a grade 2 infiltrating ductal carcinoma was excised"
+      }
+    },
+    {
+      "specimen": "Acromial lesion",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Poorly differentiated thyroid cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At 56 years, a 2-FDG-avid lytic acromial lesion was identified. Biopsy showed poorly differentiated thyroid cancer."
+      }
+    },
+    {
+      "marker": "MSH2 and MSH6",
+      "examination_category": "Pathology",
+      "result": "Absent expression in the cecal carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The cecal carcinoma (pT3pN0, 55×60×40 mm) showed absent expression of MSH2 and MSH6 protein in immunohistochemistry"
+      }
+    },
+    {
+      "marker": "MSH2 and MSH6",
+      "examination_category": "Pathology",
+      "result": "Normal expression in the primary papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry on the primary PTC showed normal MSH2 and MSH6 gene expression."
+      }
+    },
+    {
+      "marker": "ER, PR, HER2",
+      "examination_category": "Pathology",
+      "result": "ER positive, PR negative, HER2 negative breast carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Biopsy showed an ER+/PR−/HER2− breast carcinoma."
+      }
+    },
+    {
+      "test": "DNA analysis and sequencing of MSH2",
+      "examination_category": "Other",
+      "result": "Exon 6 sequence variation c.998G>A in MSH2, detected by semi-automated DNA sequencing and multiplex ligation probe amplification analysis.",
+      "src": {
+        "page": 2,
+        "quote": "DNA analysis found an exon 6 sequence variation (c.998G>A) in MSH2 (as detected by semi-automated DNA sequencing and multiplex ligation probe amplification analysis)."
+      }
+    },
+    {
+      "test": "Retrospective molecular analysis of primary papillary thyroid carcinoma",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation identified.",
+      "src": {
+        "page": 2,
+        "quote": "Retrospective molecular analysis of the primary PTC identified a BRAF V600E mutation."
+      }
+    },
+    {
+      "test": "Unstimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "4,260",
+      "unit": "µg/L",
+      "interpretation": "Elevated; reference range <55 µg/L.",
+      "phase": "15 months after acromial irradiation, before exemestane/everolimus",
+      "src": {
+        "page": 2,
+        "quote": "Contemporaneous unstimulated thyroglobulin levels were 4,260 µg/L (RR <55 µg/L)."
+      }
+    },
+    {
+      "test": "Unstimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "221",
+      "unit": "µg/L",
+      "interpretation": "Level after 4 weeks of radioactive iodine treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the unstimulated thyroglobulin level after 4 weeks was 221 µg/L"
+      }
+    },
+    {
+      "test": "Stimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "Serial values shown in Figure 1A.",
+      "unit": "µg/L",
+      "interpretation": "Serial stimulated thyroglobulin measurements during follow-up.",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "the stimulated and unstimulated thyroglobulin levels are shown in Figure 1A."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and neck dissection.",
+      "dose_or_extent": "Total thyroidectomy and neck dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy and neck dissection showed a 22×20×18 mm papillary thyroid carcinoma (PTC)"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Modified radical neck dissection.",
+      "dose_or_extent": "Modified radical neck dissection",
+      "sessions": "not reported",
+      "rationale": "Metastatic papillary thyroid carcinoma was detected in locoregional cervical nodes.",
+      "src": {
+        "page": 2,
+        "quote": "At 51 years, metastatic PTC was detected in locoregional cervical nodes, and modified radical neck dissection was undertaken."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Initial postoperative radioactive iodine treatments.",
+      "dose_or_extent": "5.5 GBq I131 each dose",
+      "sessions": "2 doses",
+      "rationale": "Postoperative radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "radioactive iodine therapy doses (RAI, 5.5 GBq each dose)"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 administration.",
+      "dose_or_extent": "5.6 GBq I131 administered",
+      "sessions": "not reported",
+      "rationale": "Some of the metastatic burden was considered thyroid cancer related.",
+      "src": {
+        "page": 3,
+        "quote": "As some of the metastatic burden was thyroid cancer related, 5.6 GBq I131 was administered"
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Sorafenib.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Commenced after radioactive iodine treatment.",
+      "src": {
+        "page": 3,
+        "quote": "The tyrosine kinase inhibitor sorafenib was then commenced."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Adjuvant radiotherapy for breast carcinoma.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Following excision of the infiltrating ductal carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A pT2N1a grade 2 infiltrating ductal carcinoma was excised and followed by adjuvant radiotherapy and tamoxifen."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Exemestane and everolimus.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "For progressive hormone-refractory breast cancer; everolimus was also reported to have anti-thyroid cancer activity.",
+      "src": {
+        "page": 2,
+        "quote": "Exemestane and everolimus were commenced, the latter being trialed at the time for progressive hormone-refractory breast cancer and shown to have anti-thyroid cancer activity."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Acromial irradiation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The acromial lesion was biopsy-proven poorly differentiated thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Acromial irradiation was undertaken."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Unstimulated thyroglobulin after radioactive iodine treatment",
+        "result": "221 µg/L after 4 weeks.",
+        "src": {
+          "page": 3,
+          "quote": "the unstimulated thyroglobulin level after 4 weeks was 221 µg/L"
+        }
+      },
+      {
+        "assessment": "Thyroglobulin response during exemestane and everolimus therapy",
+        "result": "Thyroglobulin declined.",
+        "src": {
+          "page": 2,
+          "quote": "Thyroglobulin declined (Figure 1A)."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin after everolimus cessation",
+        "result": "Unstimulated thyroglobulin levels rose.",
+        "src": {
+          "page": 2,
+          "quote": "Unstimulated thyroglobulin levels rose (Figure 1A)."
+        }
+      },
+      {
+        "assessment": "Disease progression",
+        "result": "Progressive widespread metastatic disease was evident.",
+        "src": {
+          "page": 2,
+          "quote": "Progressive widespread metastatic disease was evident"
+        }
+      },
+      {
+        "assessment": "Survival outcome",
+        "result": "The patient died after 3 months from disseminated leptomeningeal metastases.",
+        "src": {
+          "page": 3,
+          "quote": "The patient died after 3 months from disseminated leptomeningeal metastases."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Everolimus-associated complications necessitated dose reduction and cessation.",
+      "src": {
+        "page": 2,
+        "quote": "Everolimus-associated complications necessitated dose reduction and cessation."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

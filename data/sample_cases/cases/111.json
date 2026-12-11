@@ -1,0 +1,229 @@
+{
+  "case_id": "111",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "49 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Three years before hospital presentation",
+      "phase": "pre-treatment",
+      "event": "Progressive gait instability developed and progressively limited ambulation and performance of daily activities.",
+      "src": {
+        "page": 1,
+        "quote": "A 49-year-old woman presented to the hospital complaining of progressive gait instability over three years. This limited the patient's ability to ambulate and perform daily activities."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At hospital presentation",
+      "phase": "pre-treatment",
+      "event": "Neurological examination demonstrated bilateral dysmetria and cerebellar ataxic gait, with bilateral positive Babinski signs.",
+      "src": {
+        "page": 1,
+        "quote": "Finger-to-nose and heel-to-shin test were abnormal, indicative of bilateral dysmetria. The patient had a cerebellar ataxic gait."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "MRI showed cerebellar degeneration and bilateral asymmetrical mesial temporal lobe hyperintensity; serum immunoassay showed high titers of anti-CV2 and anti-Zic4 antibodies.",
+      "src": {
+        "page": 1,
+        "quote": "MRI imaging found significant cerebellum degeneration and bilateral asymmetrical hyperintensity in the mesial temporal lobes (Figure 1B). Immunoassay for onconeural antibodies found high titers of anti-CV2 and anti-Zic4 antibodies."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "CT/PET identified a left thyroid nodule with intense F-18 FDG uptake; ultrasound-guided FNA was performed and scored Bethesda VI.",
+      "src": {
+        "page": 2,
+        "quote": "CT/PET of the neck, chest, and abdomen demonstrated intense hypermetabolic uptake of F-18 FDG in a left thyroid nodule (Figures 2A, 2B). The patient underwent ultrasound-guided fine needle aspiration (FNA) of the nodule. Histopathology revealed malignant cells, suggesting papillary thyroid carcinoma. The FNA specimen had a score of six (VI) on the Bethesda system (Figure 3)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After diagnostic workup",
+      "phase": "post-treatment",
+      "event": "High-dose methylprednisolone was administered without improvement in symptoms; the patient was referred to a specialized oncology center and subsequently did not follow up.",
+      "src": {
+        "page": 3,
+        "quote": "Despite a trial of high-dose methylprednisolone at a dose of 1g/day for 5 days, the patient's symptoms did not improve. The patient was then referred to a specialized oncology center for further treatment, but the patient lost follow-up."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Magnetic resonance imaging (MRI), sagittal T2-weighted",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Cerebellum",
+      "findings": "Significant cerebellar atrophy manifested by volume loss and widening of the CSF space.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Sagittal T2-weighted images MRI (A) shows significant cerebellar atrophy manifested by volume loss and widening of the CSF space (arrow)"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI), axial FLAIR",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Both mesial temporal lobes",
+      "findings": "Bilateral asymmetrical increased signal intensity of both mesial temporal lobes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Axial FLAIR MRI (B) shows bilateral asymmetrical increased signal intensity of both mesial temporal lobes (arrows)."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "A 1.8 cm left thyroid nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 2: CT scan (A)/PET scan (B) at the level of thyroid gland showing 1.8 cm left thyroid nodule (arrows)"
+      }
+    },
+    {
+      "modality": "Positron emission tomography (PET)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Significantly increased F-18 FDG uptake in a left thyroid nodule; CT/PET of the neck, chest, and abdomen demonstrated intense hypermetabolic uptake.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "CT/PET of the neck, chest, and abdomen demonstrated intense hypermetabolic uptake of F-18 FDG in a left thyroid nodule (Figures 2A, 2B)."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule fine-needle aspiration specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Malignant cells suggesting papillary thyroid carcinoma; Bethesda system score VI.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent ultrasound-guided fine needle aspiration (FNA) of the nodule. Histopathology revealed malignant cells, suggesting papillary thyroid carcinoma. The FNA specimen had a score of six (VI) on the Bethesda system (Figure 3)."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Sheets of follicular epithelial cells with large nuclei, nuclear overlapping, and many intranuclear inclusions; these findings are indicative of papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: Histological examination shows sheets of follicular epithelial cells with large nuclei, nuclear overlapping, and many intranuclear inclusions (arrow). These findings are indicative of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "test": "Routine blood tests, including inflammatory markers, thyroid function tests, vitamin E levels, and vitamin B12 levels",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Routine blood tests, including inflammatory markers, thyroid function tests, vitamin E levels, and vitamin B12 levels were normal."
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid (CSF) analysis",
+      "examination_category": "Laboratory Testing",
+      "value": "unremarkable",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Lumbar puncture and analysis of the cerebrospinal fluid (CSF) were unremarkable."
+      }
+    },
+    {
+      "test": "Anti-CV2 antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "high titers",
+      "unit": "not reported",
+      "interpretation": "Onconeural antibody detected",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Immunoassay for onconeural antibodies found high titers of anti-CV2 and anti-Zic4 antibodies."
+      }
+    },
+    {
+      "test": "Anti-Zic4 antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "high titers",
+      "unit": "not reported",
+      "interpretation": "Onconeural antibody detected",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Immunoassay for onconeural antibodies found high titers of anti-CV2 and anti-Zic4 antibodies."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Immunosuppressive therapy",
+      "detail": "High-dose methylprednisolone",
+      "dose_or_extent": "1 g/day for 5 days",
+      "sessions": "5 days",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "Despite a trial of high-dose methylprednisolone at a dose of 1g/day for 5 days, the patient's symptoms did not improve."
+      }
+    },
+    {
+      "type": "Referral",
+      "detail": "Referral to a specialized oncology center for further treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "For further treatment",
+      "src": {
+        "page": 3,
+        "quote": "The patient was then referred to a specialized oncology center for further treatment"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurological symptoms after high-dose methylprednisolone",
+        "result": "Symptoms did not improve.",
+        "src": {
+          "page": 3,
+          "quote": "Despite a trial of high-dose methylprednisolone at a dose of 1g/day for 5 days, the patient's symptoms did not improve."
+        }
+      },
+      {
+        "assessment": "Follow-up after referral",
+        "result": "The patient was lost to follow-up.",
+        "src": {
+          "page": 3,
+          "quote": "The patient was then referred to a specialized oncology center for further treatment, but the patient lost follow-up."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported; the patient was lost to follow-up"
+  }
+}

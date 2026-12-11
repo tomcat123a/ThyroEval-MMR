@@ -1,0 +1,366 @@
+{
+  "case_id": "201",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 60,
+    "sex": "Female",
+    "licence": "CC BY-NC"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2001",
+      "phase": "pre-treatment",
+      "event": "Diagnosis of a small non-functioning neuroendocrine tumor of the pancreatic head and primary hyperparathyroidism due to bilateral parathyroid hyperplasia; subtotal parathyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "This condition had been diagnosed in 2001 after the discovery of a small non-functioning neuroendocrine tumor (NF-NET) of the head of the pancreas, 1.5 cm in diameter, and primary hyperparathyroidism due to bilateral parathyroid hyperplasia. A subtotal parathyroidectomy was performed in the same year."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before October 2018",
+      "phase": "pre-treatment",
+      "event": "Genetic testing revealed a MEN 1 gene mutation; family screening was negative and the syndrome was considered sporadic.",
+      "src": {
+        "page": 2,
+        "quote": "Genetic testing revealed a MEN 1 gene mutation. Family screening with the same DNA test confirmed a sporadic MEN 1 syndrome, as no other family members were affected."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "October 2018",
+      "phase": "pre-treatment",
+      "event": "Admission for recurrent hyperparathyroidism unresponsive to medical therapy.",
+      "src": {
+        "page": 1,
+        "quote": "A 60-year-old Caucasian woman with sporadic MEN 1 syndrome was admitted in October 2018 for recurrent hyperparathyroidism unresponsive to medical therapy."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "October-November 2018",
+      "phase": "pre-treatment",
+      "event": "Neck ultrasonography and technetium-99m sestamibi scintigraphy identified a left inferior parathyroid adenoma; left inferior parathyroidectomy was extended to include the left thyroid lobe.",
+      "src": {
+        "page": 2,
+        "quote": "Neck ultrasonography for relapsing hyperparathyroidism revealed an adenoma in the left inferior parathyroid, confirmed by technetium (99mTc) sestamibi scintigraphy. ... she underwent left inferior parathyroidectomy, extended to include the left thyroid lobe"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "November 2018",
+      "phase": "post-treatment",
+      "event": "Histological examination of the resected specimen identified micro-MTC associated with scant amyloid stroma and a parathyroid adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "Histological examination ... identified showed: micro MTC (0.4 cm in diameter) associated with scant amyloid stroma in the thyroid gland and parathyroid adenoma consisting of clear cells and oxyphilic cells."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "November 2018",
+      "phase": "post-treatment",
+      "event": "Immunohistochemistry showed positive reactions to Chromogranin A and CEA, with slight reactivity for calcitonin and low Ki67 expression; RET testing showed no somatic mutations in exons 10, 11, 13, 14, 15, or 16.",
+      "src": {
+        "page": 2,
+        "quote": "On immunohistochemistry ... the medullary tumor showed positive reactions to Chromogranin A and carcinoembryonic antigen (CEA) and was slightly reactive to Calcitonin; Ki67 expression was low (<5%). ... RET gene study on DNA from the tumor tissue revealed no somatic mutations in exons 10, 11, 13, 14, 15, or 16."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Approximately April 2019",
+      "phase": "post-treatment",
+      "event": "Approximately six months later, total thyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "About 6 months later, in April 2019, the patient underwent total thyroidectomy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "12 months after total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient was asymptomatic and had normal serum calcium, PTH, and calcitonin levels.",
+      "src": {
+        "page": 2,
+        "quote": "With a follow-up of 12 months, the patient is asymptomatic and has normal serum Ca, PTH and calcitonin levels."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left inferior parathyroid",
+      "findings": "Adenoma in the left inferior parathyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Neck ultrasonography for relapsing hyperparathyroidism revealed an adenoma in the left inferior parathyroid"
+      }
+    },
+    {
+      "modality": "Technetium-99m sestamibi scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left inferior parathyroid",
+      "findings": "Confirmed the left inferior parathyroid adenoma; the figure legend describes evidence of left inferior parathyroid tracer uptake.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 MIBI-Technetium subtraction scintigraphy, with evidence of left inferior parathyroid tracer uptake."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, chest and abdomen",
+      "findings": "No abnormalities were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Subsequent computed tomography (CT) of the neck, chest and abdomen identified no abnormalities."
+      }
+    },
+    {
+      "specimen": "Resected left thyroid lobe with parathyroid tissue",
+      "method": "Histological examination of 4 μm paraffin-embedded sections fixed in 10% buffered formalin and stained with hematoxylin and eosin",
+      "examination_category": "Pathology",
+      "findings": "Micro-medullary thyroid carcinoma measuring 0.4 cm in diameter, associated with scant amyloid stroma in the thyroid gland; parathyroid adenoma consisting of clear cells and oxyphilic cells.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histological examination after fixing 4 μm sections from paraffin-embedded blocks in 10% buffered formalin and staining with hematoxylin and eosin identified showed: micro MTC (0.4 cm in diameter) associated with scant amyloid stroma in the thyroid gland and parathyroid adenoma consisting of clear cells and oxyphilic cells."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Focal reactive C-cell hyperplasia of the thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathologist only reported focal reactive C-cell hyperplasia of the thyroid."
+      }
+    },
+    {
+      "marker": "Chromogranin A",
+      "examination_category": "Pathology",
+      "result": "Positive reaction in the medullary tumor.",
+      "src": {
+        "page": 2,
+        "quote": "the medullary tumor showed positive reactions to Chromogranin A"
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Pathology",
+      "result": "Positive reaction in the medullary tumor.",
+      "src": {
+        "page": 2,
+        "quote": "the medullary tumor showed positive reactions to Chromogranin A and carcinoembryonic antigen (CEA)"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Slightly reactive.",
+      "src": {
+        "page": 2,
+        "quote": "and was slightly reactive to Calcitonin"
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "Low expression, less than 5%.",
+      "src": {
+        "page": 2,
+        "quote": "Ki67 expression was low (<5%)"
+      }
+    },
+    {
+      "test": "MEN1 gene testing",
+      "examination_category": "Other",
+      "result": "MEN1 gene mutation identified; family screening with the same DNA test was negative.",
+      "src": {
+        "page": 2,
+        "quote": "Genetic testing revealed a MEN 1 gene mutation. Family screening with the same DNA test confirmed a sporadic MEN 1 syndrome, as no other family members were affected."
+      }
+    },
+    {
+      "test": "RET gene study on tumor tissue",
+      "examination_category": "Other",
+      "result": "No somatic mutations in exons 10, 11, 13, 14, 15, or 16.",
+      "src": {
+        "page": 2,
+        "quote": "RET gene study on DNA from the tumor tissue revealed no somatic mutations in exons 10, 11, 13, 14, 15, or 16."
+      }
+    },
+    {
+      "test": "Loss of heterozygosity analysis of the MEN1 gene locus",
+      "examination_category": "Other",
+      "result": "Not performed.",
+      "src": {
+        "page": 4,
+        "quote": "Unfortunately, no analysis of LOH of the MEN 1 gene locus was conducted"
+      }
+    },
+    {
+      "test": "Parathyroid hormone (PTH)",
+      "examination_category": "Laboratory Testing",
+      "value": 153,
+      "unit": "ng/L",
+      "interpretation": "Above the reported normal range of 4.6–26.8 ng/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed high serum parathyroid hormone (PTH) and calcium (Ca) levels: PTH: 153 ng/L (normal values 4.6–26.8)"
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 2.67,
+      "unit": "mmol/L",
+      "interpretation": "Above the reported normal range of 2.1–2.55 mmol/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Ca: 2.67 mmol/L (normal values 2.1–2.55)"
+      }
+    },
+    {
+      "test": "Intraoperative rapid PTH assay",
+      "examination_category": "Laboratory Testing",
+      "value": "decreased from 119 ng/L to 5 ng/L",
+      "unit": "ng/L",
+      "interpretation": "PTH decreased ten minutes after removal of the mass.",
+      "phase": "intra-operative",
+      "src": {
+        "page": 2,
+        "quote": "Intraoperative rapid assay showed PTH levels dropped from 119 ng/L at the time of inducing anaesthesia to 5 ng/L ten minutes after the removal of the mass."
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal at 12-month follow-up.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "With a follow-up of 12 months, the patient is asymptomatic and has normal serum Ca, PTH and calcitonin levels."
+      }
+    },
+    {
+      "test": "Serum PTH",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal at 12-month follow-up.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "With a follow-up of 12 months, the patient is asymptomatic and has normal serum Ca, PTH and calcitonin levels."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal at 12-month follow-up.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "With a follow-up of 12 months, the patient is asymptomatic and has normal serum Ca, PTH and calcitonin levels."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Parathyroid surgery",
+      "detail": "Subtotal parathyroidectomy for primary hyperparathyroidism due to bilateral parathyroid hyperplasia.",
+      "dose_or_extent": "Subtotal parathyroidectomy",
+      "sessions": "1",
+      "rationale": "Treatment of primary hyperparathyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "A subtotal parathyroidectomy was performed in the same year"
+      }
+    },
+    {
+      "type": "Parathyroidectomy with thyroid resection",
+      "detail": "Left inferior parathyroidectomy extended to include the left thyroid lobe.",
+      "dose_or_extent": "Left inferior parathyroidectomy plus left thyroid lobectomy",
+      "sessions": "1",
+      "rationale": "The extension was performed because of tenacious adhesions resulting from previous cervical surgery.",
+      "src": {
+        "page": 2,
+        "quote": "she underwent left inferior parathyroidectomy, extended to include the left thyroid lobe due to the presence of tenacious adhesions resulting from her previous cervical surgery."
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "About 6 months later, in April 2019, the patient underwent total thyroidectomy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "Uneventful; discharged after three days.",
+        "src": {
+          "page": 2,
+          "quote": "The postoperative course was uneventful, and the patient was discharged after three days."
+        }
+      },
+      {
+        "assessment": "Clinical status at 12-month follow-up",
+        "result": "Asymptomatic.",
+        "src": {
+          "page": 2,
+          "quote": "With a follow-up of 12 months, the patient is asymptomatic"
+        }
+      },
+      {
+        "assessment": "Serum calcium, PTH, and calcitonin at 12-month follow-up",
+        "result": "All were normal.",
+        "src": {
+          "page": 2,
+          "quote": "has normal serum Ca, PTH and calcitonin levels."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months",
+      "src": {
+        "page": 2,
+        "quote": "With a follow-up of 12 months"
+      }
+    },
+    "adverse_events": {
+      "value": "No adverse events reported; the postoperative course was uneventful.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative course was uneventful"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

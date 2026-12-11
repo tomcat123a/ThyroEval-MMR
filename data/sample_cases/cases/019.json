@@ -1,0 +1,675 @@
+{
+  "case_id": "019",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "55 years",
+    "sex": "female",
+    "licence": "Creative Commons Non Commercial CC BY-NC"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "February 2021",
+      "phase": "pre-treatment",
+      "event": "First symptoms: slowly progressing right-sided progressive sensorimotor hemiparesis",
+      "src": {
+        "page": 10,
+        "quote": "February 2021: First symptoms: slowly progressing right-sided progressive sensorimotor hemiparesis"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "March 5, 2021",
+      "phase": "pre-treatment",
+      "event": "Stereotactic brain biopsy was inconclusive",
+      "src": {
+        "page": 10,
+        "quote": "05/03/2021: Stereotactic biopsy: inconclusive"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "March 2021",
+      "phase": "pre-treatment",
+      "event": "Brain MRI showed a left frontoparietal mass-like lesion involving the corpus callosum",
+      "src": {
+        "page": 10,
+        "quote": "Start MRI 03/02/2023: left frontoparietal mass-like lesion with involvement of corpus callosum"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "March 30, 2021",
+      "phase": "pre-treatment",
+      "event": "Clinical improvement and reduction of gadolinium enhancement on MRI",
+      "src": {
+        "page": 10,
+        "quote": "30/03/2021: Clinical improvement and reduction of Gd-enhancement in MRI"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "April 1, 2021",
+      "phase": "pre-treatment",
+      "event": "Stopping dexamethasone treatment led to clinical worsening",
+      "src": {
+        "page": 10,
+        "quote": "01/04/2021: Stop of dexamethasone treatment -> clinical worsening"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "April 28, 2021",
+      "phase": "pre-treatment",
+      "event": "Second stereotactic brain biopsy was performed",
+      "src": {
+        "page": 10,
+        "quote": "28/04/2021: 2nd stereotactic biopsy"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "May 28-30, 2021 and May 31-June 9, 2021",
+      "phase": "pre-treatment",
+      "event": "Methylprednisolone 1000 mg/day was administered for 3 days, followed by 5 plasma exchanges",
+      "src": {
+        "page": 10,
+        "quote": "28-30/5/2021: Methylprednisolone 1000mg/d 3d + 31/05-09/06/2021: 5x plex"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "June 22, 2021",
+      "phase": "pre-treatment",
+      "event": "Left hemithyroidectomy and neck dissection led to diagnosis of anaplastic thyroid carcinoma",
+      "src": {
+        "page": 10,
+        "quote": "22/06/2021: left hemithyroidectomy and neck dissection -> Diagnosis of anaplastic thyroid carcinoma"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "July 2, 2021",
+      "phase": "post-treatment",
+      "event": "Clinical deterioration and MRI progression were documented",
+      "src": {
+        "page": 10,
+        "quote": "02/07/2021: Clinical worsening & MRI progression"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "July 19, 2021",
+      "phase": "post-treatment",
+      "event": "Prednisolone 60 mg/day was started",
+      "src": {
+        "page": 10,
+        "quote": "19/07/2021: Start Prednisolone 60mg/d"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "July 16-18, 2021",
+      "phase": "post-treatment",
+      "event": "Methylprednisolone 1000 mg/day was administered",
+      "src": {
+        "page": 10,
+        "quote": "16-18/07/2021: Methylprednisolone 1000mg/d"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "July 22, 2021",
+      "phase": "post-treatment",
+      "event": "Rituximab 1000 mg was administered",
+      "src": {
+        "page": 10,
+        "quote": "22/07/2021: Rituximab 1000mg"
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "August 5 to September 21, 2021",
+      "phase": "post-treatment",
+      "event": "Local adjuvant radiotherapy and chemotherapy with doxorubicin were administered",
+      "src": {
+        "page": 10,
+        "quote": "05/08-21/09/2021: local adjuvant radiotherapy and chemotherapy with doxorubicin 1x/week"
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "September 30, 2021",
+      "phase": "post-treatment",
+      "event": "Body CT showed local tumor recurrence and pulmonary metastases",
+      "src": {
+        "page": 10,
+        "quote": "30/09/2021: Body-CT shows local tumor recurrence and pulmonary metastases"
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "November 2021",
+      "phase": "post-treatment",
+      "event": "The patient died after clinical deterioration and worsening dyspnea",
+      "src": {
+        "page": 4,
+        "quote": "Therefore, comfort care was initiated. The patient passed away a few day later."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "cMRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Left frontoparietal periventricular white matter lesion over the corpus callosum extending to the right frontal periventricular area, with peripheral gadolinium uptake, perifocal flair hyperintensities, and some space-occupying effect with compression of the posterior horn of the left lateral ventricle.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The initial cerebral MRI (cMRI) revealed a mass lesion extending from the left frontoparietal periventricular white matter over the corpus callosum to the right frontal periventricular area with peripheral gadolinium uptake, perifocal flair hyperintensities and some space occupying effect with compression of the posterior horn of the left lateral ventricle (Figure 2)."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Subsequent MRI showed new or increased gadolinium-enhancing lesions in the sub-/juxtacortical region and right cerebellar peduncle, with further extension of enhancement in the subependymal region.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A cerebral MRI induced new FLAIR/T2 hyper-intense, gadolinium enhancing lesions sub-/juxtacortical and on the right cerebellar peduncle."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thorax",
+      "findings": "Large heterogeneous neck lesion measuring 47 mm with peripheral enhancement and small calcifications in the left thyroid lobe; no pathologically enlarged thoracic lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Computer Tomography of the Neck Revealing a Large Heterogenous Lesion Measuring 47 mm With Peripheral Enhancement and Small Calcifications in the Left Thyroid Lobe Resulting in a Mild Displacement of the Trachea to the Right. No Pathologically Enlarged Thoracic Lymph nodes."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Heterogeneous, well-defined, solid, predominantly hypoechoic mass with macrocalcifications and minimal vascularization, measuring 51 × 39 × 41 mm.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Thyroid Ultrasonography Showing a Heterogeneous, Well-Defined, Solid, Predominantly Hypoechoic Mass With Macrocalcifications and Minimal Vascularization (Not Shown) of the Left Thyroid Lobe Measuring 51 × 39 × 41 mm."
+      }
+    },
+    {
+      "modality": "Body CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Body",
+      "findings": "Local tumor recurrence and pulmonary metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 10,
+        "quote": "30/09/2021: Body-CT shows local tumor recurrence and pulmonary metastases"
+      }
+    },
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Chest",
+      "findings": "Progression of perihilar opacities, increasing signs of congestion, and bilateral compressive atelectasis.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "A chest X-ray showed progression of perihilar opacities, increasing signs of congestion, and bilateral compressive atelectasis."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle biopsy confirmed a Bethesda category V carcinoma with squamous differentiation.",
+      "src": {
+        "page": 2,
+        "quote": "A fine needle biopsy confirmed a Bethesda category V carcinoma with squamous differentiation (Table 2)."
+      }
+    },
+    {
+      "specimen": "Cerebral lesion",
+      "method": "Stereotactic biopsy",
+      "examination_category": "Pathology",
+      "findings": "Demyelinating inflammatory pattern with lymphocytic infiltrates and foamy macrophages in a perivascular and parenchymal location; no malignant cells were identified.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A stereotactic biopsy of the cerebral lesion revealed a demyelinating inflammatory pattern with lymphocytic infiltrates and foamy macrophages in a perivascular and parenchymal location."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Surgical histopathology after total thyroidectomy",
+      "examination_category": "Pathology",
+      "findings": "Anaplastic thyroid carcinoma without differentiated components. The tumor was confined to the thyroid gland without evidence of extrathyroidal spread to distant lymph nodes. Tumor size was 30 × 44 × 55 mm, with infiltration of surrounding musculature.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology confirmed the diagnosis of anaplastic thyroid carcinoma. The tumor was confined to the thyroid gland without evidence of extrathyroidal spread to distant lymph nodes. The tumor size, 30 × 44 × 55 mm, and infiltration of surrounding musculature were consistent with advanced disease."
+      }
+    },
+    {
+      "marker": "CD8",
+      "examination_category": "Pathology",
+      "result": "Single CD8-positive cytotoxic lymphocytes were present.",
+      "src": {
+        "page": 5,
+        "quote": "CD8 Staining Shows Single CD8 + Cytotoxic Lymphocytes."
+      }
+    },
+    {
+      "marker": "Pax5",
+      "examination_category": "Pathology",
+      "result": "No evidence of Pax5-positive B cells.",
+      "src": {
+        "page": 5,
+        "quote": "Pax-5 Staining Shows No Evidence of Pax-5+ B Cells"
+      }
+    },
+    {
+      "marker": "PLP",
+      "examination_category": "Pathology",
+      "result": "PLP staining showed demyelination and macrophages phagocytosing PLP.",
+      "src": {
+        "page": 5,
+        "quote": "Protolipid Protein Staining (PLP) Shows Demyelination and Macrophages Phagocytosing PLP"
+      }
+    },
+    {
+      "marker": "MOG",
+      "examination_category": "Pathology",
+      "result": "MOG staining showed macrophages phagocytosing MOG, indicating early active demyelination.",
+      "src": {
+        "page": 5,
+        "quote": "Myelin Oligodendrocyte Glycoprotein Staining (MOG) Shows Macrophages Phagocytosing MOG (Evidence of Early Active Demyelination)."
+      }
+    },
+    {
+      "test": "Serum autoimmune profile",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative for ANA, ANCA, ANA, ANCA, Anti-Cardiolipin-Antibody, ACE, and Interleukin-2 Receptor",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Negative for ANA, ANCA, ANA, ANCA, Anti-Cardiolipin-Antibody, ACE, Interleukin-2 Receptor"
+      }
+    },
+    {
+      "test": "Infectious disease serology",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative for HIV, hepatitis B, hepatitis C, Cryptococcus neoformans, Treponema pallidum, Borrelia burgdorferi, and Toxoplasma gondii",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Infectious diseases serology negative for: HIV, Hepatitis B, C, Cryptococcus neoformans, Treponemen, Borrelia burgdorferi, Toxoplasma gondii"
+      }
+    },
+    {
+      "test": "CSF cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "1",
+      "unit": "M/l",
+      "interpretation": "Not elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Routine CSF and oligoclonal bands: Cell count 1 M/l"
+      }
+    },
+    {
+      "test": "CSF protein",
+      "examination_category": "Laboratory Testing",
+      "value": "0.34",
+      "unit": "g/l",
+      "interpretation": "Not elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "protein 0.34 g/l"
+      }
+    },
+    {
+      "test": "CSF lactate",
+      "examination_category": "Laboratory Testing",
+      "value": "1.50",
+      "unit": "mmol/l",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "lactate 1.50 mmol/l"
+      }
+    },
+    {
+      "test": "CSF glucose",
+      "examination_category": "Laboratory Testing",
+      "value": "3.04",
+      "unit": "mmol/l",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Glucose 3.04 mmol/l"
+      }
+    },
+    {
+      "test": "CSF-specific oligoclonal bands",
+      "examination_category": "Laboratory Testing",
+      "value": "Type III",
+      "unit": "not reported",
+      "interpretation": "Present",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Oligoclonal Bands type 3"
+      }
+    },
+    {
+      "test": "CSF cytological examination",
+      "examination_category": "Laboratory Testing",
+      "value": "No evidence of malignancy",
+      "unit": "not reported",
+      "interpretation": "Negative for malignancy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "cytological examination of CSF: no evidence of malignancy"
+      }
+    },
+    {
+      "test": "CSF flow cytometry",
+      "examination_category": "Laboratory Testing",
+      "value": "No evidence of lymphoma",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Flow cytometry in CSF: no evidence of lymphoma"
+      }
+    },
+    {
+      "test": "CSF interleukin-6",
+      "examination_category": "Laboratory Testing",
+      "value": "6.9",
+      "unit": "pg/mL",
+      "interpretation": "Not elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "IL-6 in CSF 6.9 pg/mL (not elevated)"
+      }
+    },
+    {
+      "test": "CSF interleukin-2 receptor",
+      "examination_category": "Laboratory Testing",
+      "value": "5.3",
+      "unit": "pg/mL",
+      "interpretation": "Not elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "sIL-2 in CSF: 5.3 pg/mL (not elevated)"
+      }
+    },
+    {
+      "test": "CSF interleukin-10",
+      "examination_category": "Laboratory Testing",
+      "value": "Not detectable",
+      "unit": "not reported",
+      "interpretation": "Not detectable",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "IL-10 in CSF: not detectable"
+      }
+    },
+    {
+      "test": "Anti-neural antibodies in serum and CSF",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative for anti-Hu, Ri, Yo, amphiphysin, CRMP5, Ma-1, Ma-2, SOX-1, Tr, Zic4, NMDA, GAD, LGI1, CASPR2, and GABA-B antibodies; negative for all tested anti-MOG and anti-AQP4 antibodies",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "anti-Hu Ri, Yo, Amphiphysin, CRMP5, Ma-1, Ma-2, SOX-1, Tr, Zic4, NMDA, GAD, LGI1, CASPR2, and GABA-B, DPPX as well as anti-MOG and Anti-AQP4 were negative"
+      }
+    },
+    {
+      "test": "Urinary Legionella and pneumococcal antigens",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Tests for urinary Legionella and pneumococcal antigens were negative"
+      }
+    },
+    {
+      "test": "COVID-19 swab",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "as was a COVID-19 swab"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Corticosteroid",
+      "detail": "Dexamethasone",
+      "dose_or_extent": "8 mg per day",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "Treatment was as follows: In addition to the dexamethasone (8 mg per day)"
+      }
+    },
+    {
+      "type": "Corticosteroid",
+      "detail": "Intravenous methylprednisolone",
+      "dose_or_extent": "1000 mg/day for 3 consecutive days",
+      "sessions": "1 course",
+      "rationale": "Treatment of the demyelinating lesion",
+      "src": {
+        "page": 3,
+        "quote": "high dose methylprednisolone in treatment (1000 mg/d over 3 consecutive days)"
+      }
+    },
+    {
+      "type": "Plasma exchange",
+      "detail": "Plasmapheresis",
+      "dose_or_extent": "not reported",
+      "sessions": "5 sessions, every other day",
+      "rationale": "Treatment of the demyelinating lesion",
+      "src": {
+        "page": 3,
+        "quote": "5 sessions of plasmapheresis every other day were started"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with resection of infiltrated prethyroidal musculature and adherent surrounding tissues, plus neck dissection at levels VI and VII",
+      "dose_or_extent": "Total thyroidectomy; involved muscles and mobilization of the enlarged thyroid gland were resected",
+      "sessions": "1 operation",
+      "rationale": "Infiltration of the prethyreal musculature and adherence to surrounding tissues",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy was performed due to infiltration of the prethyreal musculature and adherence to surrounding tissues, the surgery included resection of the involved muscles and mobilization of the enlarged thyroid gland. Neck dissection at levels VI and VII was conducted because of the presence of enlarged lymph nodes."
+      }
+    },
+    {
+      "type": "Corticosteroid",
+      "detail": "Prednisolone",
+      "dose_or_extent": "60 mg/day",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 10,
+        "quote": "10/07/2021: Start Prednisolone 60mg/d"
+      }
+    },
+    {
+      "type": "Corticosteroid",
+      "detail": "Methylprednisolone",
+      "dose_or_extent": "1000 mg/day",
+      "sessions": "3 days",
+      "rationale": "not reported",
+      "src": {
+        "page": 10,
+        "quote": "16-18/07/2021: Methylprednisolone 1000mg/d"
+      }
+    },
+    {
+      "type": "Immunotherapy",
+      "detail": "Rituximab",
+      "dose_or_extent": "1000 mg",
+      "sessions": "not reported",
+      "rationale": "Treatment of tumefactive demyelination",
+      "src": {
+        "page": 12,
+        "quote": "the patient received corticosteroids and rituximab to manage the TDL"
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Postoperative/local adjuvant radiotherapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Tumor-specific treatment of localized disease",
+      "src": {
+        "page": 3,
+        "quote": "Tumor-specific treatment in the localized disease stage consisted of postoperative radiotherapy (ED 2 Gy, GD 66 Gy)"
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Doxorubicin",
+      "dose_or_extent": "not reported",
+      "sessions": "Weekly",
+      "rationale": "Tumor-specific treatment of localized disease",
+      "src": {
+        "page": 3,
+        "quote": "combined with weekly chemotherapy with doxorubicin"
+      }
+    },
+    {
+      "type": "Thoracentesis",
+      "detail": "Drainage of pleural fluid",
+      "dose_or_extent": "900 mL of pleural fluid",
+      "sessions": "1 procedure",
+      "rationale": "Temporary improvement in respiratory symptoms",
+      "src": {
+        "page": 4,
+        "quote": "On November 21, 2021, thoracentesis was performed, draining 900 mL of pleural fluid. This provided temporary improvement in respiratory symptoms."
+      }
+    },
+    {
+      "type": "Comfort care",
+      "detail": "Comfort care was initiated",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient and her partner decided against intensive care measures, including mechanical ventilation",
+      "src": {
+        "page": 4,
+        "quote": "the patient and her partner had decided against intensive care measures, including mechanical ventilation. Therefore, comfort care was initiated."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurological response to initial corticosteroid treatment",
+        "result": "Partial improvement of neurological symptoms",
+        "src": {
+          "page": 3,
+          "quote": "which had led to a partial improvement of her neurological symptoms"
+        }
+      },
+      {
+        "assessment": "Response after high-dose methylprednisolone and plasmapheresis",
+        "result": "Some additional clinical improvement was observed",
+        "src": {
+          "page": 3,
+          "quote": "some additional clinical improvement was observed"
+        }
+      },
+      {
+        "assessment": "Brain MRI during subsequent course",
+        "result": "New and increasing gadolinium-enhancing lesions with further extension of enhancement",
+        "src": {
+          "page": 3,
+          "quote": "A cerebral MRI induced new FLAIR/T2 hyper-intense, gadolinium enhancing lesions sub-/juxtacortical and on the right cerebellar peduncle."
+        }
+      },
+      {
+        "assessment": "Cancer status",
+        "result": "Local tumor recurrence and pulmonary metastases were seen on body CT",
+        "src": {
+          "page": 10,
+          "quote": "30/09/2021: Body-CT shows local tumor recurrence and pulmonary metastases"
+        }
+      },
+      {
+        "assessment": "Respiratory status after thoracentesis",
+        "result": "Temporary improvement after drainage of 900 mL pleural fluid, followed by rapid decline and worsening dyspnea",
+        "src": {
+          "page": 4,
+          "quote": "This provided temporary improvement in respiratory symptoms. However, a rapid decline in the patient's general condition ensued, with worsening dyspnea."
+        }
+      },
+      {
+        "assessment": "Overall outcome",
+        "result": "The patient died a few days after comfort care was initiated because of clinical deterioration and cancer progression",
+        "src": {
+          "page": 1,
+          "quote": "Despite treatment for both the brain lesion and the cancer, the patient’s condition worsened, and she passed away due to cancer progression."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "From first symptoms in February 2021 until death in November 2021",
+      "src": {
+        "page": 10,
+        "quote": "February 2021: First symptoms"
+      }
+    },
+    "adverse_events": {
+      "value": "Clinical deterioration with progressive neurological deficits, community-acquired pneumonia, pleural effusions, pulmonary metastases, worsening dyspnea, and death",
+      "src": {
+        "page": 4,
+        "quote": "During the subsequent course, the patient experienced progressive clinical deterioration and worsening dyspnea."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

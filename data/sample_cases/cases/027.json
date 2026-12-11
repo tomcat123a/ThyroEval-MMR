@@ -1,0 +1,659 @@
+{
+  "case_id": "027",
+  "metadata": {
+    "subtype": "Other: squamous cell carcinoma of the thyroid",
+    "year": "2025",
+    "country": "not reported",
+    "age": "80 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation over the preceding three months",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Presented multiple times to emergency, vascular and thyroid surgery, and endocrinology departments because of a painful neck mass.",
+        "src": {
+          "page": 2,
+          "quote": "The patient, an 80-year-old Asian woman with no history of smoking, presented multiple times to the department of emergency, the department of vascular and thyroid surgery, and the department of endocrinology over the past three months due to a painful neck mass."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Ultrasound identified a cystic solid mass in the right thyroid lobe; contrast-enhanced CT showed enlargement of the right thyroid lobe with an irregular mass, indistinct boundaries, blurred surrounding spaces, compression and displacement of adjacent structures, and leftward tracheal shift; laryngoscopy showed right vocal cord immobilization and inadequate glottic closure.",
+        "src": {
+          "page": 2,
+          "quote": "Ultrasound examination identified a cystic solid mass in the right thyroid lobe measuring 4.55 cm*3.2 cm... An enhanced computed tomography (CT) scan revealed a significant increase in the volume of the right thyroid lobe, characterized by an irregular mass with indistinct boundaries and blurred surrounding spaces. The adjacent structures were compressed and displaced, and the trachea was compressed and shifted to the left... Laryngoscopic examination indicated immobilization of the right vocal cord and inadequate glottic closure."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial diagnosis",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Diagnosed with subacute thyroiditis and treated with glucocorticoids and analgesics.",
+        "src": {
+          "page": 2,
+          "quote": "Based on these findings, the patient was diagnosed with subacute thyroiditis, and her symptoms improved following treatment with glucocorticoids and analgesics."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "One month after initial treatment",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Developed dyspnea; subsequent CT demonstrated tracheal compression and narrowing.",
+        "src": {
+          "page": 2,
+          "quote": "However, one-month post-treatment, the patient developed dyspnea, and subsequent CT imaging demonstrated tracheal compression and narrowing, contributing to the respiratory distress."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After progression with respiratory distress",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Tumor biopsy was performed; pathological examination revealed squamous cell carcinoma, and immunohistochemical analysis supported the diagnosis of squamous cell carcinoma of the thyroid.",
+        "src": {
+          "page": 2,
+          "quote": "A biopsy of the tumor was performed, revealing squamous cell carcinoma upon pathological examination. Immunohistochemical analysis showed positive staining for CKpan, CK5/6, P40, P63, and CK7, while negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After diagnosis",
+      "phase": "post-treatment",
+      "event": {
+        "value": "A tracheal stent was placed and the patient was transferred to the oncology department for further care.",
+        "src": {
+          "page": 3,
+          "quote": "Suffering from shortness of breath, the patient was treated with a tracheal stent and later moved to the oncology department for further care."
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Three months after diagnosis",
+      "phase": "post-treatment",
+      "event": {
+        "value": "The patient was still alive.",
+        "src": {
+          "page": 3,
+          "quote": "Three months after being diagnosed, the patient is still alive."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Ultrasound",
+        "src": {
+          "page": 2,
+          "quote": "Ultrasound examination identified a cystic solid mass in the right thyroid lobe measuring 4.55 cm*3.2 cm (Figure 1A)."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Right thyroid lobe",
+        "src": {
+          "page": 2,
+          "quote": "Ultrasound examination identified a cystic solid mass in the right thyroid lobe"
+        }
+      },
+      "findings": {
+        "value": "Cystic solid mass measuring 4.55 cm × 3.2 cm",
+        "src": {
+          "page": 2,
+          "quote": "Ultrasound examination identified a cystic solid mass in the right thyroid lobe measuring 4.55 cm*3.2 cm (Figure 1A)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Typical image of imaging examination. (A) Ultrasound image of the tumor."
+      }
+    },
+    {
+      "modality": {
+        "value": "Enhanced computed tomography (CT)",
+        "src": {
+          "page": 2,
+          "quote": "An enhanced computed tomography (CT) scan revealed a significant increase in the volume of the right thyroid lobe"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Right thyroid lobe and adjacent neck structures",
+        "src": {
+          "page": 2,
+          "quote": "An enhanced computed tomography (CT) scan revealed a significant increase in the volume of the right thyroid lobe... The adjacent structures were compressed and displaced, and the trachea was compressed and shifted to the left."
+        }
+      },
+      "findings": {
+        "value": "Irregular mass with indistinct boundaries and blurred surrounding spaces; adjacent structures were compressed and displaced; trachea was compressed and shifted to the left; lesion measured approximately 50 mm × 42 mm × 60 mm and showed heterogeneous enhancement after contrast, with patchy areas of non-enhancing necrosis observed internally",
+        "src": {
+          "page": 2,
+          "quote": "The lesion measured approximately 50mm*42mm*60mm and exhibited heterogeneous enhancement post-contrast, with patchy areas of non-enhancing necrosis observed internally (Figure 1B, C)."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 Typical image of imaging examination. (B) CT image of thyroid tumor in coronal section. (C) CT image of thyroid tumor in axial section."
+      }
+    },
+    {
+      "modality": {
+        "value": "Computed tomography (CT)",
+        "src": {
+          "page": 2,
+          "quote": "subsequent CT imaging demonstrated tracheal compression and narrowing"
+        }
+      },
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Trachea",
+        "src": {
+          "page": 2,
+          "quote": "subsequent CT imaging demonstrated tracheal compression and narrowing"
+        }
+      },
+      "findings": {
+        "value": "Tracheal compression and narrowing",
+        "src": {
+          "page": 2,
+          "quote": "subsequent CT imaging demonstrated tracheal compression and narrowing, contributing to the respiratory distress"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "subsequent CT imaging demonstrated tracheal compression and narrowing, contributing to the respiratory distress."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Tumor biopsy",
+        "src": {
+          "page": 2,
+          "quote": "A biopsy of the tumor was performed"
+        }
+      },
+      "method": {
+        "value": "Pathological examination",
+        "src": {
+          "page": 2,
+          "quote": "revealing squamous cell carcinoma upon pathological examination"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Squamous cell carcinoma",
+        "src": {
+          "page": 2,
+          "quote": "revealing squamous cell carcinoma upon pathological examination"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A biopsy of the tumor was performed, revealing squamous cell carcinoma upon pathological examination."
+      }
+    },
+    {
+      "marker": {
+        "value": "CKpan",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "positive",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "CK5/6",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "positive",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "P40",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "positive",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "P63",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "positive",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "CK7",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "positive",
+        "src": {
+          "page": 2,
+          "quote": "positive staining for CKpan, CK5/6, P40, P63, and CK7"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Napsin A",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF-1",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "CD56",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "CgA",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Syn",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Pax-8",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Tg",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Vimentin",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "negative",
+        "src": {
+          "page": 2,
+          "quote": "negative staining was observed for Napsin A, TTF-1, CD56, CgA, Syn, Pax-8, Tg, and Vimentin"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Ki-67",
+        "src": {
+          "page": 2,
+          "quote": "The Ki-67 proliferation index was determined to be 70%."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "70%",
+        "src": {
+          "page": 2,
+          "quote": "The Ki-67 proliferation index was determined to be 70%."
+        }
+      }
+    },
+    {
+      "test": {
+        "value": "Erythrocyte sedimentation rate (ESR)",
+        "src": {
+          "page": 2,
+          "quote": "The ESR was elevated to 94 mm/h."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "94",
+      "unit": "mm/h",
+      "interpretation": {
+        "value": "elevated",
+        "src": {
+          "page": 2,
+          "quote": "The ESR was elevated to 94 mm/h."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The ESR was elevated to 94 mm/h."
+      }
+    },
+    {
+      "test": {
+        "value": "Free thyroxine 4",
+        "src": {
+          "page": 2,
+          "quote": "Laboratory tests showed increased levels of free thyroxine 4"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed increased levels of free thyroxine 4"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin antibodies",
+        "src": {
+          "page": 2,
+          "quote": "Laboratory tests showed increased levels of free thyroxine 4, thyroglobulin antibodies, thyroperoxidase antibodies, and thyroglobulin"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed increased levels of free thyroxine 4, thyroglobulin antibodies, thyroperoxidase antibodies, and thyroglobulin"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroperoxidase antibodies",
+        "src": {
+          "page": 2,
+          "quote": "Laboratory tests showed increased levels of free thyroxine 4, thyroglobulin antibodies, thyroperoxidase antibodies, and thyroglobulin"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed increased levels of free thyroxine 4, thyroglobulin antibodies, thyroperoxidase antibodies, and thyroglobulin"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 2,
+          "quote": "Laboratory tests showed increased levels of free thyroxine 4, thyroglobulin antibodies, thyroperoxidase antibodies, and thyroglobulin"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "increased",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed increased levels of free thyroxine 4, thyroglobulin antibodies, thyroperoxidase antibodies, and thyroglobulin"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyrotropin-stimulating hormone",
+        "src": {
+          "page": 2,
+          "quote": "while thyrotropin-stimulating hormone levels were decreased"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "decreased",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "while thyrotropin-stimulating hormone levels were decreased"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Medical therapy",
+        "src": {
+          "page": 2,
+          "quote": "her symptoms improved following treatment with glucocorticoids and analgesics"
+        }
+      },
+      "detail": {
+        "value": "Glucocorticoids and analgesics",
+        "src": {
+          "page": 2,
+          "quote": "her symptoms improved following treatment with glucocorticoids and analgesics"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "The patient was initially diagnosed with subacute thyroiditis.",
+        "src": {
+          "page": 2,
+          "quote": "Based on these findings, the patient was diagnosed with subacute thyroiditis, and her symptoms improved following treatment with glucocorticoids and analgesics."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Based on these findings, the patient was diagnosed with subacute thyroiditis, and her symptoms improved following treatment with glucocorticoids and analgesics."
+      }
+    },
+    {
+      "type": {
+        "value": "Airway intervention",
+        "src": {
+          "page": 3,
+          "quote": "the patient was treated with a tracheal stent"
+        }
+      },
+      "detail": {
+        "value": "Tracheal stent placement",
+        "src": {
+          "page": 3,
+          "quote": "Suffering from shortness of breath, the patient was treated with a tracheal stent"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Shortness of breath",
+        "src": {
+          "page": 3,
+          "quote": "Suffering from shortness of breath, the patient was treated with a tracheal stent"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Suffering from shortness of breath, the patient was treated with a tracheal stent and later moved to the oncology department for further care."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Survival status three months after diagnosis",
+          "src": {
+            "page": 3,
+            "quote": "Three months after being diagnosed, the patient is still alive."
+          }
+        },
+        "result": {
+          "value": "Alive",
+          "src": {
+            "page": 3,
+            "quote": "Three months after being diagnosed, the patient is still alive."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Three months after diagnosis",
+      "src": {
+        "page": 3,
+        "quote": "Three months after being diagnosed, the patient is still alive."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

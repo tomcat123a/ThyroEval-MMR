@@ -1,0 +1,351 @@
+{
+  "case_id": "224",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": "69 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 10 years before March 2018",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy with right-sided cervical lymphadenectomy was performed; pathology diagnosed thyroid follicular carcinoma, followed by postoperative iodine treatment.",
+      "src": {
+        "page": 1,
+        "quote": "She underwent total thyroidectomy with right-sided cervical lymphadenectomy in our department and pathological diagnosis was thyroid follicular carcinoma, followed postoperative iodine treatment 10 years previously."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Two years after the initial operation",
+      "phase": "pre-treatment",
+      "event": "Recurrence of left cervical lymphadenopathy treated with left-sided modified radical neck dissection.",
+      "src": {
+        "page": 1,
+        "quote": "Two years later, the patient developed a recurrence of left cervical lymphadenopathy, for which she underwent left-sided modified radical neck dissection."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2013",
+      "phase": "pre-treatment",
+      "event": "Left supraclavicular and left axillary lymph node recurrence treated with a third operation to resect the metastatic lesions.",
+      "src": {
+        "page": 2,
+        "quote": "Unfortunately, she experienced left supraclavicular and left axillary lymph node recurrence in 2013 and underwent a third operation to resect these metastatic lesions."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "December 2017 to March 2018",
+      "phase": "pre-treatment",
+      "event": "The patient developed a 3-month history of masses in the left chest and presented for evaluation in March 2018.",
+      "src": {
+        "page": 1,
+        "quote": "In March 2018, a 69-year-old woman with a history of follicular thyroid cancer presented with a 3-month history of masses in the left chest."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "March 2018",
+      "phase": "pre-treatment",
+      "event": "Ultrasound, CT, iodine-131 scanning, laboratory testing and ultrasound-guided core needle biopsy were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonographic examination revealed hypoechoic lymph nodes. A computed tomography (CT) scan of the chest showed lymph node enlargement in the subclavian area... Systemic and local scans were performed 48 h after oral administration of iodine-131 5 mCi... Ultrasound-guided core needle biopsy of the mass revealed a follicular thyroid neoplasm with lymph node metastases."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "March 2018",
+      "phase": "intra-operative",
+      "event": "Mass resection was performed on the left chest wall under local anesthesia; four enlarged lymph nodes were removed under the left clavicle.",
+      "src": {
+        "page": 2,
+        "quote": "Mass resection was performed on the left chest wall under local anesthesia. Multiple lymph nodes were found to be enlarged under the left clavicle, and a total of 4 lymph nodes were removed"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After the 2018 operation",
+      "phase": "post-treatment",
+      "event": "The patient received a 131I radiotherapy session and continued TSH suppression therapy with levothyroxine.",
+      "src": {
+        "page": 3,
+        "quote": "Following a 131I radiotherapy session, TSH suppression therapy was continued."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Nearly 1 year after the last operation",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin remained below the threshold, with no local recurrence or distant metastasis observed.",
+      "src": {
+        "page": 3,
+        "quote": "Nearly 1 year after the last operation, the patient's serum thyroglobulin level has remained below the threshold, and no local recurrence or distant metastasis has been observed."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonographic examination",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left chest wall/subclavian region",
+      "findings": "Hypoechoic lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonographic examination revealed hypoechoic lymph nodes."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scan of the chest",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and subclavian region",
+      "findings": "Lymph node enlargement in the subclavian area; no pulmonary metastases were found.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan of the chest showed lymph node enlargement in the subclavian area, and no pulmonary metastases were found"
+      }
+    },
+    {
+      "modality": "Systemic and local iodine-131 scans",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid region and left chest",
+      "findings": "No significant radioactive concentration in the thyroid region; radioactive concentration under the left clavicle and increased point-like radioactive uptake in the left chest wall.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "There was no significant radioactive concentration in the thyroid region, but there was radioactive concentration under the left clavicle and increased point-like radioactive uptake in the left chest wall."
+      }
+    },
+    {
+      "modality": "Systemic and local iodine-131 scans",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left subclavian lymph node",
+      "findings": "No thyroid development was observed; the left subclavian reflex concentration was considered thyroid cancer metastasis to the left subclavian lymph node.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Systemic and local scans were performed at 48 h after treatment with oral I131 5 mCi. No thyroid development was observed. The left subclavian reflex concentration is considered thyroid cancer metastasis to the left subclavian lymph node"
+      }
+    },
+    {
+      "modality": "Cranial and abdominal CT and whole-body bone scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cranial, abdominal and skeletal regions",
+      "findings": "No further pathology was revealed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Cranial and abdominal CT and whole-body bone scans did not reveal further pathology."
+      }
+    },
+    {
+      "specimen": "Left chest wall lymph nodes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The final pathological diagnosis was thyroid follicular carcinoma metastasis to the lymph node. In the lymph node, dysplastic cells were arranged in a microfollicular or trabecular shape; no papillary structure, obvious increase in cell volume, or obvious nuclear pseudoinclusion body was observed.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "In the lymph node, dysplastic cells were found to be arranged in a microfollicular or trabecular shape; no papillary structure, no obvious increase in cell volume, and no obvious nuclear pseudoinclusion body were observed"
+      }
+    },
+    {
+      "specimen": "Left chest wall mass",
+      "method": "Ultrasound-guided core needle biopsy",
+      "examination_category": "Pathology",
+      "findings": "Follicular thyroid neoplasm with lymph node metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided core needle biopsy of the mass revealed a follicular thyroid neoplasm with lymph node metastases."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunohistochemical analysis indicated TTF, CK7, and thyroglobulin positivity"
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunohistochemical analysis indicated TTF, CK7, and thyroglobulin positivity"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunohistochemical analysis indicated TTF, CK7, and thyroglobulin positivity"
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Partial positivity",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunohistochemical analysis indicated TTF, CK7, and thyroglobulin positivity and partial CD56 positivity, while the test for CgA was negative; the Ki67 index was 5%."
+      }
+    },
+    {
+      "marker": "CgA",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "while the test for CgA was negative"
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "5%",
+      "src": {
+        "page": 2,
+        "quote": "the Ki67 index was 5%"
+      }
+    },
+    {
+      "test": "T4",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Within reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory test results revealed normal T4 and T3 levels"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Within reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory test results revealed normal T4 and T3 levels"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "2.5",
+      "unit": "pg/ml",
+      "interpretation": "Normal <10 pg/ml",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid-stimulating hormone (TSH) level of 2.5 pg/ml (normal < 10 pg/ml)"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": "3000",
+      "unit": "ng/ml",
+      "interpretation": "Above reported normal value of <50 ng/ml",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum thyroglobulin (TG) level of 3000 ng/ml (normal < 50 ng/ml)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Resection of the left chest wall masses and enlarged lymph nodes.",
+      "dose_or_extent": "Four lymph nodes removed; maximum diameter 3 cm; second intercostal lymph node 1.5 cm; third intercostal lymph node 0.6 cm.",
+      "sessions": "1 operation",
+      "rationale": "To resect the chest wall metastatic lesions.",
+      "src": {
+        "page": 2,
+        "quote": "Mass resection was performed on the left chest wall under local anesthesia... a total of 4 lymph nodes were removed, with a maximum diameter of 3 cm."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Oral iodine-131 treatment followed by a 131I radiotherapy session.",
+      "dose_or_extent": "5 mCi for the reported oral iodine-131 scan; radiotherapy session dose not separately reported.",
+      "sessions": "Several 131I radiotherapy sessions",
+      "rationale": "not reported",
+      "src": {
+        "page": 5,
+        "quote": "At the same time, she underwent several 131I radiotherapy sessions"
+      }
+    },
+    {
+      "type": "Thyroid hormone suppression therapy",
+      "detail": "Levothyroxine tablets and continued TSH suppression therapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Following the third iodine treatment, levothyroxine tablets were administered."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Serum thyroglobulin nearly 1 year after the last operation",
+        "result": "Remained below the threshold.",
+        "src": {
+          "page": 3,
+          "quote": "Nearly 1 year after the last operation, the patient's serum thyroglobulin level has remained below the threshold"
+        }
+      },
+      {
+        "assessment": "Local disease status nearly 1 year after the last operation",
+        "result": "No local recurrence was observed.",
+        "src": {
+          "page": 3,
+          "quote": "no local recurrence or distant metastasis has been observed"
+        }
+      },
+      {
+        "assessment": "Distant disease status nearly 1 year after the last operation",
+        "result": "No distant metastasis was observed.",
+        "src": {
+          "page": 3,
+          "quote": "no local recurrence or distant metastasis has been observed"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Nearly 1 year after the last operation",
+      "src": {
+        "page": 3,
+        "quote": "Nearly 1 year after the last operation"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

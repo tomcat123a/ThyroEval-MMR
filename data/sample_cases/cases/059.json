@@ -1,0 +1,340 @@
+{
+  "case_id": "059",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2024",
+    "country": "Taiwan",
+    "age": "45 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CCBY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Routine health examination",
+      "phase": "pre-treatment",
+      "event": "A thyroid nodule was detected.",
+      "src": {
+        "page": 1,
+        "quote": "presented a thyroid nodule during a routine health examination"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "June 2023",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed a 3.8-cm left thyroid mass categorized as TI-RADS 4, with no discernible interval change.",
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. The ultrasonographic examination showed a 3.8-cm left thyroid mass... categorized as thyroid imaging reporting and data system (TI-RADS) 4 in June 2023, with no discernible interval change."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology was performed and interpreted as Bethesda system category III, atypia of undetermined significance.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration (FNA) was performed, with cytological analysis... resulting in a verdict of TBS category III: atypia of undetermined significance."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Molecular testing of the FNA specimen detected BRAF V600E by quantitative PCR.",
+      "src": {
+        "page": 2,
+        "quote": "The BRAF V600E mutation was detected with a cycle threshold (Ct) value of 24.4... resulting in the positive identification of BRAF V600E"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative decision",
+      "phase": "pre-treatment",
+      "event": "A preoperative neck computed tomography scan was obtained, and surgery was planned based on the preoperative molecular result.",
+      "src": {
+        "page": 2,
+        "quote": "A preoperative neck computed tomography (CT) scan showed a 3.8-cm mass... Therefore, the decision was made to proceed with a left lobectomy along with central lymph node dissection"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Left thyroid lobectomy with central lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "the decision was made to proceed with a left lobectomy along with central lymph node dissection"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Histological examination showed minimally invasive follicular thyroid carcinoma; subsequent Sanger sequencing identified a BRAF c.1794_1802dup alteration encoding p.V600_K601insNTV.",
+      "src": {
+        "page": 2,
+        "quote": "The histological examination revealed a 3.7 × 3.5 × 1.5 cm tumor... The final pathology report indicated minimally invasive FTC... Sanger sequencing... resulting in the protein alteration identified as V600_K601insNTV"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative course",
+      "phase": "post-treatment",
+      "event": "The patient recovered smoothly without adverse events.",
+      "src": {
+        "page": 2,
+        "quote": "the patient underwent the procedure smoothly without any adverse events"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "A 3.8-cm solid, oval, hypoechoic mass with a wider-than-taller shape, smooth margin, and absence of echogenic foci; categorized as TI-RADS 4. No significant interval change was observed over the preceding 2 years.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The ultrasonographic examination showed a 3.8-cm left thyroid mass, featuring solid composition, hypoechogenicity, wider-than-taller shape, smooth margin, and absence of echogenic foci categorized as thyroid imaging reporting and data system (TI-RADS) 4 in June 2023, with no discernible interval change."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and regional lymph nodes",
+      "findings": "A 3.8-cm mass situated within the left thyroid lobe without apparent regional lymphadenopathy.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Computed tomography (CT) scan revealed a 3.8-cm mass situated within the left thyroid lobe without apparent regional lymphadenopathy."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration specimen of the thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda system category III: atypia of undetermined significance, with enlarged nuclei and some microfollicular arrangements.",
+      "src": {
+        "page": 2,
+        "quote": "cytological analysis with enlarged nucleus and some microfollicular arrangement yielding a verdict of TBS category III: atypia of undetermined significance."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobectomy specimen",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "A 3.7 × 3.5 × 1.5 cm tumor composed of a solid pattern of microfollicles with complete encapsulation, minimal capsular invasion in one focus, and no vascular or lymphatic invasion, perineural invasion, nuclear characteristics typically associated with PTC, chromatin clearing, or nuclear grooves.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histological examination revealed a 3.7 × 3.5 × 1.5 cm tumor composed of solid pattern of micro-follicles with complete encapsulation exhibiting minimal capsular invasion in one focus while showing no evidence of vascular or lymphatic invasion, perineural invasion, and lacking the nuclear characteristics typically associated with PTC, such as multifocal nuclear enlargement, nuclear overlapping, chromatin clearing, and nuclear grooves."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Minimally invasive follicular thyroid carcinoma with complete encapsulation, no vascular, lymphatic, or perineural invasion, and no extrathyroid extension.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. (A) Minimally invasive follicular thyroid carcinoma (FTC) with complete encapsulation, no vascular, lymphatic, or perineural invasion, no extrathyroid extension."
+      }
+    },
+    {
+      "marker": "BRAF",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "immunohistochemical analysis showed negative staining for BRAF (clone: VE1, Ventana, Oro Valley, AZ, USA)"
+      }
+    },
+    {
+      "marker": "NRAS Q61R",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "negative staining for NRAS Q61R (clone: RBT-NRAS, Bio SB, Goleta, CA, USA)"
+      }
+    },
+    {
+      "test": "Mutation-specific quantitative polymerase chain reaction on FNA specimen",
+      "examination_category": "Other",
+      "result": "BRAF V600E detected; cycle threshold (Ct) value 24.4.",
+      "src": {
+        "page": 2,
+        "quote": "The BRAF V600E mutation was detected with a cycle threshold (Ct) value of 24.4, falling below the predetermined cutoff Ct value of 25 based on the standard curve method"
+      }
+    },
+    {
+      "test": "ThyroSCAN Cancer Diagnostics Kit mutation-specific qPCR",
+      "examination_category": "Other",
+      "result": "The assay tested BRAF V600E, NRAS Q61R, NRAS Q61K, HRAS Q61R, and HRAS Q61K; BRAF V600E was detected.",
+      "src": {
+        "page": 2,
+        "quote": "mutation-specific qPCR experiments were performed with ThyroSCAN Cancer Diagnostics Kit... for the detection of single nucleotide variants (BRAF V600E, NRAS Q61R, NRAS Q61K, HRAS Q61R, HRAS Q61K). The BRAF V600E mutation was detected"
+      }
+    },
+    {
+      "test": "Sanger sequencing of formalin-fixed paraffin-embedded tumor tissue",
+      "examination_category": "Other",
+      "result": "Nucleotide duplication c.1794_1802dup in BRAF exon 15, encoding p.V600_K601insNTV; the electropherogram showed mutated and wild-type alleles.",
+      "src": {
+        "page": 2,
+        "quote": "Sanger sequencing of formalin-fixed paraffin-embedded tissue samples were subjected to perform Sanger sequencing of BRAF exon 15, uncovering a nucleotide duplication within the coding sequence spanning from 1794 to 1802, resulting in the protein alteration identified as V600_K601insNTV"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.45",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH 0.45 μIU/mL"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": "2.6",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT3 2.6 pg/mL"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.15",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT4 1.15 ng/dL"
+      }
+    },
+    {
+      "test": "TSI",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSI <0.1 IU/L"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody (aTG)",
+      "examination_category": "Laboratory Testing",
+      "value": "14.4",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "aTG 14.4 IU/mL"
+      }
+    },
+    {
+      "test": "Antithyroid peroxidase antibody (aTPO)",
+      "examination_category": "Laboratory Testing",
+      "value": "<9",
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "aTPO <9 IU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "700",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroglobulin 700 ng/mL"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "<2",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Calcitonin <2 pg/mL"
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "1.2",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA 1.2 ng/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy with central lymph node dissection",
+      "dose_or_extent": "Left lobectomy and central lymph node dissection",
+      "sessions": "1",
+      "rationale": "The procedure was undertaken with the expectation of treating papillary thyroid carcinoma based on the preoperative molecular genetic testing.",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent thyroidectomy as well as lymph node dissection with the expectation to treat PTC."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "The patient underwent the procedure smoothly without any adverse events.",
+        "src": {
+          "page": 2,
+          "quote": "the patient underwent the procedure smoothly without any adverse events"
+        }
+      },
+      {
+        "assessment": "Final pathology",
+        "result": "Minimally invasive follicular thyroid carcinoma, staged as pT2N0M0.",
+        "src": {
+          "page": 2,
+          "quote": "The final pathology report indicated minimally invasive FTC, staged as pT2N0M0."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "No adverse events reported during the procedure or immediate postoperative course.",
+    "adherence_tolerability": "not reported"
+  }
+}

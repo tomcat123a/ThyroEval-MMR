@@ -1,0 +1,260 @@
+{
+  "case_id": "067",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "56 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The 56-year-old woman sought care because of thyroid goiter identified during physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "A 56-year-old female patient sought care at the Thyroid Surgery Department of the First Hospital of Jilin University primarily due to a thyroid goiter identified during a physical examination."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Preoperative FNAC confirmed right-sided thyroid cancer; genetic testing identified a mutation at the 15th exon of BRAF; TSH was 0.172.",
+      "src": {
+        "page": 2,
+        "quote": "Genetic testing revealed a mutation at the 15th exon point of the BRAF gene. Preoperatively, thyroid aspiration confirmed papillary carcinoma on the right side of the thyroid. During the preoperative auxiliary examinations, only a slight decrease of 0.172 in thyrotropin (thyroid stimulating hormone [TSH]) was observed."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "A thyroglossal duct cyst was identified and excised; intraoperative rapid pathology indicated thyroglossal duct carcinoma, leading to Sistrunk operation and right-sided thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "Additional, TGDCs were identified during intraoperative exploration. The cyst was meticulously excised through fine perineural dissection. Rapid pathology assessment indicated the presence of thyroglossal duct carcinoma, no cancer or lymph node infiltration was observed at the incisal margin of the tumor, prompting the subsequent performance of a Sistrunk operation and right-sided thyroidectomy."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative pathological evaluation",
+      "phase": "post-treatment",
+      "event": "Pathology confirmed papillary thyroid carcinoma in the thyroglossal duct cyst and identified a 0.6 cm micropapillary thyroid carcinoma in the thyroid specimen; no metastasis was observed in local lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "The pathological diagnosis indicated the presence of a micropapillary thyroid carcinoma measuring 0.6 cm in diameter. The carcinoma displayed infiltrative growth, invading the peritoneum of the thyroid gland and was accompanied by nodular goiter. No metastasis was observed in the local lymph nodes. The final diagnosis was pT1aN0."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative hospitalization",
+      "phase": "post-treatment",
+      "event": "The patient recovered satisfactorily and was discharged 3 days after surgery.",
+      "src": {
+        "page": 3,
+        "quote": "The patient exhibited a satisfactory postoperative recovery and was discharged from the hospital 3 days after the surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "At 3 months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient remained in good health with no significant increase in the size of the left thyroid nodule and was continued under close monitoring.",
+      "src": {
+        "page": 3,
+        "quote": "At a 3-month follow-up, the patient remains in good health, with no significant increase observed in the size of the left thyroid nodule. Consequently, the patient was satisfied with the effects of treatment and continued to be closely monitored."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Both thyroid lobes",
+      "findings": "The thyroid gland was hyperechoic, thickened, and poorly distributed. No significant increase in blood flow was observed on color Doppler flow imaging. A left-lobe nodule measured approximately 4.0 × 2.9 mm in the middle and lower portion, with clear margins, regular shape, and cystic nature. A right-lobe nodule measured approximately 6.2 × 6.3 mm in the lower portion, with unclear border, irregular shape, uneven internal echogenicity, no distinct peritoneum, substantial hypoechoic areas, and fine punctate calcified echogenicity. Punctate blood signals were observed at the edge of the nodule on CDFI. A neck scan revealed multiple small lymph nodes bilaterally with clear borders and no apparent abnormality. The lesion was classified as C-TIRADS 4A following physical examination.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient thyroid ultrasound report indicated that the size and shape of both the right and left lobes of the thyroid gland were within normal range. The echogenicity of the gland was hyperechoic, thickened, and poorly distributed. No significant increase in blood flow signal was observed on color doppler flow imaging (CDFI). Multiple nodules were detected in both lobes. The larger nodule in the left lobe, measuring approximately 4.0 × 2.9 mm, was located in the middle and lower part of the thyroid. It exhibited clear margins, a regular shape, and a cystic nature. In the right lobe, a larger nodule, measuring approximately 6.2 × 6.3 mm, was located in the lower portion. It had an unclear border, an irregular shape, uneven internal echogenicity, no distinct peritoneum, substantial hypoechoic areas, and fine punctate calcified echogenicity within the nodule. Punctate blood signals were observed at the edge of the nodule on CDFI. Additionally, a neck scan revealed multiple small lymph nodes bilaterally, exhibiting clear borders and no apparent abnormality."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Lower-middle mass with a regular shape and clear margins.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (A) Ultrasound of the left lobe of the thyroid gland showing a lower-middle mass with a regular shape and clear margins."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Lower mass with indistinct borders, irregular shape, and internal calcified spots.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (B) Ultrasound of the right lobe of the thyroid gland showing a lower mass with indistinct borders, irregular shape and internal calcified spots."
+      }
+    },
+    {
+      "modality": "Multi-row computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "A low-density plaque shadow was identified within the right lobe of the thyroid gland, consistent with right thyroid cancer. Thyroglossal duct cancer was not found on CDFI and CT examination.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In the preoperative multi-row computed tomography (CT) scan of the chest, a low-density plaque shadow was identified within the right lobe of the thyroid gland. This finding aligns with the presence of right thyroid cancer, as initially detected in the preceding ultrasound examination. As for thyroglossal duct cancer, we did not find it on CDFI and CT examination."
+      }
+    },
+    {
+      "specimen": "Thyroid aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Confirmed papillary carcinoma on the right side of the thyroid.",
+      "src": {
+        "page": 2,
+        "quote": "Preoperatively, thyroid aspiration confirmed papillary carcinoma on the right side of the thyroid."
+      }
+    },
+    {
+      "specimen": "Thyroglossal duct cyst tissue",
+      "method": "Intraoperative rapid pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Thyroglossal duct carcinoma was identified; no cancer or lymph node infiltration was observed at the incisal margin of the tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Rapid pathology assessment indicated the presence of thyroglossal duct carcinoma, no cancer or lymph node infiltration was observed at the incisal margin of the tumor."
+      }
+    },
+    {
+      "specimen": "Thyroglossal cyst and thyroid gland section",
+      "method": "Postoperative comprehensive pathology",
+      "examination_category": "Pathology",
+      "findings": "The thyroglossal duct cyst tissue contained ectopic thyroid tissue and thyroid papillary carcinoma and exhibited localized papillary features. A thyroglossal cyst measuring 2 × 1.3 × 1.2 cm was submitted for examination. A swollen section of thyroid gland measuring 4 × 2.4 × 2 cm contained a gray-white nodule. The pathological diagnosis indicated micropapillary thyroid carcinoma measuring 0.6 cm in diameter, with infiltrative growth invading the peritoneum of the thyroid gland and accompanying nodular goiter. No metastasis was observed in the local lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "During the surgery, a thyroglossal cyst measuring 2 cm × 1.3 cm × 1.2 cm was submitted for examination. Furthermore, a section of the thyroid gland, displaying swelling and measuring 4 cm × 2.4 cm × 2 cm, revealed the presence of a gray-white nodule. The pathological diagnosis indicated the presence of a micropapillary thyroid carcinoma measuring 0.6 cm in diameter. The carcinoma displayed infiltrative growth, invading the peritoneum of the thyroid gland and was accompanied by nodular goiter. No metastasis was observed in the local lymph nodes."
+      }
+    },
+    {
+      "specimen": "Thyroglossal duct carcinoma",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Histological section shown at 100× magnification.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. HE (100×) stained section of thyroglossal duct cancer."
+      }
+    },
+    {
+      "test": "BRAF gene testing",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation identified.",
+      "src": {
+        "page": 5,
+        "quote": "Although the patient had a BRAF V600E gene mutation, there was no lymph node infiltration observed locally."
+      }
+    },
+    {
+      "test": {
+        "value": "Thyrotropin (thyroid-stimulating hormone, TSH)",
+        "src": {
+          "page": 2,
+          "quote": "only a slight decrease of 0.172 in thyrotropin (thyroid stimulating hormone [TSH]) was observed"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 0.172,
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Slightly decreased",
+        "src": {
+          "page": 2,
+          "quote": "only a slight decrease of 0.172 in thyrotropin (thyroid stimulating hormone [TSH]) was observed"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "only a slight decrease of 0.172 in thyrotropin (thyroid stimulating hormone [TSH]) was observed, with no other notable abnormalities detected."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Sistrunk operation with ipsilateral right-sided thyroidectomy; the thyroglossal cyst and ipsilateral thyroid gland were successfully resected.",
+      "dose_or_extent": "Sistrunk operation and right-sided thyroidectomy",
+      "sessions": "1 operation",
+      "rationale": "Intraoperative rapid pathology indicated thyroglossal duct carcinoma, and no cancer or lymph node infiltration was observed at the tumor margin.",
+      "src": {
+        "page": 2,
+        "quote": "Rapid pathology assessment indicated the presence of thyroglossal duct carcinoma, no cancer or lymph node infiltration was observed at the incisal margin of the tumor, prompting the subsequent performance of a Sistrunk operation and right-sided thyroidectomy. The entire thyroglossal duct carcinoma and the ipsilateral thyroid gland were successfully resected."
+      }
+    },
+    {
+      "type": "Postoperative medication",
+      "detail": "Oral thyroid medication was prescribed after discharge; thyroxine dosage was adjusted according to examination results.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 5,
+        "quote": "Following the operation, the patient was discharged with oral thyroid medication and scheduled for regular follow-up."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Satisfactory recovery; discharged 3 days after surgery. Neck incision healing was satisfactory.",
+        "src": {
+          "page": 3,
+          "quote": "The patient exhibited a satisfactory postoperative recovery and was discharged from the hospital 3 days after the surgery. During the first 3 postoperative days, the amount of drainage from the neck was reduced as 40 mL, 30 mL, and 20 mL, respectively. The healing of the neck incision was deemed satisfactory."
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid follow-up",
+        "result": "Thyroid function, blood calcium, blood phosphorus, and thyroid color ultrasound were recommended at 1, 3, and 6 months after surgery; thyroxine dosage was adjusted according to examination results.",
+        "src": {
+          "page": 3,
+          "quote": "After discharge, thyroid function, blood calcium, blood phosphorus and thyroid color ultrasound were recommended to be reexamined 1, 3, and 6 months after surgery, and the dosage of thyroxine was adjusted according to the examination results."
+        }
+      },
+      {
+        "assessment": "Three-month follow-up",
+        "result": "The patient remained in good health, with no significant increase in the size of the left thyroid nodule, and was continued under close monitoring.",
+        "src": {
+          "page": 3,
+          "quote": "At a 3-month follow-up, the patient remains in good health, with no significant increase observed in the size of the left thyroid nodule. Consequently, the patient was satisfied with the effects of treatment and continued to be closely monitored."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months reported; examinations recommended at 1, 3, and 6 months after surgery.",
+      "src": {
+        "page": 3,
+        "quote": "thyroid function, blood calcium, blood phosphorus and thyroid color ultrasound were recommended to be reexamined 1, 3, and 6 months after surgery ... At a 3-month follow-up, the patient remains in good health"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

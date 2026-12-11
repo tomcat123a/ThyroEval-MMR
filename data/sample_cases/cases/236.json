@@ -1,0 +1,329 @@
+{
+  "case_id": "236",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 40,
+    "sex": "male",
+    "licence": "Creative Commons Attribution-Non Commercial (CC BY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 9 years before referral",
+      "phase": "unspecified",
+      "event": "The patient first noticed swelling of the right neck after trauma.",
+      "src": {
+        "page": 1,
+        "quote": "Previous medical history was nonrevealing except from a trauma to the right neck about 9 years ago. At that point, the patient had noticed the swelling for the first time."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At referral",
+      "phase": "unspecified",
+      "event": "The patient was referred for a slowly growing right neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "We report the case of a 40-year old male patient who was referred to our department complaining of a slowly growing mass of the right neck."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Pre-treatment",
+      "phase": "pre-treatment",
+      "event": "Ultrasound revealed a septate, cystic formation compressing the right cervical region; lymphangioma was considered.",
+      "src": {
+        "page": 1,
+        "quote": "Subsequent imaging with ultrasound revealed a septate, cystic formation comprising the entire right cervical region. The septa were partly calcified and showed moderate blood perfusion. Based on these ultrasound findings, a diagnosis of lymphangioma was considered."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Pre-treatment",
+      "phase": "pre-treatment",
+      "event": "MRI was performed to assess the size and potential invasion of the mass.",
+      "src": {
+        "page": 1,
+        "quote": "However, an additional magnetic resonance imaging (MRI) was recommended for appropriate assessment of the masses’ size and potential invasion of the surrounding tissue."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial operation",
+      "phase": "intra-operative",
+      "event": "Surgical resection of the presumed lymphangioma was attempted; the major part was removed, but a segment surrounding the brachiocephalic trunk was left to avoid potentially fatal injuries.",
+      "src": {
+        "page": 2,
+        "quote": "Consequently, surgical resection of the presumed lymphangioma was pursued. While the major part of the mass could be successfully resected, intraoperatively, the decision was made to leave the ‘masses’ segment, which surrounded the brachiocephalic trunk to avoid potentially fatal injuries."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Post-initial operation",
+      "phase": "post-treatment",
+      "event": "Histologic examination of the resected specimen identified a cystic metastasis of occult papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The specimen was sent for histologic assessment to verify the presumptive diagnosis. Microscopic evaluation revealed psammoma body-like calcifications and expression of thyroglobulin 1 and thyroid transcription factor 1, features which are inconsistent with a diagnosis of lymphangioma and confirmed that the resected mass was a cystic metastasis of an occult papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Post-treatment diagnostic reassessment",
+      "phase": "post-treatment",
+      "event": "Postoperative MRI showed extensive residual tumor along the internal jugular vein, common carotid artery, and jaw angle.",
+      "src": {
+        "page": 2,
+        "quote": "A postoperative MRI showed extensive remnants of the mass located along the internal jugular vein, the common carotid artery, and the jaw angle."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Subsequent surgery",
+      "phase": "intra-operative",
+      "event": "The remaining tumor was resected with total thyroidectomy and right cervical neck dissection.",
+      "src": {
+        "page": 2,
+        "quote": "Consequently, surgical resection of the remaining tumor in combination with total thyroidectomy and right cervical neck dissection was conducted at a center specialized for thyroid surgery."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-treatment",
+      "phase": "post-treatment",
+      "event": "Histologic evaluation of the thyroid gland identified a 6-mm papillary microcarcinoma in the right thyroid lobe.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent histologic evaluation of the resected thyroid gland revealed a papillary microcarcinoma (diameter: 6 mm), located in the right thyroid lobe and could be confirmed as the underlying source of the cervical mass."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Post-treatment",
+      "phase": "post-treatment",
+      "event": "Postoperative radioiodine therapy was administered.",
+      "src": {
+        "page": 2,
+        "quote": "The whole tumor mass could be resected, postoperative radioiodine therapy was given."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Two-year follow-up",
+      "phase": "post-treatment",
+      "event": "The patient remained free of recurrence during regular clinical follow-up.",
+      "src": {
+        "page": 2,
+        "quote": "Follow up of the patient was done for 2 years at the time of manuscript preparation."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right cervical region",
+      "findings": "Septate, cystic formation comprising the entire right cervical region; septa partly calcified with moderate blood perfusion.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Subsequent imaging with ultrasound revealed a septate, cystic formation comprising the entire right cervical region. The septa were partly calcified and showed moderate blood perfusion."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right neck and upper mediastinum",
+      "findings": "Massive polycystic formation located right beneath the sternocleidomastoid muscle, with a craniocaudal diameter of 13 cm, maximum width of 10 cm, and depth of 5 cm. The caudal part surrounded the brachiocephalic trunk and extended to the upper mediastinum and thyroid isthmus. Distinct septa showed contrast enhancement; abnormal lymph nodes were not found.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "MRI revealed a massive, polycystic formation located right beneath the sternocleidomastoid muscle. The mass had a craniocaudal diameter of 13 cm with a maximum width and depth of 10 cm and 5 cm, respectively. The caudal part surrounded the brachiocephalic trunk and extended to the upper mediastinum as well as the thyroid isthmus. However, direct communication with the thyroid gland was not reported. Distinct septa displayed slight contrast enhancement, abnormal lymph nodes were not found."
+      }
+    },
+    {
+      "modality": "Preoperative photograph",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Right lateral neck",
+      "findings": "Slowly progressive swelling mass at the right lateral neck.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Preoperative view, patient with a slowly progressive swelling mass at the right lateral neck."
+      }
+    },
+    {
+      "modality": "Intraoperative photograph",
+      "examination_category": "Other",
+      "phase": "intra-operative",
+      "site": "Cervical mass",
+      "findings": "Cystic, well-encapsulated mass.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Intraoperative view, cystic well-encapsulated mass."
+      }
+    },
+    {
+      "modality": "Postoperative MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Right neck",
+      "findings": "Extensive remnants of the mass along the internal jugular vein, common carotid artery, and jaw angle.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A postoperative MRI showed extensive remnants of the mass located along the internal jugular vein, the common carotid artery, and the jaw angle."
+      }
+    },
+    {
+      "specimen": "Resected cervical mass",
+      "method": "Microscopic evaluation",
+      "examination_category": "Pathology",
+      "findings": "Psammoma body-like calcifications and expression of thyroglobulin 1 and thyroid transcription factor 1; findings confirmed a cystic metastasis of occult papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopic evaluation revealed psammoma body-like calcifications and expression of thyroglobulin 1 and thyroid transcription factor 1, features which are inconsistent with a diagnosis of lymphangioma and confirmed that the resected mass was a cystic metastasis of an occult papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Resected thyroid gland",
+      "method": "Histologic evaluation",
+      "examination_category": "Pathology",
+      "findings": "Papillary microcarcinoma, 6 mm in diameter, located in the right thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Subsequent histologic evaluation of the resected thyroid gland revealed a papillary microcarcinoma (diameter: 6 mm), located in the right thyroid lobe"
+      }
+    },
+    {
+      "marker": "Thyroglobulin 1",
+      "examination_category": "Pathology",
+      "result": "Expressed in the resected cervical mass",
+      "src": {
+        "page": 2,
+        "quote": "Microscopic evaluation revealed psammoma body-like calcifications and expression of thyroglobulin 1 and thyroid transcription factor 1"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1",
+      "examination_category": "Pathology",
+      "result": "Expressed in the resected cervical mass",
+      "src": {
+        "page": 2,
+        "quote": "Microscopic evaluation revealed psammoma body-like calcifications and expression of thyroglobulin 1 and thyroid transcription factor 1"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Reported as negative for potentially malignant thyroid disease",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Since, this patient’s medical history, TSH and initial thyroid ultrasound scans were all negative for potentially malignant thyroid disease"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Initial surgical resection of the presumed lymphangioma; the major part of the mass was resected, while the segment surrounding the brachiocephalic trunk was left.",
+      "dose_or_extent": "Major part of cervical mass; residual segment left around the brachiocephalic trunk",
+      "sessions": "1",
+      "rationale": "The segment surrounding the brachiocephalic trunk was left to avoid potentially fatal injuries.",
+      "src": {
+        "page": 2,
+        "quote": "While the major part of the mass could be successfully resected, intraoperatively, the decision was made to leave the ‘masses’ segment, which surrounded the brachiocephalic trunk to avoid potentially fatal injuries."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Resection of the remaining tumor with total thyroidectomy and right cervical neck dissection.",
+      "dose_or_extent": "Complete resection of remaining tumor, total thyroidectomy, and right cervical neck dissection",
+      "sessions": "1",
+      "rationale": "The postoperative MRI demonstrated extensive remnants of the mass.",
+      "src": {
+        "page": 2,
+        "quote": "A postoperative MRI showed extensive remnants of the mass... Consequently, surgical resection of the remaining tumor in combination with total thyroidectomy and right cervical neck dissection was conducted at a center specialized for thyroid surgery."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Postoperative radioiodine therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The whole tumor mass could be resected, postoperative radioiodine therapy was given."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Adjuvant chemotherapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Additionally, the patient received adjuvant chemotherapy."
+      }
+    },
+    {
+      "type": "Iodine supplementation",
+      "detail": "Iodine supplementation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "The patient received iodine supplementation and remained free of recurrence during regular clinical follow-ups for 2 years."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Surgical margins and postoperative complications",
+        "result": "Margin-free surgical resection without postoperative complications",
+        "src": {
+          "page": 1,
+          "quote": "Margin free surgical resection without any postoperative complications could be achieved."
+        }
+      },
+      {
+        "assessment": "Disease recurrence during regular clinical follow-up",
+        "result": "No recurrence reported during 2 years of follow-up",
+        "src": {
+          "page": 1,
+          "quote": "The therapy was curative. Follow up of the patient was done for 2 years at the time of manuscript preparation."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 years",
+      "src": {
+        "page": 2,
+        "quote": "Follow up of the patient was done for 2 years at the time of manuscript preparation."
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative complications",
+      "src": {
+        "page": 1,
+        "quote": "Margin free surgical resection without any postoperative complications could be achieved."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

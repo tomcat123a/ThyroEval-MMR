@@ -1,0 +1,233 @@
+{
+  "case_id": "411",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2008",
+    "country": "not reported",
+    "age": 62,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 years before presentation",
+      "phase": "unspecified",
+      "event": "Further swellings appeared on the left side of the neck after the thyroid-region swelling had gradually increased.",
+      "src": {
+        "page": 1,
+        "quote": "The swelling was situated in front of the neck in the thyroid region which gradually increased and 6 years later further swellings appeared in the left side of the neck."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "6 months before presentation",
+      "phase": "unspecified",
+      "event": "A small nonhealing ulcer developed in the skin over the tumor at the suprasternal notch, with persistent small-volume discharge.",
+      "src": {
+        "page": 1,
+        "quote": "Six months prior to presentation at our hospital, patient noticed a small ulceration in the skin over the tumor in the supra-sternal notch which did not heal. A small quantity of discharge from this sinus has persisted since then."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The patient presented to hospital with a 9-year history of swelling in the neck and a discharging sinus.",
+      "src": {
+        "page": 1,
+        "quote": "A 62 year old male patient presented to our hospital with a 9 year history of swelling in the neck."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Preoperative assessment documented euthyroid status, no tracheal infiltration or retrosternal extension, and no vocal cord palsy.",
+      "src": {
+        "page": 1,
+        "quote": "Investigations revealed euthyroid status. There was neither infiltration of trachea nor retro-sternal extension as CT scan of the neck and upper chest. No contrast was used as it could interfere with post operative radio-iodine scans. There was no vocal cord palsy."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative diagnosis",
+      "phase": "pre-treatment",
+      "event": "A preoperative diagnosis of papillary carcinoma of the thyroid was made.",
+      "src": {
+        "page": 1,
+        "quote": "With a pre-operative diagnosis of papillary carcinoma of thyroid"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Operation",
+      "phase": "intra-operative",
+      "event": "The patient underwent en-bloc total thyroidectomy with excision of the sinus skin using a 2 cm margin and strap muscles, together with a left modified radical neck dissection.",
+      "src": {
+        "page": 1,
+        "quote": "patient underwent en-bloc total thyroidectomy including excision the sinus skin (2 cm margin) with strap muscles. In addition patient underwent a left modified radical neck dissection."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative histopathology",
+      "phase": "post-treatment",
+      "event": "Histopathology showed tall cell papillary thyroid carcinoma infiltrating strap muscles and subcutaneous tissue, mainly at the isthmus-left lobe junction; the sinus showed malignancy while the skin was free of tumor.",
+      "src": {
+        "page": 1,
+        "quote": "Post operative histopathology showed tall cell papillary carcinoma thyroid with infiltration of strap muscles and subcutaneous soft tissue mainly in the isthmus – left lobe junction. While the sinus showed malignancy, the skin was free of tumor."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "An ablative radio-iodine scan was performed postoperatively, followed by suppressive-dose thyroxine; 50 Gy of radiation was administered over 25 fractions because of extensive extrathyroidal spread.",
+      "src": {
+        "page": 2,
+        "quote": "Patient underwent an ablative radio-iodine scan post operatively and is on suppressive dose of thyroxine since then. In view of extensive extra-thyroidal spread, patient was administered 50 Gy of radiation over 25 fractions."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "2 years after treatment",
+      "phase": "post-treatment",
+      "event": "The patient remained on regular follow-up and was disease-free for the last 2 years.",
+      "src": {
+        "page": 2,
+        "quote": "Patient is on regular follow-up and is disease free for the last 2 years."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Photograph",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid and anterior neck",
+      "findings": "Carcinoma of the thyroid with a sinus extending downwards and opening in front of the manubrium; metastatic nodal disease was appreciable on the left side of the neck.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Photograph showing carcinoma of thyroid with sinus extending downwards and opening in front of the manubrium. The metastatic nodal disease on the left side of the neck can also be appreciated."
+      }
+    },
+    {
+      "modality": "CT scan of the neck and upper chest",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and upper chest",
+      "findings": "No tracheal infiltration or retrosternal extension was reported. No contrast was used because it could interfere with postoperative radio-iodine scans.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "There was neither infiltration of trachea nor retro-sternal extension as CT scan of the neck and upper chest. No contrast was used as it could interfere with post operative radio-iodine scans."
+      }
+    },
+    {
+      "modality": "Postoperative radio-iodine scan",
+      "examination_category": "Nuclear medicine imaging",
+      "phase": "post-treatment",
+      "site": "Not reported",
+      "findings": "No metastases were detected.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "No metastases were detected on post operative radio-iodine scan."
+      }
+    },
+    {
+      "specimen": "Thyroid, sinus, strap muscles and subcutaneous tissue",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Tall cell papillary thyroid carcinoma with infiltration of strap muscles and subcutaneous tissue, mainly at the isthmus-left lobe junction. The sinus showed malignancy, while the skin was free of tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Post operative histopathology showed tall cell papillary carcinoma thyroid with infiltration of strap muscles and subcutaneous soft tissue mainly in the isthmus – left lobe junction. While the sinus showed malignancy, the skin was free of tumor."
+      }
+    },
+    {
+      "test": "Thyroid function status",
+      "examination_category": "Laboratory Testing",
+      "value": "euthyroid",
+      "unit": "not reported",
+      "interpretation": "Euthyroid status",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Investigations revealed euthyroid status."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "En-bloc total thyroidectomy with excision of the sinus skin and left modified radical neck dissection",
+      "dose_or_extent": "Sinus skin excised with a 2 cm margin; strap muscles included",
+      "sessions": "1 operation",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "patient underwent en-bloc total thyroidectomy including excision the sinus skin (2 cm margin) with strap muscles. In addition patient underwent a left modified radical neck dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine",
+      "detail": "Ablative radio-iodine scan performed postoperatively",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Patient underwent an ablative radioactive iodine scan post operatively"
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Radiation administered after surgery",
+      "dose_or_extent": "50 Gy",
+      "sessions": "25 fractions",
+      "rationale": "Extensive extra-thyroidal spread",
+      "src": {
+        "page": 2,
+        "quote": "In view of extensive extra-thyroidal spread, patient was administered 50 Gy of radiation over 25 fractions."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Suppressive-dose thyroxine",
+      "dose_or_extent": "Suppressive dose",
+      "sessions": "ongoing since postoperative period",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Patient underwent an ablative radio-iodine scan post operatively and is on suppressive dose of thyroxine since then."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease status at follow-up",
+        "result": "Disease-free for the last 2 years",
+        "src": {
+          "page": 2,
+          "quote": "Patient is on regular follow-up and is disease free for the last 2 years."
+        }
+      },
+      {
+        "assessment": "Survival",
+        "result": "Alive after 2 years following successful therapy",
+        "src": {
+          "page": 1,
+          "quote": "Patient is alive after 2 years following successful therapy."
+        }
+      }
+    ],
+    "follow_up_duration": "2 years",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

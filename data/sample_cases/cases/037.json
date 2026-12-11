@@ -1,0 +1,725 @@
+{
+  "case_id": "037",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 23,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "More than five months before hospital admission",
+      "phase": "pre-treatment",
+      "event": "The patient had a persistent right neck mass.",
+      "src": {
+        "page": 2,
+        "quote": "A 23-year-old male with a persistent right neck mass for more than five months was admitted to our hospital."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At hospital admission",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing showed decreased WBC, RBC, and platelet counts; thyroid autoantibodies were significantly elevated.",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed a decrease in white blood cells (WBC), red blood cells (RBC), and platelet count (PLT). ... the levels of thyroglobulin antibodies and thyroid peroxidase antibodies were significantly elevated."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Neck ultrasound revealed nodules in both thyroid lobes, and fine-needle aspiration biopsy showed atypical proliferative thyroid epithelial cells.",
+      "src": {
+        "page": 1,
+        "quote": "Neck ultrasound findings revealed nodules in both lobes of the thyroid. Moreover, fine-needle aspiration biopsy indicated the atypical presence of proliferative thyroid epithelial cells."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before surgery",
+      "phase": "pre-treatment",
+      "event": "The patient received hematopoietic-directed treatments including Diyushengbai Tablets, compound Zaofan pills containing American ginseng, Leucogen Tablets, intramuscular recombinant human granulocyte colony-stimulating factor, and platelet transfusion; blood counts remained low.",
+      "src": {
+        "page": 3,
+        "quote": "We treated the patient with Diyushengbai Tablets (composed of sanguisorbae Radix saponin), compound Zaofan pills (composed of ferrous sulfate, walnut kernels, jujubes, cinnamon, seahorses, and American ginseng), and Leucogen Tablets (2-thiazolidine-4-carboxylic acid). Meanwhile, we also administered intramuscular injection of recombinant human granulocyte colony-stimulating factor (rhG-CSF) and performed platelet transfusion. During this period, we repeated blood routine examinations several times, but the levels of WBC and RBC and platelet counts were always low."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "10 January 2022",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy, central compartment lymph node dissection, and lateral neck lymph node dissection were performed under general anesthesia; intraoperative blood loss was approximately 100 mL.",
+      "src": {
+        "page": 4,
+        "quote": "A total thyroidectomy, central compartment lymph node dissection, and lateral neck lymph node dissection were performed under general anesthesia on January 10, 2022, with intraoperative blood loss of approximately 100 mL."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative day 1",
+      "phase": "post-treatment",
+      "event": "Blood counts increased after surgery.",
+      "src": {
+        "page": 4,
+        "quote": "On post-operative Day-1, we reviewed the blood routine test results of the patient: WBC levels, 6.5 × 10⁹/L, neutrophil levels, 5.58 × 10⁹/L, RBC levels, 3.87 × 10¹²/L, platelet count, 103 × 10⁹/L, and hemoglobin levels, 126 g/L."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative day 9",
+      "phase": "post-treatment",
+      "event": "Blood counts were further improved and the patient recovered and was discharged.",
+      "src": {
+        "page": 4,
+        "quote": "On post-operative Day-9, blood routine tests... WBC levels, 4.5 × 10⁹/L, neutrophil levels, 2.4 × 10⁹/L, RBC levels, 4.19 × 10¹²/L, platelet count, 143 × 10⁹/L, and hemoglobin level, 141 g/L. Subsequently, the patient recovered and was discharged from the hospital."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient received I131 treatment.",
+      "src": {
+        "page": 5,
+        "quote": "The patient’s blood routine results were not significantly abnormal... We received I131 treatment."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "7 May 2022",
+      "phase": "post-treatment",
+      "event": "Thyroid function and thyroid autoantibody tests were performed during follow-up.",
+      "src": {
+        "page": 5,
+        "quote": "The results of the thyroid function follow-up on May 7, 2022 were as follows"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "August 2024",
+      "phase": "post-treatment",
+      "event": "The patient remained under follow-up; blood routine results were not significantly abnormal.",
+      "src": {
+        "page": 5,
+        "quote": "The patient was reviewed in August 2024. The patient’s blood routine results were not significantly abnormal"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "The left thyroid lobe had a superior-inferior diameter of approximately 4.1 cm, left-right diameter of approximately 1.7 cm, and anteroposterior diameter of approximately 1.4 cm. The isthmus measured approximately 0.33 cm anteroposteriorly. The right thyroid lobe had a superior-inferior diameter of approximately 4.3 cm, left-right diameter of approximately 1.8 cm, and anteroposterior diameter of approximately 1.8 cm. The capsule was smooth, with heterogeneous internal echo and scattered small bright spots. Multiple hypoechoic lesions were detected in right neck regions II, III, IV, and the anterior cervical region; the largest measured approximately 1.9 × 0.7 cm. Multiple hypoechoic lesions were also found in left neck regions II and III, with the largest measuring approximately 2.6 × 0.5 cm. Abnormal lymph nodes were present in the right anterior and cervical regions and the left neck; sonographic features of lymph nodes were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The ultrasound analysis of the thyroid and neck lymph nodes reveals that the left thyroid lobe has... Multiple hypoechoic lesions are detected in the right neck regions II, III, IV, and the anterior cervical region... In the left neck regions II and III, multiple hypoechoic lesions are also found."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Uneven internal echo of the thyroid gland with scattered bright spots; diffuse sclerosis of the thyroid gland and abundant blood flow signal in the thyroid parenchyma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 1 Ultrasound of thyroid. (A) The cross-section showing uneven internal echo of the thyroid gland with scattered bright spots; (B) the longitudinal section showing diffuse sclerosis of the thyroid gland and abundant blood flow signal in thyroid parenchyma."
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Very high-density opacities were seen on the right side of the thyroid gland. Multiple lymph nodes were seen in the bilateral submandibular region, carotid artery periosteal region, and bilateral posterior cervical space, with the right side as the focus.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Enhanced computed tomography of the neck showed very high-density opacities on the right side of the thyroid gland. Multiple lymph nodes in the bilateral submandibular, carotid artery periosteal, and bilateral posterior cervical space were seen, with the right side as the focus."
+      }
+    },
+    {
+      "modality": "Laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Pharynx",
+      "findings": "Chronic pharyngitis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Laryngoscopy showed chronic pharyngitis."
+      }
+    },
+    {
+      "specimen": "Right thyroid gland",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "A relatively large number of adenomatous hyperplastic glandular epithelial cells and lymphocytes were present; Bethesda II.",
+      "src": {
+        "page": 2,
+        "quote": "The result of the second biopsy was that in the right thyroid gland, a relatively large number of adenomatous hyperplastic glandular epithelial cells and lymphocytes were present (Bethesda II)."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypical hyperplasia of thyroid epithelial cells and a small number of lymphocytes were observed; metastatic papillary thyroid carcinoma could not be excluded.",
+      "src": {
+        "page": 2,
+        "quote": "In the right cervical lymph node, atypical hyperplasia of thyroid epithelial cells and a small number of lymphocytes were observed under the microscope, and metastatic papillary thyroid carcinoma (PTC) could not be excluded."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma measuring 0.6 × 0.5 × 0.5 cm, without vascular infiltration, thyroid capsule invasion, or extrathyroidal capsule invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The specimen obtained from the resection of the left thyroid lobe was diagnosed as PTC, with a tumor size of 0.6 × 0.5 × 0.5 cm³. There was no vascular infiltration, no thyroid capsule invasion, and no extrathyroidal capsule invasion."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with a maximum diameter of approximately 0.4 cm, without thyroid capsule invasion, nerve invasion, or vascular invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The remaining thyroid tissue obtained from the resection of the right thyroid lobe was diagnosed as PTC, with a maximum diameter of approximately 0.4 cm. There was no thyroid capsule invasion, no nerve invasion, and no vascular invasion."
+      }
+    },
+    {
+      "specimen": "Surrounding thyroid tissue",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Changes of Hashimoto’s thyroiditis.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The surrounding thyroid tissue showed changes of Hashimoto’s thyroiditis."
+      }
+    },
+    {
+      "specimen": "Bone marrow",
+      "method": "Bone marrow biopsy",
+      "examination_category": "Pathology",
+      "findings": "Hematopoietic tissue was almost entirely replaced by adipose tissue, with only a few granulocytes observed; reticular fiber staining revealed no reticular fiber hyperplasia.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 Bone marrow biopsy. Hematopoietic tissue is almost entirely replaced by adipose tissue, and only a few granulocytes are observed. Reticular fiber staining: no reticular fiber hyperplasia observed."
+      }
+    },
+    {
+      "specimen": "Central and lateral neck lymph nodes",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Metastasis was identified in the central region lymph nodes, with a metastasis rate of 5/10; the left lateral neck region was negative, 0/8; and the right lateral neck region had a metastasis rate of 8/14.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Specifically, in the submitted “central region”, the metastasis rate was 5/10; in the “left lateral neck region”, it was 0/8; and in the “right lateral neck region”, it was 8/14."
+      }
+    },
+    {
+      "specimen": "Thyroid tissue",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Bilateral papillary thyroid carcinoma with Hashimoto’s thyroiditis.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3 Pathological examination and immunohistochemistry. (A) are pictures of the left thyroid gland, (B) are images of the right thyroid gland. Pathological features reveal bilateral papillary thyroid carcinoma with Hashimoto’s thyroiditis."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive (+)",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical results of the right lobe of thyroid gland, among, TTF-1 (+)"
+      }
+    },
+    {
+      "marker": "CK-19",
+      "examination_category": "Pathology",
+      "result": "Positive (+)",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical results of the right lobe of thyroid gland, among... CK-19 (+)"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Positive (+)",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical results of the right lobe of thyroid gland, among... Galectin-3 (+)"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Positive, approximately 30%",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical results of the right lobe of thyroid gland, among... Ki-67 (+, 30%)."
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 2.38,
+      "unit": "×10^9/L",
+      "interpretation": "Decreased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory examination revealed white blood cell (WBC) levels of 2.38 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Neutrophil count",
+      "examination_category": "Laboratory Testing",
+      "value": 1.19,
+      "unit": "×10^9/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "neutrophil levels of 1.19 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 4.2,
+      "unit": "×10^12/L",
+      "interpretation": "Decreased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "red blood cell (RBC) levels of 4.20 × 10¹²/L"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 85,
+      "unit": "×10^9/L",
+      "interpretation": "Decreased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "platelet count of 85 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 142,
+      "unit": "g/L",
+      "interpretation": "Mild anemia was listed in the preliminary diagnosis",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "hemoglobin levels of 142 g/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": 3.16,
+      "unit": "pg/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Free Triiodothyronine (FT3) level of 3.16pg/ml"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.49,
+      "unit": "ng/dl",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Free Thyroxine (FT4) level of 1.49ng/dl"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.416,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid-Stimulating Hormone (TSH) level of 1.416mU/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 865.88,
+      "unit": "IU/mL",
+      "interpretation": "Significantly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin antibody (TgAb) level of 865.88 IU/mL"
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibody (TPOAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 85.82,
+      "unit": "IU/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid peroxidase antibody (TPOAb) level of 85.82 IU/mL"
+      }
+    },
+    {
+      "test": "Coagulation function, autoantibody profile, antineutrophilic cytoplasmic antibody, and pre-transfusion tests",
+      "examination_category": "Laboratory Testing",
+      "value": "No obvious abnormalities",
+      "unit": "not reported",
+      "interpretation": "No obvious abnormalities were reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "No obvious abnormalities were seen with respect to the coagulation function, autoantibody profile, anti-neutrophilic cytoplasmic antibody (ANCA), and pre-transfusion tests."
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 6.5,
+      "unit": "×10^9/L",
+      "interpretation": "Increased after surgery",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "On post-operative Day-1... WBC levels, 6.5 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Neutrophil count",
+      "examination_category": "Laboratory Testing",
+      "value": 5.58,
+      "unit": "×10^9/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "neutrophil levels, 5.58 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 3.87,
+      "unit": "×10^12/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "RBC levels, 3.87 × 10¹²/L"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 103,
+      "unit": "×10^9/L",
+      "interpretation": "Increased after surgery",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "platelet count, 103 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 126,
+      "unit": "g/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "hemoglobin levels, 126 g/L"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 4.5,
+      "unit": "×10^9/L",
+      "interpretation": "Recovered by postoperative day 9",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "On post-operative Day-9... WBC levels, 4.5 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Neutrophil count",
+      "examination_category": "Laboratory Testing",
+      "value": 2.4,
+      "unit": "×10^9/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "neutrophil levels, 2.4 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 4.19,
+      "unit": "×10^12/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "RBC levels, 4.19 × 10¹²/L"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 143,
+      "unit": "×10^9/L",
+      "interpretation": "Recovered by postoperative day 9",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "platelet count, 143 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 141,
+      "unit": "g/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "hemoglobin level, 141 g/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.62,
+      "unit": "pg/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "FT3 level was 2.62 pg/ml"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.6,
+      "unit": "ng/dl",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "the FT4 level was 1.60 ng/dl"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": 1.945,
+      "unit": "mU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "the TSH level was 1.945 mU/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 178.09,
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "the TgAb level was 178.09 IU/mL"
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibody (TPOAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 33.11,
+      "unit": "IU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "the TPOAb level was 33.11 IU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.04",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "the thyroglobulin level was <0.04 ng/mL"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 5.75,
+      "unit": "×10^9/L",
+      "interpretation": "Not significantly abnormal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "WBC levels, 5.75 × 10⁹/L"
+      }
+    },
+    {
+      "test": "Red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 4.56,
+      "unit": "×10^12/L",
+      "interpretation": "Not significantly abnormal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "RBC levels, 4.56 × 10¹²/L"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 125,
+      "unit": "×10^9/L",
+      "interpretation": "Not significantly abnormal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "platelet count, 125 × 10⁹/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Hematopoietic-supportive treatment",
+      "detail": "Diyushengbai Tablets, compound Zaofan pills containing ferrous sulfate, walnut kernels, jujubes, cinnamon, seahorses, and American ginseng, Leucogen Tablets, intramuscular recombinant human granulocyte colony-stimulating factor, and platelet transfusion.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of the patient’s hematopoietic dysfunction and anemia-related abnormalities.",
+      "src": {
+        "page": 3,
+        "quote": "We treated the patient with Diyushengbai Tablets (composed of sanguisorbae Radix saponin), compound Zaofan pills (composed of ferrous sulfate, walnut kernels, jujubes, cinnamon, seahorses, and American ginseng), and Leucogen Tablets (2-thiazolidine-4-carboxylic acid). Meanwhile, we also administered intramuscular injection of recombinant human granulocyte colony-stimulating factor (rhG-CSF) and performed platelet transfusion."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central compartment lymph node dissection and lateral neck lymph node dissection under general anesthesia.",
+      "dose_or_extent": "Total thyroidectomy; central and lateral neck lymph node dissection",
+      "sessions": "1",
+      "rationale": "The patient had a surgical indication to remove the thyroid, requested the operation, and the authors decided to treat the tumor first after preoperative preparation.",
+      "src": {
+        "page": 3,
+        "quote": "As the patient had a surgical indication to remove the thyroid, we decided to treat the tumor first. After the preoperative preparation was completed, a total thyroidectomy, central compartment lymph node dissection, and lateral neck lymph node dissection were performed"
+      }
+    },
+    {
+      "type": "Radioactive iodine treatment",
+      "detail": "I131 treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 5,
+        "quote": "We received I131 treatment."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Hematopoietic blood counts after surgery",
+        "result": "WBC, RBC, and platelet counts gradually returned to normal; by postoperative day 9, WBC was 4.5 × 10⁹/L, RBC was 4.19 × 10¹²/L, platelet count was 143 × 10⁹/L, and hemoglobin was 141 g/L.",
+        "src": {
+          "page": 4,
+          "quote": "Multiple blood routine examinations after surgery showed an increase in RBC and WBC levels and platelet count... On post-operative Day-9... WBC levels, 4.5 × 10⁹/L... RBC levels, 4.19 × 10¹²/L, platelet count, 143 × 10⁹/L, and hemoglobin level, 141 g/L."
+        }
+      },
+      {
+        "assessment": "Hospital discharge",
+        "result": "The patient recovered and was discharged from the hospital.",
+        "src": {
+          "page": 4,
+          "quote": "Subsequently, the patient recovered and was discharged from the hospital"
+        }
+      },
+      {
+        "assessment": "Thyroid function and tumor-related laboratory follow-up on 7 May 2022",
+        "result": "FT3 2.62 pg/ml, FT4 1.60 ng/dl, TSH 1.945 mU/L, TgAb 178.09 IU/mL, TPOAb 33.11 IU/mL, and thyroglobulin <0.04 ng/mL.",
+        "src": {
+          "page": 5,
+          "quote": "The results of the thyroid function follow-up on May 7, 2022 were as follows: FT3 level was 2.62 pg/ml, the FT4 level was 1.60 ng/dl, the TSH level was 1.945 mU/L, the TgAb level was 178.09 IU/mL, the TPOAb level was 33.11 IU/mL, and the thyroglobulin level was <0.04 ng/mL."
+        }
+      },
+      {
+        "assessment": "Blood routine follow-up in August 2024",
+        "result": "WBC 5.75 × 10⁹/L, RBC 4.56 × 10¹²/L, and platelet count 125 × 10⁹/L; results were not significantly abnormal.",
+        "src": {
+          "page": 5,
+          "quote": "The patient was reviewed in August 2024. The patient’s blood routine results were not significantly abnormal (WBC levels, 5.75 × 10⁹/L, RBC levels, 4.56 × 10¹²/L, platelet count, 125 × 10⁹/L)."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "From surgery on 10 January 2022 through August 2024",
+      "src": {
+        "page": 4,
+        "quote": "performed under general anesthesia on January 10, 2022"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

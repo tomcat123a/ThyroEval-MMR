@@ -1,0 +1,412 @@
+{
+  "case_id": "131",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "24 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial consultation",
+      "phase": "pre-treatment",
+      "event": "Consulted for an incidental right lateral neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 24-year-old, asymptomatic Filipino female, consulted due to an incidental finding of a right lateral neck mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination and thyroid function testing were performed; thyroid function tests were normal.",
+      "src": {
+        "page": 1,
+        "quote": "On physical examination, there was a non-erythematous, non-tender, firm, moveable, 2.0 x 2.0 cm nodule at level II of the right cervical region. Thyroid function tests were normal."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Pre-treatment imaging",
+      "phase": "pre-treatment",
+      "event": "Neck ultrasound identified an enlarged right level II lymph node and no thyroid nodules.",
+      "src": {
+        "page": 1,
+        "quote": "A neck ultrasound showed an enlarged right jugulodigastric (Level II) lymph node and a normal-sized thyroid gland exhibiting mild parenchymal disease with no nodules."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Pre-treatment imaging",
+      "phase": "pre-treatment",
+      "event": "PET-CT showed an enlarged intensely FDG-avid right level III lymph node.",
+      "src": {
+        "page": 1,
+        "quote": "PET-CT scan revealed an enlarged intensely FDG-avid right level III lymph node measuring 1.7 cm"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Pre-treatment tissue assessment",
+      "phase": "pre-treatment",
+      "event": "FNAB of the lymph node showed atypical cells highly suspicious for metastatic carcinoma; subsequent excision biopsy showed lymph node architecture predominantly effaced by tumor.",
+      "src": {
+        "page": 1,
+        "quote": "FNAB of the lymph node showed atypical cells highly suspicious for a metastatic carcinoma. Subsequent excision biopsy showed that the lymph node architecture was predominantly effaced with the tumor."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with selective right neck lymph node dissection of levels III, IV, and VI was performed.",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent total thyroidectomy with selective right neck lymph node dissection (levels III, IV, VI)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Postoperative diagnosis was papillary thyroid carcinoma stage I (T0N1MX); thyroid gland showed chronic lymphocytic thyroiditis and all eight lymph nodes were negative for tumor.",
+      "src": {
+        "page": 1,
+        "quote": "The postoperative diagnosis was papillary thyroid carcinoma stage I (T0N1MX). Histopathology of the thyroid gland showed chronic lymphocytic thyroiditis with all eight lymph nodes negative for tumor"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine ablation was administered at a dose of 30 mCi.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, the patient underwent radioactive iodine ablation with a dose of 30mCi."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-ablation assessment",
+      "phase": "post-treatment",
+      "event": "Post-ablation whole-body scan showed functioning thyroid tissue remnants with no distant metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Post-ablation whole-body scan showed functioning thyroid remnants with no distant metastasis."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Twelve months post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin was low and anti-thyroglobulin was elevated; serial monitoring was planned.",
+      "src": {
+        "page": 3,
+        "quote": "Twelve months post-thyroidectomy, serum thyroglobulin level was low at <0.04 ng/ml (reference range 3.5 - 77) while anti-thyroglobulin was elevated at 22.65 IU/ml (reference range <4.11). The plan is for serial monitoring of serum anti-thyroglobulin."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right level II jugulodigastric lymph node and thyroid gland",
+      "findings": "Enlarged right jugulodigastric (level II) lymph node; normal-sized thyroid gland with mild parenchymal disease and no nodules.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A neck ultrasound showed an enlarged right jugulodigastric (Level II) lymph node and a normal-sized thyroid gland exhibiting mild parenchymal disease with no nodules."
+      }
+    },
+    {
+      "modality": "Ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right superior jugular chain, level II",
+      "findings": "Enlarged lymph node measuring 1.8 x 1.3 x 1.6 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Ultrasound of the neck: 1.8 x 1.3 x 1.6 cm enlarged lymph node in the right superior jugular chain (level II), with x 10 magnification."
+      }
+    },
+    {
+      "modality": "Ultrasound of the right thyroid lobe",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Right lobe measured 3.3 x 2.0 x 1.0 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Ultrasound of the right thyroid lobe: The right lobe measured 3.3 x 2.0 x 1.0 cm, with x 10 magnification."
+      }
+    },
+    {
+      "modality": "Ultrasound of the left thyroid lobe",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Left lobe measured 4.2 x 2.4 x 2.1 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. Ultrasound of the left thyroid lobe: The left lobe measured 4.2 x 2.4 x 2.1 cm, with x 10 magnification."
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Right level III lymph node",
+      "findings": "Enlarged intensely FDG-avid right level III lymph node measuring 1.7 cm; it may have been a primary or metastatic lesion.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "PET-CT scan revealed an enlarged intensely FDG-avid right level III lymph node measuring 1.7 cm which may be a primary or metastatic lesion."
+      }
+    },
+    {
+      "modality": "Post-ablation whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Functioning thyroid tissue remnants with no distant metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Post-ablation whole-body scan showed functioning thyroid remnants with no distant metastasis."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypical cells highly suspicious for metastatic carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "FNAB of the lymph node showed atypical cells highly suspicious for a metastatic carcinoma."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node FNAB",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypical cells present and highly suspicious for metastatic carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. Right cervical lymph node FNAB: Atypical cells present were highly suspicious for a metastatic carcinoma (Papanicolaou Stain, 40x)."
+      }
+    },
+    {
+      "specimen": "Excised right cervical lymph node",
+      "method": "Excision biopsy",
+      "examination_category": "Pathology",
+      "findings": "Lymph node architecture was predominantly effaced by tumor; histopathology showed papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Subsequent excision biopsy showed that the lymph node architecture was predominantly effaced with the tumor."
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "method": "Histopathology, H&E stain",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 6. Right cervical lymph node: Papillary Thyroid Carcinoma (H&E, 20x)."
+      }
+    },
+    {
+      "specimen": "Thyroid gland from total thyroidectomy",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Chronic lymphocytic thyroiditis; negative for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Histopathology of the thyroid gland showed chronic lymphocytic thyroiditis with all eight lymph nodes negative for tumor"
+      }
+    },
+    {
+      "specimen": "Thyroid gland from total thyroidectomy",
+      "method": "Histology, H&E stain",
+      "examination_category": "Pathology",
+      "findings": "Chronic lymphocytic thyroiditis.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 7. Thyroid gland: Total thyroidectomy showed Chronic Lymphocytic Thyroiditis (H&E, 10x)."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Immunoperoxidase staining shown in the right cervical lymph node.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 5. Right cervical lymph node: Immunohistochemistry (Thyroglobulin Immunoperoxidase, 100x)."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.995",
+      "unit": "uIU/ml",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "TSH was 1.995 uIU/ml (reference range 0.35 - 4.94)"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.93",
+      "unit": "ng/dl",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "FT4 was 0.93 ng/dl (reference 0.7-1.48)"
+      }
+    },
+    {
+      "test": "Free T3",
+      "examination_category": "Laboratory Testing",
+      "value": "2.77",
+      "unit": "pg/ml",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "and FT3 was 2.77 pg/ml (reference 1.71-3.71)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.04",
+      "unit": "ng/ml",
+      "interpretation": "Low",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Twelve months post-thyroidectomy, serum thyroglobulin level was low at <0.04 ng/ml (reference range 3.5 - 77)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "22.65",
+      "unit": "IU/ml",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "while anti-thyroglobulin was elevated at 22.65 IU/ml (reference range <4.11)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with selective right neck lymph node dissection",
+      "dose_or_extent": "Right neck lymph node dissection of levels III, IV, and VI",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent total thyroidectomy with selective right neck lymph node dissection (levels III, IV, VI)."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Postoperative radioactive iodine ablation",
+      "dose_or_extent": "30 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, the patient underwent radioactive iodine ablation with a dose of 30mCi."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Calcium supplementation and levothyroxine suppression",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She is currently asymptomatic. She is on calcium supplementation and levothyroxine suppression."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-ablation whole-body scan",
+        "result": "Functioning thyroid tissue remnants with no distant metastasis.",
+        "src": {
+          "page": 2,
+          "quote": "Post-ablation whole-body scan showed functioning thyroid remnants with no distant metastasis."
+        }
+      },
+      {
+        "assessment": "Clinical status after treatment",
+        "result": "Currently asymptomatic.",
+        "src": {
+          "page": 2,
+          "quote": "She is currently asymptomatic."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin at 12 months post-thyroidectomy",
+        "result": "Low at <0.04 ng/ml.",
+        "src": {
+          "page": 3,
+          "quote": "Twelve months post-thyroidectomy, serum thyroglobulin level was low at <0.04 ng/ml"
+        }
+      },
+      {
+        "assessment": "Anti-thyroglobulin at 12 months post-thyroidectomy",
+        "result": "Elevated at 22.65 IU/ml.",
+        "src": {
+          "page": 3,
+          "quote": "while anti-thyroglobulin was elevated at 22.65 IU/ml"
+        }
+      },
+      {
+        "assessment": "Planned monitoring",
+        "result": "Serial monitoring of serum anti-thyroglobulin.",
+        "src": {
+          "page": 3,
+          "quote": "The plan is for serial monitoring of serum anti-thyroglobulin."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months post-thyroidectomy",
+      "src": {
+        "page": 3,
+        "quote": "Twelve months post-thyroidectomy"
+      }
+    },
+    "adverse_events": {
+      "value": "not reported"
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

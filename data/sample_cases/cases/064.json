@@ -1,0 +1,566 @@
+{
+  "case_id": "064",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "63 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before referral",
+      "phase": "pre-treatment",
+      "event": "Diagnosed at a local hospital with hypercalcemia, hyperparathyroidism, and a thyroid mass; received fluid infusion, diuresis, and calcitonin.",
+      "src": {
+        "page": 2,
+        "quote": "He was initially diagnosed with hypercalcemia ... hyperparathyroidism ... and thyroid mass at a local hospital, where he received fluid infusion, diuresis, and calcitonin for symptomatic treatment."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Upon admission",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing showed normal thyroid function with elevated serum calcium and PTH.",
+      "src": {
+        "page": 2,
+        "quote": "Upon admission, laboratory results revealed normal thyroid function but elevated serum calcium levels of 3.10 mmol/L ... and PTH levels of 67.4 pmol/L"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Contrast-enhanced ultrasound, 99Tc-sestamibi dual-phase SPECT, and contrast-enhanced CT were performed to characterize the lesions.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, imaging examinations were performed to localize and characterize suspicious lesions."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "The right thyroid lobe and isthmus and the left superior parathyroid gland were resected; intraoperative frozen pathology was performed. Adhesions prompted right central area lymph node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "The initial surgical plan involved excision of the right thyroid lobe and isthmus, as well as left superior parathyroidectomy... During neck exploration, adhesions surrounding the right thyroid lobe raised suspicions of malignancy, prompting a right central area lymph node dissection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative day 1",
+      "phase": "post-treatment",
+      "event": "Serum calcium decreased to 2.29 mmol/L and PTH decreased to 1.10 pmol/L.",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcium levels significantly decreased to 2.29 mmol/L, and PTH levels were reduced to 1.10 pmol/L on the first day after surgery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative day 3",
+      "phase": "post-treatment",
+      "event": "Discharged on oral calcium and calcitriol therapy after hospital discharge.",
+      "src": {
+        "page": 3,
+        "quote": "discharge on the third postoperative day. The patient continued oral calcium and calcitriol therapy after hospital discharge."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "One month postoperatively",
+      "phase": "post-treatment",
+      "event": "Serum calcium was 1.96 mmol/L and PTH was 20.66 pmol/L.",
+      "src": {
+        "page": 3,
+        "quote": "One month after surgery, serum calcium and PTH levels were 1.96 mmol/L and 20.66 pmol/L, respectively"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Three months postoperatively",
+      "phase": "post-treatment",
+      "event": "Serum calcium was 2.43 mmol/L and PTH was 11.12 pmol/L; thyroid function remained normal.",
+      "src": {
+        "page": 3,
+        "quote": "At three months postoperatively, serum calcium and PTH levels were 2.43 mmol/L and 11.12 pmol/L"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Six months after surgery",
+      "phase": "post-treatment",
+      "event": "Serum calcium was 2.35 mmol/L and PTH was 8.03 pmol/L; thyroid function remained normal and no tumor recurrence or postoperative complications occurred.",
+      "src": {
+        "page": 3,
+        "quote": "The most recent measurements, taken six months after surgery, revealed serum calcium levels of 2.35 mmol/L and PTH levels of 8.03 pmol/L. Thyroid function remained normal throughout the perioperative and follow-up periods. No tumor recurrence or postoperative complications occurred during the six-month follow-up period."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid contrast-enhanced ultrasound (CE-US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and parathyroid region",
+      "findings": "Multiple nodular goiter and a parathyroid adenoma located in the middle and lower left thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1 Thyroid contrast-enhanced ultrasound (CE-US) images. Multiple nodular goiter (A) and a parathyroid adenoma located in the middle and lower left thyroid lobe (B)."
+      }
+    },
+    {
+      "modality": "99Tc-sestamibi dual-phase single-photon emission computed tomography (SPECT)",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Posterior tubercle of the superior left thyroid lobe",
+      "findings": "Slight uptake signal at the posterior tubercle of the superior left thyroid lobe; no signals were detected in other sites.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 Slight uptake signal at the posterior tubercle of the superior left thyroid lobe in 99Tc-sestamibi dual-phase SPECT"
+      }
+    },
+    {
+      "modality": "Parathyroid fusion imaging",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Parathyroid adenoma measuring 15.5 mm × 4.3 mm × 4.8 mm.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "parathyroid fusion imaging showed parathyroid adenoma in 15.5 mm*4.3 mm*4.8 mm"
+      }
+    },
+    {
+      "modality": "Neck contrast-enhanced computed tomography (CE-CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe, trachea, and esophagus",
+      "findings": "Compression and displacement of the trachea and esophagus to the left by a nodule in the right thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 CE-CT demonstrated compression and displacement of the trachea and esophagus to the left by the nodule in the right thyroid lobe"
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe nodules",
+      "method": "Postoperative histological examination",
+      "examination_category": "Pathology",
+      "findings": "A 2 cm × 2 cm × 1 cm grayish-white solid nodule and a 3 cm × 2 cm × 1 cm cystic nodule were identified as parathyroid carcinoma with capsular and vascular invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Multiple nodules were identified in the right thyroid lobe and isthmus; histological examination revealed that both a 2 cm x 2 cm x 1 cm grayish-white solid nodule and a 3 cm x 2 cm x 1 cm cystic nodule as parathyroid carcinoma (PC), with capsular and vascular invasion."
+      }
+    },
+    {
+      "specimen": "Additional grayish-white nodule adjacent to the capsule",
+      "method": "Postoperative histological examination",
+      "examination_category": "Pathology",
+      "findings": "A 0.4 cm × 0.3 cm × 0.3 cm nodule was identified as incidental classical papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An additional grayish-white nodule measuring 0.4 cm x 0.3 cm x 0.3 cm adjacent to the capsule was identified as incidental classical papillary thyroid carcinoma"
+      }
+    },
+    {
+      "specimen": "Visible multiple cystic nodules",
+      "method": "Postoperative histological examination",
+      "examination_category": "Pathology",
+      "findings": "The visible multiple cystic nodules were determined to be nodular goiter; the largest measured 1.5 cm × 1.5 cm × 1.2 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "while the other visible multiple cystic nodules were determined to be nodular goiter, the largest of which measured 1.5 cm x 1.5 cm x 1.2 cm."
+      }
+    },
+    {
+      "specimen": "Left superior parathyroid gland",
+      "method": "Intraoperative frozen section and postoperative histology",
+      "examination_category": "Pathology",
+      "findings": "The left superior parathyroid was confirmed as a parathyroid adenoma through intraoperative frozen section analysis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The left superior parathyroid was confirmed as a parathyroid adenoma (PA) through intraoperative frozen section analysis."
+      }
+    },
+    {
+      "specimen": "Right central area lymph nodes",
+      "method": "Postoperative histological examination",
+      "examination_category": "Pathology",
+      "findings": "No cancer metastasis was found in the two lymph nodes dissected from the right central area.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "No cancer metastasis was found in the two lymph nodes dissected from the right central area."
+      }
+    },
+    {
+      "specimen": "Intrathyroidal parathyroid carcinoma",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "The tumor was infiltrative within the thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 4 Histology and immunohistochemical of intrathyroidal parathyroid carcinoma. (4a) The tumor is infiltrative within the thyroid."
+      }
+    },
+    {
+      "marker": "PTH",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining demonstrated positivity for PTH"
+      }
+    },
+    {
+      "marker": "Chromogranin A (CgA)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "positivity for PTH and chromogranin A (CgA)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "negativity for thyroid transcription factor-1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin (TG)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "negativity for thyroid transcription factor-1 (TTF-1), thyroglobulin (TG)"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "and calcitonin"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Index 3%",
+      "src": {
+        "page": 2,
+        "quote": "The Ki-67 index was 3%."
+      }
+    },
+    {
+      "marker": "Rb",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining demonstrated positivity for PTH and chromogranin A(CgA) and negativity for thyroid transcription factor-1(TTF-1), thyroglobulin(TG), retinoblastoma gene (Rb) and calcitonin (Fig. 4)."
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 3.75,
+      "unit": "mmol/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum calcium:3.75mmol/L"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 739,
+      "unit": "pg/ml",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "parathyroid hormone<PTH>:739pg/ml=81.29pmol/L"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 3.1,
+      "unit": "mmol/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "elevated serum calcium levels of 3.10 mmol/L (normal range 2.11–2.52)"
+      }
+    },
+    {
+      "test": "Phosphate",
+      "examination_category": "Laboratory Testing",
+      "value": 0.55,
+      "unit": "mmol/L",
+      "interpretation": "Low relative to the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "phosphate levels of 0.55 mmol/L (0.85–1.51)"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 67.4,
+      "unit": "pmol/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and PTH levels of 67.4 pmol/L (1.60–6.90)"
+      }
+    },
+    {
+      "test": "Serum creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": 90,
+      "unit": "μmol/L",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with serum creatinine levels of 90 μmol/L (68–108)"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 2.29,
+      "unit": "mmol/L",
+      "interpretation": "Decreased after surgery",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcium levels significantly decreased to 2.29 mmol/L"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 1.1,
+      "unit": "pmol/L",
+      "interpretation": "Decreased after surgery",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PTH levels were reduced to 1.10 pmol/L on the first day after surgery"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 1.9,
+      "unit": "mmol/L",
+      "interpretation": "Low after calcium supplementation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "resulting in serum calcium levels of 1.90 mmol/L"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 1.5,
+      "unit": "pmol/L",
+      "interpretation": "Low after calcium supplementation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and PTH levels of 1.50 pmol/L"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 1.96,
+      "unit": "mmol/L",
+      "interpretation": "Reported at one month postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "One month after surgery, serum calcium and PTH levels were 1.96 mmol/L and 20.66 pmol/L, respectively"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 20.66,
+      "unit": "pmol/L",
+      "interpretation": "Reported at one month postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "One month after surgery, serum calcium and PTH levels were 1.96 mmol/L and 20.66 pmol/L, respectively"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 2.43,
+      "unit": "mmol/L",
+      "interpretation": "Reported at three months postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At three months postoperatively, serum calcium and PTH levels were 2.43 mmol/L and 11.12 pmol/L"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 11.12,
+      "unit": "pmol/L",
+      "interpretation": "Reported at three months postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At three months postoperatively, serum calcium and PTH levels were 2.43 mmol/L and 11.12 pmol/L"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 2.35,
+      "unit": "mmol/L",
+      "interpretation": "Reported at six months postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "taken six months after surgery, revealed serum calcium levels of 2.35 mmol/L"
+      }
+    },
+    {
+      "test": "PTH",
+      "examination_category": "Laboratory Testing",
+      "value": 8.03,
+      "unit": "pmol/L",
+      "interpretation": "Reported at six months postoperatively",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and PTH levels of 8.03 pmol/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Excision of the right thyroid lobe and isthmus, left superior parathyroidectomy, and right central area lymph node dissection.",
+      "dose_or_extent": "Right thyroid lobe and isthmus; left superior parathyroid gland; right central area lymph nodes",
+      "sessions": "1 operation",
+      "rationale": "The initial plan was based on the suspected parathyroid adenoma and right thyroid mass; right central dissection was prompted by intraoperative adhesions and suspicion of malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "The initial surgical plan involved excision of the right thyroid lobe and isthmus, as well as left superior parathyroidectomy... During neck exploration, adhesions surrounding the right thyroid lobe raised suspicions of malignancy, prompting a right central area lymph node dissection."
+      }
+    },
+    {
+      "type": "Intraoperative frozen pathology",
+      "detail": "Frozen section examination of the left superior parathyroid and a portion of left inferior parathyroid tissue.",
+      "dose_or_extent": "Not reported",
+      "sessions": "During the operation",
+      "rationale": "To confirm the nature of the parathyroid tissue during surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The left superior parathyroid was confirmed as a parathyroid adenoma (PA) through intraoperative frozen section analysis. The left inferior parathyroid was normal parathyroid, for a portion of the left inferior parathyroid tissue was sent for intraoperative frozen examination."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Oral calcium and calcitriol therapy after discharge.",
+      "dose_or_extent": "Not reported",
+      "sessions": "Not reported",
+      "rationale": "Treatment after postoperative decreases in serum calcium and PTH.",
+      "src": {
+        "page": 3,
+        "quote": "The patient continued oral calcium and calcitriol therapy after hospital discharge."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative complications",
+        "result": "No severe postoperative complications were observed.",
+        "src": {
+          "page": 2,
+          "quote": "No severe postoperative complications were observed."
+        }
+      },
+      {
+        "assessment": "Six-month tumor follow-up",
+        "result": "No tumor recurrence occurred during the six-month follow-up period.",
+        "src": {
+          "page": 3,
+          "quote": "No tumor recurrence or postoperative complications occurred during the six-month follow-up period."
+        }
+      },
+      {
+        "assessment": "Thyroid function",
+        "result": "Thyroid function remained normal throughout the perioperative and follow-up periods.",
+        "src": {
+          "page": 3,
+          "quote": "Thyroid function remained normal throughout the perioperative and follow-up periods."
+        }
+      },
+      {
+        "assessment": "Serum calcium and PTH at six months",
+        "result": "Serum calcium 2.35 mmol/L and PTH 8.03 pmol/L.",
+        "src": {
+          "page": 3,
+          "quote": "The most recent measurements, taken six months after surgery, revealed serum calcium levels of 2.35 mmol/L and PTH levels of 8.03 pmol/L."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Six months",
+      "src": {
+        "page": 3,
+        "quote": "during the six-month follow-up period"
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative complications reported",
+      "src": {
+        "page": 3,
+        "quote": "No tumor recurrence or postoperative complications occurred during the six-month follow-up period."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Continued oral calcium and calcitriol therapy after hospital discharge; tolerability otherwise not reported.",
+      "src": {
+        "page": 3,
+        "quote": "The patient continued oral calcium and calcitriol therapy after hospital discharge."
+      }
+    }
+  }
+}

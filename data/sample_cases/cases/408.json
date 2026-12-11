@@ -1,0 +1,377 @@
+{
+  "case_id": "408",
+  "metadata": {
+    "subtype": "FTC,PTC",
+    "year": "2008",
+    "country": "not reported",
+    "age": "40 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Some months before admission",
+      "phase": "pre-treatment",
+      "event": "The patient noticed an enlarging anterior midline neck mass.",
+      "src": {
+        "page": 2,
+        "quote": "An enlarging anterior midline neck mass she had noted some months before."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "The 2 months before admission",
+      "phase": "pre-treatment",
+      "event": "The neck mass rapidly increased in size during the preceding period.",
+      "src": {
+        "page": 2,
+        "quote": "In the previous 2 months the neck mass had been rapidly growing in size."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "February 2000",
+      "phase": "pre-treatment",
+      "event": "The 40-year-old woman was admitted to the Service of Plastic Surgery for evaluation of the neck mass.",
+      "src": {
+        "page": 2,
+        "quote": "A 40-year-old previously healthy woman was admitted to the Service of Plastic Surgery in February 2000 because of an enlarging anterior midline neck mass."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At admission",
+      "phase": "pre-treatment",
+      "event": "Serum chemistry tests, electrocardiogram and chest X-rays were normal; neck ultrasonography showed a 4 cm cyst above a slightly enlarged thyroid gland without significant alteration.",
+      "src": {
+        "page": 2,
+        "quote": "At entry serum chemistry tests, electrocardiogram and chest X-rays were normal. A neck ultrasonography depicted a 4 cm cyst above a slightly enlarged thyroid gland without any significant alteration."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "February 2000",
+      "phase": "intra-operative",
+      "event": "A Sistrunk procedure removed a 5 cm mass, including the entire duct from the gland to the level of the foramen cecum and the middle portion of the hyoid bone; a nearby small lymph node was also removed.",
+      "src": {
+        "page": 2,
+        "quote": "A Sistrunk procedure was then performed and a mass of 5 cm was removed including the entire duct from the gland to the level of the foramen cecum and the middle portion of the hyoid bone. A small 1 cm wide lymph node close to the cyst was also surgically removed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Postoperative follow-up was uneventful and the surgical wound healed regularly.",
+      "src": {
+        "page": 2,
+        "quote": "Post-operative follow-up was uneventful."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Post-Sistrunk pathology evaluation",
+      "phase": "post-treatment",
+      "event": "Microscopic examination identified papillary carcinoma with small areas of follicular carcinoma inside the thyroglossal duct cyst and metastatic disease in the adjacent lymph node.",
+      "src": {
+        "page": 2,
+        "quote": "Microscopic examination showed the presence of papillary carcinoma with small areas of follicular carcinoma inside the thyroglossal duct cyst and metastatic disease in the adjacent lymph node."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Further postoperative staging",
+      "phase": "post-treatment",
+      "event": "Further staging with neck sonography showed an enlarged thyroid gland with a pattern suspicious for neoplastic disease, subsequently confirmed by fine-needle aspiration biopsy; CT scan failed to identify distant metastatic disease.",
+      "src": {
+        "page": 2,
+        "quote": "Further staging with neck sonogram showed an enlarged thyroid gland with a pattern suspicious for neoplastic disease subsequently confirmed by fine-needle aspiration biopsy. CT scan failed to identify distant metastatic disease."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After further staging",
+      "phase": "post-treatment",
+      "event": "The patient underwent total nerve-sparing thyroidectomy with neck lymphadenectomy.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total nerve-sparing thyroidectomy with neck lymphadenectomy."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Post-thyroidectomy pathology evaluation",
+      "phase": "post-treatment",
+      "event": "Pathological examination showed a multinodular, moderately differentiated papillary and follicular carcinoma of the thyroid gland with focal capsular invasion and metastases in four neck lymph nodes; the main neoplastic nodule measured 1.8 cm in diameter.",
+      "src": {
+        "page": 2,
+        "quote": "Pathological examination showed a multinodular, moderately differentiated papillary and follicular carcinoma of the thyroid gland with focal invasion of the capsule and metastases in four neck lymph nodes. The main neoplastic nodule has a diameter of 1.8 cm."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "Surgical procedures were followed by iodine scan and radioactive iodine therapy with 131I ablation; thyroid hormone replacement therapy was given regularly.",
+      "src": {
+        "page": 2,
+        "quote": "Surgical procedures were followed by iodine scan and radioactive iodine therapy with 131I ablation. Thyroid hormone replacement therapy was given regularly."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "May 2003",
+      "phase": "post-treatment",
+      "event": "Iodine-positive metastatic neck nodes were identified and confirmed by fine-needle aspiration biopsy; the patient was rechallenged with radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "In May 2003 evidence of iodine positive metastatic neck nodes was confirmed by fine-needle aspiration biopsy. Thyroglobulin levels were very high (355 ng/ml). The patient was rechallenged with 131I radioactive iodine therapy."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Four years after treatment",
+      "phase": "post-treatment",
+      "event": "The patient remained alive at the reported follow-up.",
+      "src": {
+        "page": 2,
+        "quote": "To date the patient is still alive after 4 years."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid gland",
+      "findings": "A 4 cm cyst above a slightly enlarged thyroid gland without significant alteration.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasonography depicted a 4 cm cyst above a slightly enlarged thyroid gland without any significant alteration."
+      }
+    },
+    {
+      "modality": "Neck sonogram",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Thyroid gland and neck",
+      "findings": "Enlarged thyroid gland with a pattern suspicious for neoplastic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Further staging with neck sonogram showed an enlarged thyroid gland with a pattern suspicious for neoplastic disease"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and distant sites",
+      "findings": "Failed to identify distant metastatic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT scan failed to identify distant metastatic disease."
+      }
+    },
+    {
+      "modality": "Iodine scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Iodine-positive metastatic neck nodes were identified in May 2003.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In May 2003 evidence of iodine positive metastatic neck nodes was confirmed by fine-needle aspiration biopsy."
+      }
+    },
+    {
+      "modality": "Sistrunk surgical procedure photograph",
+      "examination_category": "Other",
+      "phase": "intra-operative",
+      "site": "Thyroglossal duct and hyoid region",
+      "findings": "The figure legend describes removal of a 5 cm mass including the entire duct from the gland to the level of the foramen cecum and the middle portion of the hyoid bone.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Sistrunk's surgical procedure. A mass of 5 cm was removed including the entire duct from the gland to the level of the foramen cecum and the middle portion of the hyoid bone."
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration biopsy subsequently confirmed the sonographic pattern suspicious for neoplastic disease.",
+      "src": {
+        "page": 2,
+        "quote": "Further staging with neck sonogram showed an enlarged thyroid gland with a pattern suspicious for neoplastic disease subsequently confirmed by fine-needle aspiration biopsy."
+      }
+    },
+    {
+      "specimen": "Metastatic neck lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Fine-needle aspiration biopsy confirmed iodine-positive metastatic neck nodes.",
+      "src": {
+        "page": 2,
+        "quote": "In May 2003 evidence of iodine positive metastatic neck nodes was confirmed by fine-needle aspiration biopsy."
+      }
+    },
+    {
+      "specimen": "Surgically removed thyroglossal duct cyst mass",
+      "method": "Gross and microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Cystic mass approximately 3 cm in greatest dimension with a smooth external surface; papillary carcinoma with small areas of follicular carcinoma inside the thyroglossal duct cyst and metastatic disease in the adjacent lymph node.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Gross examination of the surgical specimen showed a cystic mass of about 3 cm in greatest dimension with a smooth external surface. Microscopic examination showed the presence of papillary carcinoma with small areas of follicular carcinoma inside the thyroglossal duct cyst"
+      }
+    },
+    {
+      "specimen": "Thyroid gland and neck lymph nodes",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Multinodular, moderately differentiated papillary and follicular carcinoma of the thyroid gland with focal capsular invasion and metastases in four neck lymph nodes; the main neoplastic nodule measured 1.8 cm in diameter.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathological examination showed a multinodular, moderately differentiated papillary and follicular carcinoma of the thyroid gland with focal invasion of the capsule and metastases in four neck lymph nodes. The main neoplastic nodule has a diameter of 1.8 cm."
+      }
+    },
+    {
+      "test": "Serum chemistry tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At entry serum chemistry tests, electrocardiogram and chest X-rays were normal."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "355",
+      "unit": "ng/ml",
+      "interpretation": "Very high",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroglobulin levels were very high (355 ng/ml)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Sistrunk procedure",
+      "detail": "Removal of the thyroglossal duct cyst mass, including the entire duct from the gland to the level of the foramen cecum and the middle portion of the hyoid bone; a nearby 1 cm lymph node was also removed.",
+      "dose_or_extent": "5 cm mass; entire duct and middle portion of hyoid bone",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A Sistrunk procedure was then performed and a mass of 5 cm was removed including the entire duct from the gland to the level of the foramen cecum and the middle portion of the hyoid bone. A small 1 cm wide lymph node close to the cyst was also surgically removed."
+      }
+    },
+    {
+      "type": "Thyroidectomy and neck dissection",
+      "detail": "Total nerve-sparing thyroidectomy with neck lymphadenectomy.",
+      "dose_or_extent": "Total thyroidectomy with neck lymphadenectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent total nerve-sparing thyroidectomy with neck lymphadenectomy."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine therapy with 131I ablation after surgery.",
+      "dose_or_extent": "131I ablation",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Surgical procedures were followed by iodine scan and radioactive iodine therapy with 131I ablation."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement therapy",
+      "detail": "Thyroid hormone replacement therapy was given regularly.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid hormone replacement therapy was given regularly."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "The patient was rechallenged with 131I radioactive iodine therapy after evidence of iodine-positive metastatic neck nodes.",
+      "dose_or_extent": "131I",
+      "sessions": "1 rechallenge",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "In May 2003 evidence of iodine positive metastatic neck nodes was confirmed by fine-needle aspiration biopsy ... The patient was rechallenged with 131I radioactive iodine therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Postoperative follow-up was uneventful; the surgical wound healed regularly and no significant postsurgical complications were recorded.",
+        "src": {
+          "page": 2,
+          "quote": "Post-operative follow-up was uneventful ... No significant post-surgical complications were recorded and the surgical wound healed regularly."
+        }
+      },
+      {
+        "assessment": "Disease status at 4 years",
+        "result": "The patient was still alive after 4 years.",
+        "src": {
+          "page": 2,
+          "quote": "To date the patient is still alive after 4 years."
+        }
+      },
+      {
+        "assessment": "Metastatic disease monitoring",
+        "result": "In May 2003, iodine-positive metastatic neck nodes were confirmed by fine-needle aspiration biopsy, with thyroglobulin 355 ng/ml.",
+        "src": {
+          "page": 2,
+          "quote": "In May 2003 evidence of iodine positive metastatic neck nodes was confirmed by fine-needle aspiration biopsy. Thyroglobulin levels were very high (355 ng/ml)."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "4 years",
+      "src": {
+        "page": 2,
+        "quote": "To date the patient is still alive after 4 years."
+      }
+    },
+    "adverse_events": {
+      "value": "No significant postoperative complications; the surgical wound healed regularly.",
+      "src": {
+        "page": 2,
+        "quote": "No significant post-surgical complications were recorded and the surgical wound healed regularly."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Thyroid hormone replacement therapy was given regularly.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid hormone replacement therapy was given regularly."
+      }
+    }
+  }
+}

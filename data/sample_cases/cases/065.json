@@ -1,0 +1,386 @@
+{
+  "case_id": "065",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 65,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with a rapidly enlarging left latero-cervical mass.",
+      "src": {
+        "page": 1,
+        "quote": "A male patient aged 65 years presented with a rapidly enlarging left latero-cervical mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound, fine-needle aspiration, core biopsy, and CT were performed; surgical consultation excluded radical surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography showed a hypoechoic mass... Fine needle aspiration (FNA) showed a smear suggesting papillary thyroid cancer (PTC)... CT showed a large mass with a colliquative component... A double surgery consultation excluded the possibility of radical surgery."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "While awaiting molecular profile results",
+      "phase": "pre-treatment",
+      "event": "Lenvatinib was started at 14 mg daily and pembrolizumab was started at the standard regimen of 200 mg every 3 weeks.",
+      "src": {
+        "page": 2,
+        "quote": "While awaiting the results of the molecular profile analysis... L was started at a lower dose, i.e., 14 mg instead of 24 mg, and P was started at the standard regimen (200 mg every 3 weeks)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After 1 month of treatment",
+      "phase": "pre-treatment",
+      "event": "Clinical benefits were observed, including slight visual reduction and a change in mass consistency; CT showed almost complete colliquative degeneration and the carotid artery wall was free of infiltration.",
+      "src": {
+        "page": 2,
+        "quote": "After 1 month (specifically 32 days after starting L and 10 days after the second infusion of P), clear clinical benefits were observed: a slight visual reduction, most importantly, a change in the consistency of the mass, which now appeared soft and mobile. CT showed a mild reduction, but with almost complete colliquative degeneration and with the carotid artery wall free of infiltration."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "8 days after discontinuation of lenvatinib",
+      "phase": "intra-operative",
+      "event": "Surgical resection was performed when complete macroscopic resection was possible.",
+      "src": {
+        "page": 2,
+        "quote": "Surgical resection was then performed 8 days after the discontinuation of L and when complete macroscopic resection was possible."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Treatment with lenvatinib plus pembrolizumab was restarted after 8 days while awaiting histology.",
+      "src": {
+        "page": 2,
+        "quote": "While also awaiting the results of histology, it was decided to continue with L+P; thus, therapy was restarted after 8 days."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Two weeks after restarting treatment",
+      "phase": "post-treatment",
+      "event": "Wound dehiscence occurred, and all drug treatments had to be stopped.",
+      "src": {
+        "page": 2,
+        "quote": "However, possibly due to the large extent of the surgical intervention... wound dehiscence was observed after 2 weeks, and all drug treatments had to be stopped."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Radioiodine treatment was administered with an activity of 130 mCi, followed by whole-body scanning.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent radioiodine treatment with an activity of 130 mCi (patients prepared with L-T4 withdrawal), and a whole-body scan showed only minimal post-surgical remnants."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "4 months after surgery",
+      "phase": "post-treatment",
+      "event": "18FDG/PET-CT was performed and showed no residual disease.",
+      "src": {
+        "page": 3,
+        "quote": "Subsequent 18FDG/PET-CT performed after 4 months showed no residual disease."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "12 months after surgery",
+      "phase": "post-treatment",
+      "event": "18FDG/PET-CT was negative, basal and stimulated thyroglobulin were undetectable, and the patient was free of disease.",
+      "src": {
+        "page": 3,
+        "quote": "At the 1-year follow-up, the patient was free of disease: 18FDG/PET-CT was negative, and basal and stimulated thyroglobulin (Tg) was undetectable."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left latero-cervical region and thyroid",
+      "findings": "Hypoechoic mass with a maximum size of approximately 7 cm in the latero-cervical II and III compartments and a hypoechoic nodule with a maximum size of 2 cm in the left thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography showed a hypoechoic mass with a maximum size of approximately 7 cm in the latero-cervical II and III compartments and a hypoechoic nodule with a maximum size of 2 cm in the left thyroid lobe."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left latero-cervical region",
+      "findings": "Large mass with a colliquative component, completely infiltrating the jugular vein and, most importantly, infiltrating the carotid artery wall.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT showed a large mass with a colliquative component... completely infiltrating the jugular vein and, most importantly, infiltrating the carotid artery wall."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left latero-cervical mass",
+      "findings": "The transverse scan shows detachment from the carotid artery wall. Almost the whole mass appears dark due to the presence of colliquative necrosis.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2 Latero-cervical mass after 1 month of treatment. (A) Transversal scan. (B) Coronal scan. The transverse scan shows the detachment from the carotid artery wall. Almost the whole mass appears dark due to the presence of colliquative necrosis."
+      }
+    },
+    {
+      "modality": "18FDG/PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "No pathological uptake after 4 months.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3 18FDG/PET-CT scan after 4 months. No pathological uptake."
+      }
+    },
+    {
+      "modality": "18FDG/PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "No pathological uptake after 12 months.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 4 18FDG/PET-CT scan after 12 months. No pathological uptake."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule and ATC on latero-cervical mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration showed a smear suggesting papillary thyroid cancer on the thyroid nodule and ATC on the latero-cervical mass, confirmed by a large-needle biopsy.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration (FNA) showed a smear suggesting papillary thyroid cancer (PTC) on the thyroid nodule and ATC on the latero-cervical mass (confirmed by a large needle biopsy)."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe, left thyroid lobe, latero-cervical mass and lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Histology confirmed the coexistence of differentiated and undifferentiated tumor histotypes. In the right lobe, three PTC microfoci were detected, with a maximum size of 0.2 cm, along with two lymph nodes with PTC metastases. In the left lobe, a 3-cm classic PTC and a 2.4-cm tall-cell subtype PTC were observed. Three perithyroidal lymph nodes were positive for PTC metastases, while the supraclavicular lymph nodes sampled were free from metastases. The residual tumor mass infiltrating the pre-thyroidal muscles was reported as ATC with extensive tumor necrosis. In a large left latero-cervical lymph node metastasis, the coexistence of differentiated and undifferentiated tumor components was observed. The excision margins were free of tumor (R0).",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Histology confirmed the coexistence of differentiated and undifferentiated tumor histotypes. In the right lobe, three PTC microfoci (maximum size, 0.2 cm) were detected, along with two lymph nodes with PTC metastases. In the left lobe, a 3-cm classic PTC and a 2.4-cm tall cell subtype PTC were observed. Three perithyroidal lymph nodes were positive for PTC metastases, while the supraclavicular lymph nodes sampled were free from metastases. The residual tumor mass infiltrating the pre-thyroidal muscles was reported as ATC with extensive tumor necrosis. On the other hand, in a large left latero-cervical lymph node metastasis, the coexistence of differentiated and undifferentiated tumor components was observed. The excision margins were free of tumor (R0)."
+      }
+    },
+    {
+      "marker": "PD-L1",
+      "examination_category": "Pathology",
+      "result": "Positive, 80% tumor proportion score (TPS), in ATC; not performed in PTC.",
+      "src": {
+        "page": 3,
+        "quote": "PD-L1 ... PTC: Not performed; ATC: POSITIVE 80% (TPS); Methodology: Immunohistochemistry (SP263 clone)."
+      }
+    },
+    {
+      "test": "BRAF",
+      "examination_category": "Other",
+      "result": "V600E mutation positive in both PTC and ATC.",
+      "src": {
+        "page": 3,
+        "quote": "BRAF ... PTC: POSITIVE V600E mutation; ATC: POSITIVE V600E mutation."
+      }
+    },
+    {
+      "test": "TERT promoter",
+      "examination_category": "Other",
+      "result": "C250T mutation positive in both PTC and ATC.",
+      "src": {
+        "page": 3,
+        "quote": "TERT promoter ... PTC: POSITIVE C250T mutation; ATC: POSITIVE C250T mutation."
+      }
+    },
+    {
+      "test": "TP53",
+      "examination_category": "Other",
+      "result": "Negative in PTC; M246I mutation in exon 7 positive in ATC.",
+      "src": {
+        "page": 3,
+        "quote": "TP53 ... PTC: NEGATIVE; ATC: POSITIVE M246I mutation (exon 7)."
+      }
+    },
+    {
+      "test": "Basal thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "basal and stimulated thyroglobulin (Tg) was undetectable"
+      }
+    },
+    {
+      "test": "Stimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "basal and stimulated thyroglobulin (Tg) was undetectable"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "14 mg daily",
+      "sessions": "not reported",
+      "rationale": "A lower dose was selected based on previous experience and while awaiting molecular profile results in the setting of rapidly evolving disease.",
+      "src": {
+        "page": 2,
+        "quote": "L was started at a lower dose, i.e., 14 mg instead of 24 mg... While awaiting the results of the molecular profile analysis... and considering the fast evolution of the disease, treatment with L and P was started."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Pembrolizumab",
+      "dose_or_extent": "200 mg every 3 weeks",
+      "sessions": "not reported",
+      "rationale": "It was started in combination with lenvatinib while awaiting molecular profile results because of the fast evolution of the disease.",
+      "src": {
+        "page": 2,
+        "quote": "P was started at the standard regimen (200 mg every 3 weeks)."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Radical resection of the latero-cervical mass",
+      "dose_or_extent": "Complete macroscopic resection; excision margins R0; removal of the sternocleidomastoid muscle and jugular vein",
+      "sessions": "1",
+      "rationale": "Surgery was performed when complete macroscopic resection became possible after response to neoadjuvant treatment.",
+      "src": {
+        "page": 2,
+        "quote": "Surgical resection was then performed 8 days after the discontinuation of L and when complete macroscopic resection was possible."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib plus pembrolizumab restarted after surgery",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment was continued while awaiting histology.",
+      "src": {
+        "page": 2,
+        "quote": "While also awaiting the results of histology, it was decided to continue with L+P; thus, therapy was restarted after 8 days."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioiodine treatment",
+      "dose_or_extent": "130 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent radioiodine treatment with an activity of 130 mCi"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical and CT response after 1 month of lenvatinib plus pembrolizumab",
+        "result": "Slight visual reduction, softer and mobile mass, mild reduction, almost complete colliquative degeneration, and carotid artery wall free of infiltration.",
+        "src": {
+          "page": 2,
+          "quote": "After 1 month (specifically 32 days after starting L and 10 days after the second infusion of P), clear clinical benefits were observed: a slight visual reduction, most importantly, a change in the consistency of the mass, which now appeared soft and mobile. CT showed a mild reduction, but with almost complete colliquative degeneration and with the carotid artery wall free of infiltration."
+        }
+      },
+      {
+        "assessment": "Surgical pathology",
+        "result": "Complete resection with tumor-free margins (R0); PTC metastases were present in selected lymph nodes.",
+        "src": {
+          "page": 3,
+          "quote": "The excision margins were free of tumor (R0)."
+        }
+      },
+      {
+        "assessment": "Whole-body scan after radioiodine treatment",
+        "result": "Only minimal post-surgical remnants.",
+        "src": {
+          "page": 3,
+          "quote": "a whole-body scan showed only minimal post-surgical remnants."
+        }
+      },
+      {
+        "assessment": "18FDG/PET-CT at 4 months",
+        "result": "No residual disease and no pathological uptake.",
+        "src": {
+          "page": 3,
+          "quote": "Subsequent 18FDG/PET-CT performed after 4 months showed no residual disease."
+        }
+      },
+      {
+        "assessment": "18FDG/PET-CT at 12 months",
+        "result": "Negative, with no pathological uptake.",
+        "src": {
+          "page": 3,
+          "quote": "18FDG/PET-CT was negative"
+        }
+      },
+      {
+        "assessment": "Disease status at 1-year follow-up",
+        "result": "Patient was free of disease; basal and stimulated thyroglobulin were undetectable.",
+        "src": {
+          "page": 3,
+          "quote": "At the 1-year follow-up, the patient was free of disease: 18FDG/PET-CT was negative, and basal and stimulated thyroglobulin (Tg) was undetectable."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year",
+      "src": {
+        "page": 1,
+        "quote": "At the 1-year follow-up, the patient was free of disease."
+      }
+    },
+    "adverse_events": {
+      "value": "Wound dehiscence occurred 2 weeks after treatment was restarted postoperatively, requiring all drug treatments to be stopped.",
+      "src": {
+        "page": 2,
+        "quote": "wound dehiscence was observed after 2 weeks, and all drug treatments had to be stopped."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The intermediate dose of 14 mg of lenvatinib appeared to be well tolerated and effective.",
+      "src": {
+        "page": 1,
+        "quote": "The intermediate dose of 14 mg of L appeared to be well tolerated and effective."
+      }
+    }
+  }
+}

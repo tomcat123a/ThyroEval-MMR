@@ -1,0 +1,623 @@
+{
+  "case_id": "316",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": "48 years",
+    "sex": "male",
+    "licence": "Creative Commons CC-BY 3.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "December 2013",
+      "phase": "pre-treatment",
+      "event": "Presented to an outside facility with a 3-month history of atypical right-sided pleuritic chest pain. CT showed a thyroid mass and widespread metastases to the lungs, mediastinum, and supraclavicular lymph nodes. Ultrasound-guided core needle biopsy of a left supraclavicular lymph node showed PTC with morphology suggestive of columnar-cell variant.",
+      "src": {
+        "page": 2,
+        "quote": "In December 2013, a 48-year-old Hispanic man presented to an outside facility with a 3-month history of atypical right-sided pleuritic chest pain. Computer tomography (CT) scan showed a thyroid mass and widespread metastases to lungs, mediastinal, and supraclavicular lymph nodes. Ultrasound (US)-guided core needle biopsy of a left supraclavicular lymph node revealed PTC with morphology suggestive of columnar-cell variant"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "One month later",
+      "phase": "pre-treatment",
+      "event": "Presented to the authors' facility with persistent right-sided chest pain, intermittent headache, and progressive enlargement of a tender left temple mass.",
+      "src": {
+        "page": 2,
+        "quote": "A month later he presented to our facility with persistent right-sided chest pain, intermittent headache, and newly progressive enlargement of a tender mass in the left temple."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial evaluation at the authors' facility",
+      "phase": "pre-treatment",
+      "event": "Imaging demonstrated left parietal calvarial and left occipital cerebral lesions; neck ultrasound showed a calcified left isthmus thyroid nodule and extensive bilateral cervical and left supraclavicular lymphadenopathy; chest CT showed necrotic mediastinal and hilar lymphadenopathy and multiple bilateral macronodular pulmonary metastases, including a 6.8 cm pleural-based mass with contiguous destruction of the right fourth rib.",
+      "src": {
+        "page": 2,
+        "quote": "CT scan and magnetic resonance imaging (MRI) of the brain showed a left parietal calvarial lesion and a left occipital cerebral lesion. US of the neck revealed a 2.8 cm heavily calcified anterior isthmus thyroid nodule and extensive bilateral cervical and left supraclavicular lymphadenopathy, with the largest node measuring 2.9 cm. Chest CT demonstrated necrotic mediastinal and hilar lymphadenopathy and multiple bilateral macronodular pulmonary metastases, including a 6.8 cm pleural-based mass with contiguous destruction of the right fourth rib."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial tissue and molecular evaluation",
+      "phase": "pre-treatment",
+      "event": "Repeated fine-needle aspiration of a left supraclavicular lymph node confirmed PTC with columnar-cell variant and a positive BRAF V600E mutation for codon 600 by pyrosequencing.",
+      "src": {
+        "page": 2,
+        "quote": "Repeated US-guided fine needle aspiration of a left supraclavicular lymph node confirmed the diagnosis of PTC with columnar-cell variant and a positive BRAFV600E mutation for codon 600 (c1799T>A) by pyrosequencing method."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial treatment period",
+      "phase": "pre-treatment",
+      "event": "Underwent left parietal craniectomy with complete resection of the calvarial lesion. Pathology showed metastatic PTC without a dedifferentiated or anaplastic component. Postoperatively received adjuvant radiation to the left parietal surgical bed, gamma knife radiosurgery to the left occipital lesion, and palliative radiation to the symptomatic right pleural-based mass. Thyrotropin suppression was initiated.",
+      "src": {
+        "page": 2,
+        "quote": "He underwent left parietal craniectomy with complete resection of the calvarial lesion. Pathology again identified similar metastatic PTC without de-differentiated or anaplastic component. Postoperatively, he received adjuvant radiation to left parietal surgical bed, gamma knife radiosurgery to the left occipital lesion, and palliative radiation to the symptomatic right pleural based mass. Thyrotropin suppression was initiated."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "May 2013",
+      "phase": "pre-treatment",
+      "event": "Started vemurafenib 960 mg twice daily.",
+      "src": {
+        "page": 3,
+        "quote": "In May 2013, our patient was started on vemurafenib 960 mg twice daily."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Four months after starting vemurafenib",
+      "phase": "post-treatment",
+      "event": "Achieved a partial response with a 42% reduction in targeted pulmonary lesions.",
+      "src": {
+        "page": 3,
+        "quote": "After 4 months, he achieved a partial response with 42% reduction in the targeted pulmonary lesions"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Eleven months after starting vemurafenib",
+      "phase": "post-treatment",
+      "event": "Disease burden became manageable; underwent total thyroidectomy and neck dissection in April 2014, followed by radioactive iodine treatment with 161 mCi of I-131.",
+      "src": {
+        "page": 3,
+        "quote": "After 11 months, his disease burden became manageable, and we decided to proceed with a total thyroidectomy and neck dissection (performed in April 2014) in order to facilitate systemic treatment with Thyrogen and RAI (received 161 millicuries [mCi] of 131I in April 2014)."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-radioactive iodine treatment",
+      "phase": "post-treatment",
+      "event": "Pre-RAI thyroglobulin was 941 ng/mL and TSH was 0.6 μU/mL. Post-RAI whole-body scan demonstrated widespread I-131-avid metastatic disease in the suboccipital region, right neck, left sternoclavicular joint, bilateral lungs, left upper extremity, bilateral proximal femurs, pelvis, and abdominal soft tissue. CT showed further reduction in pulmonary metastases.",
+      "src": {
+        "page": 3,
+        "quote": "Pre-RAI’s thyroglobulin improved to 941 ng/mL, and TSH was 0.6 μU/mL. Post-RAI whole body scan (WBS) demonstrated widespread 131I-avid metastatic disease in suboccipital region, right neck, left sternoclavicular joint, bilateral lungs, left upper extremity, bilateral proximal femurs, pelvis, and abdomen soft tissue. CT chest also showed further reduction in pulmonary metastases"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "October 2014",
+      "phase": "post-treatment",
+      "event": "Positron emission tomography/computed tomography showed continuing response with decreased visceral disease. Thyroglobulin declined to 474 ng/mL and TSH was 0.12 μU/mL.",
+      "src": {
+        "page": 3,
+        "quote": "In October 2014, positron emission tomography CT (PET CT) scan showed continuing response with decrease in visceral disease. In parallel, after 19 months of vemurafenib therapy, thyroglobulin level declined from 2662 ng/mL to 474 ng/mL (TSH 0.12 μU/mL)."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "February 2015",
+      "phase": "post-treatment",
+      "event": "After 21 months of vemurafenib, PET CT showed disease progression primarily in the lower extremity osseous metastases. Progression-free survival was 21 months.",
+      "src": {
+        "page": 3,
+        "quote": "In February 2015, 21 months after initiating vemurafenib, PET CT showed disease progression primarily in the lower extremity osseous metastases. The patient had progression-free survival (PFS) of 21 months"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "After demonstration of disease progression",
+      "phase": "post-treatment",
+      "event": "Vemurafenib was stopped; repeat Thyrogen and radioactive iodine ablation with 208 mCi of I-131 were administered, followed by initiation of lenvatinib.",
+      "src": {
+        "page": 4,
+        "quote": "Because of demonstration of disease progression and the interim Food and Drug Administration approval of lenvatinib, it was decided to stop vemurafenib, repeat Thyrogen and RAI ablation (received 208 mCi of 131I), and start lenvatinib."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Forty-eight hours after Thyrogen-facilitated RAI treatment",
+      "phase": "post-treatment",
+      "event": "Developed left eye pain, diplopia, and left facial numbness in the distribution of V1-V3 of the trigeminal nerve. Brain MRI showed a 2.4 cm heterogeneously enhancing hemorrhagic mass involving the left trigeminal cave and cavernous sinus. Dexamethasone improved symptoms, and he was evaluated for gamma knife radiosurgery.",
+      "src": {
+        "page": 4,
+        "quote": "After 48 hours of Thyrogen-facilitated RAI treatment (received 208 mCi of 131I), he developed left eye pain, diplopia, and left facial numbness in the distribution of V1-V3 trigeminal nerve. MRI brain showed a heterogeneously enhancing hemorrhagic mass measuring 2.4 cm that involved the left trigeminal cave and cavernous sinus. Dexamethasone was started with improvement in symptoms, and he was evaluated for gamma knife radiosurgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT) scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, chest, and metastatic sites",
+      "findings": "Thyroid mass; widespread metastases to the lungs, mediastinum, and supraclavicular lymph nodes; necrotic mediastinal and hilar lymphadenopathy; multiple bilateral macronodular pulmonary metastases; a 6.8 cm pleural-based mass with contiguous destruction of the right fourth rib.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computer tomography (CT) scan showed a thyroid mass and widespread metastases to lungs, mediastinal, and supraclavicular lymph nodes... Chest CT demonstrated necrotic mediastinal and hilar lymphadenopathy and multiple bilateral macronodular pulmonary metastases, including a 6.8 cm pleural-based mass with contiguous destruction of the right fourth rib."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Left parietal calvarial lesion and left occipital cerebral lesion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT scan and magnetic resonance imaging (MRI) of the brain showed a left parietal calvarial lesion and a left occipital cerebral lesion."
+      }
+    },
+    {
+      "modality": "Ultrasound (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "A 2.8 cm heavily calcified anterior isthmus thyroid nodule and extensive bilateral cervical and left supraclavicular lymphadenopathy; the largest node measured 2.9 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "US of the neck revealed a 2.8 cm heavily calcified anterior isthmus thyroid nodule and extensive bilateral cervical and left supraclavicular lymphadenopathy, with the largest node measuring 2.9 cm."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) chest",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Chest",
+      "findings": "Multiple bilateral pulmonary macrometastases before vemurafenib; after 4 months of therapy, a 42% reduction in metastatic lung nodules; after the first radioactive iodine treatment and 15 months of vemurafenib, progressive reduction in metastatic pulmonary nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. (A) Multiple bilateral pulmonary macro-metastases were present on CT chest before starting vemurafenib. (B) After 4 months of vemurafenib, CT chest showed 42% reduction in metastatic lung nodules. (C) After first RAI and 15 months of vemurafenib therapy, CT chest showed progressive reduction in metastatic pulmonary nodules."
+      }
+    },
+    {
+      "modality": "Post-radioactive iodine whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Widespread I-131-avid metastatic disease in the suboccipital region, right neck, left sternoclavicular joint, bilateral lungs, left upper extremity, bilateral proximal femurs, pelvis, and abdominal soft tissue. The left femur required prophylactic intramedullary nail placement followed by palliative radiation.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Post-RAI whole body scan (WBS) demonstrated widespread 131I-avid metastatic disease in suboccipital region, right neck, left sternoclavicular joint, bilateral lungs, left upper extremity, bilateral proximal femurs, pelvis, and abdomen soft tissue. CT chest also showed further reduction in pulmonary metastases. Due to the possibility of impending fracture in the affected left femur, the patient did require placement of prophylactic intramedullary nail to the left femur followed by palliative radiation therapy."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography (PET CT)",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Continuing response with decreased visceral disease in October 2014; disease progression primarily in the lower extremity osseous metastases in February 2015.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In October 2014, positron emission tomography CT (PET CT) scan showed continuing response with decrease in visceral disease... In February 2015, 21 months after initiating vemurafenib, PET CT showed disease progression primarily in the lower extremity osseous metastases."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "A 2.4 cm heterogeneously enhancing hemorrhagic mass involving the left trigeminal cave and cavernous sinus.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "MRI brain showed a heterogeneously enhancing hemorrhagic mass measuring 2.4 cm that involved the left trigeminal cave and cavernous sinus."
+      }
+    },
+    {
+      "modality": "Post-radioactive iodine whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Increased radioiodine uptake in the chest, left shoulder, right upper thigh, and occipital region; the left distal femur, right neck, abdomen, and region of the left trigeminal cave and cavernous lesion did not demonstrate further radioiodine uptake.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Post-RAI WBS demonstrated increased radioiodine uptake in the chest, left shoulder, right upper thigh, and the occipital region. However, left distal femur, right neck, abdomen, and the region of left trigeminal cave and cavernous lesion did not demonstrate further radioiodine uptake."
+      }
+    },
+    {
+      "specimen": "Left supraclavicular lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration confirmed papillary thyroid carcinoma with columnar-cell variant.",
+      "src": {
+        "page": 2,
+        "quote": "Repeated US-guided fine needle aspiration of a left supraclavicular lymph node confirmed the diagnosis of PTC with columnar-cell variant"
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary carcinoma with columnar-cell variant characteristics, including stratified nuclei, rare pseudo-inclusions, and amphophilic cytoplasm; numerous papillae with fibrovascular cores lined by tall cells at least twice the width.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (A) Left thyroid lobe slides show papillary carcinoma with columnar cell variant characteristics (stratified nuclei, rare pseudo-inclusions, and amphophilic cytoplasm) under low magnification (400×). (B) Numerous papillae with fibrovascular cores are lined by tall cells (height at least twice width)."
+      }
+    },
+    {
+      "specimen": "Left parietal calvarial lesion",
+      "method": "Pathologic examination after craniectomy",
+      "examination_category": "Pathology",
+      "findings": "Metastatic papillary thyroid carcinoma without a dedifferentiated or anaplastic component.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathology again identified similar metastatic PTC without de-differentiated or anaplastic component."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation analysis by pyrosequencing",
+      "examination_category": "Other",
+      "result": "Positive for codon 600 mutation c1799T>A.",
+      "src": {
+        "page": 2,
+        "quote": "a positive BRAFV600E mutation for codon 600 (c1799T>A) by pyrosequencing method."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "2662",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroglobulin was evaluated at 2662 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "5.1",
+      "unit": "μU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid-stimulating hormone (TSH) was 5.1 μU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "941",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Pre-RAI’s thyroglobulin improved to 941 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.6",
+      "unit": "μU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and TSH was 0.6 μU/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "474",
+      "unit": "ng/mL",
+      "interpretation": "Declined from 2662 ng/mL.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroglobulin level declined from 2662 ng/mL to 474 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.12",
+      "unit": "μU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "(TSH 0.12 μU/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1207",
+      "unit": "ng/mL",
+      "interpretation": "Rose after stopping vemurafenib and before starting RAI ablation.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Within 2 weeks of stopping vemurafenib and before starting RAI ablation, thyroglobulin rose to 1207 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.06",
+      "unit": "μU/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "(TSH 0.06 μU/mL)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Cranial surgery",
+      "detail": "Left parietal craniectomy with complete resection of the calvarial lesion.",
+      "dose_or_extent": "Complete resection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "He underwent left parietal craniectomy with complete resection of the calvarial lesion."
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Adjuvant radiation to the left parietal surgical bed.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, he received adjuvant radiation to left parietal surgical bed"
+      }
+    },
+    {
+      "type": "Radiosurgery",
+      "detail": "Gamma knife radiosurgery to the left occipital lesion.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "gamma knife radiosurgery to the left occipital lesion"
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Palliative radiation to the symptomatic right pleural-based mass.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of the symptomatic right pleural-based mass.",
+      "src": {
+        "page": 2,
+        "quote": "palliative radiation to the symptomatic right pleural based mass"
+      }
+    },
+    {
+      "type": "Thyrotropin suppression",
+      "detail": "Thyrotropin suppression therapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Thyrotropin suppression was initiated."
+      }
+    },
+    {
+      "type": "Systemic targeted therapy",
+      "detail": "Vemurafenib.",
+      "dose_or_extent": "960 mg twice daily",
+      "sessions": "21 months before documented progression",
+      "rationale": "Selected over sorafenib because of its potent BRAF signaling inhibition and reported activity in melanoma and BRAF-mutated anaplastic thyroid cancer; used to reduce bulky disease and bridge the patient to thyroidectomy and radioactive iodine treatment.",
+      "src": {
+        "page": 3,
+        "quote": "We opted for use of vemurafenib over sorafenib... because of its potent BRAF signaling inhibition... In May 2013, our patient was started on vemurafenib 960 mg twice daily."
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy and neck dissection.",
+      "dose_or_extent": "Total thyroidectomy with neck dissection",
+      "sessions": "1",
+      "rationale": "To facilitate systemic treatment with Thyrogen and radioactive iodine.",
+      "src": {
+        "page": 3,
+        "quote": "we decided to proceed with a total thyroidectomy and neck dissection... in order to facilitate systemic treatment with Thyrogen and RAI"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Thyrogen-facilitated radioactive iodine treatment.",
+      "dose_or_extent": "161 mCi of I-131",
+      "sessions": "1",
+      "rationale": "To facilitate systemic treatment after disease became manageable following vemurafenib.",
+      "src": {
+        "page": 3,
+        "quote": "RAI (received 161 millicuries [mCi] of 131I in April 2014)"
+      }
+    },
+    {
+      "type": "Orthopedic surgery",
+      "detail": "Prophylactic intramedullary nail placement in the left femur.",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Possibility of impending fracture in the affected left femur.",
+      "src": {
+        "page": 3,
+        "quote": "Due to the possibility of impending fracture in the affected left femur, the patient did require placement of prophylactic intramedullary nail to the left femur"
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Palliative radiation therapy to the left femur after intramedullary nail placement.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "placement of prophylactic intramedullary nail to the left femur followed by palliative radiation therapy"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Repeat Thyrogen-facilitated radioactive iodine ablation.",
+      "dose_or_extent": "208 mCi of I-131",
+      "sessions": "1 repeat treatment",
+      "rationale": "Disease progression and the interim FDA approval of lenvatinib.",
+      "src": {
+        "page": 4,
+        "quote": "Because of demonstration of disease progression and the interim Food and Drug Administration approval of lenvatinib, it was decided to stop vemurafenib, repeat Thyrogen and RAI ablation (received 208 mCi of 131I)"
+      }
+    },
+    {
+      "type": "Systemic targeted therapy",
+      "detail": "Lenvatinib.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Initiated after disease progression and discontinuation of vemurafenib.",
+      "src": {
+        "page": 4,
+        "quote": "it was decided to stop vemurafenib, repeat Thyrogen and RAI ablation (received 208 mCi of 131I), and start lenvatinib."
+      }
+    },
+    {
+      "type": "Corticosteroid therapy",
+      "detail": "Dexamethasone.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Improvement of symptoms associated with the hemorrhagic mass involving the left trigeminal cave and cavernous sinus.",
+      "src": {
+        "page": 4,
+        "quote": "Dexamethasone was started with improvement in symptoms"
+      }
+    },
+    {
+      "type": "Radiosurgery evaluation",
+      "detail": "Evaluated for gamma knife radiosurgery for the left trigeminal cave and cavernous sinus mass.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "he was evaluated for gamma knife radiosurgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Pulmonary metastatic lesions after 4 months of vemurafenib",
+        "result": "Partial response with a 42% reduction in targeted pulmonary lesions.",
+        "src": {
+          "page": 3,
+          "quote": "After 4 months, he achieved a partial response with 42% reduction in the targeted pulmonary lesions"
+        }
+      },
+      {
+        "assessment": "Pulmonary metastases after first RAI and 15 months of vemurafenib",
+        "result": "Progressive reduction in metastatic pulmonary nodules.",
+        "src": {
+          "page": 3,
+          "quote": "After first RAI and 15 months of vemurafenib therapy, CT chest showed progressive reduction in metastatic pulmonary nodules."
+        }
+      },
+      {
+        "assessment": "Post-RAI whole-body scan",
+        "result": "Widespread I-131-avid metastatic disease.",
+        "src": {
+          "page": 3,
+          "quote": "Post-RAI whole body scan (WBS) demonstrated widespread 131I-avid metastatic disease"
+        }
+      },
+      {
+        "assessment": "PET CT in October 2014",
+        "result": "Continuing response with decreased visceral disease.",
+        "src": {
+          "page": 3,
+          "quote": "PET CT scan showed continuing response with decrease in visceral disease."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin after 19 months of vemurafenib",
+        "result": "Declined from 2662 ng/mL to 474 ng/mL.",
+        "src": {
+          "page": 3,
+          "quote": "thyroglobulin level declined from 2662 ng/mL to 474 ng/mL"
+        }
+      },
+      {
+        "assessment": "PET CT in February 2015",
+        "result": "Disease progression primarily in lower extremity osseous metastases.",
+        "src": {
+          "page": 3,
+          "quote": "PET CT showed disease progression primarily in the lower extremity osseous metastases."
+        }
+      },
+      {
+        "assessment": "Progression-free survival",
+        "result": "21 months.",
+        "src": {
+          "page": 3,
+          "quote": "The patient had progression-free survival (PFS) of 21 months"
+        }
+      },
+      {
+        "assessment": "Symptoms after dexamethasone for cavernous sinus/trigeminal cave mass",
+        "result": "Improvement in symptoms.",
+        "src": {
+          "page": 4,
+          "quote": "Dexamethasone was started with improvement in symptoms"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 21 months after initiating vemurafenib",
+      "src": {
+        "page": 3,
+        "quote": "In February 2015, 21 months after initiating vemurafenib"
+      }
+    },
+    "adverse_events": {
+      "value": "After 48 hours of the second Thyrogen-facilitated RAI treatment, developed left eye pain, diplopia, and left facial numbness in the V1-V3 trigeminal distribution associated with a 2.4 cm hemorrhagic mass involving the left trigeminal cave and cavernous sinus.",
+      "src": {
+        "page": 4,
+        "quote": "After 48 hours of Thyrogen-facilitated RAI treatment... he developed left eye pain, diplopia, and left facial numbness in the distribution of V1-V3 trigeminal nerve. MRI brain showed a heterogeneously enhancing hemorrhagic mass measuring 2.4 cm that involved the left trigeminal cave and cavernous sinus."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Vemurafenib was tolerated very well; the main side effect was development of keratosis pilaris.",
+      "src": {
+        "page": 4,
+        "quote": "Our patient tolerated vemurafenib very well, and his main side effect was the development of keratosis pilaris."
+      }
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "case_id": "150",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2022",
+    "country": "Latin American",
+    "age": "32 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2010, age 24 years",
+      "phase": "pre-treatment",
+      "event": "An adrenal incidentaloma was detected instrumentally in association with elevated metanephrines, and the patient underwent right adrenalectomy for pheochromocytoma in another country.",
+      "src": {
+        "page": 2,
+        "quote": "In 2010, at the age of 24 years, due to instrumental detection of an adrenal incidentaloma along with elevated metanephrines, the patient underwent right adrenalectomy for pheochromocytoma in another country."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Five years later",
+      "phase": "pre-treatment",
+      "event": "Medullary thyroid carcinoma with cervical and mediastinal lymph node metastases was diagnosed; the patient underwent total thyroidectomy, central and lateral lymph node dissection, and external beam radiotherapy.",
+      "src": {
+        "page": 2,
+        "quote": "Five years later, a diagnosis of MTC with cervical and mediastinal lymph node metastases was performed, and the patient underwent total thyroidectomy, central and lateral lymph node dissection and external beam radiotherapy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After thyroid cancer surgery",
+      "phase": "post-treatment",
+      "event": "The preoperative calcitonin and CEA levels were unavailable; the first postoperative calcitonin level was greater than 2000 ng/L.",
+      "src": {
+        "page": 2,
+        "quote": "Unfortunately, CTN and CEA levels before surgery are not available, but we found that CTN was >2000 ng/L at first postoperative evaluation in 2015."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2015",
+      "phase": "post-treatment",
+      "event": "A RET Cys618Arg heterozygous germline mutation was identified; genetic analysis was negative in the patient's surviving sister and mother.",
+      "src": {
+        "page": 2,
+        "quote": "genetic analysis was performed and revealed a RETCys618Arg heterozygous germline mutation. Genetic analysis was negative in his surviving relatives (sister and mother)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2017",
+      "phase": "pre-treatment",
+      "event": "After moving to Italy, the patient was referred to another hospital. Calcitonin and CEA were elevated, and contrast-enhanced CT showed cervical and mediastinal lymph node metastases and a single lung micronodule of uncertain significance. Biochemical and imaging evaluation also documented a left adrenal pheochromocytoma, for which left adrenalectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "In April, 2017, CTN and CEA were 16,527 pg/mL and 118.7 ng/mL, respectively. Contrast-enhanced CT showed the presence of cervical and mediastinal lymph node metastases and a single lung micronodule of uncertain significance. Biochemical and imaging evaluation documented in addition a pheochromocytoma in the left adrenal gland, so the patient underwent left adrenalectomy."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "April 2018",
+      "phase": "pre-treatment",
+      "event": "The patient was referred to the authors' department after cervical and mediastinal lymph node metastases and lung micronodules appeared on CT, together with a significant increase in serum calcitonin and CEA.",
+      "src": {
+        "page": 2,
+        "quote": "He was referred to our department in April 2018 after the appearance of cervical and mediastinal lymph node metastases and lung micronodules at CT scan combined with a significant increase in both CTN and CEA serum tumor markers."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "At first evaluation at the authors' institute",
+      "phase": "pre-treatment",
+      "event": "Serum calcitonin and CEA were markedly elevated; CT showed multiple vascular-rich lymph nodes in the cervical region and upper mediastinum and lung-scattered micronodules. Testicular ultrasound performed for premature ejaculation identified bilateral lesions, followed by excision biopsy of both lesions.",
+      "src": {
+        "page": 2,
+        "quote": "At first evaluation in our institute, serum CTN was 18,889 ng/L... and CEA was 167.9 μg/L... CT scan confirmed the presence of multiple vascular-rich lymph nodes in the cervical region and upper mediastinum and lung-scattered micronodules... For this symptom, he underwent andrological and urological examination... US imaging showed two symmetrical hypoechoic lesions of 5 mm... Therefore, the patient underwent excision biopsy of both testicular lesions."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Four days after testicular surgery",
+      "phase": "post-treatment",
+      "event": "Calcitonin and CEA decreased transiently after excision of the testicular lesions.",
+      "src": {
+        "page": 4,
+        "quote": "After the enucleoresection, the patient experienced a decrease in both CTN and CEA levels (CTN 18,889 ng/L and CEA 167.9 μg/L before surgery vs CTN 9045 ng/L and CEA 144.1 μg/L 4 days after surgery)"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Two months after testicular surgery",
+      "phase": "post-treatment",
+      "event": "Calcitonin and CEA returned to presurgical values.",
+      "src": {
+        "page": 4,
+        "quote": "2 months after surgery, CTN and CEA reached pre-surgical levels."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cervical and mediastinal regions; lungs",
+      "findings": "Cervical and mediastinal lymph node metastases and a single lung micronodule of uncertain significance.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced CT showed the presence of cervical and mediastinal lymph node metastases and a single lung micronodule of uncertain significance."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cervical region, upper mediastinum, lungs",
+      "findings": "Multiple vascular-rich lymph nodes in the cervical region and upper mediastinum and micronodules scattered in the lungs.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT scan confirmed the presence of multiple vascular-rich lymph nodes in the cervical region and upper mediastinum and lung-scattered micronodules."
+      }
+    },
+    {
+      "modality": "Testicular ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Both testes",
+      "findings": "Two symmetrical hypoechoic lesions measuring 5 mm, one in the lower part of the left testis and one in the middle part of the right testis, without a clear vascular pattern.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1. Ultrasonography imaging. Hypoechoic lesion of 5 mm in the middle part of the right testis, without a clear vascular pattern."
+      }
+    },
+    {
+      "specimen": "Right and left testicular lesions",
+      "method": "Excision biopsy and histopathology",
+      "examination_category": "Pathology",
+      "findings": "Atypical cells with focal granular cytoplasm and 'salt and pepper' chromatin, morphologically resembling medullary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Histopathology revealed the presence of atypical cells with focal granular cytoplasm and ‘salt and pepper’ chromatin, morphologically resembling MTC."
+      }
+    },
+    {
+      "marker": "Chromogranin A",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry showed reactivity for chromogranin A"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemistry showed reactivity for chromogranin A, CTN"
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "CD56 (neural cell adhesion molecule)"
+      }
+    },
+    {
+      "marker": "Transcriptional thyroid factor 1",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "transcriptional thyroid factor 1"
+      }
+    },
+    {
+      "marker": "Synaptophysin",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "synaptophysin"
+      }
+    },
+    {
+      "marker": "OCT4",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in a cytoplasmatic pattern.",
+      "src": {
+        "page": 3,
+        "quote": "OCT4 (cytoplasmatic pattern)"
+      }
+    },
+    {
+      "marker": "CK-Pan",
+      "examination_category": "Pathology",
+      "result": "Reactive/positive in a dot-like pattern.",
+      "src": {
+        "page": 3,
+        "quote": "CK-Pan (‘dot-like’ pattern)"
+      }
+    },
+    {
+      "marker": "Placental alkaline phosphatase",
+      "examination_category": "Pathology",
+      "result": "No reactivity.",
+      "src": {
+        "page": 3,
+        "quote": "No reactivity was shown for anti-placental alkaline phosphatase"
+      }
+    },
+    {
+      "marker": "CD30",
+      "examination_category": "Pathology",
+      "result": "No reactivity.",
+      "src": {
+        "page": 3,
+        "quote": "CD30"
+      }
+    },
+    {
+      "marker": "CD117",
+      "examination_category": "Pathology",
+      "result": "No reactivity.",
+      "src": {
+        "page": 3,
+        "quote": "CD117"
+      }
+    },
+    {
+      "marker": "Inhibin",
+      "examination_category": "Pathology",
+      "result": "No reactivity.",
+      "src": {
+        "page": 3,
+        "quote": "inhibin"
+      }
+    },
+    {
+      "marker": "α-fetoprotein",
+      "examination_category": "Pathology",
+      "result": "No reactivity.",
+      "src": {
+        "page": 3,
+        "quote": "α-FP"
+      }
+    },
+    {
+      "marker": "MIB-1",
+      "examination_category": "Pathology",
+      "result": "Proliferation index about 10%.",
+      "src": {
+        "page": 3,
+        "quote": "The MIB-1 proliferation index was about 10%."
+      }
+    },
+    {
+      "test": "Germline RET mutation analysis",
+      "examination_category": "Other",
+      "result": "Heterozygous RET Cys618Arg germline mutation; the mutation is localized in exon 10.",
+      "src": {
+        "page": 2,
+        "quote": "a germline RET Cys618Arg mutation localized in exon 10"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "18889",
+      "unit": "ng/L",
+      "interpretation": "Elevated; normal value <11.5 ng/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum CTN was 18,889 ng/L (n.v. < 11.5)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "167.9",
+      "unit": "μg/L",
+      "interpretation": "Elevated; normal value <5.2 μg/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA was 167.9 μg/L (n.v. < 5.2)"
+      }
+    },
+    {
+      "test": "Urinary fractionated metanephrines",
+      "examination_category": "Laboratory Testing",
+      "value": "Within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Urinary-fractionated metanephrines were in the normal range."
+      }
+    },
+    {
+      "test": "β-human chorionic gonadotropin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.5",
+      "unit": "UI/L",
+      "interpretation": "Within normal values; reference <1 UI/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "BHCG < 0.5 UI/L, n.v. < 1 UI/L"
+      }
+    },
+    {
+      "test": "Alpha-fetoprotein",
+      "examination_category": "Laboratory Testing",
+      "value": "1.6",
+      "unit": "μg/L",
+      "interpretation": "Within normal values; reference <7 μg/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "AFP 1.6 μg/L, n.v. < 7 μg/L"
+      }
+    },
+    {
+      "test": "Lactate dehydrogenase",
+      "examination_category": "Laboratory Testing",
+      "value": "171",
+      "unit": "U/L",
+      "interpretation": "Within normal values; reference 135–225 U/L.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "LDH 171 U/L, n.v. 135–225 U/L"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "9045",
+      "unit": "ng/L",
+      "interpretation": "Decreased compared with before surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CTN 9045"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "144.1",
+      "unit": "μg/L",
+      "interpretation": "Decreased compared with before surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA 144.1"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "18024",
+      "unit": "ng/L",
+      "interpretation": "Returned toward the presurgical value two months after surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2 months after surgery CTN 18,024"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "161.8",
+      "unit": "μg/L",
+      "interpretation": "Returned toward the presurgical value two months after surgery.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "2 months after surgery CEA 161.8"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Adrenalectomy",
+      "detail": "Right adrenalectomy for pheochromocytoma.",
+      "dose_or_extent": "Right adrenalectomy",
+      "sessions": "1",
+      "rationale": "For pheochromocytoma associated with an adrenal incidentaloma and elevated metanephrines.",
+      "src": {
+        "page": 2,
+        "quote": "the patient underwent right adrenalectomy for pheochromocytoma"
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy with central and lateral lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy; central and lateral lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment of medullary thyroid carcinoma with cervical and mediastinal lymph node metastases.",
+      "src": {
+        "page": 2,
+        "quote": "the patient underwent total thyroidectomy, central and lateral lymph node dissection"
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "External beam radiotherapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "and external beam radiotherapy"
+      }
+    },
+    {
+      "type": "Adrenalectomy",
+      "detail": "Left adrenalectomy for pheochromocytoma in the left adrenal gland.",
+      "dose_or_extent": "Left adrenalectomy",
+      "sessions": "1",
+      "rationale": "Biochemical and imaging evaluation documented a left adrenal pheochromocytoma.",
+      "src": {
+        "page": 2,
+        "quote": "the patient underwent left adrenalectomy"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Excision biopsy/enucleoresection of both testicular lesions.",
+      "dose_or_extent": "Bilateral testicular lesion excision",
+      "sessions": "1",
+      "rationale": "The lesions were suspected to represent bilateral testicular cancer and required histopathological confirmation.",
+      "src": {
+        "page": 1,
+        "quote": "Suspecting a bilateral testicular cancer, the patient underwent excision biopsy of both testicular lesions."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Histopathology and immunohistochemistry of both testicular lesions",
+        "result": "Confirmed metastatic medullary thyroid carcinoma in both testicular lesions.",
+        "src": {
+          "page": 1,
+          "quote": "Histopathology and immunohistochemical examinations documented metastatic MTC of both testicular lesions."
+        }
+      },
+      {
+        "assessment": "Serum calcitonin and CEA four days after testicular surgery",
+        "result": "Transient decrease in calcitonin from 18,889 to 9,045 ng/L and CEA from 167.9 to 144.1 μg/L.",
+        "src": {
+          "page": 4,
+          "quote": "the patient experienced a decrease in both CTN and CEA levels (CTN 18,889 ng/L and CEA 167.9 μg/L before surgery vs CTN 9045 ng/L and CEA 144.1 μg/L 4 days after surgery)"
+        }
+      },
+      {
+        "assessment": "Serum calcitonin and CEA two months after testicular surgery",
+        "result": "Calcitonin and CEA reached presurgical levels.",
+        "src": {
+          "page": 4,
+          "quote": "2 months after surgery, CTN and CEA reached pre-surgical levels."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 months after testicular surgery",
+      "src": {
+        "page": 4,
+        "quote": "2 months after surgery, CTN and CEA reached pre-surgical levels."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

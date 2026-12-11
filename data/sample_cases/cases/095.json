@@ -1,0 +1,311 @@
+{
+  "case_id": "095",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 16,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2006",
+      "phase": "unspecified",
+      "event": "Born full-term with multiple congenital dysmorphisms.",
+      "src": {
+        "page": 3,
+        "quote": "She was born full-term in 2006, with multiple congenital dysmorphisms"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2007",
+      "phase": "unspecified",
+      "event": "DNA sample was sent to an international genetic center for PORCN mutation analysis.",
+      "src": {
+        "page": 3,
+        "quote": "Subsequently, in 2007, a DNA sample was taken and sent to an international genetic center for the PORCN mutation analysis."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "June 2022",
+      "phase": "pre-treatment",
+      "event": "Referred to the outpatient clinic for management of a thyroid nodule.",
+      "src": {
+        "page": 3,
+        "quote": "A 16-year-old female patient was referred to our outpatient clinic for the management of a thyroid nodule in June 2022."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "July 2022",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound and fine-needle aspiration biopsy were performed during the diagnostic workup.",
+      "src": {
+        "page": 4,
+        "quote": "A neck ultrasound showed a 17-mm solid, hypoechoic nodule in the right lobe. A thyroid fine needle aspiration biopsy was performed, and the cytology sample was suspicious for malignancy (Thy4) (July 2022)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "August 2022",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy plus lymphadenectomy of the right central compartment, level VI.",
+      "src": {
+        "page": 3,
+        "quote": "In August 2022, the patient underwent total thyroidectomy plus lymphadenectomy of the right central compartment (level VI)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After August 2022 surgery",
+      "phase": "post-treatment",
+      "event": "Received radioactive iodine (131I) ablation therapy after recombinant human thyrotropin administration.",
+      "src": {
+        "page": 4,
+        "quote": "Following thyroidectomy, serum thyroglobulin concentrations were elevated at 2.3 ng/mL, thus the patient was submitted to radioiodine (131I) ablation therapy after administration of recombinant human thyrotropin (thyrotropin, 0.9 mg I.M., once a day for two consecutive days)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "November 2022 (3 months after treatment)",
+      "phase": "post-treatment",
+      "event": "Follow-up showed undetectable thyroglobulin and no residual thyroid tissue or suspicious neck lymph nodes on ultrasound.",
+      "src": {
+        "page": 4,
+        "quote": "After 3 and 6 months, 131I, serum thyroglobulin concentrations were undetectable, and neck US did not demonstrate residual thyroid tissue or suspicious neck lymph nodes."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "February 2023 (6 months after treatment)",
+      "phase": "post-treatment",
+      "event": "Follow-up showed no ultrasound or laboratory evidence of PTC recurrence.",
+      "src": {
+        "page": 4,
+        "quote": "The patient did not present either ultrasound or laboratory PTC recurrence (November and February 2022)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and neck",
+      "findings": "Bilateral nodular disease with a 17-mm solid, hypoechoic nodule in the middle of the right lobe, in the context of a multinodular goiter; right lobe dimensions 1.3 cm transverse × 1.4 cm anteroposterior × 4.2 cm longitudinal, volume 4 mL; left lobe dimensions 1.2 cm transverse × 1.2 cm anteroposterior × 3.9 cm longitudinal, volume 2.9 mL. No neck lymph nodes suspicious for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "neck ultrasound showed a 17-mm solid, hypoechoic nodule in the middle of the right lobe, in the context of a multinodular goiter ... The ultrasound did not show neck lymph nodes suspicious for malignancy."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "No residual thyroid tissue or suspicious neck lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "neck US did not demonstrate residual thyroid tissue or suspicious neck lymph nodes."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration biopsy of the thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cells with nuclear atypia, nuclear inclusions, and rare grooves arranged in microfollicles, with foam histiocytes; suspicious for malignancy, Thy4 according to the British Thyroid Association classification system 2014.",
+      "src": {
+        "page": 3,
+        "quote": "the cytological examination, the smear showed cells with nuclear atypia, nuclear inclusions and rare grooves arranged in micro follicles, and foam histiocytes. The cytology sample was suspicious of malignancy (Thy4, according to the British Thyroid Association classification system 2014)."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen and right central compartment lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal, bilateral, classic papillary thyroid carcinoma with micrometastases (i.e., metastases less than 0.2 mm) in five lymph nodes (5+PTC/7); the tumor infiltrated the right lobe, with no thyroid capsule or vessel invasion detected.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The histological exam disclosed multifocal, bilateral, classic PTC (Figure 2), infiltrating the tumor capsule, and micrometastases (i.e., metastases less than 0.2 mm) in five lymph nodes (5+PTC/7)."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal, bilateral, classic papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 2 The histological exam disclosed a multifocal, bilateral, classic PTC."
+      }
+    },
+    {
+      "test": "PORCN gene sequencing",
+      "examination_category": "Other",
+      "result": "A de novo heterozygous missense mutation c.1250T>C; p.F417S was detected in exon 14; the mutation was confirmed by single-strand conformation analysis and was not detected in 100 unrelated control individuals.",
+      "src": {
+        "page": 3,
+        "quote": "The DNA sequence analysis of the PORCN gene from our patient detected in exon 14, in addition to a wild-type sequence, a de novo heterozygous missense mutation c.1250T>C; p.F417S. A mutation was confirmed by single-strand conformation analysis. Furthermore, it was not detected in 100 unrelated control individuals."
+      }
+    },
+    {
+      "test": "Molecular analysis of cytological or histological specimens",
+      "examination_category": "Other",
+      "result": "Negative for N-RAS, K-RAS, H-RAS, and BRAF gene mutations.",
+      "src": {
+        "page": 3,
+        "quote": "Molecular analysis on the cytological sample were negative for gene mutations (N-RAS, K-RAS, H-RAS, and BRAF)."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 1.4,
+      "unit": "mCU/mL",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TSH levels were normal (1.4 mCU/mL)"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "calcitonin ... were undetectable"
+      }
+    },
+    {
+      "test": "TPO antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TPO-Abs ... were undetectable"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Tg-Abs levels were undetectable"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 2.3,
+      "unit": "ng/mL",
+      "interpretation": "Elevated after thyroidectomy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Following thyroidectomy, serum thyroglobulin concentrations were elevated at 2.3 ng/mL"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "No laboratory evidence of recurrence reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "After 3 and 6 months, 131I, serum thyroglobulin concentrations were undetectable"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy plus lymphadenectomy of the right central compartment",
+      "dose_or_extent": "Right central compartment, level VI",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "In August 2022, the patient underwent total thyroidectomy plus lymphadenectomy of the right central compartment (level VI)."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Radioiodine (131I) ablation therapy after recombinant human thyrotropin administration",
+      "dose_or_extent": "131I dose not reported; recombinant human thyrotropin 0.9 mg intramuscularly once daily for two consecutive days",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "the patient was submitted to radioiodine (131I) ablation therapy after administration of recombinant human thyrotropin (thyrotropin, 0.9 mg I.M., once a day for two consecutive days)."
+      }
+    },
+    {
+      "type": "Antibiotic therapy",
+      "detail": "Broad-spectrum antibiotic therapy for slow surgical wound healing",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The scar healed very slowly",
+      "src": {
+        "page": 3,
+        "quote": "The scar healed very slowly and a broad-spectrum antibiotic therapy was given."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Ultrasound follow-up at 3 and 6 months",
+        "result": "No residual thyroid tissue or suspicious neck lymph nodes; no ultrasound evidence of PTC recurrence.",
+        "src": {
+          "page": 4,
+          "quote": "After 3 and 6 months, 131I, serum thyroglobulin concentrations were undetectable, and neck US did not demonstrate residual thyroid tissue or suspicious neck lymph nodes."
+        }
+      },
+      {
+        "assessment": "Laboratory follow-up at 3 and 6 months",
+        "result": "Serum thyroglobulin concentrations were undetectable; no laboratory evidence of PTC recurrence.",
+        "src": {
+          "page": 1,
+          "quote": "At 3- and 6-month follow-up, the patient did not present either ultrasound or laboratory PTC recurrence."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 1,
+        "quote": "At 3- and 6-month follow-up"
+      }
+    },
+    "adverse_events": {
+      "value": "Neck hematoma and slow surgical wound healing requiring topical therapy and broad-spectrum antibiotics",
+      "src": {
+        "page": 3,
+        "quote": "The operation was complicated by a neck hematoma that was treated by topical therapy. The scar healed very slowly and a broad-spectrum antibiotic therapy was given."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

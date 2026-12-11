@@ -1,0 +1,369 @@
+{
+  "case_id": "152",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "57 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 18",
+      "phase": "unspecified",
+      "event": "Schizophrenia was initially diagnosed.",
+      "src": {
+        "page": 2,
+        "quote": "An initial diagnosis of schizophrenia was made at the age of 18"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Age 40",
+      "phase": "pre-treatment",
+      "event": "Papillary thyroid carcinoma was diagnosed and a left thyroid lobectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was found to have PTC at the age of 40 and a left thyroid lobectomy was subsequently performed"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Age 47",
+      "phase": "post-treatment",
+      "event": "Pulmonary metastases and lymph node recurrences were identified; completion total thyroidectomy and lymph node dissection were performed.",
+      "src": {
+        "page": 2,
+        "quote": "At 47 years of age, the patient showed pulmonary metastases and lymph node recurrences, and a completion total thyroidectomy and lymph node dissection were performed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After completion surgery",
+      "phase": "post-treatment",
+      "event": "Whole-body scanning with 10 mCi of radioactive iodine showed no uptake in pulmonary metastases and residual parapharyngeal metastases; high-dose radioactive iodine therapy was not performed.",
+      "src": {
+        "page": 2,
+        "quote": "After the operation, a whole-body scan with 10 mCi of RAI revealed no uptake in both pulmonary metastases and residual parapharyngeal metastases. An expert panel concluded there was no indication for high-dose RAI therapy"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Age 57",
+      "phase": "pre-treatment",
+      "event": "Cervical and mediastinal lymph node metastases and lung metastases progressed, and the trachea became narrowed by paratracheal metastatic lymph node compression.",
+      "src": {
+        "page": 2,
+        "quote": "At 57 years of age, the patient showed metastases to cervical and mediastinal lymph nodes as well as lung metastases that had progressed. The trachea became narrowed by a para-tracheal metastatic lymph node compression."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2015",
+      "phase": "post-treatment",
+      "event": "Sorafenib was started on an outpatient basis; after 2 weeks, the patient was found unconscious at home, transferred to hospital, and diagnosed with reversible posterior leukoencephalopathy syndrome by brain MRI.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, sorafenib was started on an outpatient basis. After 2 weeks of sorafenib therapy, the patient was discovered unconscious at home and transferred to hospital by ambulance. Sorafenib therapy was then stopped. The patient was subsequently diagnosed with reversible posterior leukoencephalopathy syndrome (RPLS) by brain magnetic resonance imaging (MRI)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "November 2015",
+      "phase": "pre-treatment",
+      "event": "Computed tomography revealed rapid disease progression; measurable recurrence sites were neck lymph nodes in the pre-laryngeal subcutaneous space, the right lung lobe, and the left adrenal gland.",
+      "src": {
+        "page": 1,
+        "quote": "In November, after computed tomography revealed rapid disease progression, lenvatinib was commenced at a daily dose of 24 mg. Measurable solid recurrence sites were neck lymph nodes in the pre-laryngeal subcutaneous space, right lobe of the lung, and left adrenal."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "November 2015",
+      "phase": "post-treatment",
+      "event": "Lenvatinib was commenced at a daily dose of 24 mg.",
+      "src": {
+        "page": 2,
+        "quote": "Lenvatinib was commenced at a daily dose of 24 mg in November 2015."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "February 2016, 3 months after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Tumor sizes decreased by more than 30%, assessed as a partial response according to RECIST version 1.1.",
+      "src": {
+        "page": 2,
+        "quote": "Within 3 months after lenvatinib administration, the sum of tumor sizes was reduced by more than 30%, and thus, this was assessed as a partial response (PR) according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Approximately April 2016, 5 months after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "A neck cystic lesion ruptured spontaneously, causing intermittent small-volume bleeding; lenvatinib was stopped for 5 months.",
+      "src": {
+        "page": 3,
+        "quote": "After 5 months, the neck cystic lesion ruptured spontaneously, and a small amount of bleeding occurred intermittently. Therefore, lenvatinib was stopped for 5 months."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "October 2016",
+      "phase": "post-treatment",
+      "event": "During lenvatinib discontinuation, tumors enlarged; lenvatinib was restarted at 10 mg per day.",
+      "src": {
+        "page": 3,
+        "quote": "During the discontinuation of lenvatinib, the tumors became enlarged, and neck lymph nodes and lung metastases grew to almost 100% of the pre-treatment size... lenvatinib was restarted at a dose of 10 mg a day in October 2016."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "2017",
+      "phase": "post-treatment",
+      "event": "Lenvatinib was discontinued when her psychological condition worsened and restarted one month later.",
+      "src": {
+        "page": 3,
+        "quote": "However, it was discontinued in 2017 when her psychological condition worsened. After an improvement in psychological state, lenvatinib was restarted again after one month."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "August 2020",
+      "phase": "post-treatment",
+      "event": "Measurable tumors continued to decrease in size and a partial response was observed; a new sternal bone metastasis was identified.",
+      "src": {
+        "page": 3,
+        "quote": "Measurable tumors continued to decrease in size, and a PR was observed until August 2020... However, in August 2020, a new bone metastasis in the sternum was found by CT scan"
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "February 2021",
+      "phase": "post-treatment",
+      "event": "Tumors in the neck and mediastinum, including the sternum, enlarged; lenvatinib was discontinued and restarted several times, at 10 mg/day from April 2021 onward.",
+      "src": {
+        "page": 3,
+        "quote": "In February 2021, tumors in the neck and mediastinum, including the sternum, became enlarged... Lenvatinib was discontinued and restarted several times, being administered twice a week (10 mg/day) from April 2021 onwards."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "June 2021",
+      "phase": "post-treatment",
+      "event": "The patient died after her general condition worsened with multiple, large, cystic bone metastases.",
+      "src": {
+        "page": 3,
+        "quote": "The patient subsequently passed away in June 2021."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Whole-body scan with 10 mCi radioactive iodine",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Pulmonary and residual parapharyngeal metastases",
+      "findings": "No uptake in the pulmonary metastases or residual parapharyngeal metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After the operation, a whole-body scan with 10 mCi of RAI revealed no uptake in both pulmonary metastases and residual parapharyngeal metastases."
+      }
+    },
+    {
+      "modality": "Brain magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Brain",
+      "findings": "Findings were reported as diagnostic of reversible posterior leukoencephalopathy syndrome.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient was subsequently diagnosed with reversible posterior leukoencephalopathy syndrome (RPLS) by brain magnetic resonance imaging (MRI)."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, mediastinum, lung, and left adrenal gland",
+      "findings": "The largest recurrence sites were in cystic lymph nodes in the right paratracheal space beyond the neck to the mediastinum. Measurable solid recurrence sites included neck lymph nodes in the pre-laryngeal subcutaneous space, the right lung lobe, and the left adrenal gland.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "According to computed tomography (CT), the largest recurrence sites were in cystic lymph nodes in the right para-tracheal space beyond the neck to the mediastinum. In addition, measurable solid recurrence sites existed, such as neck lymph nodes in the pre-laryngeal subcutaneous space, the right lobe of lung, and the left adrenal."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scans",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Pre-laryngeal lymph node, lung metastasis, left adrenal gland, and paratracheal lymph nodes",
+      "findings": "The figure legend describes changes in these lesions over time during clinical treatment.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Changes in images from computed tomography (CT) scans (A–D), and chest X-rays (Xp) (E), and macroscopic appearances of the patient’s neck (F) during her clinical course. Enlarged pre-laryngeal lymph node (LN), lung metastasis, left adrenal metastasis, and cystic lymph nodes in the neck and mediastinum are shown in A–D, respectively."
+      }
+    },
+    {
+      "modality": "Chest X-ray (Xp)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Chest",
+      "findings": "The figure legend describes chest X-ray changes during the clinical course.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Changes in images from computed tomography (CT) scans (A–D), and chest X-rays (Xp) (E), and macroscopic appearances of the patient’s neck (F) during her clinical course."
+      }
+    },
+    {
+      "specimen": "Thyroid",
+      "method": "not reported",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The patient was found to have PTC at the age of 40"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy",
+      "dose_or_extent": "Left thyroid lobe",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was found to have PTC at the age of 40 and a left thyroid lobectomy was subsequently performed."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Completion total thyroidectomy and lymph node dissection",
+      "dose_or_extent": "Completion total thyroidectomy with lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment of pulmonary metastases and lymph node recurrences.",
+      "src": {
+        "page": 2,
+        "quote": "At 47 years of age, the patient showed pulmonary metastases and lymph node recurrences, and a completion total thyroidectomy and lymph node dissection were performed."
+      }
+    },
+    {
+      "type": "External radiation therapy",
+      "detail": "Radiation therapy for Rouviere parapharyngeal lymph nodes",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "There was no indication for high-dose radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "An expert panel concluded there was no indication for high-dose RAI therapy and thus external radiation therapy was performed for Rouviere parapharyngeal lymph nodes."
+      }
+    },
+    {
+      "type": "External radiation therapy",
+      "detail": "Radiation therapy to the site of tracheal stenosis in the neck and mediastinum",
+      "dose_or_extent": "Neck and mediastinum",
+      "sessions": "not reported",
+      "rationale": "Treatment of tracheal stenosis associated with metastatic disease.",
+      "src": {
+        "page": 2,
+        "quote": "External radiation therapy to the site of a tracheal stenosis in the neck and mediastinum was performed."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Sorafenib",
+      "dose_or_extent": "not reported",
+      "sessions": "Approximately 2 weeks before discontinuation",
+      "rationale": "Progressive metastatic disease with tracheal narrowing.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, sorafenib was started on an outpatient basis. After 2 weeks of sorafenib therapy, the patient was discovered unconscious at home... Sorafenib therapy was then stopped."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "Initial dose 24 mg daily; restarted at 10 mg daily after treatment interruption; later administered twice weekly at 10 mg/day from April 2021 onward.",
+      "sessions": "66 months from initiation, with treatment interruptions",
+      "rationale": "The PTC was considered progressive enough to become lethal in the near future if effective therapy was not tried.",
+      "src": {
+        "page": 2,
+        "quote": "However, the PTC was considered progressive enough to become lethal in the near future if an effective therapy was not tried. Therefore, we concluded that lenvatinib treatment should be started immediately... Lenvatinib was commenced at a daily dose of 24 mg in November 2015."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor response 3 months after lenvatinib initiation",
+        "result": "The sum of tumor sizes decreased by more than 30%, assessed as a partial response according to RECIST version 1.1.",
+        "src": {
+          "page": 2,
+          "quote": "Within 3 months after lenvatinib administration, the sum of tumor sizes was reduced by more than 30%, and thus, this was assessed as a partial response (PR) according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1."
+        }
+      },
+      {
+        "assessment": "Disease course during lenvatinib discontinuation",
+        "result": "Tumors enlarged, and neck lymph nodes and lung metastases grew to almost 100% of the pre-treatment size.",
+        "src": {
+          "page": 3,
+          "quote": "During the discontinuation of lenvatinib, the tumors became enlarged, and neck lymph nodes and lung metastases grew to almost 100% of the pre-treatment size"
+        }
+      },
+      {
+        "assessment": "Disease course through August 2020",
+        "result": "Measurable tumors continued to decrease in size and a partial response was observed until August 2020; a new sternal bone metastasis was identified.",
+        "src": {
+          "page": 3,
+          "quote": "Measurable tumors continued to decrease in size, and a PR was observed until August 2020... However, in August 2020, a new bone metastasis in the sternum was found by CT scan"
+        }
+      },
+      {
+        "assessment": "Disease course in February 2021",
+        "result": "Tumors in the neck and mediastinum, including the sternum, enlarged, and the patient's general condition worsened with multiple, large, cystic bone metastases.",
+        "src": {
+          "page": 3,
+          "quote": "In February 2021, tumors in the neck and mediastinum, including the sternum, became enlarged... the patient’s general condition became worse, with multiple, large, cystic bone metastases evident."
+        }
+      },
+      {
+        "assessment": "Survival outcome",
+        "result": "The patient subsequently died in June 2021.",
+        "src": {
+          "page": 3,
+          "quote": "The patient subsequently passed away in June 2021."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "66 months from initiation of lenvatinib",
+      "src": {
+        "page": 4,
+        "quote": "In the current report, the patient was treated for 66 months from start to finish, though a tentative discontinuation of lenvatinib was required at the beginning of her therapy."
+      }
+    },
+    "adverse_events": {
+      "value": "Hand-foot syndrome with fever developed twice and required repeated discontinuation or dose reduction of lenvatinib; a neck cystic lesion ruptured with intermittent small-volume bleeding; aspiration pneumonia occurred during later disease progression. Sorafenib was stopped after unconsciousness and reversible posterior leukoencephalopathy syndrome.",
+      "src": {
+        "page": 1,
+        "quote": "Hand–foot syndrome with fever developed twice, and required a repeated discontinuation or a dose reduction of lenvatinib on each occasion."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "After resuming lenvatinib, the patient showed only a few adverse events and the medication was continued for another four and a half years; treatment was interrupted and restarted several times.",
+      "src": {
+        "page": 3,
+        "quote": "After resuming lenvatinib, the patient showed only a few adverse events and therefore the medication was continued for another four and half years. However, it was discontinued in 2017 when her psychological condition worsened."
+      }
+    }
+  }
+}

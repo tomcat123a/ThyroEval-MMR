@@ -1,0 +1,402 @@
+{
+  "case_id": "259",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": "28 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Summer of 2016",
+      "phase": "pre-treatment",
+      "event": "The patient experienced a lump in the neck.",
+      "src": {
+        "page": 2,
+        "quote": "who experienced a lump in the neck during the summer of 2016"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "First cytology examination",
+      "phase": "pre-treatment",
+      "event": "The first round of cytology was inconclusive and classified as Bethesda I.",
+      "src": {
+        "page": 2,
+        "quote": "A first round of cytology was inconclusive (Bethesda I)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Second cytology examination",
+      "phase": "pre-treatment",
+      "event": "The second cytology examination was classified as Bethesda VI and a diagnosis of papillary thyroid cancer was made.",
+      "src": {
+        "page": 2,
+        "quote": "A second round of cytology was performed, and a diagnosis of papillary thyroid cancer (Bethesda VI) was put forward"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During the second trimester",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with an associated lymph node dissection of region VI was performed; the operation was uneventful without postoperative complications.",
+      "src": {
+        "page": 2,
+        "quote": "a total thyroidectomy with an associated lymph node dissection of region VI was performed. The operation was carried out during the 2nd trimester and was uneventful without any post-operative complications."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Six weeks after childbirth",
+      "phase": "post-treatment",
+      "event": "Radioiodine ablation using 5400 MBq was performed.",
+      "src": {
+        "page": 4,
+        "quote": "Postoperative radioiodine ablation using 5400 MBq was performed six weeks after childbirth"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Seven months post-operatively",
+      "phase": "post-treatment",
+      "event": "Whole-body scintigraphy showed uptake in the neck; subsequent SPECT-CT showed no sign of residual tissue.",
+      "src": {
+        "page": 4,
+        "quote": "Whole body scintigraphy seven months post-operatively showed uptake in the neck, but a subsequent SPECT-CT did not show any sign of residual tissue."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "16 months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was well with no biochemical signs of disease.",
+      "src": {
+        "page": 4,
+        "quote": "Today, 16 months after surgery, the woman is well with no biochemical signs of disease."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "A 30 mm nodule was visible; subsequent ultrasonographic mapping revealed no evident lateral lymph node engagements.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A 30 mm nodule was visible on neck ultrasound... Subsequent ultrasonographic mapping revealed no evident lateral lymph node engagements"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Neck and chest",
+      "findings": "Negative for pulmonary involvement; enlarged left-sided cervical lymph nodes in region 2 were displayed.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "the patient was referred for magnetic resonance imaging (MRI) of the neck and chest, which was negative for pulmonary involvement, however displayed enlarged left-sided cervical lymph nodes in regio 2."
+      }
+    },
+    {
+      "modality": "Whole-body scintigraphy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Uptake in the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Whole body scintigraphy seven months post-operatively showed uptake in the neck"
+      }
+    },
+    {
+      "modality": "SPECT-CT",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "No sign of residual tissue.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "a subsequent SPECT-CT did not show any sign of residual tissue"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "First round inconclusive, Bethesda I.",
+      "src": {
+        "page": 2,
+        "quote": "A first round of cytology was inconclusive (Bethesda I)."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda VI; cytological findings included nuclear atypia, nuclear inclusions, and nuclear grooves, supporting a diagnosis of papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "a diagnosis of papillary thyroid cancer (Bethesda VI) was put forward based on the findings of follicular epithelium with nuclear atypia, nuclear inclusions and nuclear grooves."
+      }
+    },
+    {
+      "specimen": "Enlarged left-sided region 2 cervical lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "No malignant cells were detected.",
+      "src": {
+        "page": 4,
+        "quote": "Using ultrasonographic mapping, a fine needle biopsy was performed. The subsequent cytological examination however, could not detect any malignant cells."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Routine histological examination",
+      "examination_category": "Pathology",
+      "findings": "Specimen weight 33.1 g. In the right lobe, a 30 × 30 × 25 mm well-defined, firm, white-to-gray nodule with a firm, white-to-gray cut surface was identified. The tumor was partly encapsulated and infiltrative, with predominant papillary growth and areas of follicular and solid growth. Most tumor cells had medium-sized oval nuclei with light chromatin, nuclear pseudo-inclusions, and nuclear grooves. Focal areas contained bizarre pleomorphic tumor cells with giant cells, with the largest pleomorphic-cell area measuring 6 mm. No extrathyroidal extension, angioinvasion, or lymph node metastases were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The thyroid specimen exhibited a weight of 33,1 g. In the right lobe, a 30 × 30 × 25 mm well-defined nodule with firm, white to gray cut surface was visualized during macroscopic grossing... Microscopy revealed a partly encapsulated, infiltrating tumor with a predominant papillary growth pattern, in addition to areas with follicular and solid growth patterns... In several foci near the tumor capsule, pleomorphic tumor cells with bizarre features were observed, including scattered giant cells... The single, largest area with pleomorphic cells was 6 mm."
+      }
+    },
+    {
+      "specimen": "Conventional PTC and pleomorphic tumor areas",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Focal tumor necrosis was present within the conventional PTC area. Focal areas with exaggerated pleomorphism and bizarre giant cells were observed.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Focal tumor necrosis (central) within the conventional PTC area (left and right). c-d Focal areas with exaggerated pleomorphism and bizarre giant cells at 100× and 400× magnifications are presented."
+      }
+    },
+    {
+      "specimen": "Lymph nodes",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Seven examined lymph nodes were tumor-free.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A tumor-free lymph node was found near the thyroid capsule, and an additional six tumor-free lymph nodes were visualized from the central compartment."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Positive in the tumor cells, including the pleomorphic cells.",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were uniformly positive for TTF1"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive in the tumor cells, including the pleomorphic cells.",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were uniformly positive for TTF1 (Fig. 1e), CK19 and Bcl-2."
+      }
+    },
+    {
+      "marker": "Bcl-2",
+      "examination_category": "Pathology",
+      "result": "Positive.",
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells were uniformly positive for TTF1 (Fig. 1e), CK19 and Bcl-2."
+      }
+    },
+    {
+      "marker": "Chromogranin A",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "The cells were negative for chromogranin A and calcitonin"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "The cells were negative for chromogranin A and calcitonin"
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "The p53 staining was weak and not diffuse, arguing against an underlying TP53 mutation.",
+      "src": {
+        "page": 2,
+        "quote": "The p53 staining was weak and not diffuse, arguing against an underlying TP53 mutation."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "3–5% in the tumor cells; approximately 10% in conventional areas and up to 30% in pleomorphic areas.",
+      "src": {
+        "page": 3,
+        "quote": "the cytological Ki-67-index was estimated as 3–5%... Ki-67 proliferative index, which was 10% in the conventional areas and up to 30% in the pleomorphic areas"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Approximately 25% of all tumor cells expressed thyroglobulin.",
+      "src": {
+        "page": 2,
+        "quote": "Approximately 25% of all tumor cells expressed thyroglobulin."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation analysis",
+      "examination_category": "Other",
+      "result": "Codon V600 missense mutation in the BRAF gene detected; no other BRAF mutation was reported.",
+      "src": {
+        "page": 3,
+        "quote": "An activating mutation was found at codon V600... an underlying BRAF V600E missense mutation."
+      }
+    },
+    {
+      "test": "TP53 sequencing",
+      "examination_category": "Other",
+      "result": "No TP53 mutation in exons 4–8; a known TP53 single nucleotide polymorphism in exon 4 was observed (c.215 C>G, p. P72R, rs1042522).",
+      "src": {
+        "page": 4,
+        "quote": "No TP53 mutation in exons 4–8 was found, however, a known TP53 single nucleotide polymorphism (SNP) in exon 4 was observed (c.215 C > G, p. P72R, rs1042522)."
+      }
+    },
+    {
+      "test": "TERT promoter mutation analysis",
+      "examination_category": "Other",
+      "result": "No C228T or C250T TERT promoter mutations were detected.",
+      "src": {
+        "page": 4,
+        "quote": "Moreover, no C228T or C250T TERT promoter mutations were detected."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin during recombinant TSH stimulation",
+      "examination_category": "Laboratory Testing",
+      "value": "2.1",
+      "unit": "micrograms/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Serum thyroglobulin during stimulation by recombinant TSH was 2.1 micrograms/L."
+      }
+    },
+    {
+      "test": "Basal thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.2",
+      "unit": "micrograms/L",
+      "interpretation": "No detectable thyroglobulin antibodies.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Basal thyroglobulin was 0.2 micrograms/L without detectable thyroglobulin antibodies."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with associated lymph node dissection of region VI.",
+      "dose_or_extent": "Total thyroidectomy; region VI lymph node dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "a total thyroidectomy with an associated lymph node dissection of region VI was performed."
+      }
+    },
+    {
+      "type": "Radioiodine ablation",
+      "detail": "Postoperative radioiodine ablation.",
+      "dose_or_extent": "5400 MBq",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "Postoperative radioiodine ablation using 5400 MBq was performed six weeks after childbirth"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course",
+        "result": "The operation was uneventful without postoperative complications.",
+        "src": {
+          "page": 2,
+          "quote": "The operation was carried out during the 2nd trimester and was uneventful without any post-operative complications."
+        }
+      },
+      {
+        "assessment": "Post-radioiodine whole-body scintigraphy",
+        "result": "Uptake was present in the neck.",
+        "src": {
+          "page": 4,
+          "quote": "Whole body scintigraphy seven months post-operatively showed uptake in the neck"
+        }
+      },
+      {
+        "assessment": "Post-radioiodine SPECT-CT",
+        "result": "No sign of residual tissue.",
+        "src": {
+          "page": 4,
+          "quote": "a subsequent SPECT-CT did not show any sign of residual tissue."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin",
+        "result": "Stimulated thyroglobulin was 2.1 micrograms/L; basal thyroglobulin was 0.2 micrograms/L without detectable thyroglobulin antibodies.",
+        "src": {
+          "page": 4,
+          "quote": "Serum thyroglobulin during stimulation by recombinant TSH was 2.1 micrograms/L. Basal thyroglobulin was 0.2 micrograms/L without detectable thyroglobulin antibodies."
+        }
+      },
+      {
+        "assessment": "Clinical status 16 months after surgery",
+        "result": "The woman was well with no biochemical signs of disease.",
+        "src": {
+          "page": 4,
+          "quote": "Today, 16 months after surgery, the woman is well with no biochemical signs of disease."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "16 months after surgery",
+      "src": {
+        "page": 4,
+        "quote": "Today, 16 months after surgery"
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative complications reported.",
+      "src": {
+        "page": 2,
+        "quote": "was uneventful without any post-operative complications."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

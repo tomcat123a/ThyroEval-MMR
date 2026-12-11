@@ -1,0 +1,329 @@
+{
+  "case_id": "035",
+  "metadata": {
+    "subtype": "undifferentiated thyroid carcinoma",
+    "year": "2025",
+    "country": "not reported",
+    "age": 66,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2019",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy was performed; histopathology reportedly revealed a 3A thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent total thyroidectomy surgery in 2019, with histopathology revealing a 3A thyroid cancer"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before the current presentation",
+      "phase": "pre-treatment",
+      "event": "The patient had metastases in the lung, brain, and liver and was receiving radiotherapy.",
+      "src": {
+        "page": 2,
+        "quote": "with metastases in the lung, brain, and liver. She was under radiotherapy treatment."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Current presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with acute upper abdominal pain, bowel obstruction, nausea, vomiting, oliguria, tachypnea, and tachycardia.",
+      "src": {
+        "page": 1,
+        "quote": "A 66-year-old Caucasian woman presented to the Surgical Department with acute pain in the upper quadrants of her abdomen, bowel obstruction, nausea, and vomiting. The patient manifested oliguria, tachypnea, and tachycardia (160 bpm) without fever."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Abdominal and chest CT scans showed pneumoperitoneum with a distal ileal tract with thickened walls, suggesting intestinal perforation.",
+      "src": {
+        "page": 2,
+        "quote": "Abdominal and chest CT scans showed the presence of pneumoperitoneum with a distal ileal tract with thickened walls, suggesting an intestinal perforation (Figs. 1 and 2)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial operation",
+      "phase": "intra-operative",
+      "event": "A supraumbilical midline incision confirmed perforation of the last ileal loop caused by an intraluminal mass; resection was performed with an ileo-ileal antiperistaltic latero-lateral mechanical anastomosis.",
+      "src": {
+        "page": 2,
+        "quote": "A supraumbellicopubic midline incision was made, confirming the perforation of the last ileal loop, caused by an intraluminal mass. A resection was performed with a ileo-ileal antiperistaltic latero-lateral mechanical anastomosis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Immediate postoperative period",
+      "phase": "post-treatment",
+      "event": "Transferred to the intensive care unit after the first operation.",
+      "src": {
+        "page": 2,
+        "quote": "In the immediate post-operative, the patient was transferred to the intensive care unit."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative day 4",
+      "phase": "post-treatment",
+      "event": "Transferred to the Department of General Surgery after gradual clinical improvement and hemodynamic stabilization.",
+      "src": {
+        "page": 2,
+        "quote": "A gradual improvement of her clinical conditions (oriented, cooperative, stool and gas intestinal movement) and the hemodynamic values allowed the transfer to the Department of General Surgery on the 4th postoperative day."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative day 12",
+      "phase": "post-treatment",
+      "event": "Developed worsening abdominal pain, worsening laboratory results, and biliary output from the drain.",
+      "src": {
+        "page": 2,
+        "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests ...; moreover, a biliary output from the drain appeared."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After postoperative day 12; death on postoperative day 14",
+      "phase": "intra-operative",
+      "event": "After deterioration on postoperative day 12, exploratory laparotomy revealed a blood and biliary collection caused by an anastomotic dehiscence; the anastomosed loop was resected and a terminal ileostomy was performed. The patient died on postoperative day 14.",
+      "src": {
+        "page": 2,
+        "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests ...; moreover, a biliary output from the drain appeared. An exploratory laparotomy was performed, revealing a blood and biliary collection in the abdominal cavity caused by an anastomotic dehiscence. Resection of the anastomosed loop and a terminal ileostomy were then performed. She died on the 14th postoperative day."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After the second operation",
+      "phase": "post-treatment",
+      "event": "Histological examination revealed a poorly differentiated neoplasm with findings compatible with cancer localization from a previous thyroid tumor.",
+      "src": {
+        "page": 3,
+        "quote": "Histological examination revealed the presence of a poorly differentiated neoplasm, with the presence of findings compatible with cancer localization from a previous thyroid tumor."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT) of the abdomen and chest",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Abdomen and chest",
+      "findings": "Pneumoperitoneum with a distal ileal tract with thickened walls, suggesting intestinal perforation.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Abdominal and chest CT scans showed the presence of pneumoperitoneum with a distal ileal tract with thickened walls, suggesting an intestinal perforation (Figs. 1 and 2)."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Colon",
+      "findings": "Meteoric overextension of the colon.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Meteoric overextension of the colon"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Abdominal cavity",
+      "findings": "Supramesocolic and submesocolic fluid level.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2 Supramesocolic and submesocolic fluid level"
+      }
+    },
+    {
+      "specimen": "Resected ileal loop / bowel lesion",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Poorly differentiated neoplasm with findings compatible with cancer localization from a previous thyroid tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Histological examination revealed the presence of a poorly differentiated neoplasm, with the presence of findings compatible with cancer localization from a previous thyroid tumor."
+      }
+    },
+    {
+      "specimen": "Prior thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Histopathology reportedly revealed a 3A thyroid cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "thyroid cancer (she underwent total thyroidectomy surgery in 2019, with histopathology revealing a 3A thyroid cancer) with metastases in the lung, brain, and liver."
+      }
+    },
+    {
+      "test": "Procalcitonin (PCT)",
+      "examination_category": "Laboratory Testing",
+      "value": 117,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed high levels of inflammatory markers (PCT 117 ng/ml, WBC 1.1 × 10^9/l, PCR 35 mg/l)."
+      }
+    },
+    {
+      "test": "White blood cell count (WBC)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.1 × 10^9/l",
+      "unit": "10^9/l",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed high levels of inflammatory markers (PCT 117 ng/ml, WBC 1.1 × 10^9/l, PCR 35 mg/l)."
+      }
+    },
+    {
+      "test": "C-reactive protein (PCR)",
+      "examination_category": "Laboratory Testing",
+      "value": 35,
+      "unit": "mg/l",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests showed high levels of inflammatory markers (PCT 117 ng/ml, WBC 1.1 × 10^9/l, PCR 35 mg/l)."
+      }
+    },
+    {
+      "test": "C-reactive protein (PCR)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.1,
+      "unit": "mg/l",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests (PCR 2.1 mg/l; WBC 12.9 × 10^9/l; neutrophilic cells 87.2%; platelets 100 × 10^9/l)"
+      }
+    },
+    {
+      "test": "White blood cell count (WBC)",
+      "examination_category": "Laboratory Testing",
+      "value": "12.9 × 10^9/l",
+      "unit": "10^9/l",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests (PCR 2.1 mg/l; WBC 12.9 × 10^9/l; neutrophilic cells 87.2%; platelets 100 × 10^9/l)"
+      }
+    },
+    {
+      "test": "Neutrophilic cells",
+      "examination_category": "Laboratory Testing",
+      "value": 87.2,
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests (PCR 2.1 mg/l; WBC 12.9 × 10^9/l; neutrophilic cells 87.2%; platelets 100 × 10^9/l)"
+      }
+    },
+    {
+      "test": "Platelets",
+      "examination_category": "Laboratory Testing",
+      "value": "100 × 10^9/l",
+      "unit": "10^9/l",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests (PCR 2.1 mg/l; WBC 12.9 × 10^9/l; neutrophilic cells 87.2%; platelets 100 × 10^9/l)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Resection of the perforated last ileal loop caused by an intraluminal mass, with ileo-ileal antiperistaltic latero-lateral mechanical anastomosis.",
+      "dose_or_extent": "Resection of the last ileal loop",
+      "sessions": "1 operation",
+      "rationale": "Treatment of the confirmed ileal perforation and intraluminal mass.",
+      "src": {
+        "page": 2,
+        "quote": "A supraumbellicopubic midline incision was made, confirming the perforation of the last ileal loop, caused by an intraluminal mass. A resection was performed with a ileo-ileal antiperistaltic latero-lateral mechanical anastomosis."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Radiotherapy treatment for thyroid cancer with metastases in the lung, brain, and liver.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "with metastases in the lung, brain, and liver. She was under radiotherapy treatment."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Exploratory laparotomy, resection of the anastomosed loop, and terminal ileostomy for blood and biliary collection caused by anastomotic dehiscence.",
+      "dose_or_extent": "Resection of the anastomosed loop and terminal ileostomy",
+      "sessions": "1 operation",
+      "rationale": "Treatment of the postoperative anastomotic dehiscence with intra-abdominal blood and biliary collection.",
+      "src": {
+        "page": 2,
+        "quote": "An exploratory laparotomy was performed, revealing a blood and biliary collection in the abdominal cavity caused by an anastomotic dehiscence. Resection of the anastomosed loop and a terminal ileostomy were then performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Immediate postoperative clinical course after the first operation",
+        "result": "Transferred to intensive care; later showed gradual clinical improvement and hemodynamic stabilization, allowing transfer to the Department of General Surgery on postoperative day 4.",
+        "src": {
+          "page": 2,
+          "quote": "In the immediate post-operative, the patient was transferred to the intensive care unit. A gradual improvement of her clinical conditions ... and the hemodynamic values allowed the transfer to the Department of General Surgery on the 4th postoperative day."
+        }
+      },
+      {
+        "assessment": "Postoperative complication",
+        "result": "On postoperative day 12, worsening abdominal pain and laboratory results occurred with biliary output from the drain; exploratory laparotomy subsequently revealed anastomotic dehiscence with blood and biliary collection, and resection of the anastomosed loop with terminal ileostomy was performed.",
+        "src": {
+          "page": 2,
+          "quote": "On the 12th postoperative day, the patient suffered from abdominal pain with a worsening of the blood laboratory tests ...; moreover, a biliary output from the drain appeared. ... An exploratory laparotomy was performed, revealing a blood and biliary collection in the abdominal cavity caused by an anastomotic dehiscence. Resection of the anastomosed loop and a terminal ileostomy were then performed."
+        }
+      },
+      {
+        "assessment": "Final outcome",
+        "result": "The patient died on the 14th postoperative day.",
+        "src": {
+          "page": 2,
+          "quote": "She died on the 14th postoperative day."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Anastomotic dehiscence with intra-abdominal blood and biliary collection after the first intestinal operation",
+      "src": {
+        "page": 2,
+        "quote": "A blood and biliary collection in the abdominal cavity caused by an anastomotic dehiscence."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

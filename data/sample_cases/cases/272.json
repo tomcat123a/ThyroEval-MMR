@@ -1,0 +1,406 @@
+{
+  "case_id": "272",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": 31,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CCBY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Ages 24 and 28",
+      "phase": "pre-treatment",
+      "event": "Experienced minor falls and was diagnosed with multiple lower-limb fractures; fractures were treated conservatively.",
+      "src": {
+        "page": 2,
+        "quote": "She experienced minor falls twice at the age of 24 and 28 and was diagnosed with multiple fractures of the lower limbs, which were treated conservatively."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Last 2 years before referral",
+      "phase": "pre-treatment",
+      "event": "The palpable nodule in the front of the neck gradually increased in size.",
+      "src": {
+        "page": 1,
+        "quote": "A 31-year-old woman presenting a short stature and a palpable nodule in the front of her neck that had gradually increased in size during the last 2 years."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At referral/admission",
+      "phase": "pre-treatment",
+      "event": "Clinical examination documented short stature, underweight status, dysmorphic skeletal and dental features, and a fixed right thyroid nodule.",
+      "src": {
+        "page": 2,
+        "quote": "Upon admission, a routine clinical examination revealed that the patient’s standing height was 132 cm... She was also underweight... Clinical examination also revealed a prominent forehead, stubby fingers, and a fixed nodule (6 cm in diameter) in her right thyroid lobe."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed a marked hypoechoic thyroid nodule; ultrasound-guided fine-needle aspiration biopsy showed tumor cell clusters suspected to be medullary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Ultrasonography of the thyroid gland showed a marked hypoechoic solid nodule (6.2 cm in diameter) in the right lobe. Ultrasound-guided fine needle aspiration biopsy of this thyroid nodule revealed tumor cell clusters suspected to be MTC."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Genotypic screening identified compound heterozygous CTSK mutations, with no mutation in RET associated with familial medullary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Genotypic screening of the whole blood revealed compound heterozygous mutations in the CTSK gene... but no mutation in the rearranging during transfection gene (RET) proto-oncogene associated with familial forms of MTC."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After diagnostic workup",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy with right-sided functional neck dissection.",
+      "src": {
+        "page": 3,
+        "quote": "Consequently, the patient underwent a total thyroidectomy with right-sided functional neck dissection."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Postoperative histopathology confirmed medullary thyroid carcinoma in the right thyroid lobe with extrathyroidal extension and right-sided neck metastases; 7 of 9 lymph nodes were positive.",
+      "src": {
+        "page": 3,
+        "quote": "Postoperative histopathology confirmed MTC in the right lobe of the thyroid with extrathyroidal extension and right-sided neck metastases in which 7 out of 9 nodes were positive for tumor."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "CEA and serum calcitonin decreased significantly; serum calcitonin was 862 pg/L and CEA was 6.33 ng/mL.",
+      "src": {
+        "page": 3,
+        "quote": "A further evaluation was performed postthyroidectomy, revealing that CEA and calcitonin decreased significantly – serum calcitonin at 862 pg/L and CEA at 6.33 ng/mL."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "One year after total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Laboratory testing showed calcitonin 1149 pg/L and CEA 8.52 ng/mL; ultrasonography showed swollen lymph nodes in the neck, and lymph node metastases consequent to medullary thyroid carcinoma were considered; the patient was referred to oncology.",
+      "src": {
+        "page": 3,
+        "quote": "One year after total thyroidectomy, laboratory test showed calcitonin at 1149 pg/L and CEA at 8.52 ng/mL, as well as swollen lymph nodes in the neck revealed by ultrasonography. Thus, lymph node metastases consequent to MTC was considered. This patient has been referred to the Department of Oncology for further treatment."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Radiographic examination",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Skull and facial bones",
+      "findings": "Widely separated cranial sutures and open anterior and posterior fontanels; nonpneumatized paranasal sinuses and an obtuse angle of the mandible.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Radiographic examination revealed widely separated cranial sutures and open anterior and posterior fontanels. The paranasal sinuses were nonpneumatized with an obtuse angle of the mandible (Fig. 1E)."
+      }
+    },
+    {
+      "modality": "Radiographic examination",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Hands and knees",
+      "findings": "Acroosteolysis and osteosclerosis with narrowed medullary cavities.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Acroosteolysis (Fig. 1F) and osteosclerosis (Fig. 1G) with narrowed medullary cavities (Fig. 1H) were also observed."
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Marked hypoechoic solid nodule measuring 6.2 cm in diameter.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Ultrasonography of the thyroid gland showed a marked hypoechoic solid nodule (6.2 cm in diameter) in the right lobe."
+      }
+    },
+    {
+      "modality": "Computed tomography examination",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Adrenal glands",
+      "findings": "No pheochromocytoma was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "It was also less likely to be pheochromocytoma, based on the normal blood pressure and computed tomography examination of the adrenal gland"
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Swollen lymph nodes in the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "as well as swollen lymph nodes in the neck revealed by ultrasonography"
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Parathyroid",
+      "findings": "Parathyroid hyperplasia or adenoma was excluded based on an ultrasound examination of the parathyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "possibilities of parathyroid hyperplasia or adenoma were excluded based on an ultrasound examination of the parathyroid and laboratory tests revealing normal serum calcium, phosphate, and parathyroid hormone levels."
+      }
+    },
+    {
+      "specimen": "Right thyroid nodule fine-needle aspiration biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Tumor cell clusters suspected to be medullary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Ultrasound-guided fine needle aspiration biopsy of this thyroid nodule revealed tumor cell clusters suspected to be MTC."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe and right-sided neck lymph nodes",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Medullary thyroid carcinoma in the right thyroid lobe with extrathyroidal extension and right-sided neck metastases; 7 of 9 lymph nodes were positive for tumor.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative histopathology confirmed medullary thyroid carcinoma (MTC) in the right lobe of the thyroid, with extrathyroidal extension and right-sided neck metastases in which 7 out of 9 nodes were positive for tumor (I–J)."
+      }
+    },
+    {
+      "test": "Whole-blood genotypic screening and DNA sequencing of CTSK",
+      "examination_category": "Other",
+      "result": "Compound heterozygous CTSK variants c.158delA, p.Asn53Thrfs*2 and c.C830T, p.Ala277Val; c.158delA was described as a novel frameshift variant in exon 3 and c.C830T as a missense variant in exon 7.",
+      "src": {
+        "page": 4,
+        "quote": "Our patient exhibited compound heterozygous mutations in the CTSK gene (c.158delA, P. Asn53Thr/c.C830T, P.Ala277Val). The C830T mutation is a missense mutation located in the mature region and causes loss of function... The C158delA is a novel mutation leading to a reading frameshift and truncated form of only 54 amino acids at the N-terminus."
+      }
+    },
+    {
+      "test": "RET proto-oncogene sequencing",
+      "examination_category": "Other",
+      "result": "No mutation associated with familial forms of medullary thyroid carcinoma was detected.",
+      "src": {
+        "page": 3,
+        "quote": "but no mutation in the rearranging during transfection gene (RET) proto-oncogene associated with familial forms of MTC."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": ">2000",
+      "unit": "pg/L",
+      "interpretation": "Dramatically elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Notably, dramatically elevated serum calcitonin (>2000 pg/L; reference range: 0–5 pg/L) and carcinoembryonic antigen (CEA) (134.37 ng/mL; reference range: 0–5 ng/mL) were detected."
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 134.37,
+      "unit": "ng/mL",
+      "interpretation": "Dramatically elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Notably, dramatically elevated serum calcitonin (>2000 pg/L; reference range: 0–5 pg/L) and carcinoembryonic antigen (CEA) (134.37 ng/mL; reference range: 0–5 ng/mL) were detected."
+      }
+    },
+    {
+      "test": "Complete blood count",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Laboratory tests revealed that the complete blood count, electrolytes, renal and liver function, urinalysis, serum thyroid-stimulating hormone (TSH), free triiodothyronine, free thyroxine, growth hormone, insulin-like growth factor 1, and cortisol were normal."
+      }
+    },
+    {
+      "test": "Serum calcium, phosphate, and parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Used in excluding parathyroid hyperplasia or adenoma",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "possibilities of parathyroid hyperplasia or adenoma were excluded based on an ultrasound examination of the parathyroid and laboratory tests revealing normal serum calcium, phosphate, and parathyroid hormone levels."
+      }
+    },
+    {
+      "test": "Serum thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum thyroid-stimulating hormone (TSH), free triiodothyronine, free thyroxine, growth hormone, insulin-like growth factor 1, and cortisol were normal."
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum thyroid-stimulating hormone (TSH), free triiodothyronine, free thyroxine, growth hormone, insulin-like growth factor 1, and cortisol were normal."
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum thyroid-stimulating hormone (TSH), free triiodothyronine, free thyroxine, growth hormone, insulin-like growth factor 1, and cortisol were normal."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 862,
+      "unit": "pg/L",
+      "interpretation": "Decreased significantly after thyroidectomy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum calcitonin at 862 pg/L"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 6.33,
+      "unit": "ng/mL",
+      "interpretation": "Decreased significantly after thyroidectomy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CEA at 6.33 ng/mL"
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 1149,
+      "unit": "pg/L",
+      "interpretation": "Elevated one year after total thyroidectomy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "One year after total thyroidectomy, laboratory test showed calcitonin at 1149 pg/L"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 8.52,
+      "unit": "ng/mL",
+      "interpretation": "Elevated one year after total thyroidectomy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CEA at 8.52 ng/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with right-sided functional neck dissection.",
+      "dose_or_extent": "Total thyroidectomy and right-sided functional neck dissection",
+      "sessions": "1",
+      "rationale": "The report states that the procedure was performed after the thyroid nodule was suspected to be medullary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Consequently, the patient underwent a total thyroidectomy with right-sided functional neck dissection."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-thyroidectomy serum calcitonin and CEA",
+        "result": "Both decreased significantly; calcitonin was 862 pg/L and CEA was 6.33 ng/mL.",
+        "src": {
+          "page": 3,
+          "quote": "CEA and calcitonin decreased significantly – serum calcitonin at 862 pg/L and CEA at 6.33 ng/mL."
+        }
+      },
+      {
+        "assessment": "One-year post-thyroidectomy laboratory testing",
+        "result": "Calcitonin was 1149 pg/L and CEA was 8.52 ng/mL.",
+        "src": {
+          "page": 3,
+          "quote": "One year after total thyroidectomy, laboratory test showed calcitonin at 1149 pg/L and CEA at 8.52 ng/mL"
+        }
+      },
+      {
+        "assessment": "One-year post-thyroidectomy neck ultrasonography",
+        "result": "Swollen nodes were identified in the neck; lymph node metastases consequent to medullary thyroid carcinoma were considered.",
+        "src": {
+          "page": 3,
+          "quote": "as well as swollen nodes in the neck revealed by ultrasonography. Thus, lymph node metastases consequent to MTC was considered."
+        }
+      },
+      {
+        "assessment": "Fracture occurrence during reported follow-up",
+        "result": "No further fracture was reported by the patient so far.",
+        "src": {
+          "page": 1,
+          "quote": "no further fracture has been reported by the patient so far."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year after total thyroidectomy",
+      "src": {
+        "page": 3,
+        "quote": "One year after total thyroidectomy"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

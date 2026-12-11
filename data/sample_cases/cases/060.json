@@ -1,0 +1,311 @@
+{
+  "case_id": "060",
+  "metadata": {
+    "subtype": "PDTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 19,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Six months before presentation",
+      "phase": "unspecified",
+      "event": "The patient first noticed an insidious-onset swelling on the right side of the neck, which gradually increased in size.",
+      "src": {
+        "page": 1,
+        "quote": "The patient was stable six months ago when she first noticed a swelling that was insidious in onset and gradually progressive in size."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The patient presented with right-sided neck swelling, which had progressed from pea-sized to the size of a small lemon.",
+      "src": {
+        "page": 1,
+        "quote": "Initially, it was the size of a pea and later progressed to the size of a small lemon."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Laboratory investigations were performed and reported as normal in the case presentation.",
+      "src": {
+        "page": 1,
+        "quote": "All laboratory investigations were conducted, and all parameters were normal, as shown in Table 1."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative imaging",
+      "phase": "pre-treatment",
+      "event": "Computed tomography revealed a solid cystic lesion within the right lobe of the thyroid.",
+      "src": {
+        "page": 2,
+        "quote": "The computed tomography revealed a solid cystic lesion within the right lobe of the thyroid, as shown in Figure 1."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative imaging",
+      "phase": "pre-treatment",
+      "event": "Computed tomography showed a focal capsular breach along the lesion's anterior aspect, suggesting capsular invasion, with loss of fat planes from the right-sided strap muscle at the site of capsular invasion.",
+      "src": {
+        "page": 2,
+        "quote": "A focal capsular breach is noted along the lesion's anterior aspect, suggesting capsular invasion. Anteriorly, it shows a loss of fat planes with the right-sided strap muscle at the site of capsular invasion."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "At surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy was performed."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "The patient received one dose of intravenous cephalosporin and levothyroxine, remained stable, and was discharged.",
+      "src": {
+        "page": 5,
+        "quote": "The patient received one dose of IV cephalosporin and levothyroxine. The patient was stable and subsequently discharged."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right lobe of the thyroid",
+      "findings": "Solid cystic lesion within the right lobe of the thyroid, with a focal capsular breach along the lesion's anterior aspect suggesting capsular invasion and loss of fat planes with the right-sided strap muscle at the site of capsular invasion.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Computed tomography shows a solid cystic lesion within the right lobe of the thyroid."
+      }
+    },
+    {
+      "specimen": "Right lobe of the thyroid",
+      "method": "Operative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Sections showed normal thyroid follicles with colloid in some areas. Other sections showed extensive areas of tumor necrosis with tumor cells arranged in trabeculae separated by vesicular septa. Pleomorphic nuclei with vesicular chromatin and binucleation were present.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Operative histopathology revealed that the sections from the right lobe of the thyroid show normal thyroid follicles with colloid. The tissue, separated by the dense fibrous stroma from a tumor mass, shows extensive areas of tumor necrosis with tumor cells arranged in trabeculae separated by vesicular septa. Pleomorphic nuclei were also seen with vesicular chromatin binucleation noted on histopathology, as shown in Figures 3, 4."
+      }
+    },
+    {
+      "specimen": "Right lobe section of the thyroid gland",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "A grayish-yellow, firm to hard, well-circumscribed growth with septations present, measuring 3 x 2.5 x 0.5 cm, was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On the cut section, the tissue pieces appeared as a grayish-yellow, firm to hard, well-circumscribed growth with septations present, identified as measuring 3 x 2.5 x 0.5 cm, as shown in Figure 2."
+      }
+    },
+    {
+      "specimen": "Thyroid tissue",
+      "method": "Microscopy",
+      "examination_category": "Pathology",
+      "findings": "Normal thyroid follicles with colloids.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3: Microscopy shows normal thyroid follicles with colloids."
+      }
+    },
+    {
+      "specimen": "Tumor tissue",
+      "method": "Microscopy",
+      "examination_category": "Pathology",
+      "findings": "Extensive areas of tumor necrosis with tumor cells arranged in trabeculae separated by vesicular septa; pleomorphic nuclei with vesicular chromatin and binucleation.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 4: Section shows extensive areas of tumor necrosis with tumor cells arranged in trabeculae separated by vesicular septa. Pleomorphic nuclei are also seen with vesicular chromatin binucleation."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": 12.1,
+      "unit": "g%",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Hemoglobin 12.1; reference value 12-15 g%"
+      }
+    },
+    {
+      "test": "Red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 4.53,
+      "unit": "million/mm3",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Red blood cell count 4.53; reference value 3.8-4.8 million/mm3"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 9600,
+      "unit": "mm3",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "White blood cell count 9600; reference value 4000-11,000 mm3"
+      }
+    },
+    {
+      "test": "Total platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": 208000,
+      "unit": "/mm3",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Total platelet count 208,000; reference value 150,000-410,000/mm3"
+      }
+    },
+    {
+      "test": "Serum ionic calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 4.4,
+      "unit": "mg/dL",
+      "interpretation": "Below the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum ionic calcium 4.4; reference value 4.65-5.25 mg/dL"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": 2.7,
+      "unit": "pg/mL",
+      "interpretation": "Below the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT3 2.70; reference value 2.77-5.27 pg/mL"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": 1.01,
+      "unit": "ng/dL",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT4 1.01; reference value 0.78-2.19 ng/dL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 4.7,
+      "unit": "mIU/L",
+      "interpretation": "Above the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid-stimulating hormone 4.7; reference value 0.465-4.68 mIU/L"
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 8.9,
+      "unit": "mg/dL",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Calcium 8.9; reference value 8.4-10.2 mg/dL"
+      }
+    },
+    {
+      "test": "IPTH",
+      "examination_category": "Laboratory Testing",
+      "value": 29.3,
+      "unit": "pg/mL",
+      "interpretation": "Within the reported reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "IPTH 29.3; reference value 7.5-53.5 pg/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy was performed."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Intravenous cephalosporin",
+      "dose_or_extent": "One dose",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 5,
+        "quote": "The patient received one dose of IV cephalosporin and levothyroxine."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 5,
+        "quote": "The patient received one dose of IV cephalosporin and levothyroxine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Immediate postoperative status",
+        "result": "The patient was stable and subsequently discharged.",
+        "src": {
+          "page": 5,
+          "quote": "The patient was stable and subsequently discharged."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

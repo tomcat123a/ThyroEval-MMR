@@ -1,0 +1,259 @@
+{
+  "case_id": "022",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "Lanzhou, China",
+    "age": 60,
+    "sex": "female",
+    "licence": "CC BY-NC-ND"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1 year before admission",
+      "phase": "unspecified",
+      "event": "The patient first noticed neck swelling.",
+      "src": {
+        "page": 2,
+        "quote": "The patient first noticed neck swelling 1 year ago"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "10 days before admission",
+      "phase": "unspecified",
+      "event": "The patient developed dyspnea.",
+      "src": {
+        "page": 2,
+        "quote": "and developed dyspnea 10 days before admission."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before referral to the reporting hospital",
+      "phase": "pre-treatment",
+      "event": "The patient was initially diagnosed with acute tracheitis at another hospital and received symptomatic treatment without significant improvement.",
+      "src": {
+        "page": 2,
+        "quote": "Initially diagnosed with acute tracheitis at another hospital, she received symptomatic treatment without significant improvement, leading to her referral to our hospital for further evaluation."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At admission",
+      "phase": "pre-treatment",
+      "event": "The patient was admitted for evaluation of neck swelling and dyspnea.",
+      "src": {
+        "page": 2,
+        "quote": "A 60-year-old female patient was admitted to the hospital due to neck swelling persisting for 1 year and dyspnea for 10 days."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound, CT, electronic laryngoscopy, and SPECT thyroid imaging were performed. The initial clinical diagnosis was a thyroid tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Bedside ultrasound revealed multiple hypoechoic and isoechoic areas in the thyroid gland... A neck CT scan (Fig. 1) showed significant thyroid enlargement... Electronic laryngoscopy (Fig. 2) revealed... SPECT thyroid imaging (Fig. 3) indicated an enlarged thyroid gland with inflammatory changes. The initial clinical diagnosis was a thyroid tumor."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Treatment after preoperative workup",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and neck lymph node dissection were performed under general anesthesia.",
+      "src": {
+        "page": 2,
+        "quote": "Given the clear surgical indications, a total thyroidectomy and neck lymph node dissection were performed under general anesthesia."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Postoperative pathological findings established coexisting primary diffuse large B-cell lymphoma of the thyroid and papillary thyroid carcinoma, with nodular goiter complicated by Hashimoto’s thyroiditis and diffuse large B-cell lymphoma invasion of tracheal fibroadipose tissue.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathological findings were as follows"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient was started on thyroid replacement hormone therapy with levothyroxine to manage hypothyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was started on thyroid replacement hormone therapy (levothyroxine) after the total thyroidectomy to manage hypothyroidism."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "2-year follow-up",
+      "phase": "post-treatment",
+      "event": "No significant abnormalities were observed during follow-up.",
+      "src": {
+        "page": 1,
+        "quote": "No significant abnormalities were observed during a 2-year follow-up."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Bedside ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland and cervical lymph nodes",
+      "findings": "Multiple hypoechoic and isoechoic areas in the thyroid gland. The largest left-sided nodule measured approximately 1.8 × 1.5 cm and the largest right-sided nodule approximately 1.2 × 1.1 cm. All nodules had regular shapes, clear boundaries, relatively homogeneous internal echoes, and no significant blood-flow signals. The findings suggested an enlarged thyroid gland with diffuse lesions and multiple solid nodules in both lobes, classified as TI-RADS category 3.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Bedside ultrasound revealed multiple hypoechoic and isoechoic areas in the thyroid gland... All nodules had regular shapes, clear boundaries, relatively homogeneous internal echoes, and no significant blood flow signals. The ultrasound findings suggested an enlarged thyroid gland with diffuse lesions and multiple solid nodules in both lobes, classified as TI-RADS category 3. A neck CT scan (Fig. 1) showed significant thyroid enlargement with multiple low-density nodules and enlarged lymph nodes in regions IV and V on the right side of the neck."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland, cervical lymph nodes, and trachea",
+      "findings": "Significant thyroid enlargement with multiple low-density nodules and enlarged lymph nodes in regions IV and V on the right side of the neck. The figure legend describes tracheal compression and lumen narrowing.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 – CT scan showing significant thyroid enlargement, resulting in tracheal compression and lumen narrowing."
+      }
+    },
+    {
+      "modality": "Electronic laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left aryepiglottic fold",
+      "findings": "Dark red, smooth-surfaced neoplasm.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 – Electronic laryngoscopy revealing a dark red, smooth-surfaced neoplasm on the left aryepiglottic fold."
+      }
+    },
+    {
+      "modality": "SPECT thyroid imaging",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland",
+      "findings": "Reduced uptake of radioactive tracer, indicating inflammatory changes.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 – SPECT thyroid imaging demonstrating reduced uptake of radioactive tracer, indicating inflammatory changes."
+      }
+    },
+    {
+      "specimen": "Left thyroid gland",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Non-Hodgkin’s diffuse large B-cell lymphoma, nongerminal center origin-like subtype, with necrosis. The tumor invaded the parathyroid gland, connective tissue surrounding the thyroid gland, and nerves. Tumor involvement was observed in 2 out of 4 left central lymph nodes. Papillary thyroid carcinoma measuring 0.3 cm in diameter.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Left thyroid gland: Non-Hodgkin’s diffuse large B-cell lymphoma (DLBCL), nongerminal center origin-like subtype, with necrosis. The tumor invaded the parathyroid gland, connective tissue surrounding the thyroid gland, and nerves. Tumor involvement was observed in 2 out of 4 left central lymph nodes. Papillary thyroid carcinoma (PTC), measuring 0.3 cm in diameter."
+      }
+    },
+    {
+      "specimen": "Right thyroid gland",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Nodular goiter complicated by Hashimoto’s thyroiditis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Right thyroid gland: Nodular goiter complicated by Hashimoto’s thyroiditis."
+      }
+    },
+    {
+      "specimen": "Tracheal tissue",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Invasion by diffuse large B-cell lymphoma in the fibroadipose tissue.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Tracheal wall: Invasion by diffuse large B-cell lymphoma in the fibroadipose tissue."
+      }
+    },
+    {
+      "specimen": "Thyroid tissue",
+      "method": "Intraoperative and postoperative frozen pathological examinations",
+      "examination_category": "Pathology",
+      "findings": "Intraoperative and postoperative frozen pathological examinations were performed to confirm the diagnosis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Therefore, intraoperative and postoperative frozen pathological examinations were performed to confirm the diagnosis."
+      }
+    },
+    {
+      "marker": "Immunohistochemical analysis",
+      "examination_category": "Pathology",
+      "result": "Suggested that the lymphoma was confined to the thyroid gland and surrounding tissues, with no distant metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analysis suggested that the lymphoma was confined to the thyroid gland and surrounding tissues, with no distant metastasis."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and neck lymph node dissection under general anesthesia",
+      "dose_or_extent": "Total thyroidectomy with neck lymph node dissection",
+      "sessions": "not reported",
+      "rationale": "Clear surgical indications",
+      "src": {
+        "page": 2,
+        "quote": "Given the clear surgical indications, a total thyroidectomy and neck lymph node dissection were performed under general anesthesia."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine initiated after total thyroidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To manage hypothyroidism",
+      "src": {
+        "page": 2,
+        "quote": "the patient was started on thyroid replacement hormone therapy (levothyroxine) after the total thyroidectomy to manage hypothyroidism."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical follow-up",
+        "result": "No significant abnormalities were observed during a 2-year follow-up.",
+        "src": {
+          "page": 1,
+          "quote": "No significant abnormalities were observed during a 2-year follow-up."
+        }
+      },
+      {
+        "assessment": "Postoperative thyroid management",
+        "result": "Thyroid replacement hormone therapy with levothyroxine was started after total thyroidectomy to manage hypothyroidism.",
+        "src": {
+          "page": 2,
+          "quote": "the patient was started on thyroid replacement hormone therapy (levothyroxine) after the total thyroidectomy to manage hypothyroidism."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 years",
+      "src": {
+        "page": 1,
+        "quote": "during a 2-year follow-up"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

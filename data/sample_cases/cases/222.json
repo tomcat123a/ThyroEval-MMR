@@ -1,0 +1,377 @@
+{
+  "case_id": "222",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 64,
+    "sex": "female",
+    "licence": "Creative Commons Attribution Licence (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "December 2006",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography-guided fine-needle aspiration of a right thyroid nodule was performed; right lobectomy and left nodulectomy were subsequently performed.",
+      "src": {
+        "page": 1,
+        "quote": "In December 2006, a 64-year-old woman underwent ultrasonography-guided fine-needle aspiration of the right thyroid nodule at our hospital because of a palpable right neck mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "December 2006",
+      "phase": "post-treatment",
+      "event": "The right thyroid lesion was diagnosed as follicular adenoma; two areas of nodular hyperplasia were found in the left lobe.",
+      "src": {
+        "page": 3,
+        "quote": "For the histopathological analysis, she was diagnosed as a follicular adenoma in the right lobe. In addition, two areas of nodular hyperplasia were found in the left lobe."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2006-2015",
+      "phase": "post-treatment",
+      "event": "The patient did not follow up for 9 years and took thyroxine replacement therapy at a local clinic.",
+      "src": {
+        "page": 3,
+        "quote": "The patient did not follow-up for 9 years after surgery, because of follow-up loss. During this period, the patient took thyroxine replacement therapy in the local clinic."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "October 2015",
+      "phase": "pre-treatment",
+      "event": "She revisited the hospital with dry cough and mild dyspnea; chest X-ray and CT showed multiple lung nodules in both lungs.",
+      "src": {
+        "page": 3,
+        "quote": "In October 2015, she revisited our hospital with dry cough and mild dyspnea. A subsequent chest X-ray and computed tomography (CT) showed multiple lung nodules in both lungs."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "October 2015",
+      "phase": "pre-treatment",
+      "event": "A CT-guided transthoracic core needle biopsy of a right upper-lobe lung nodule was performed, and the biopsy indicated lung metastasis from thyroid malignancy.",
+      "src": {
+        "page": 3,
+        "quote": "A CT-guided transthoracic core needle biopsy was performed for the lung nodule in the right upper lobe... histopathological analysis confirmed lung metastasis from thyroid malignancy."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "November 2015",
+      "phase": "pre-treatment",
+      "event": "Non-enhanced brain CT showed no abnormal lesions.",
+      "src": {
+        "page": 3,
+        "quote": "In November 2015, a non-enhanced brain CT was performed following the patient's request, and no abnormal lesions were found in the brain."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "March 2018",
+      "phase": "pre-treatment",
+      "event": "Follow-up chest X-ray and CT showed interval increases in the size and number of multiple metastatic lung nodules; neck CT showed a newly developed right parietal lobe mass, but biopsy was not performed.",
+      "src": {
+        "page": 3,
+        "quote": "In March 2018, follow-up chest X-ray and CT were performed, and multiple metastatic lung nodules exhibited interval increase in size and number. On the same day, the patient underwent neck CT, and a newly developed heterogeneous enhancing mass... was detected in the right parietal lobe... a biopsy trial for the right parietal lobe mass was not performed."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "April 2018",
+      "phase": "pre-treatment",
+      "event": "Serial and deeper paraffin block sections of the previous thyroid tumor were reviewed; the diagnosis was revised to encapsulated follicular variant of papillary thyroid carcinoma with lung and brain metastases.",
+      "src": {
+        "page": 4,
+        "quote": "Finally, the diagnosis of the right thyroid mass was revised as encapsulated FVPTC, and this resulted in lung and brain metastases."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "April 2018",
+      "phase": "unspecified",
+      "event": "External radiation and radioactive iodine ablation after completion thyroidectomy were planned, but the patient refused these treatments.",
+      "src": {
+        "page": 4,
+        "quote": "Thus, we planned a treatment that included external radiation and radioactive iodine ablation after completing thyroidectomy. However, the patient refused these treatments because she could not accept the change in the diagnostic result."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Predominantly solid thyroid nodule measuring 5.5 cm in the largest diameter, with isoechogenicity, smooth margins, a hypoechoic halo, oval shape, and peripheral vascularity; the figure legend describes these as benign sonographic features.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Longitudinal gray-scale (A) and color Doppler (B) sonograms show a predominantly solid thyroid nodule (arrows, 5.5 cm in the largest diameter) in the right lobe. This nodule exhibits benign sonographic features such as isoechogenicity, smooth margins, a hypoechoic halo, oval shape, and peripheral vascularity."
+      }
+    },
+    {
+      "modality": "Chest X-ray and computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Both lungs",
+      "findings": "Multiple variable-sized lung nodules in both lungs.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Chest computed tomography (lung window) (A) show multiple, variable-sized nodules in both the lungs."
+      }
+    },
+    {
+      "modality": "Non-enhanced brain CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "No abnormal lesions were found.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In November 2015, a non-enhanced brain CT was performed following the patient's request, and no abnormal lesions were found in the brain."
+      }
+    },
+    {
+      "modality": "Follow-up chest X-ray and CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Both lungs",
+      "findings": "Multiple metastatic lung nodules exhibited interval increases in size and number.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Multiple metastatic nodules in both the lungs exhibited interval increase in size and number on follow-up chest CT (A)."
+      }
+    },
+    {
+      "modality": "Neck CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right parietal lobe",
+      "findings": "A newly developed heterogeneous enhancing mass was detected in the right parietal lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "On the same day, the patient underwent neck CT, and a newly developed heterogeneous enhancing mass (arrows) was detected in the right parietal lobe (B)."
+      }
+    },
+    {
+      "specimen": "Right thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypia of undetermined significance, Bethesda category III.",
+      "src": {
+        "page": 3,
+        "quote": "Cytology revealed “atypia of undetermined significance” (Bethesda category III)."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe mass, initial 2006 specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicular adenoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "For the histopathological analysis, she was diagnosed as a follicular adenoma in the right lobe."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Two areas of nodular hyperplasia.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "In addition, two areas of nodular hyperplasia were found in the left lobe."
+      }
+    },
+    {
+      "specimen": "Right upper-lobe lung nodule",
+      "method": "CT-guided transthoracic core needle biopsy with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Lung mass composed of cells with follicular pattern; cells showed nuclear enlargement, irregularity, and grooves.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The biopsied lung mass was composed of cells with an irregular follicular pattern (hematoxylin and eosin stain, ×100) (B). The follicular cells show nuclear enlargement, irregularity, and grooves."
+      }
+    },
+    {
+      "specimen": "Previous right thyroid tumor",
+      "method": "Serial and deeper paraffin block section review with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The mass was encapsulated and entirely composed of small and large-sized follicles. Follicular cells revealed papillary-like nuclear features. A focus of discrete vascular invasion with endothelium-covered tumor cells adherent to the vessel wall was identified.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The right thyroid mass was encapsulated and entirely composed of small and large-sized follicles. The follicular cells revealed papillary-like nuclear features... A focus of discrete vascular invasion with endothelium covered tumor cells adherent to the vessel wall was also identified."
+      }
+    },
+    {
+      "specimen": "Previous right thyroid tumor",
+      "method": "Retrospective histopathological review",
+      "examination_category": "Pathology",
+      "findings": "The diagnosis was revised to encapsulated follicular variant of papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Finally, the diagnosis of the right thyroid mass was revised as encapsulated FVPTC"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The follicular cells show nuclear enlargement, irregularity, and grooves (hematoxylin and eosin stain, ×400), which were positive for thyroglobulin, thyroid transcription factor-1, and HBME-1 immunohistochemical stain (inset) (C)."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "which were positive for thyroglobulin, thyroid transcription factor-1, and HBME-1 immunohistochemical stain"
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "which were positive for thyroglobulin, thyroid transcription factor-1, and HBME-1 immunohistochemical stain"
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": 164.7,
+      "unit": "ng/dL",
+      "interpretation": "Within the reported normal range of 80–200 ng/dL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Results of the thyroid function tests were as follows: T3, 164.7 ng/dL (normal range, 80–200 ng/dL)"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": 1.28,
+      "unit": "ng/dL",
+      "interpretation": "Within the reported normal range of 0.93–1.71 ng/dL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "free T4, 1.28 ng/dL (normal range, 0.93–1.71 ng/dL)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 1.02,
+      "unit": "mIU/L",
+      "interpretation": "Within the reported normal range of 0.27–4.20 mIU/L",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and thyroid-stimulating hormone, 1.02 mIU/L (normal range, 0.27–4.20 mIU/L)"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": ">500",
+      "unit": "ng/mL",
+      "interpretation": "Elevated; reported as greater than 500 ng/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "In this time, the serum thyroglobulin level was > 500 ng/mL."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy and left nodulectomy",
+      "dose_or_extent": "Right lobectomy and left nodulectomy",
+      "sessions": "1",
+      "rationale": "Diagnosis and treatment of the thyroid lesion",
+      "src": {
+        "page": 3,
+        "quote": "For the diagnosis and treatment of this lesion, a right lobectomy and a left nodulectomy were performed."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Thyroxine replacement therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "During this period, the patient took thyroxine replacement therapy in the local clinic."
+      }
+    },
+    {
+      "type": "Planned treatment",
+      "detail": "External radiation and radioactive iodine ablation after completion thyroidectomy were planned but refused by the patient.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient refused because she could not accept the change in the diagnostic result.",
+      "src": {
+        "page": 4,
+        "quote": "However, the patient refused these treatments because she could not accept the change in the diagnostic result."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Follow-up after thyroid surgery",
+        "result": "The patient was lost to follow-up for 9 years.",
+        "src": {
+          "page": 3,
+          "quote": "The patient did not follow-up for 9 years after surgery, because of follow-up loss."
+        }
+      },
+      {
+        "assessment": "Chest imaging in March 2018",
+        "result": "Multiple metastatic lung nodules increased in size and number.",
+        "src": {
+          "page": 3,
+          "quote": "multiple metastatic lung nodules exhibited interval increase in size and number."
+        }
+      },
+      {
+        "assessment": "Current follow-up at the time of report",
+        "result": "No patient follow-up was available.",
+        "src": {
+          "page": 4,
+          "quote": "At present, no patient follow-up is available."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "9 years after surgery before re-presentation",
+      "src": {
+        "page": 3,
+        "quote": "The patient did not follow-up for 9 years after surgery"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

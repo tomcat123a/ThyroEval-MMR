@@ -1,0 +1,385 @@
+{
+  "case_id": "392",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2009",
+    "country": "not reported",
+    "age": "51 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 42",
+      "phase": "pre-treatment",
+      "event": "Right hemithyroidectomy was performed for a thyroid tumor.",
+      "src": {
+        "page": 2,
+        "quote": "He had undergone right hemi-thyroidectomy as a 42-year-old"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "June 2006",
+      "phase": "pre-treatment",
+      "event": "Referred to the institution because of a painful chest wall tumor.",
+      "src": {
+        "page": 2,
+        "quote": "A 51-year-old man, who had a treatment history for thyroid tumor elsewhere, was referred to our institution in June 2006 due to a painful chest wall tumor."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "August 2006",
+      "phase": "intra-operative",
+      "event": "Complete total thyroidectomy and chest wall resection with reconstruction using titanium micromesh covered with Marlex mesh were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Complete total thyroidectomy and chest wall resection and reconstruction using titanium micromesh covered with Marlex mesh were performed in August 2006."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intraoperative",
+      "phase": "intra-operative",
+      "event": "The chest wall defect was reconstructed; the procedure including total thyroidectomy and chest wall resection and reconstruction was completed in 10.7 hours, with 1050 mL blood loss and no blood transfusion.",
+      "src": {
+        "page": 3,
+        "quote": "The whole surgical procedure including total thyroidectomy and resection and reconstruction of the chest wall was accomplished in 10.7 hours of operation time and 1050 mL of blood loss was recorded during the operation. The patient did not receive a blood transfusion."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative day 11",
+      "phase": "post-treatment",
+      "event": "The patient was discharged.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was discharged on the 11th postoperative day."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2 months after resection",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin decreased to 2800 ng/mL.",
+      "src": {
+        "page": 3,
+        "quote": "The level of serum Tg decreased to 2800 ng/mL 2 months after the resection."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "November 2006, 3 months after surgery",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine ablation was administered at 50 mCi, and radioactive iodine uptake was observed in the thyroid bed.",
+      "src": {
+        "page": 3,
+        "quote": "He received RI ablation (50 mCi) and uptake was observed in the thyroid bed in November 2006, 3 months after surgery."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "December 2006",
+      "phase": "post-treatment",
+      "event": "Spinal bone metastases developed, causing spinal compression and paralysis at the level of the 7th thoracic vertebra; orthopedic surgery was performed with rod instrumentation.",
+      "src": {
+        "page": 3,
+        "quote": "Unfortunately, in December 2006, he developed spinal bone metastases and this caused spinal compression and paralysis at the level of the 7th thoracic vertebra. Orthopedic surgery was immediately performed to fix the spinal aliments with rod instruments and paralysis was dramatically improved."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "May 2007, 9 months after surgery",
+      "phase": "post-treatment",
+      "event": "A therapeutic radioactive iodine dose of 100 mCi was administered; radioactive iodine uptake was observed in bilateral lung fields.",
+      "src": {
+        "page": 3,
+        "quote": "Then, he received a therapeutic dose of RI (100 mCi) in May 2007, 9 months after our surgery. Uptake of RI was well observed in bilateral lung fields."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "August 2007, 12 months after surgery",
+      "phase": "post-treatment",
+      "event": "Paraplegia and bladder and bowel disturbances were present; the patient's general condition deteriorated day by day.",
+      "src": {
+        "page": 3,
+        "quote": "Paraplegia and bladder and bowel disturbances were present in August 2007, 12 months after our surgery, and his general condition deteriorated day by day."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "March 2008, 19 months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient died of disease because of reduced general condition.",
+      "src": {
+        "page": 3,
+        "quote": "Eventually, he died of disease in March 2008 19 months after our surgery due to his reduced general condition."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and regional lymph nodes",
+      "findings": "No thyroid tumor and no regional lymphadenopathy were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound (US) examination subsequently revealed no thyroid tumor and no regional lymphadenopathy."
+      }
+    },
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left chest wall and lungs",
+      "findings": "A 14 × 8 cm tumor of the left chest wall in the left ribs and multiple small lung nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Chest X-ray and computed tomography scan before surgery. Chest X-ray and computed tomography scan showed a 14 × 8 cm tumor of the left chest wall in the left ribs."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left chest wall and lungs",
+      "findings": "A 14 × 8 cm tumor in the left 3rd to 6th ribs and multiple small lung nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Chest X-ray and computed tomography scan before surgery. Chest X-ray and computed tomography scan showed a 14 × 8 cm tumor of the left chest wall in the left ribs."
+      }
+    },
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Left lung and thoracic defect",
+      "findings": "The left lung had completely expanded and reconstruction of the thoracic defect was successfully achieved.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. Chest X-ray and computed tomography scan after surgery. Chest X-ray and computed tomography scan showed that the left lung had completely expanded and reconstruction of the thoracic defect was successfully achieved."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT) scan",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Left lung and thoracic defect",
+      "findings": "The left lung had completely expanded and reconstruction of the thoracic defect was successfully achieved.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. Chest X-ray and computed tomography scan after surgery. Chest X-ray and computed tomography scan showed that the left lung had completely expanded and reconstruction of the thoracic defect was successfully achieved."
+      }
+    },
+    {
+      "specimen": "Core-needle biopsy of the left chest wall tumor",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Follicular growth in the tumor specimen.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Core-needle biopsy of the left chest wall tumor. Hematoxylin and eosin stain (A) revealed follicular growth"
+      }
+    },
+    {
+      "specimen": "Resected chest wall lesion",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The resected specimens were metastatic lesions of poorly differentiated follicular thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Histopathological examination revealed that the resected specimens were metastatic lesions of poorly differentiated FTC."
+      }
+    },
+    {
+      "marker": "Thyroglobulin (Tg)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "immunohistochemical staining was positive for Tg (Figure 2B)"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "thyroid transcription factor-1 (Figure 2C)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "12000",
+      "unit": "ng/mL",
+      "interpretation": "Extremely elevated serum thyroglobulin level",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory data showed an extremely elevated level of serum thyroglobulin (Tg) (12,000 ng/mL) with normal thyroid function."
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal thyroid function",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory data showed an extremely elevated level of serum thyroglobulin (Tg) (12,000 ng/mL) with normal thyroid function."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "2800",
+      "unit": "ng/mL",
+      "interpretation": "Decreased after resection",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The level of serum Tg decreased to 2800 ng/mL 2 months after the resection."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Complete total thyroidectomy of the residual left thyroid lobe",
+      "dose_or_extent": "Complete total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "First, complete total thyroidectomy was performed in the supine position before chest wall resection."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Resection of the left chest wall tumor involving the anterior serratus muscle, 3rd to 6th ribs, and intercostal muscles; reconstruction with titanium micromesh covered with Marlex mesh using a sandwich method",
+      "dose_or_extent": "Approximately 20 × 15 cm chest wall defect; resection margins 2 cm on both sides; titanium micromesh sutured to the 2nd and 8th ribs and dorsal edges of the 3rd to 6th ribs",
+      "sessions": "1",
+      "rationale": "Large chest wall bone metastasis was considered insufficiently treatable with radioactive iodine alone; resection was performed to facilitate radioactive iodine uptake and improve quality of life.",
+      "src": {
+        "page": 2,
+        "quote": "The anterior serratus muscles, 3rd to 6th ribs, and those intercostal muscles with 2 cm margins on both sides were resected... Finally, we reconstructed the chest wall defect using titanium micromesh covered with Marlex mesh, with a sandwich method."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine ablation",
+      "dose_or_extent": "50 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "He received RI ablation (50 mCi) and uptake was observed in the thyroid bed in November 2006, 3 months after surgery."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Orthopedic spinal surgery with rod instrumentation for spinal compression from spinal bone metastasis",
+      "dose_or_extent": "Rod instrumentation",
+      "sessions": "1",
+      "rationale": "To fix the spinal disease and improve paralysis",
+      "src": {
+        "page": 3,
+        "quote": "Orthopedic surgery was immediately performed to fix the spinal aliments with rod instruments and paralysis was dramatically improved."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Therapeutic radioactive iodine dose",
+      "dose_or_extent": "100 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "Then, he received a therapeutic dose of RI (100 mCi) in May 2007, 9 months after our surgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative complications",
+        "result": "No critical complications associated with surgical treatment; no flail chest, dyspnea, or surgical site infection.",
+        "src": {
+          "page": 3,
+          "quote": "There were no critical complications associated with the surgical treatments. Components of flail chest, dyspnea, and surgical site infection were not observed."
+        }
+      },
+      {
+        "assessment": "Chest wall pain",
+        "result": "Disappeared during the postoperative period and did not recur during follow-up.",
+        "src": {
+          "page": 3,
+          "quote": "Tumor pain disappeared during the postoperative period."
+        }
+      },
+      {
+        "assessment": "Respiratory and imaging outcome",
+        "result": "The left lung completely expanded and reconstruction of the thoracic defect was successfully achieved; respiratory function was approximately equivalent before and after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "Chest X-ray and CT scan showed that the left lung had completely expanded and reconstruction of the thoracic defect was successfully achieved. Respiratory function was approximately equivalent before and after surgery."
+        }
+      },
+      {
+        "assessment": "Radioactive iodine uptake",
+        "result": "Radioactive iodine uptake was observed in the thyroid bed after 50 mCi ablation and was well observed in bilateral lung fields after 100 mCi therapy.",
+        "src": {
+          "page": 3,
+          "quote": "He received RI ablation (50 mCi) and uptake was observed in the thyroid bed... Uptake of RI was well observed in bilateral lung fields."
+        }
+      },
+      {
+        "assessment": "Spinal metastasis and neurological status",
+        "result": "Spinal compression and paralysis developed; paralysis dramatically improved after rod instrumentation, but paraplegia and bladder and bowel disturbances were later present.",
+        "src": {
+          "page": 3,
+          "quote": "Orthopedic surgery was immediately performed to fix the spinal aliments with rod instruments and paralysis was dramatically improved. Paraplegia and bladder and bowel disturbances were present in August 2007"
+        }
+      },
+      {
+        "assessment": "Survival outcome",
+        "result": "Died of disease in March 2008 because of reduced general condition.",
+        "src": {
+          "page": 3,
+          "quote": "Eventually, he died of disease in March 2008 19 months after our surgery due to his reduced general condition."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "19 months after surgery",
+      "src": {
+        "page": 3,
+        "quote": "Eventually, he died of disease in March 2008 19 months after our surgery"
+      }
+    },
+    "adverse_events": {
+      "value": "Spinal bone metastases with spinal compression and paralysis; later paraplegia and bladder and bowel disturbances",
+      "src": {
+        "page": 3,
+        "quote": "Unfortunately, in December 2006, he developed spinal bone metastases and this caused spinal compression and paralysis at the level of the 7th thoracic vertebra... Paraplegia and bladder and bowel disturbances were present in August 2007"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

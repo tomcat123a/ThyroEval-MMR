@@ -1,0 +1,374 @@
+{
+  "case_id": "114",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "Japan",
+    "age": 19,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 14 years",
+      "phase": "pre-treatment",
+      "event": "An enlarged left thyroid lobe was observed during a regular school medical check-up; the patient was monitored without treatment.",
+      "src": {
+        "page": 2,
+        "quote": "A 19-year-old Japanese woman had presented with an enlarged thyroid gland of the left lobe at the age of 14 years during a regular medical check-up at school. Following this observation, the patient was closely monitored without any treatment."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Five years after initial detection",
+      "phase": "pre-treatment",
+      "event": "The lesion had enlarged to 45 × 40 mm and showed heterogeneous enhancement on contrast-enhanced CT.",
+      "src": {
+        "page": 2,
+        "quote": "Five years after the initial detection of thyroid enlargement, the lesion reached a size of 45 × 40 mm and revealed heterogeneous enhancement on contrast-enhanced computed tomography (CT) images"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before the five-year follow-up CT assessment",
+      "phase": "pre-treatment",
+      "event": "Three fine-needle aspiration cytology examinations were performed and interpreted as benign.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology (FNAC) examinations were performed thrice, and the tumor was diagnosed as benign."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "The fourth FNAC examination showed numerous epithelial cells arranged in follicle-, papillary-, and sheet-like patterns, and the lesion was judged to have a relative indication for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The fourth FNAC revealed numerous epithelial cells arranged in follicle-, papillary-, and sheet-like patterns."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial surgery",
+      "phase": "intra-operative",
+      "event": "Left hemithyroidectomy was performed using the video-associated neck surgery method.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was judged to have a relative indication for surgery, left hemithyroidectomy using video-associated neck surgery (VANS) method."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative pathological assessment",
+      "phase": "post-treatment",
+      "event": "The tumor was diagnosed as papillary thyroid carcinoma with hyalinizing trabecular tumor-like features.",
+      "src": {
+        "page": 3,
+        "quote": "Collectively, the final pathologic diagnosis was PTC with HTT-like features."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Postoperative examination identified enlarged cervical lymph nodes and pulmonary nodules; additional resections of the right thyroid lobe and regional lymph nodes were subsequently performed.",
+      "src": {
+        "page": 3,
+        "quote": "Cervical ultrasonography showed enlarged lymph nodes of levels II and IV. Positron emission tomography–computed tomography (PET–CT) revealed small nodules in the lower lobes of both lungs... Subsequently, additional resections of the right lobe of the thyroid and the regional lymph nodes were performed."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After the second surgery",
+      "phase": "post-treatment",
+      "event": "Two rounds of radioactive iodine therapy were administered with monitoring of thyroglobulin levels.",
+      "src": {
+        "page": 5,
+        "quote": "After the second surgery, the patient underwent two rounds of radioactive iodine therapy with monitoring of thyroglobulin levels."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Approximately five years after surgery",
+      "phase": "post-treatment",
+      "event": "The pulmonary lesions had disappeared and no apparent recurrence was observed.",
+      "src": {
+        "page": 5,
+        "quote": "Currently, about 5 years have passed since the surgery, and no apparent recurrence has been observed."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe, lower pole to isthmus",
+      "findings": "A nodular lesion measuring 40 × 48 mm with heterogeneous enhancement.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Contrast-enhanced computed tomography. a, b A nodular lesion (40 × 48 mm) is observed in lower pole to isthmus of the thyroid left lobe. The lesion showed heterogeneous enhancement."
+      }
+    },
+    {
+      "modality": "Cervical ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Enlarged lymph nodes at levels II and IV.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Cervical ultrasonography showed enlarged lymph nodes of levels II and IV."
+      }
+    },
+    {
+      "modality": "Positron emission tomography–computed tomography",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Lower lobes of both lungs",
+      "findings": "Small nodules in the lower lobes of both lungs, suggesting pulmonary metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Positron emission tomography–computed tomography (PET–CT) revealed small nodules in the lower lobes of both lungs, suggesting the presence of pulmonary metastasis."
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The first three FNAC examinations were diagnosed as benign. The fourth showed numerous epithelial cells arranged in follicle-, papillary-, and sheet-like patterns; the cells were round and nearly uniform, with no nuclear findings suggestive of papillary carcinoma, such as nuclear grooves or nuclear inclusion bodies.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology (FNAC) examinations were performed thrice, and the tumor was diagnosed as benign... The fourth FNAC revealed numerous epithelial cells arranged in follicle-, papillary-, and sheet-like patterns. The cells were round and nearly uniform, suggesting neoplastic etiology. There were no nuclear findings suggestive of papillary carcinomas in the nuclei, such as nuclear grooves or nuclear inclusion bodies."
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Various follicular cell aggregation patterns, including follicular, papillary, and sheet-like arrangements; relatively monotonous nuclei; nuclear grooving and inclusion were unclear.",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 Papanicolaou stain of fine-needle aspirate specimen. a Low-power magnification (×100) showed various features of follicular cell aggregation (for example, follicular-, papillary-, and sheet-like). b High-power magnification (×400) showed relatively monotonous nuclei. Nuclear grooving and inclusion are unclear."
+      }
+    },
+    {
+      "specimen": "Left thyroid tumor resection specimen",
+      "method": "Gross examination and hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor measured 3.1 × 2.3 cm and was well-demarcated but had irregular contours, a thin incomplete capsule, and heterogeneous white/light tan areas.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The cut surface of the tumor showed that it was well-demarcated; however, it exhibited irregular contours with a thin incomplete capsule as well as heterogeneous white/light tan-colored areas upon formalin fixation. The diameter of the tumor mass was 3.1 × 2.3 cm."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Histological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor displayed follicular, solid, trabecular, and papillary growth patterns. Follicular growth with colloid was predominant; tumor cells had mildly enlarged nuclei without typical nuclear features of papillary carcinoma. Solid nests contained elongated cells with interlacing trabeculae, and papillary structures were associated with or adjacent to the solid nests. Block-like or petaloid eosinophilic deposits were present in the interstitium of solid nests and occasionally in papillary cores.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Microscopically, the tumor displayed various distinct growth patterns: follicular, solid, trabecular, and papillary. The tumor cells invaded the surrounding thyroid tissue and breached the fibrous capsule. A follicular growth pattern with colloid was predominant, where the tumor cells had mildly enlarged nuclei but lacked the typical nuclear features of papillary carcinoma. In contrast, several foci of solid nests with interlacing trabeculae composed of elongated cells were present, and the papillary structures were associated with or adjacent to the solid nests. Moreover, block-like or petaloid eosinophilic deposits were observed in the interstitium of the solid nests, and occasionally in the papillary cores."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor and metastatic lymph node lesions",
+      "method": "Histological examination and periodic acid-Schiff/periodic acid-methenamine-silver staining",
+      "examination_category": "Pathology",
+      "findings": "The solid and papillary portions showed characteristic papillary thyroid carcinoma nuclear features, including ground-glass appearance, nuclear grooving, and nuclear contour irregularity. Eosinophilic deposits were positive for periodic acid-Schiff and periodic acid-methenamine-silver staining, consistent with basement membrane material. Both follicular and solid architectures were observed in the metastatic lesions.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The tumor cells of the solid and papillary portions showed the characteristic nuclear features of PTC, such as ground-glass appearance, nuclear grooving, and nuclear contour irregularity. Regional lymph node metastasis was also detected, and both follicular and solid architectures were concomitantly observed in the metastatic lesions. The eosinophilic deposits around the tumor nests were positive for periodic acid-Schiff (PAS) and periodic acid-methenamine-silver (PAM) staining, consistent with basement membrane material staining."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe and left level IV lymph node specimens",
+      "method": "Postoperative histological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastasis was found in the left level IV lymph nodes, although no definite cancer was detected in the resected right thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Metastasis was found in the left lymph nodes at level IV, although no definite cancer was detected in the right lobe of the thyroid gland."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive in the tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical analysis revealed that the tumor cells were diffusely positive for thyroid transcription factor-1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Positive, with more intense staining in the solid/trabecular and papillary portions.",
+      "src": {
+        "page": 3,
+        "quote": "and galectin 3, with more intense galectin 3 immunoreactivity in the solid/trabecular and papillary portions"
+      }
+    },
+    {
+      "marker": "Cytokeratin 19",
+      "examination_category": "Pathology",
+      "result": "Positive in the solid/trabecular and papillary portions and negative in the follicular structures.",
+      "src": {
+        "page": 3,
+        "quote": "Cells in the solid/trabecular and papillary portions were positive for CK19 and 34βE12, whereas those in the follicular structures were negative."
+      }
+    },
+    {
+      "marker": "34βE12",
+      "examination_category": "Pathology",
+      "result": "Positive in the solid/trabecular and papillary portions and negative in the follicular structures.",
+      "src": {
+        "page": 3,
+        "quote": "Cells in the solid/trabecular and papillary portions were positive for CK19 and 34βE12, whereas those in the follicular structures were negative."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Strongly positive in the follicular area; only faint signals were observed in the solid, trabecular, and papillary portions.",
+      "src": {
+        "page": 3,
+        "quote": "In contrast, the follicular area was strongly positive for thyroglobulin (Tg), but only faint signals were observed in the solid, trabecular, and papillary portions"
+      }
+    },
+    {
+      "marker": "MIB-1 (Ki-67)",
+      "examination_category": "Pathology",
+      "result": "Incomplete and weak membranous staining in the solid and trabecular portions.",
+      "src": {
+        "page": 3,
+        "quote": "MIB-1 (Ki-67 (cell proliferation marker)) staining revealed an incomplete and weak membranous staining pattern in the solid and trabecular portions."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation",
+      "examination_category": "Other",
+      "result": "Not detected.",
+      "src": {
+        "page": 3,
+        "quote": "Point mutations in BRAF V600E were not detected using polymerase chain reaction (PCR)"
+      }
+    },
+    {
+      "test": "RET/PTC1, RET/PTC2, RET/PTC3, PAX8-GLIS1, and PAX8-GLIS3 rearrangements",
+      "examination_category": "Other",
+      "result": "Not detected by RT-PCR.",
+      "src": {
+        "page": 3,
+        "quote": "RET-PTC1, RET-PTC2, RET-PTC3, PAX8-GLIS1, as well as PAX8-GLIS3 rearrangements were not detected by RT–PCR"
+      }
+    },
+    {
+      "test": "KRAS and NRAS gene mutations",
+      "examination_category": "Other",
+      "result": "Not detected.",
+      "src": {
+        "page": 3,
+        "quote": "KRAS (codons 12, 13, 59, 61,117, and 146) and NRAS (codons 12, 13, 59, 61, 117, and 146) gene mutations were also not detected"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 1220,
+      "unit": "µg/L",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her serum thyroglobulin level was high at 1220 μg/L"
+      }
+    },
+    {
+      "test": "Thyroid hormone levels",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "while her thyroid hormone levels remained within the normal range."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left hemithyroidectomy using the video-associated neck surgery (VANS) method.",
+      "dose_or_extent": "Left thyroid lobe",
+      "sessions": "1",
+      "rationale": "The patient was judged to have a relative indication for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was judged to have a relative indication for surgery, left hemithyroidectomy using video-associated neck surgery (VANS) method."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Additional resection of the right thyroid lobe and regional lymph nodes.",
+      "dose_or_extent": "Right thyroid lobe and regional lymph nodes",
+      "sessions": "1",
+      "rationale": "Not reported",
+      "src": {
+        "page": 3,
+        "quote": "Subsequently, additional resections of the right lobe of the thyroid and the regional lymph nodes were performed."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine therapy with monitoring of thyroglobulin levels.",
+      "dose_or_extent": "not reported",
+      "sessions": "Two rounds",
+      "rationale": "Not reported",
+      "src": {
+        "page": 5,
+        "quote": "After the second surgery, the patient underwent two rounds of radioactive iodine therapy with monitoring of thyroglobulin levels."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Pulmonary lesions",
+        "result": "The pulmonary lesions disappeared.",
+        "src": {
+          "page": 5,
+          "quote": "The pulmonary lesions disappeared in the images."
+        }
+      },
+      {
+        "assessment": "Disease recurrence",
+        "result": "No apparent recurrence was observed approximately five years after surgery.",
+        "src": {
+          "page": 5,
+          "quote": "Currently, about 5 years have passed since the surgery, and no apparent recurrence has been observed."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Approximately 5 years after surgery",
+      "src": {
+        "page": 5,
+        "quote": "Currently, about 5 years have passed since the surgery"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

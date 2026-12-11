@@ -1,0 +1,314 @@
+{
+  "case_id": "036",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 48,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "One month before admission",
+      "phase": "pre-treatment",
+      "event": "A thyroid nodule was detected on physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "admitted to our hospital with “a thyroid nodule detected on physical examination for one month”"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a painless, mobile left neck mass; ultrasound identified left neck hyperechoic lymph nodes with unclear structure and a suspicious bilobar thyroid nodule.",
+      "src": {
+        "page": 2,
+        "quote": "The clinical examination found a hard, painless, mobile mass measuring about 3.5*2.0 cm was palpable in the left cervical region III. Neck ultrasound: hyperechoic lymph nodes were seen in the left neck region III, about 3.57*1.84 cm in size, with unclear structure, see Figure 1A, B. Bilobar thyroid nodule suspicious for malignancy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperatively",
+      "phase": "pre-treatment",
+      "event": "Fine needle aspiration cytology of bilateral thyroid nodules favored papillary thyroid carcinoma; BRAF V600E was negative.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration cytology (FNAC) results of bilobar thyroid nodules: both favored papillary thyroid carcinoma, BRAF V600E (-)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperatively",
+      "phase": "pre-treatment",
+      "event": "Thyroid function was reported as normal.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function was normal"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Intraoperatively",
+      "phase": "intra-operative",
+      "event": "The patient underwent enlarged radical thyroidectomy, left cervical lymph node dissection, and resection of the left cervical mass.",
+      "src": {
+        "page": 2,
+        "quote": "he underwent enlarged radical thyroidectomy for bilateral carcinoma + left cervical lymph node dissection + resection of the left cervical mass."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Intraoperatively",
+      "phase": "intra-operative",
+      "event": "The left neck mass was similar in appearance to the thyroid gland but had a more richly vascularized surface and no connection to the thyroid gland; it was separated and resected.",
+      "src": {
+        "page": 2,
+        "quote": "the left neck mass was seen to be similar in appearance to the thyroid gland, with a more richly vascularized surface, but with no connection to the thyroid gland, and after separation and resection"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperatively",
+      "phase": "post-treatment",
+      "event": "Postoperative paraffin pathology identified an encapsulated papillary carcinoma of the thyroid in the left cervical level III mass, with metastatic carcinoma in one lymph node margin and a 0.05 cm metastatic focus.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative paraffin pathology findings: (Left cervical III junction mass) encapsulated papillary carcinoma of thyroid (size 3.5*3*2.5cm), lymph node metastatic carcinoma was seen in the margins (1/1), and metastatic foci were 0.05cm in diameter."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperatively",
+      "phase": "post-treatment",
+      "event": "Thirty-six lymph nodes from the left cervical sheath and central group were cleared, none of which metastasized; bilateral thyroid nodules were consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "A total of 36 lymph nodes were cleared from the left cervical sheath and central group, none of which metastasized. Bilobar thyroid nodules were consistent with papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After discharge",
+      "phase": "post-treatment",
+      "event": "The patient received radioactive iodine as prescribed and was receiving endocrine suppression therapy with eugenol 100 ug/d.",
+      "src": {
+        "page": 3,
+        "quote": "After discharge from the hospital, the patient was treated with radioactive iodine as prescribed by the doctor, and now the patient is receiving endocrine suppression therapy with eugenol 100ug/d."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Six-month follow-up",
+      "phase": "post-treatment",
+      "event": "No recurrence was reported during the current follow-up period.",
+      "src": {
+        "page": 3,
+        "quote": "There is no recurrence during the current follow-up period of 6 months."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left neck region III",
+      "findings": "Hyperechoic lymph nodes measuring approximately 3.57 × 1.84 cm with unclear structure. The mass showed uniform and consistent iso- or slightly hypo-thyroid-like echoes, abundant blood flow signals, and isolated oval echoes; it was considered possibly metastatic cancer in a lymph node or ectopic thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Neck ultrasound: hyperechoic lymph nodes were seen in the left neck region III, about 3.57*1.84 cm in size, with unclear structure, see Figure 1A, B. ... Combined with the features of mass echogenicity and blood flow signal in the ultrasound image, the mass in region III of the left neck was considered to be possibly (1) metastatic cancer in the lymph nodes; (2) ectopic thyroid."
+      }
+    },
+    {
+      "modality": "Ultrasound image and ultrasound blood flow signal image",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Lateral neck mass",
+      "findings": "Ultrasound image of the lateral neck mass and ultrasound blood flow signal image of the lateral neck mass.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 (A) Ultrasound image of lateral neck mass; (B) Ultrasound blood flow signal image of lateral neck mass; (C, D) Intraoperative and gross view of cervical mass."
+      }
+    },
+    {
+      "specimen": "Bilateral thyroid nodules",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Both nodules favored papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration cytology (FNAC) results of bilobar thyroid nodules: both favored papillary thyroid carcinoma"
+      }
+    },
+    {
+      "specimen": "Left cervical level III junction mass",
+      "method": "Intraoperative rapid pathology examination",
+      "examination_category": "Pathology",
+      "findings": "Suggested papillary thyroid carcinoma, with a little lymphatic tissue seen at the margins; further examination by paraffin section was recommended.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Rapid intraoperative pathology was sent for examination, suggesting (Left cervical III junction mass) papillary thyroid carcinoma, with a little lymphatic tissue seen at the margins, to be further observed for lymph node metastasis by paraffin section."
+      }
+    },
+    {
+      "specimen": "Left cervical level III junction mass",
+      "method": "Postoperative paraffin pathology",
+      "examination_category": "Pathology",
+      "findings": "Encapsulated papillary carcinoma of the thyroid, measuring 3.5 × 3 × 2.5 cm; lymph node metastatic carcinoma was seen at the margin in 1 of 1 node, with a metastatic focus measuring 0.05 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative paraffin pathology findings: (Left cervical III junction mass) encapsulated papillary carcinoma of thyroid (size 3.5*3*2.5cm), lymph node metastatic carcinoma was seen in the margins (1/1), and metastatic foci were 0.05cm in diameter."
+      }
+    },
+    {
+      "specimen": "Bilateral thyroid nodules",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Consistent with papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Bilobar thyroid nodules were consistent with papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Left cervical sheath and central group lymph nodes",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Thirty-six lymph nodes were cleared; none metastasized.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A total of 36 lymph nodes were cleared from the left cervical sheath and central group, none of which metastasized."
+      }
+    },
+    {
+      "test": "BRAF V600E",
+      "examination_category": "Other",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "BRAF V600E (-)."
+      }
+    },
+    {
+      "test": "Thyrotropin",
+      "examination_category": "Laboratory Testing",
+      "value": 1.01,
+      "unit": "mIU/L",
+      "interpretation": "Thyroid function was reported as normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the value of thyrotropin was 1.01mIU/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": 4.96,
+      "unit": "pmol/L",
+      "interpretation": "Thyroid function was reported as normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine was 4.96pmol/L"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": 17,
+      "unit": "pmol/L",
+      "interpretation": "Thyroid function was reported as normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine was 17pmol/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 45.77,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and thyroglobulin was 45.77ng/ml."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Enlarged radical thyroidectomy for bilateral carcinoma, left cervical lymph node dissection, and resection of the left cervical mass.",
+      "dose_or_extent": "Enlarged radical thyroidectomy plus left cervical lymph node dissection and resection of the left cervical mass",
+      "sessions": "not reported",
+      "rationale": "The patient signed informed consent and underwent surgery for the bilateral carcinoma and left cervical mass.",
+      "src": {
+        "page": 2,
+        "quote": "after signing the informed consent, he underwent enlarged radical thyroidectomy for bilobar carcinoma + left cervical lymph node dissection + resection of the left cervical mass."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine was administered as prescribed by the doctor after hospital discharge.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "After discharge from the hospital, the patient was treated with radioactive iodine as prescribed by the doctor"
+      }
+    },
+    {
+      "type": "Endocrine suppression therapy",
+      "detail": "Endocrine suppression therapy with eugenol 100 ug/d.",
+      "dose_or_extent": "100 ug/d",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "the patient is receiving endocrine suppression therapy with eugenol 100ug/d."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Good postoperative recovery with grade A healing of the incision; discharged on medical advice after 3 days.",
+        "src": {
+          "page": 3,
+          "quote": "The patient had a good postoperative recovery with grade A healing of the incision and was discharged on medical advice after 3d."
+        }
+      },
+      {
+        "assessment": "Disease recurrence",
+        "result": "No recurrence during the 6-month follow-up period.",
+        "src": {
+          "page": 3,
+          "quote": "There is no recurrence during the current follow-up period of 6 months."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 3,
+        "quote": "during the current follow-up period of 6 months"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

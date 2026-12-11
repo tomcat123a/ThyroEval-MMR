@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 425" role="img" aria-labelledby="title desc">
+  <title id="title">Study cohorts and validation design</title>
+  <desc id="desc">Of 925 reports, 741 single cases were scored. Human review retained 1210 questions, of which 632 are public. Validation covers 104 questions across four models.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#527082"/></marker></defs>
+  <rect width="960" height="425" rx="14" fill="#f4f7f8"/>
+  <g font-family="Arial,sans-serif" fill="#16364b">
+    <text x="28" y="40" font-size="26" font-weight="bold">From published report to research question</text>
+    <text x="28" y="72" font-size="15">Report-level screening</text>
+    <g fill="#fff" stroke="#92adb7"><rect x="28" y="88" width="191" height="68" rx="8"/><rect x="262" y="88" width="191" height="68" rx="8"/><rect x="496" y="88" width="191" height="68" rx="8"/><rect x="730" y="88" width="202" height="68" rx="8"/></g>
+    <g font-size="18" text-anchor="middle"><text x="123" y="115">00 / Collected</text><text x="357" y="115">01 / Included</text><text x="591" y="115">02 / Single case</text><text x="831" y="115">03 / RSS at least 6</text></g>
+    <g font-size="16" text-anchor="middle"><text x="123" y="141">925 reports</text><text x="357" y="141">811 reports</text><text x="591" y="141">741 scored</text><text x="831" y="141">689 passed</text></g>
+    <g stroke="#527082" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M219 122h40"/><path d="M453 122h40"/><path d="M687 122h40"/><path d="M832 156v27H240v26"/></g>
+    <g fill="#d8eee9" stroke="#70a599"><rect x="28" y="212" width="420" height="66" rx="8"/><rect x="507" y="212" width="425" height="66" rx="8"/></g>
+    <g text-anchor="middle"><text x="238" y="239" font-size="18">04 / Evidence-gated QA generation</text><text x="238" y="262">458 reports / 1,258 questions</text><text x="719" y="239" font-size="18">05 / Human-confirmed questions</text><text x="719" y="262">456 reports / 1,210 questions</text></g>
+    <g stroke="#527082" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M448 246h55"/><path d="M719 278v27H238v20"/><path d="M719 278v47"/></g>
+    <g fill="#163e51"><rect x="28" y="329" width="420" height="74" rx="8"/><rect x="507" y="329" width="425" height="74" rx="8"/></g>
+    <g text-anchor="middle" fill="#fff"><text x="238" y="358" font-size="18">06 / Public release</text><text x="238" y="384">232 reports / 632 questions</text><text x="719" y="358" font-size="18">07-08 / Frozen validation sample</text><text x="719" y="384">40 reports / 104 questions / 416 scores</text></g>
+  </g>
+</svg>

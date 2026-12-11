@@ -1,0 +1,372 @@
+{
+  "case_id": "077",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "58 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 4 months before February 2022",
+      "phase": "pre-treatment",
+      "event": "Resection for right papillary thyroid carcinoma at a local hospital, followed postoperatively by lenvatinib and levothyroxine.",
+      "src": {
+        "page": 2,
+        "quote": "having previously undergone resection for right PTC 4 months prior at a local hospital. Postoperatively, she was treated with Lenvatinib and levothyroxine"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "February 2022",
+      "phase": "pre-treatment",
+      "event": "Admitted with a swollen right neck and elevated skin temperature; tumor recurrence was suspected.",
+      "src": {
+        "page": 2,
+        "quote": "In February 2022, a 58-year-old female patient was admitted to our medical center... She presented to our department with a swollen right neck and elevated skin temperature... tumor recurrence was suspected."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "February 2022",
+      "phase": "pre-treatment",
+      "event": "Contrast-enhanced CT and other workup demonstrated recurrent locally invasive disease with multiple right cervical lymph node metastases and esophageal/tracheal involvement; surgery was deemed unfeasible and I-131 therapy was contraindicated.",
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced computed tomography scans revealed soft tissue invasion in the neck, encasement of the right cervical artery, and invasion of the right internal jugular vein. Multiple lymph node metastases were identified in bilateral cervical zones V, VI, VII, as well as the supraclavicular area, thoracic inlet, trachea, and periesophagus... The multi-disciplinary team concluded that the patient's esophageal and tracheal structures were compromised... Surgical resection was deemed unfeasible, and I131 therapy was contraindicated"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "April 2022",
+      "phase": "post-treatment",
+      "event": "I-125 seed implantation and arterial chemotherapy embolization were performed after tumor progression despite epirubicin plus cisplatin.",
+      "src": {
+        "page": 2,
+        "quote": "Despite undergoing 3 cycles of Epirubicin + Cisplatin for arterial chemoembolization and I125 seed implantation, there was negligible reduction... Subsequently, metastatic artery chemoembolization and I125 seed implantation were implemented"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Unspecified, after April 2022",
+      "phase": "post-treatment",
+      "event": "Esophageal fistula developed during lesion progression, and a percutaneous gastrostomy was performed for nutritional intake.",
+      "src": {
+        "page": 2,
+        "quote": "an esophageal fistula developed subsequent to lesion progression... a percutaneous gastrostomy was performed to maintain nutritional intake."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "November 2023",
+      "phase": "post-treatment",
+      "event": "After 6 months of vemurafenib treatment, MRI demonstrated significant tumor reduction and the patient achieved a partial response.",
+      "src": {
+        "page": 3,
+        "quote": "MRI evaluation after 6 months of vemurafenib therapy in November 2023 revealed significant tumor reduction"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "February 2023",
+      "phase": "post-treatment",
+      "event": "Vemurafenib was reduced to 480 mg twice daily for economic considerations; the right neck metastatic lymph nodes re-enlarged, raising concern for inadequate dosing or drug tolerance.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient reduced the Vemurafenib dose to 480 mg twice daily for economic considerations, leading to the reenglargement of the right neck metastatic lymph nodes... MRI obtained in February 2023 post-limited vemurafenib administration indicated lesion dimensions of 29 × 21 × 25 mm."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "June 2023",
+      "phase": "post-treatment",
+      "event": "Vemurafenib was resumed at 960 mg twice daily; MRI indicated further tumor response.",
+      "src": {
+        "page": 3,
+        "quote": "The MRI evaluation after 6 months of vemurafenib therapy in November 2023 revealed significant tumor reduction... (E) MRI conducted in June 2023, following the reinitiation of optimal vemurafenib dosing, indicated further tumor response."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After 12 months of vemurafenib treatment",
+      "phase": "post-treatment",
+      "event": "Digestive endoscopy showed absence of esophageal abnormalities, the esophageal fistula had healed, and the gastrostomy tube was successfully removed.",
+      "src": {
+        "page": 2,
+        "quote": "After 12 months of Vemurafenib treatment, digestive endoscopy revealed an absence of esophageal abnormalities... The fistula's closure was primarily attributed to the inhibitory effects of Vemurafenib on tumor progression... Consequently, the gastrostomy tube was successfully removed"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "4 months after resumption of sufficient vemurafenib dosing",
+      "phase": "post-treatment",
+      "event": "No significant neck skin swelling or further extension of right cervical metastatic lymph nodes was observed; the tumor response was classified as stable disease by mRECIST.",
+      "src": {
+        "page": 2,
+        "quote": "A follow-up examination at 4 months indicated an absence of significant neck skin swelling... no further extension of right cervical metastatic lymph nodes was observed. According to mRECIST criteria, the tumor response was classified as stable disease"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thoracic inlet",
+      "findings": "Soft tissue invasion in the neck, encasement of the right cervical artery, invasion of the right internal jugular vein, and multiple lymph node metastases in bilateral cervical zones V, VI, and VII, the supraclavicular area, thoracic inlet, trachea, and periesophagus.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced computed tomography scans revealed soft tissue invasion in the neck, encasement of the right cervical artery, and invasion of the right internal jugular vein. Multiple lymph node metastases were identified in bilateral cervical zones V, VI, VII, as well as the supraclavicular area, thoracic inlet, trachea, and periesophagus"
+      }
+    },
+    {
+      "modality": "Magnetic Resonance Imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Poor demarcation of the mass from the right submandibular gland, hypopharynx, esophagus, trachea, and larynx; trachea and esophagus displaced laterally due to compression.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Magnetic Resonance Imaging further revealed poor demarcation of the mass from adjacent structures, including the right submandibular gland, hypopharynx, esophagus, trachea, and larynx, with the trachea and esophagus displaced laterally due to compression"
+      }
+    },
+    {
+      "modality": "CT and Magnetic Resonance Imaging",
+      "examination_category": "CT/MRI",
+      "phase": "pre- and post-treatment",
+      "site": "Neck lesion",
+      "findings": "Baseline CT lesion dimensions were 45 × 58 × 101 mm; after I-125 seed implantation and arterial chemoembolization, MRI showed a lesion measuring 42 × 35 × 72 mm; after 6 months of vemurafenib therapy, MRI showed significant tumor reduction to 8 × 4 × 2 mm; after limited vemurafenib dosing, MRI showed lesion enlargement to 29 × 21 × 25 mm; after reinitiation of optimal vemurafenib dosing, MRI in June 2023 showed further tumor response and no progression at 4 months.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1. (A) Baseline CT scan of the thyroid conducted in February 2022; lesion dimensions were 45 × 58 × 101 mm. (B) Subsequent MRI post-I125 seed implantation and arterial chemoembolization in April 2022 demonstrated a lesion measuring 42 × 35 × 72 mm. (C) MRI evaluation after 6 months of vemurafenib therapy in November 2023 revealed significant tumor reduction to dimensions of 8 × 4 × 2 mm. (D) MRI obtained in February 2023 post-limited vemurafenib administration indicated lesion dimensions of 29 × 21 × 25 mm. (E) MRI conducted in June 2023, following the reinitiation of optimal vemurafenib dosing, indicated further tumor response."
+      }
+    },
+    {
+      "modality": "Thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Thyroid technetium uptake was 0.5% and thyroid-to-background ratio was 1.7; lack of technetium uptake in the right lobe and isthmus denoted a cold nodule, with diminished global 99mTcO4 uptake in the thyroid.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 2. (A–D) Thyroid scintigraphy in February 2022: Parameters include thyroid technetium uptake at 0.5% and thyroid-to-background ratio (T/B) at 1.7. The lack of technetium uptake in the right lobe and isthmus denotes a “cold nodule,” accompanied by diminished global 99mTcO4 uptake in the thyroid."
+      }
+    },
+    {
+      "modality": "Digestive endoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Esophagus",
+      "findings": "Esophageal fistula was present before vemurafenib treatment.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 4. (A–B) Depicts the status of the esophageal fistula prior to and following a 12-month treatment regimen with Vemurafenib."
+      }
+    },
+    {
+      "modality": "Digestive endoscopy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Esophagus",
+      "findings": "No esophageal abnormalities were observed after 12 months of vemurafenib treatment.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 4. (A–B) Depicts the status of the esophageal fistula prior to and following a 12-month treatment regimen with Vemurafenib."
+      }
+    },
+    {
+      "specimen": "Intraoperative specimen",
+      "examination_category": "Cytology",
+      "phase": "intra-operative",
+      "findings": "Intraoperative cytopathology confirmed locally advanced papillary thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "The patient was confirmed to have locally advanced PTC through intraoperative cytopathology."
+      }
+    },
+    {
+      "specimen": "Left thyroidectomy specimen (Figure 3 caption; page 2 narrative reports initial right thyroidectomy)",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Classical papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 3. (A–B) Hematoxylin and Eosin (H&E) stained sections from left thyroidectomy illustrate the presence of classical papillary thyroid carcinoma."
+      }
+    },
+    {
+      "test": "Next-generation sequencing using a cancer-specific gene panel",
+      "examination_category": "Other",
+      "result": "BRAF p.V600E exon 15 missense mutation, c.1799T > A (p.V600E), with plasma abundance of 0.40% and tissue abundance of 15.00%; TP53 p.M246I exon 7 missense mutation, c.738G > A (p.M246I), with tissue abundance of 1.40%; TERT c.-124C > T promoter mutation, with tissue abundance of 13.60%; ATM p.P2699R exon 55 missense mutation, c.8096C > G (p.P2699R), with tissue abundance of 3.10%; NF1 p.D832H exon 21 missense mutation, c.2494G > C (p.D832H), with tissue abundance of 3.90%; and TAP1 p.N311T exon 3 missense mutation, c.932A > C (p.N311T), with tissue abundance of 4.30%.",
+      "src": {
+        "page": 5,
+        "quote": "BRAF p.V600E exon 15 missense mutation; TP53 p.M246I exon 7 missense mutation; TERT c.-124C > T promoter mutation; ATM p.P2699R exon 55 missense mutation; NF1 p.D832H exon 21 missense mutation; TAP1 p.N311T exon 3 missense mutation."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Resection of the right papillary thyroid carcinoma at a local hospital.",
+      "dose_or_extent": "not reported",
+      "sessions": "1 reported operation",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "having previously undergone resection for right PTC 4 months prior at a local hospital"
+      }
+    },
+    {
+      "type": "Systemic targeted therapy",
+      "detail": "Lenvatinib administered postoperatively.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Postoperatively, she was treated with Lenvatinib and levothyroxine"
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Levothyroxine administered postoperatively and later prescribed as 100 μg once daily.",
+      "dose_or_extent": "100 μg once daily in the later regimen",
+      "sessions": "daily",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "the patient was prescribed 100 μg of Levothyroxine sodium tablets to be taken orally once daily (QD)"
+      }
+    },
+    {
+      "type": "Arterial chemotherapy embolization",
+      "detail": "Epirubicin plus cisplatin for arterial chemoembolization.",
+      "dose_or_extent": "not reported",
+      "sessions": "3 cycles",
+      "rationale": "To treat the recurrent/progressive tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Despite undergoing 3 cycles of Epirubicin + Cisplatin for arterial chemoembolization and I125 seed implantation"
+      }
+    },
+    {
+      "type": "Brachytherapy",
+      "detail": "I-125 seed implantation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To halt tumor growth after progression.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, metastatic artery chemoembolization and I125 seed implantation were implemented to halt tumor growth."
+      }
+    },
+    {
+      "type": "Supportive procedure",
+      "detail": "Percutaneous gastrostomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "1 procedure",
+      "rationale": "To maintain nutritional intake because of inability to ingest food via the esophagus.",
+      "src": {
+        "page": 2,
+        "quote": "Given the aggressive nature of the tumor, invasive procedures were considered contraindicated. Consequently, a percutaneous gastrostomy was performed to maintain nutritional intake."
+      }
+    },
+    {
+      "type": "Systemic targeted therapy",
+      "detail": "Vemurafenib administered at 960 mg twice daily after tumor recurrence and BRAF V600E detection.",
+      "dose_or_extent": "960 mg twice daily",
+      "sessions": "12 months initially reported",
+      "rationale": "The elevated tissue allele fraction and BRAF mutation supported use of a BRAF inhibitor; the multidisciplinary team endorsed vemurafenib for administration.",
+      "src": {
+        "page": 2,
+        "quote": "Given the elevated tissue AF, the utilization of BRAF inhibitors was deemed a viable option. Encouraged by the proven efficacy of BRAF inhibitors in melanoma, the multidisciplinary team unanimously endorsed Vemurafenib as the therapeutic agent, to be administered at a dosage of 960 mg twice daily."
+      }
+    },
+    {
+      "type": "Systemic targeted therapy dose modification",
+      "detail": "Vemurafenib dose was reduced, followed by re-enlargement of right neck metastatic lymph nodes; the dose was subsequently resumed at 960 mg twice daily.",
+      "dose_or_extent": "Reduced to 480 mg twice daily, then resumed at 960 mg twice daily",
+      "sessions": "not reported",
+      "rationale": "Dose reduction was made for economic considerations; resumption of sufficient dosing was used to manage disease progression.",
+      "src": {
+        "page": 2,
+        "quote": "the patient reduced the Vemurafenib dose to 480 mg twice daily for economic considerations... To manage disease progression, the patient was prescribed 100 μg of Levothyroxine sodium tablets... with an adequate Vemurafenib dosage (960 mg twice daily)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor response after 6 months of vemurafenib",
+        "result": "Approximately 90% tumor shrinkage and partial response; MRI showed significant reduction from the reported lesion dimensions to 8 × 4 × 2 mm.",
+        "src": {
+          "page": 2,
+          "quote": "Following a 6-month treatment regimen with Vemurafenib, the patient exhibited a significant reduction in right neck metastatic lymph nodes, achieving a partial response (PR) with an approximately 90% tumor shrinkage"
+        }
+      },
+      {
+        "assessment": "Esophageal fistula after 12 months of vemurafenib",
+        "result": "Complete healing of the esophageal fistula, with no esophageal abnormalities on digestive endoscopy.",
+        "src": {
+          "page": 2,
+          "quote": "After 12 months of Vemurafenib treatment, digestive endoscopy revealed an absence of esophageal abnormalities... the complete healing of the esophageal fistula"
+        }
+      },
+      {
+        "assessment": "Nutritional status and gastrostomy",
+        "result": "The patient remained dependent on a gastrostomy tube during treatment, then the tube was successfully removed after fistula closure.",
+        "src": {
+          "page": 2,
+          "quote": "Throughout this period, the patient remained dependent on a gastrostomy tube for nutritional intake... Consequently, the gastrostomy tube was successfully removed"
+        }
+      },
+      {
+        "assessment": "Follow-up after resumption of sufficient vemurafenib dosing",
+        "result": "At 4 months, there was no significant neck skin swelling or further extension of right cervical metastatic lymph nodes; the response was classified as stable disease by mRECIST.",
+        "src": {
+          "page": 2,
+          "quote": "A follow-up examination at 4 months indicated an absence of significant neck skin swelling... no further extension of right cervical metastatic lymph nodes was observed. According to mRECIST criteria, the tumor response was classified as stable disease"
+        }
+      },
+      {
+        "assessment": "Overall clinical outcome",
+        "result": "Vemurafenib inhibited metastatic lymph node growth and achieved significant tumor reduction, with restoration of normal feeding function after esophageal fistula healing.",
+        "src": {
+          "page": 6,
+          "quote": "Vemurafenib effectively inhibited metastatic lymph node growth and achieved significant tumor reduction. Crucially, the treatment resulted in the complete healing of the esophageal fistula, restoring normal feeding function."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 4 months after resumption of sufficient vemurafenib dosing; the article also reports an 18-month pre- and post-therapeutic period in Figure 5.",
+      "src": {
+        "page": 2,
+        "quote": "A follow-up examination at 4 months indicated an absence of significant neck skin swelling"
+      }
+    },
+    "adverse_events": {
+      "value": "Adverse effects were minimal during vemurafenib administration; fatigue was the predominant observed symptom. The dose reduction was made for economic considerations, and it remained inconclusive whether subsequent progression was attributable to suboptimal dosing or drug tolerance.",
+      "src": {
+        "page": 2,
+        "quote": "Notably, Vemurafenib administration was devoid of adverse effects, thereby affirming its clinical safety and tolerability. However... the patient reduced the Vemurafenib dose to 480 mg twice daily for economic considerations"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Vemurafenib was clinically tolerated with minimal complications; treatment was interrupted or reduced and later resumed at adequate dosing.",
+      "src": {
+        "page": 6,
+        "quote": "In our cohort, the treatment was associated with minimal severe complications post-Vemurafenib administration; notably, fatigue was the predominant observed symptom."
+      }
+    }
+  }
+}

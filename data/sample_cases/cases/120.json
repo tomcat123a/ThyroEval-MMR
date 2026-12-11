@@ -1,0 +1,390 @@
+{
+  "case_id": "120",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "China",
+    "age": 65,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before hospital referral",
+      "phase": "pre-treatment",
+      "event": "An examination revealed a right goiter associated with an irritating dry cough.",
+      "src": {
+        "page": 2,
+        "quote": "A 65-year-old woman was referred to our hospital after an examination revealed a right goiter due to an irritating dry cough."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "CT showed a mass in the right lobe isthmus of the thyroid gland, with suspected thyroid cancer invading the adjacent trachea and cervical region 6 lymph-node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) showed a mass in the right lobe isthmus of the thyroid gland, and thyroid cancer was considered, which invaded the adjacent trachea and was accompanied by lymph node metastasis in cervical region 6"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Fiberoptic bronchoscopy showed a protuberant tumor on the right anterior tracheal wall with a markedly narrowed tracheal lumen.",
+      "src": {
+        "page": 2,
+        "quote": "Fiberoptic bronchoscopy showed a protuberant tumor on the right anterior wall of the trachea, which was about 3 cm away from the glottis; the tracheal lumen was obviously narrow"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Bronchial brushing cytology showed abnormal cells, with thyroid origin not excluded.",
+      "src": {
+        "page": 2,
+        "quote": "The cytological results of bronchial brushing showed abnormal cells which the origin was not excluded from the thyroid."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Before surgery",
+      "phase": "pre-treatment",
+      "event": "A multidisciplinary consultation was conducted, and ECMO support was strongly recommended because of airway obstruction risk and the narrow surgical space.",
+      "src": {
+        "page": 2,
+        "quote": "Before the operation, the multidisciplinary consultation of thoracic surgery, thyroid and breast surgery, anesthesiology, cardiovascular medicine, and respiratory medicine was conducted... ECMO support was strongly recommended by respiratory and anesthesia specialists"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Operation",
+      "phase": "intra-operative",
+      "event": "The patient underwent total thyroidectomy, bilateral central region lymph-node dissection, bilateral recurrent laryngeal nerve exploration, right region 3 and 4 lymph-node dissection, left upper parathyroid and left sternocleidomastoid muscle transplantation, and ECMO-assisted tracheal tumor resection with tracheal end-to-end anastomosis.",
+      "src": {
+        "page": 3,
+        "quote": "total thyroidectomy + bilateral central region lymph node dissection + bilateral recurrent laryngeal nerve exploration + right region 3 and 4 lymph node dissection + left upper parathyroid and left sternocleidomastoid muscle transplantation + ECMO-assisted tracheal tumor resection + tracheal end-to-end anastomosis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Operation",
+      "phase": "intra-operative",
+      "event": "ECMO was used during partial tracheal resection and end-to-end sleeve anastomosis; the second and third tracheal rings and tumor were annularly resected, followed by anastomosis.",
+      "src": {
+        "page": 4,
+        "quote": "The thoracic surgery team and the ECMO team performed partial tracheal resection and end-to-end sleeve anastomosis assisted by ECMO... The second and third tracheal rings and tumors were annularly resected 0.5 cm above the tumor"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "ECMO was discontinued, the cannulas were removed, and the patient recovered smoothly in the intensive care unit.",
+      "src": {
+        "page": 5,
+        "quote": "ECMO was discontinued, ECMO cannulas were removed... After the operation, the patient returned to the intensive care unit of thoracic surgery and recovered smoothly."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "11 days after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was discharged from hospital and was instructed to wear a neck brace and maintain a head-down position for 2 weeks.",
+      "src": {
+        "page": 5,
+        "quote": "She was discharged from the hospital after 11 days of operation and was required to wear a neck brace and maintain the head-down position for 2 weeks."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative follow-up",
+      "phase": "post-treatment",
+      "event": "Postoperative neck-chest CT showed that the cervical trachea had returned to normal.",
+      "src": {
+        "page": 5,
+        "quote": "Postoperative neck–chest CT imaging of the respiratory tract showed that the right anterior wall of the cervical trachea returned to normal"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe/isthmus and cervical trachea",
+      "findings": "A mass in the right lobe and isthmus of the thyroid gland; suspected thyroid cancer invading the adjacent trachea with lymph-node metastasis in cervical region 6. Preoperative CT showed that the diameter of the narrowest tracheal area was greater than 1 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) showed a mass in the right lobe and isthmus of the thyroid gland, and thyroid cancer was considered, which invaded the adjacent trachea and was accompanied by lymph node metastasis in cervical region 6... preoperative CT showed that the diameter of the narrowest tracheal area was greater than 1 cm."
+      }
+    },
+    {
+      "modality": "Preoperative cervical CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Cervical trachea",
+      "findings": "CT shows thyroid carcinoma invading the trachea.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 1 Preoperative cervical CT and fiberoptic bronchoscopy. (A) CT shows thyroid carcinoma invading trachea (arrow)."
+      }
+    },
+    {
+      "modality": "Fiberoptic bronchoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Trachea",
+      "findings": "A protuberant tumor was present on the right anterior wall of the trachea, approximately 3 cm from the glottis; the tracheal lumen was obviously narrow, with no obvious abnormality found in the remaining bilateral bronchi.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Fiberoptic bronchoscopy showed a protuberant tumor on the right anterior wall of the trachea, which was about 3 cm away from the glottis; the tracheal lumen was obviously narrow; no obvious abnormality was found in the remaining bilateral bronchi."
+      }
+    },
+    {
+      "modality": "Postoperative neck-chest CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Cervical trachea",
+      "findings": "The right anterior wall of the cervical trachea returned to normal.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 3 Postoperative neck–chest CT. (A) The transverse image shows the right anterior wall of the cervical trachea returned to normal. (B) coronal image shows the right anterior wall of the cervical trachea returned to normal."
+      }
+    },
+    {
+      "specimen": "Bronchial brushing",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Abnormal cells were identified; thyroid origin was not excluded.",
+      "src": {
+        "page": 2,
+        "quote": "The cytological results of bronchial brushing showed abnormal cells which the origin was not excluded from the thyroid."
+      }
+    },
+    {
+      "specimen": "Right thyroid and tracheal tumor specimens",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Three nodules were present in the right thyroid; two were papillary carcinoma invading striated muscle tissue and the whole trachea. No cancer tissue was involved in the upper and lower tracheal stumps.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Postoperative pathological results showed that there were three nodules in the right thyroid, two of which were papillary carcinoma invading striated muscle tissue and the whole trachea, and no cancer tissue was involved in the upper and lower stump of the trachea."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 3,
+          "quote": "total thyroidectomy + bilateral central region lymph node dissection + bilateral recurrent laryngeal nerve exploration + right region 3 and 4 lymph node dissection"
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy, bilateral central region lymph-node dissection, bilateral recurrent laryngeal nerve exploration, right region 3 and 4 lymph-node dissection, left upper parathyroid transplantation, and left sternocleidomastoid muscle transplantation.",
+        "src": {
+          "page": 3,
+          "quote": "total thyroidectomy + bilateral central region lymph node dissection + bilateral recurrent laryngeal nerve exploration + right region 3 and 4 lymph node dissection + left upper parathyroid and left sternocleidomastoid muscle transplantation"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy with bilateral central and right region 3 and 4 lymph-node dissection",
+        "src": {
+          "page": 3,
+          "quote": "total thyroidectomy + bilateral central region lymph node dissection... + right region 3 and 4 lymph node dissection"
+        }
+      },
+      "sessions": {
+        "value": "1 operation",
+        "src": {
+          "page": 2,
+          "quote": "the operation would be carried out in two stages"
+        }
+      },
+      "rationale": {
+        "value": "To remove the thyroid tumor and assess and protect the recurrent laryngeal nerves and parathyroid tissue.",
+        "src": {
+          "page": 2,
+          "quote": "After the resection of the thyroid tumor, the scope of tracheal invasion was further explored to accurately determine the way of tracheal anastomosis, minimize anastomotic tension, and also to ensure that the recurrent laryngeal nerve was not damaged during surgery."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "total thyroidectomy + bilateral central region lymph node dissection + bilateral recurrent laryngeal nerve exploration + right region 3 and 4 lymph node dissection + left upper parathyroid and left sternocleidomastoid muscle transplantation"
+      }
+    },
+    {
+      "type": {
+        "value": "Tracheal resection and reconstruction",
+        "src": {
+          "page": 3,
+          "quote": "ECMO-assisted tracheal tumor resection + tracheal end-to-end anastomosis."
+        }
+      },
+      "detail": {
+        "value": "Partial tracheal resection with annular resection of the second and third tracheal rings and tumor, followed by tracheal end-to-end sleeve anastomosis.",
+        "src": {
+          "page": 4,
+          "quote": "The thoracic surgery team and the ECMO team performed partial tracheal resection and end-to-end sleeve anastomosis assisted by ECMO... The second and third tracheal rings and tumors were annularly resected"
+        }
+      },
+      "dose_or_extent": {
+        "value": "The invaded tracheal segment was approximately 2 cm; the second and third tracheal rings were resected.",
+        "src": {
+          "page": 3,
+          "quote": "The length of the invaded trachea was about 2 cm... of the second and third cartilage rings were invaded"
+        }
+      },
+      "sessions": {
+        "value": "1 operation",
+        "src": {
+          "page": 4,
+          "quote": "The thoracic surgery team and the ECMO team performed partial tracheal resection and end-to-end sleeve anastomosis"
+        }
+      },
+      "rationale": {
+        "value": "To achieve complete tumor resection, preserve the airway, minimize anastomotic tension, and protect the recurrent laryngeal nerve during anastomosis.",
+        "src": {
+          "page": 2,
+          "quote": "Therefore, in order to achieve the best surgical results and further expose the surgical field, we performed resection of thyroid cancer with invaded trachea and tracheal end-to-end anastomosis with the assistance of ECMO without mechanical ventilation and tracheal intubation in the surgical field."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The second and third tracheal rings and tumors were annularly resected 0.5 cm away from the upper and lower ends of the tracheal tumor."
+      }
+    },
+    {
+      "type": {
+        "value": "Extracorporeal membrane oxygenation",
+        "src": {
+          "page": 4,
+          "quote": "The thoracic surgery team and the ECMO team performed partial tracheal resection and end-to-end sleeve anastomosis assisted by ECMO."
+        }
+      },
+      "detail": {
+        "value": "V-V ECMO was established through a left femoral vein to right internal jugular vein circuit; the ventilator was stopped and oxygen was supplied by V-V ECMO during the tracheal resection and anastomosis.",
+        "src": {
+          "page": 4,
+          "quote": "ECMO diversion was started, the endotracheal intubation retreated to the vicinity of the tracheal glottis, the ventilator was stopped, and oxygen was supplied by V-V ECMO diversion."
+        }
+      },
+      "dose_or_extent": {
+        "value": "ECMO flow rate 3.2 L/min; centrifugal pump maintained at 3,500 revolutions per minute; oxygen concentration 45%; gas flow 4.5 L/min; ECMO duration 50 minutes.",
+        "src": {
+          "page": 4,
+          "quote": "centrifugal pump was maintained at 3,500 revolutions per minute, the ECMO flow rate was maintained at 3.2 L/min, the fraction of inspiration O2 was maintained at 45%, and air flow was maintained at 4.5 L/min... The circulation time of ECMO was 50 min"
+        }
+      },
+      "sessions": {
+        "value": "1 intraoperative session",
+        "src": {
+          "page": 5,
+          "quote": "ECMO was discontinued, ECMO cannulas were removed"
+        }
+      },
+      "rationale": {
+        "value": "To provide oxygenation while temporarily removing tracheal intubation from the operative field, reduce obstruction of endotracheal intubation, facilitate rapid end-to-end anastomosis, and avoid recurrent laryngeal nerve injury.",
+        "src": {
+          "page": 1,
+          "quote": "Using ECMO for thyroid carcinoma resection, invaded trachea resection, and trachea reconstruction is safe and effective, which reduces the obstruction of endotracheal intubation on the operative field, guarantees the rapid and efficient end-to-end anastomosis in the upper trachea, and clearly avoids laryngeal recurrent nerve injury in the process of anastomosis."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "ECMO diversion was started... the ventilator was stopped, and oxygen was supplied by V-V ECMO diversion."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Immediate postoperative recovery",
+          "src": {
+            "page": 5,
+            "quote": "After the operation, the patient returned to the intensive care unit of thoracic surgery and recovered smoothly."
+          }
+        },
+        "result": {
+          "value": "The patient recovered smoothly in the intensive care unit.",
+          "src": {
+            "page": 5,
+            "quote": "recovered smoothly"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Postoperative hoarseness",
+          "src": {
+            "page": 5,
+            "quote": "The symptom of hoarseness was improved."
+          }
+        },
+        "result": {
+          "value": "Hoarseness improved.",
+          "src": {
+            "page": 5,
+            "quote": "The symptom of hoarseness was improved."
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Postoperative neck-chest CT",
+          "src": {
+            "page": 5,
+            "quote": "Postoperative neck–chest CT imaging of the respiratory tract showed that the right anterior wall of the cervical trachea returned to normal"
+          }
+        },
+        "result": {
+          "value": "The right anterior wall of the cervical trachea returned to normal.",
+          "src": {
+            "page": 5,
+            "quote": "the right anterior wall of the cervical trachea returned to normal"
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Hospital discharge",
+          "src": {
+            "page": 5,
+            "quote": "She was discharged from the hospital after 11 days of operation"
+          }
+        },
+        "result": {
+          "value": "Discharged 11 days after surgery with a neck brace and head-down positioning for 2 weeks.",
+          "src": {
+            "page": 5,
+            "quote": "She was discharged from the hospital after 11 days of operation and was required to wear a neck brace and maintain the head-down position for 2 weeks."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "11 days until hospital discharge; additional head-down positioning and neck-brace use for 2 weeks",
+      "src": {
+        "page": 5,
+        "quote": "She was discharged from the hospital after 11 days of operation and was required to wear a neck brace and maintain the head-down position for 2 weeks."
+      }
+    },
+    "adverse_events": {
+      "value": "not reported"
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

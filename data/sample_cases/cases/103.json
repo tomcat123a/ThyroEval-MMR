@@ -1,0 +1,362 @@
+{
+  "case_id": "103",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "51 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2014",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy and modified radical neck dissection were performed for papillary thyroid cancer; tracheal shaving was additionally performed because the tumor invaded the trachea.",
+      "src": {
+        "page": 1,
+        "quote": "The patient was a 51-year-old male with a history of total thyroidectomy and modified radical neck dissection for PTC in 2014. According to the surgical findings, a tumor lesion was found to invade the trachea, and tracheal shaving was additionally performed."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Postoperative period in 2014",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology indicated papillary thyroid cancer, classified as pT3N1b, and radioactive iodine ablation was required.",
+      "src": {
+        "page": 1,
+        "quote": "Postoperative pathological diagnosis indicated PTC (TNM classification pT3N1b) requiring radioactive iodine (RAI) ablation."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Three months after radioactive iodine ablation",
+      "phase": "post-treatment",
+      "event": "A recurrent tracheal mass was found on imaging and resected.",
+      "src": {
+        "page": 1,
+        "quote": "Three months after RAI ablation, a recurrent mass was found in the trachea on imaging study, and tracheal mass resection was performed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Six years after initial diagnosis",
+      "phase": "pre-treatment",
+      "event": "A pancreatic tail mass was discovered incidentally on abdominal CT performed for evaluation of uncontrolled diabetes.",
+      "src": {
+        "page": 2,
+        "quote": "Six years after his initial diagnosis, the patient was referred for surgery for a pancreatic tail mass discovered incidentally on an abdominal CT performed to diagnose the cause of uncontrolled diabetes."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative workup for pancreatic tail mass",
+      "phase": "pre-treatment",
+      "event": "Abdominal CT, MRI, and PET-CT were performed; the lesion was considered either metastatic cancer or primary pancreatic cancer, and distal pancreato-splenectomy was planned.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the imaging findings, we diagnosed the pancreatic lesion as either metastatic cancer or primary pancreatic cancer, and we planned for distal pancreato-splenectomy (DPS)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During distal pancreato-splenectomy",
+      "phase": "intra-operative",
+      "event": "The pancreatic tail mass and mesocolon were adherent; local excision of the mesocolon was performed.",
+      "src": {
+        "page": 2,
+        "quote": "During the surgery, the pancreatic tail mass and mesocolon were abutting; therefore, DPS including local excision of mesocolon was performed."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Pathology and immunohistochemistry confirmed the solid portion of the pancreatic cystic mass as metastatic papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Following resection, gross histology of the pancreatic tail mass showed hematomas and necrotic lesions in the cystic mass. A 2.5-cm-sized solid portion was detected in the cystic mass... The solid portion of the pancreatic tail cystic mass was confirmed as metastatic PTC based on histopathological findings."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Six-month postoperative follow-up intervals",
+      "phase": "post-treatment",
+      "event": "Abdominal and chest CT follow-up was performed; lung nodules showed nonspecific interval changes.",
+      "src": {
+        "page": 3,
+        "quote": "The patient had an uneventful recovery after the operation and abdomen and chest CT was performed at the scheduled follow-up (at 6-month intervals) after surgery. The nodules suspected of metastasis in both lungs showed non-specific interval changes on serial follow-up chest CT"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Three years after pancreatic surgery",
+      "phase": "post-treatment",
+      "event": "No recurrence or metastasis of the tumor was reported.",
+      "src": {
+        "page": 3,
+        "quote": "there was no recurrence or metastasis of the tumor 3 years after the pancreatic surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "lungs",
+      "findings": "Nodules suspected of metastasis were found in both lungs; after six months, there was no increase in size.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Nodules suspected of metastasis were found in both lungs on chest computed tomography (CT). However, the follow-up chest CT examination after 6 months did not detect an increase in size"
+      }
+    },
+    {
+      "modality": "Abdominal computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "pancreatic tail",
+      "findings": "A 4.7-cm cystic mass with a 2.3-cm enhancing mural nodule in the cystic mass lumen.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Abdominal computed tomography showed a 4.7-cm-sized pancreatic tail cystic mass and a 2.3-cm-sized enhancing mural nodule in the cystic mass lumen."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "pancreatic tail",
+      "findings": "A well-circumscribed dominant cystic mass measuring 5.6 × 5.0 cm with a 2.6-cm mural-enhancing solid portion on the posterior wall and diffusion restriction.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Pancreas magnetic resonance imaging (MRI) showed pancreas tail with a well-circumscribed dominant cystic mass of 5.6×5.0 cm with a 2.6 cm, mural-enhancing solid portion on the posterior wall with diffusion restriction."
+      }
+    },
+    {
+      "modality": "Positron emission tomography-computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "both lungs and pancreatic tail",
+      "findings": "Multiple tiny nodules without significant hypermetabolism in both lungs, with slight size increase or newly developed lesions, and a 5.8-cm cystic mass in the pancreatic tail with some focal hypermetabolism in the solid portion (SUV 2.5).",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The positron emission tomography-CT (PET-CT) scan showed multiple tiny nodules without significant hypermetabolism in both lungs, with a slight size increase or with newly developed lesions, and a 5.8 cm cystic mass in the pancreatic tail, with somewhat focal hypermetabolism in the solid portion (SUV 2.5)."
+      }
+    },
+    {
+      "modality": "Abdominal computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "abdomen",
+      "findings": "Follow-up abdominal CT was performed to confirm tumor recurrence and metastasis; the article reports no recurrence or metastasis three years after pancreatic surgery.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Abdominal CT was performed to confirm tumor recurrence and metastasis."
+      }
+    },
+    {
+      "specimen": "Pancreatic tail cystic mass",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Hematomas and necrotic lesions were present in the cystic mass; a 2.5-cm solid portion was identified and confirmed as metastatic papillary thyroid cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Following resection, gross histology of the pancreatic tail mass showed hematomas and necrotic lesions in the cystic mass. A 2.5-cm-sized solid portion was detected in the cystic mass... The solid portion of the pancreatic tail cystic mass was confirmed as metastatic PTC based on histopathological findings."
+      }
+    },
+    {
+      "specimen": "Surgical pancreatic specimen",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "Small hematomas and necrotic lesions in the cystic mass, with a 2.5-cm solid portion.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Surgical specimen of the pancreas revealed small hematomas and necrotic lesions in the cystic mass (A; arrow) with a 2.5-cm-sized solid portion (B; arrow)."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive (3+).",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analysis showed that the solid portion was positive for CK7, TTF-1, thyroglobulin, and BRAF V600E (3+)."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive (3+).",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analysis showed that the solid portion was positive for CK7, TTF-1, thyroglobulin, and BRAF V600E (3+)."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive (3+).",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analysis showed that the solid portion was positive for CK7, TTF-1, thyroglobulin, and BRAF V600E (3+)."
+      }
+    },
+    {
+      "marker": "BRAF V600E",
+      "examination_category": "Pathology",
+      "result": "Positive (3+).",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analysis showed that the solid portion was positive for CK7, TTF-1, thyroglobulin, and BRAF V600E (3+)."
+      }
+    },
+    {
+      "test": "Glucose",
+      "examination_category": "Laboratory Testing",
+      "value": "485",
+      "unit": "mg/dL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "All laboratory findings were within normal limits except for a high glucose level (485 mg/dL)."
+      }
+    },
+    {
+      "test": "Carbohydrate antigen 19-9",
+      "examination_category": "Laboratory Testing",
+      "value": "110.8",
+      "unit": "U/mL",
+      "interpretation": "High; normal range 0–39 U/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The levels of tumor markers were high, with a carbohydrate antigen 19-9 level of 110.8 U/mL (normal range, 0–39 U/mL)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": "10.54",
+      "unit": "ng/mL",
+      "interpretation": "High; normal range 0–5 ng/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and a carcinoembryonic antigen level of 10.54 ng/mL (normal range, 0–5 ng/mL)."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "350",
+      "unit": "ng/mL",
+      "interpretation": "High; normal range 1.4–78 ng/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A high thyroglobulin level of 350 ng/mL (normal range, 1.4–78 ng/mL) was also detected."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and modified radical neck dissection for papillary thyroid cancer, with additional tracheal shaving because of tracheal invasion.",
+      "dose_or_extent": "Total thyroidectomy, modified radical neck dissection, and tracheal shaving",
+      "sessions": "not reported",
+      "rationale": "Treatment of papillary thyroid cancer with a tumor lesion invading the trachea.",
+      "src": {
+        "page": 1,
+        "quote": "The patient was a 51-year-old male with a history of total thyroidectomy and modified radical neck dissection for PTC in 2014. According to the surgical findings, a tumor lesion was found to invade the trachea, and tracheal shaving was additionally performed."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine ablation after postoperative diagnosis of papillary thyroid cancer.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Postoperative pathological diagnosis indicated PTC requiring radioactive iodine ablation.",
+      "src": {
+        "page": 1,
+        "quote": "Postoperative pathological diagnosis indicated PTC (TNM classification pT3N1b) requiring radioactive iodine (RAI) ablation."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Resection of recurrent tracheal mass.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "A recurrent mass was found in the trachea on imaging after radioactive iodine ablation.",
+      "src": {
+        "page": 1,
+        "quote": "Three months after RAI ablation, a recurrent mass was found in the trachea on imaging study, and tracheal mass resection was performed."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Distal pancreato-splenectomy including local excision of the mesocolon for the pancreatic tail mass.",
+      "dose_or_extent": "Distal pancreato-splenectomy with local excision of mesocolon",
+      "sessions": "not reported",
+      "rationale": "The pancreatic lesion was considered either metastatic cancer or primary pancreatic cancer, and the mass was surgically resectable.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the imaging findings, we diagnosed the pancreatic lesion as either metastatic cancer or primary pancreatic cancer, and we planned for distal pancreato-splenectomy (DPS). During the surgery, the pancreatic tail mass and mesocolon were abutting; therefore, DPS including local excision of mesocolon was performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Uneventful recovery after pancreatic surgery.",
+        "src": {
+          "page": 3,
+          "quote": "The patient had an uneventful recovery after the operation"
+        }
+      },
+      {
+        "assessment": "Serial chest CT",
+        "result": "Pulmonary nodules suspected of metastasis showed nonspecific interval changes.",
+        "src": {
+          "page": 3,
+          "quote": "The nodules suspected of metastasis in both lungs showed non-specific interval changes on serial follow-up chest CT"
+        }
+      },
+      {
+        "assessment": "Recurrence or metastasis after pancreatic surgery",
+        "result": "No recurrence or metastasis was found three years after pancreatic surgery.",
+        "src": {
+          "page": 3,
+          "quote": "there was no recurrence or metastasis of the tumor 3 years after the pancreatic surgery."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin during follow-up",
+        "result": "An increase in thyroglobulin level was to be monitored; chemotherapy or a kinase inhibitor could be planned if the mass increased or thyroglobulin increased.",
+        "src": {
+          "page": 3,
+          "quote": "Abdominal CT was performed to confirm tumor recurrence and metastasis. In addition, chest CT was used to check whether the size of the mass had increased, and an increase in thyroglobulin level was observed. If these findings occur, chemotherapy or a tyrosine kinase inhibitor (sorafenib) can be planned."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 years after pancreatic surgery",
+      "src": {
+        "page": 3,
+        "quote": "there was no recurrence or metastasis of the tumor 3 years after the pancreatic surgery."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

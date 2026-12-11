@@ -1,0 +1,301 @@
+{
+  "case_id": "084",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "59 years",
+    "sex": "male",
+    "licence": "not reported"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "December 2000",
+      "phase": "pre-treatment",
+      "event": "Successful allogeneic kidney transplantation was performed.",
+      "src": {
+        "page": 1,
+        "quote": "A 59-year-old male patient underwent a successful allogeneic kidney transplantation surgery in December 2000."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "3 months after transplantation",
+      "phase": "unspecified",
+      "event": "Poor blood pressure control developed; MRI and MRA identified stenosis at the transplanted renal artery anastomosis, and dilation was performed under DSA.",
+      "src": {
+        "page": 1,
+        "quote": "After 3 months, he developed poor blood pressure control, and magnetic resonance imaging (MRI) and magnetic resonance angiography (MRA) examinations of the transplanted kidney revealed stenosis in the anastomotic area of the transplanted renal artery. Dilation of the transplanted renal artery stenosis was performed under digital subtraction angiography (DSA)"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2008",
+      "phase": "post-treatment",
+      "event": "Tacrolimus was changed to cyclosporine for economic reasons; other medication treatments remained unchanged.",
+      "src": {
+        "page": 1,
+        "quote": "In 2008, for economic reasons, tacrolimus was changed to cyclosporine, whereas other medication treatments remained unchanged."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "10 years after transplantation",
+      "phase": "unspecified",
+      "event": "A left renal mass was detected by ultrasound; CT and MRI revealed renal cancer, followed by radical resection of the left renal cell carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "Ten years after surgery, a B-ultrasound revealed a left renal mass (62 × 52 mm), and renal computed tomography (CT) and MRI examinations revealed renal cancer. After a clear diagnosis, radical resection of the left renal cell carcinoma was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After renal cell carcinoma surgery",
+      "phase": "post-treatment",
+      "event": "The postoperative pathology showed renal clear cell carcinoma with extensive necrosis and cystic transformation; the postoperative antirejection-drug regimen remained unchanged.",
+      "src": {
+        "page": 1,
+        "quote": "The postoperative pathologic report was renal clear cell carcinoma with extensive necrosis and cystic transformation. The postoperative antirejection drugs regimen remains unchanged."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "18 years after transplantation",
+      "phase": "unspecified",
+      "event": "Thyroid ultrasound revealed a thyroid mass classified as TI-RADS 4A; pathology after surgery showed papillary thyroid cancer.",
+      "src": {
+        "page": 1,
+        "quote": "Eighteen years after surgery, a thyroid ultrasound revealed a thyroid mass, TI-RADS 4A. The pathologic report of the surgical specimen was papillary thyroid cancer"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After thyroid surgery",
+      "phase": "post-treatment",
+      "event": "Thyroxine tablets at 112.5 μg were added once daily at 6 AM.",
+      "src": {
+        "page": 2,
+        "quote": "thyroxine tablets of 112.5 μg were added once a day (6 AM) after the surgery."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Five-year follow-up",
+      "phase": "post-treatment",
+      "event": "Regular follow-up included thyroid ultrasound, thyroid function, and renal function examinations every 6 to 12 months; no tumor recurrence or metastasis was reported.",
+      "src": {
+        "page": 2,
+        "quote": "Regular follow-up has been conducted since the surgery, with thyroid ultrasound, thyroid function, and renal function examinations performed every 6 to 12 months. Five-year follow-up has shown that the transplanted kidney function is normal, and no signs of tumor recurrence or metastasis have been found."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Transplanted kidney",
+      "findings": "Stenosis in the anastomotic area of the transplanted renal artery.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "MRI and MRA examinations of the transplanted kidney revealed stenosis in the anastomotic area of the transplanted renal artery."
+      }
+    },
+    {
+      "modality": "Magnetic resonance angiography (MRA)",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Transplanted renal artery",
+      "findings": "Stenosis in the anastomotic area of the transplanted renal artery.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "MRI and MRA examinations of the transplanted kidney revealed stenosis in the anastomotic area of the transplanted renal artery."
+      }
+    },
+    {
+      "modality": "Digital subtraction angiography (DSA)",
+      "examination_category": "Other",
+      "phase": "intra-operative",
+      "site": "Transplanted renal artery",
+      "findings": "Used during dilation of the transplanted renal artery stenosis.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Dilation of the transplanted renal artery stenosis was performed under digital subtraction angiography (DSA)"
+      }
+    },
+    {
+      "modality": "B-ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Left kidney",
+      "findings": "Left renal mass measuring 62 × 52 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ten years after surgery, a B-ultrasound revealed a left renal mass (62 × 52 mm)"
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Left kidney",
+      "findings": "Renal cancer was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "renal computed tomography (CT) and MRI examinations revealed renal cancer."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Left kidney",
+      "findings": "Renal cancer was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "renal computed tomography (CT) and MRI examinations revealed renal cancer."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Thyroid",
+      "findings": "Thyroid mass classified as TI-RADS 4A.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Eighteen years after surgery, a thyroid ultrasound revealed a thyroid mass, TI-RADS 4A."
+      }
+    },
+    {
+      "specimen": "Left renal tumor surgical specimen",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Renal clear cell carcinoma with extensive necrosis and cystic transformation.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The postoperative pathologic report was renal clear cell carcinoma with extensive necrosis and cystic transformation."
+      }
+    },
+    {
+      "specimen": "Thyroid surgical specimen",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The pathologic report of the surgical specimen was papillary thyroid cancer"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Percutaneous transluminal angioplasty",
+      "detail": "Dilation of the transplanted renal artery stenosis was performed under digital subtraction angiography.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To treat the transplanted renal artery stenosis and improve blood pressure control.",
+      "src": {
+        "page": 1,
+        "quote": "Dilation of the transplanted renal artery stenosis was performed under digital subtraction angiography (DSA), and postoperative blood pressure was controllable."
+      }
+    },
+    {
+      "type": "Medication change",
+      "detail": "Tacrolimus was changed to cyclosporine.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Economic reasons.",
+      "src": {
+        "page": 1,
+        "quote": "In 2008, for economic reasons, tacrolimus was changed to cyclosporine, whereas other medication treatments remained unchanged."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Radical resection of the left renal cell carcinoma.",
+      "dose_or_extent": "Radical resection",
+      "sessions": "not reported",
+      "rationale": "After a clear diagnosis of renal cancer.",
+      "src": {
+        "page": 1,
+        "quote": "After a clear diagnosis, radical resection of the left renal cell carcinoma was performed."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Surgical treatment for papillary thyroid cancer.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Surgical treatment is described as the first choice for thyroid cancer in kidney transplant recipients.",
+      "src": {
+        "page": 3,
+        "quote": "Surgical treatment is the first choice for thyroid cancer in kidney transplant recipients, which is the same as in other patients."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Thyroxine tablets were administered once daily at 6 AM after thyroid surgery.",
+      "dose_or_extent": "112.5 μg",
+      "sessions": "Once daily",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "thyroxine tablets of 112.5 μg were added once a day (6 AM) after the surgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Transplanted kidney function",
+        "result": "Normal at five-year follow-up.",
+        "src": {
+          "page": 2,
+          "quote": "Five-year follow-up has shown that the transplanted kidney function is normal"
+        }
+      },
+      {
+        "assessment": "Tumor recurrence or metastasis",
+        "result": "No signs of tumor recurrence or metastasis were found.",
+        "src": {
+          "page": 2,
+          "quote": "no signs of tumor recurrence or metastasis have been found."
+        }
+      },
+      {
+        "assessment": "Patient-reported status",
+        "result": "The patient was satisfied with his living conditions.",
+        "src": {
+          "page": 1,
+          "quote": "The patient is satisfied with his living conditions."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Five years",
+      "src": {
+        "page": 2,
+        "quote": "Five-year follow-up has shown that the transplanted kidney function is normal, and no signs of tumor recurrence or metastasis have been found."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "Antirejection drugs were regularly taken; transplanted kidney function was good.",
+      "src": {
+        "page": 1,
+        "quote": "Currently, antirejection drugs are regularly taken, and the transplanted kidney function is good."
+      }
+    }
+  }
+}

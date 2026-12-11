@@ -1,0 +1,739 @@
+{
+  "case_id": "041",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 55,
+    "sex": "female",
+    "licence": "Creative Commons Attribution (CC BY) license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "11 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Tuberculosis was diagnosed and cured.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had a history of tuberculosis diagnosed 11 years ago, which was cured."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "December 2019",
+      "phase": "pre-treatment",
+      "event": "Thyroid isthmus and right-lobe nodules were identified; fine-needle aspiration suggested papillary thyroid carcinoma, and thyroid isthmus and right lobectomy were performed.",
+      "src": {
+        "page": 2,
+        "quote": "In December 2019, the patient was found to have thyroid isthmus and right-lobe nodules... The fine-needle puncture (FNA) result suggested papillary thyroid carcinoma, and subsequently thyroid isthmus and right lobectomy were performed in December 2019."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "December 2019",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology suggested papillary thyroid carcinoma (T1N0M0) with BRAF V600E mutation.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology suggested papillary thyroid carcinoma (T1N0M0) with BRAF V600E mutation"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "April 2024",
+      "phase": "unspecified",
+      "event": "The patient developed unfavorable movement of the left limb and dizziness.",
+      "src": {
+        "page": 3,
+        "quote": "April 2024 | Unfavorable movement of left limb, dizziness"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "18 April 2024",
+      "phase": "pre-treatment",
+      "event": "CT, MRI, and thyroid ultrasound were performed during the diagnostic workup.",
+      "src": {
+        "page": 3,
+        "quote": "18 April–6 May 2024 | CT (4.18)... MRI (4.18)... Ultrasound of the thyroid gland (4.18)"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "22 April 2024",
+      "phase": "pre-treatment",
+      "event": "PET/CT showed a hypermetabolic focus with peripheral edema in the right centrum semiovale and uneven metabolism in the left thyroid lobe, with mildly hypermetabolic cervical and mediastinal lymph nodes.",
+      "src": {
+        "page": 4,
+        "quote": "On 22 April 2024, the patient underwent PET/CT, which suggested a hypermetabolic lesion with peripheral edema in the right centrum semiovale"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "6 May 2024",
+      "phase": "pre-treatment",
+      "event": "Contrast-enhanced MRI showed multiple space-occupying intracranial lesions; gamma knife radiotherapy was administered to the right frontal lobe and lateral ventricle lesions.",
+      "src": {
+        "page": 4,
+        "quote": "On 6 May 2024, contrast-enhanced MRI of the head showed several multiple space-occupying lesions... the patient received gamma knife radiotherapy for right frontal lobe and lateral ventricle lesions on the same day."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "24 June 2024",
+      "phase": "post-treatment",
+      "event": "Follow-up cranial contrast-enhanced MRI showed decreased lesions in the right frontal lobe and at the top of the lateral ventricle, with new lesions in the right temporal and occipital lobes.",
+      "src": {
+        "page": 4,
+        "quote": "On 24 June 2024, the patient had a follow-up cranial contrast-enhanced MRI, which showed that the lesions in the right frontal lobe and the top of the lateral ventricle had decreased, but new lesions appeared in the right temporal lobe and occipital lobe."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "8–9 July 2024",
+      "phase": "post-treatment",
+      "event": "Repeat MRI and PET/CT showed progression of the right occipital lesion and additional intracranial lesions.",
+      "src": {
+        "page": 4,
+        "quote": "Further examination... repeat cranial contrast-enhanced MRI on 9 July 2024... PET/CT examination on 8 July 2024 showed a nodule... in the right occipital lobe"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "22 July 2024",
+      "phase": "pre-treatment",
+      "event": "Navigation localization and head-enhanced MRI showed enlarged, enhanced intracranial space-occupying lesions with edema.",
+      "src": {
+        "page": 4,
+        "quote": "Navigation localization and head-enhanced MRI were completed on 22 July, which showed multiple intracranial space-occupying lesions were enlarged, obviously enhanced, and accompanied by edema"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "24 July 2024",
+      "phase": "intra-operative",
+      "event": "Surgical resection of the right occipital lobe lesion was performed; postoperative head MRI was obtained.",
+      "src": {
+        "page": 7,
+        "quote": "the patient underwent surgical resection of the right occipital lobe lesion in our hospital and the postoperative head MRI was conducted on 24 July."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "July 2024",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology identified an aggressive B-cell non-Hodgkin lymphoma.",
+      "src": {
+        "page": 3,
+        "quote": "July 2024 | Pathology: considered aggressive B-cell non-Hodgkin’s lymphoma"
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "August 2024",
+      "phase": "post-treatment",
+      "event": "The diagnosis was refined to primary central nervous system diffuse large B-cell lymphoma, GCB subtype, with DE+ and DH to be investigated; IELSG score was 1, low risk. A C1-POR regimen was administered.",
+      "src": {
+        "page": 3,
+        "quote": "August 2024 | Referred to the haematology department, and after further refinement of investigations, diagnosis of primary central diffuse large B-cell lymphoma (GCB subtype, DE+, DH to be investigated, IELSG score 1, low risk) | A C1-POR regimen"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Brain and neck",
+      "findings": "Small lymph nodes in both necks and patchy low-density shadows on the right side of the brain after right lobectomy of the thyroid gland.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "CT (4.18): small lymph nodes in both necks, patchy hypodense shadow in the right side of the brain after right lobectomy of the thyroid gland"
+      }
+    },
+    {
+      "modality": "Cranial contrast-enhanced magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right frontal lobe and lateral ventricle",
+      "findings": "Nodular abnormal signal next to the anterior horn of the lateral ventricle in the frontal lobe, approximately 1.7 × 1.0 cm, with clear boundaries, isointensity on T1WI and T2WI, hyperintensity on FLAIR and DWI, obvious heterogeneous enhancement, and patchy non-enhancing areas around it.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Cranial enhancement MRI showed a nodular abnormal signal next to the anterior horn of the lateral ventricle in the frontal lobe area of the right side of the brain; the large one was about 1.7 × 1.0 cm, with clear boundary, isointense on T1WI and T2WI, hyperintensity on FLAIR and DWI. It was obviously heterogeneous enhanced, and there were patchy non-enhancement areas around it."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and bilateral neck",
+      "findings": "Uneven echo of the left thyroid lobe; no obvious enlarged lymph nodes in the bilateral neck.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Color Doppler ultrasound of the thyroid and cervical lymph nodes suggested that the echo of the left lobe of the thyroid was uneven... No obvious enlarged lymph nodes were found in the bilateral neck."
+      }
+    },
+    {
+      "modality": "PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Brain, thyroid, neck, and mediastinum",
+      "findings": "Hypermetabolic focus with peripheral edema in the right centrum semiovale, SUVmax 14.3; uneven metabolism in the left thyroid lobe; multiple slightly hypermetabolic lymph nodes in the neck and mediastinum bilaterally.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Figure 3. PET/CT images of the patient’s brain during the diagnosis and treatment. (A) 22 April: hypermetabolic focus with peripheral edema in the right centrum semiovale (SUVmax, 14.3)"
+      }
+    },
+    {
+      "modality": "Contrast-enhanced MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right frontal lobe and lateral ventricle",
+      "findings": "Multiple intracranial space-occupying lesions were located in the right frontal lobe and at the top of the lateral ventricle.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "On 6 May 2024, contrast-enhanced MRI of the head showed several multiple space-occupying lesions, which were located in the right frontal lobe and the top of the lateral ventricle."
+      }
+    },
+    {
+      "modality": "Follow-up cranial contrast-enhanced MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Right frontal lobe, lateral ventricle, right temporal lobe, and right occipital lobe",
+      "findings": "Lesions in the right frontal lobe and at the top of the lateral ventricle decreased; new lesions appeared in the right temporal and occipital lobes. The right temporal lobe lesion became smaller, while the right occipital lobe lesion became larger.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 2. MRI images of patient’s brain during the diagnosis and treatment... (C) 24 June; (D) 9 July; (E) 22 July; (F) 24 July."
+      }
+    },
+    {
+      "modality": "PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Right occipital lobe, right centrum semiovale, and right temporal lobe",
+      "findings": "A right occipital lobe nodule of approximately 0.7 cm had increased metabolism with SUVmax 17.4. Nodules in the right centrum semiovale and right temporal lobe had metabolism lower than the cortex.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Figure 3. PET/CT images of the patient’s brain during the diagnosis and treatment. (B) 8 July: nodules of centrum semiovale in the right, metabolically lower than the cortex; (C) 8 July: nodules of increased metabolism in the right occipital lobe (about 0.7 cm, SUVmax17.4)."
+      }
+    },
+    {
+      "modality": "Preoperative enhanced MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right occipital lobe",
+      "findings": "Right occipital lobe lesion occupancy on 22 July 2024.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Figure 4. Treatment diagram. (G) Preoperative enhanced MRI shows right occipital lobe occupancy on 22 July 2024."
+      }
+    },
+    {
+      "modality": "Postoperative MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Right occipital lobe",
+      "findings": "Satisfactory resection on 24 July 2024.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Figure 4. Treatment diagram... (H) Postoperative MRI showed satisfactory resection on 24 July 2024."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration result suggested papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The fine-needle puncture (FNA) result suggested papillary thyroid carcinoma"
+      }
+    },
+    {
+      "specimen": "Cerebrospinal fluid",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Cerebrospinal fluid cytology and protein were abnormal, and lymphoma involving the leptomeninges was considered.",
+      "src": {
+        "page": 7,
+        "quote": "The cerebrospinal fluid cytology and protein of the patient were abnormal, and lymphoma involving the leptomeninges was considered."
+      }
+    },
+    {
+      "specimen": "Thyroid isthmus and right lobe",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, T1N0M0.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology suggested papillary thyroid carcinoma (T1N0M0)"
+      }
+    },
+    {
+      "specimen": "Right occipital lobe intracranial lesion",
+      "method": "Postoperative surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Malignant tumor considered to be an aggressive B-cell non-Hodgkin lymphoma with a preference for diffuse large B-cell lymphoma.",
+      "from_figure": false,
+      "src": {
+        "page": 7,
+        "quote": "Postoperative pathology showed a malignant tumor. Combined with immunohistochemistry and in situ hybridization results, it was considered to be an aggressive B-cell non-Hodgkin’s lymphoma with a preference for diffuse large B-cell lymphoma"
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "AE1/AE3(−)"
+      }
+    },
+    {
+      "marker": "CK17",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "CK17(−)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "TTF-1(−)"
+      }
+    },
+    {
+      "marker": "Thy",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "Thy(−)"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "90% positive",
+      "src": {
+        "page": 7,
+        "quote": "Ki-67(90%)"
+      }
+    },
+    {
+      "marker": "PAX-8",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 7,
+        "quote": "PAX-8(+)"
+      }
+    },
+    {
+      "marker": "Syn",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "Syn(−)"
+      }
+    },
+    {
+      "marker": "CgA",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "CgA(−)"
+      }
+    },
+    {
+      "marker": "INSM-1",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "INSM-1(−)"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "Calcitonin(−)"
+      }
+    },
+    {
+      "marker": "Oligo-2",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "oligo-2(−)"
+      }
+    },
+    {
+      "marker": "GFAP",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "GFAP(−)"
+      }
+    },
+    {
+      "marker": "Be-2",
+      "examination_category": "Pathology",
+      "result": "90% positive",
+      "src": {
+        "page": 7,
+        "quote": "Be-2(90%, +)"
+      }
+    },
+    {
+      "marker": "Bcl-6",
+      "examination_category": "Pathology",
+      "result": "90% positive",
+      "src": {
+        "page": 7,
+        "quote": "Bcl-6(90%+)"
+      }
+    },
+    {
+      "marker": "CD3",
+      "examination_category": "Pathology",
+      "result": "partially positive",
+      "src": {
+        "page": 7,
+        "quote": "CD3(partial)+"
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "partially positive",
+      "src": {
+        "page": 7,
+        "quote": "CD5(partial)+"
+      }
+    },
+    {
+      "marker": "CD10",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 7,
+        "quote": "CD10(+)"
+      }
+    },
+    {
+      "marker": "CD20",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 7,
+        "quote": "CD20(++)"
+      }
+    },
+    {
+      "marker": "CD30",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "CD30(Ki-1)(−)"
+      }
+    },
+    {
+      "marker": "C-MYC",
+      "examination_category": "Pathology",
+      "result": "50% positive",
+      "src": {
+        "page": 7,
+        "quote": "C-MYC(50%+)"
+      }
+    },
+    {
+      "marker": "Mum-1",
+      "examination_category": "Pathology",
+      "result": "90% positive",
+      "src": {
+        "page": 7,
+        "quote": "Mum-1(90%+)"
+      }
+    },
+    {
+      "marker": "P53",
+      "examination_category": "Pathology",
+      "result": "partially positive",
+      "src": {
+        "page": 7,
+        "quote": "P53(partial+)"
+      }
+    },
+    {
+      "marker": "CD19",
+      "examination_category": "Pathology",
+      "result": "positive",
+      "src": {
+        "page": 7,
+        "quote": "CD19(++)"
+      }
+    },
+    {
+      "marker": "EBER",
+      "examination_category": "Pathology",
+      "result": "negative",
+      "src": {
+        "page": 7,
+        "quote": "EBER ISH(−)"
+      }
+    },
+    {
+      "test": "BRAF V600E mutation",
+      "examination_category": "Other",
+      "result": "detected/reported",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology suggested papillary thyroid carcinoma (T1N0M0) with BRAF V600E mutation"
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibody (TPOAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 121.1,
+      "unit": "μ/mL",
+      "interpretation": "elevated relative to reference range 0–60",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid peroxidase antibody (TPOAb) 121.1 μ/mL (reference range 0–60)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody (TGAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 178.4,
+      "unit": "μ/mL",
+      "interpretation": "elevated relative to reference range 0–60",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin (TGAb) 178.4 μ/mL (reference range 0–60)"
+      }
+    },
+    {
+      "test": "Alpha-fetoprotein (AFP)",
+      "examination_category": "Laboratory Testing",
+      "value": 8.2,
+      "unit": "ng/mL",
+      "interpretation": "elevated relative to reference range 0.00–7.00",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "AFP was 8.200 ng/mL (reference range 0.00–7.00)"
+      }
+    },
+    {
+      "test": "CA72-4",
+      "examination_category": "Laboratory Testing",
+      "value": 15.74,
+      "unit": "IU/mL",
+      "interpretation": "elevated relative to reference range 0–6.90",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "CA72-4 was 15.74 IU/mL (reference range 0–6.90)."
+      }
+    },
+    {
+      "test": "Thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.06,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "As for thyroglobulin (TG), on 16 June 2021, TG was 0.06 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.32,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "on 16 September 2021, TG was 0.32 ng/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin (TG)",
+      "examination_category": "Laboratory Testing",
+      "value": 0.55,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "On 20 June 2024, TG was 0.55 ng/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibodies (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 9.72,
+      "unit": "IU/mL",
+      "interpretation": "elevated relative to reference range <4.11",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "anti-thyroglobulin antibodies (TGAb) were 9.72 IU/mL (reference range < 4.11)."
+      }
+    },
+    {
+      "test": "Interleukin-6 (IL-6)",
+      "examination_category": "Laboratory Testing",
+      "value": 12.28,
+      "unit": "pg/mL",
+      "interpretation": "elevated relative to reference value ≤5.30 pg/mL",
+      "phase": "unspecified",
+      "src": {
+        "page": 8,
+        "quote": "the preoperative laboratory findings of this patient with elevated IL-6 (12.28 pg/mL, reference value ≤ 5.30 pg/mL)."
+      }
+    },
+    {
+      "test": "CD8+ T cell subpopulation",
+      "examination_category": "Laboratory Testing",
+      "value": "9.6%",
+      "unit": "percent",
+      "interpretation": "decreased relative to reference range 19.0–48.0%",
+      "phase": "unspecified",
+      "src": {
+        "page": 8,
+        "quote": "the patient’s preoperative T cell subpopulation examination (9.6%, reference value 19.0–48.0%)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Thyroid isthmus and right lobectomy",
+      "dose_or_extent": "Thyroid isthmus and right lobe",
+      "sessions": "1",
+      "rationale": "Treatment of papillary thyroid carcinoma",
+      "src": {
+        "page": 2,
+        "quote": "subsequently thyroid isthmus and right lobectomy were performed in December 2019."
+      }
+    },
+    {
+      "type": "Hormone replacement",
+      "detail": "Levothyroxine sodium tablets",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Thyroid hormone replacement therapy",
+      "src": {
+        "page": 2,
+        "quote": "After the surgery, the patient took levothyroxine sodium tablets for thyroid hormone replacement therapy"
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Gamma knife radiotherapy to right frontal lobe and lateral ventricle lesions",
+      "dose_or_extent": "10 Gy to the periphery of the target and 20 Gy to the center",
+      "sessions": "1 treatment",
+      "rationale": "The treatment dose was staged to avoid excessive postoperative reactions because the patient had a large lesion and nearby small lesions with relatively heavy edema.",
+      "src": {
+        "page": 4,
+        "quote": "The prescription dose was 10 Gy for the periphery of the target and 20 Gy for the center... Considering that this patient had a large lesion and some small lesions nearby, with relatively heavy edema, the treatment should generally be staged to avoid too heavy postoperative reactions."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Surgical resection of the right occipital lobe lesion",
+      "dose_or_extent": "Right occipital lobe lesion",
+      "sessions": "1",
+      "rationale": "To obtain pathological diagnosis of the intracranial lesion",
+      "src": {
+        "page": 8,
+        "quote": "Surgery in the management of PCNSL is usually limited to biopsy to confirm the diagnosis"
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "C1-POR regimen: pomalidomide 4 mg qd d1-14, obrutinib 150 mg qd d1-21, and rituximab 600 mg IV d1",
+      "dose_or_extent": "As reported",
+      "sessions": "not reported",
+      "rationale": "Treatment was adjusted to chemotherapy after postoperative pathology confirmed PCNSL.",
+      "src": {
+        "page": 7,
+        "quote": "The treatment regimen was adjusted to a C1-POR regimen (pomalidomide 4 mg qd d1-14 + obrutinib 150 mg qd d1-21 + rituximab 600 mg iv d1)."
+      }
+    },
+    {
+      "type": "Intrathecal therapy",
+      "detail": "Lumbar puncture and intrathecal injection of Arc-C, dexamethasone, and methotrexate",
+      "dose_or_extent": "Arc-C 50 mg, Dex 5 mg, and MTX 10 mg",
+      "sessions": "not reported",
+      "rationale": "Cerebrospinal fluid cytology and protein were abnormal, and lymphoma involving the leptomeninges was considered.",
+      "src": {
+        "page": 7,
+        "quote": "Lumbar puncture and intrathecal injection of Arc-C 50 mg, Dex 5 mg, and MTX 10 mg were performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurological symptoms after first-stage gamma knife treatment",
+        "result": "Symptoms of poor left limb movement significantly improved.",
+        "src": {
+          "page": 4,
+          "quote": "After the first treatment, the patient’s symptoms of poor left limb movement were significantly improved."
+        }
+      },
+      {
+        "assessment": "Post-treatment imaging",
+        "result": "Some lesions shrank, consistent with a partial response to treatment.",
+        "src": {
+          "page": 7,
+          "quote": "Post-treatment follow-up showed that the patient had a partial response to treatment, and imaging showed some lesions had shrunk."
+        }
+      },
+      {
+        "assessment": "Ongoing clinical follow-up",
+        "result": "The patient remained under close observation with ongoing evaluation to monitor disease progression and response to treatment.",
+        "src": {
+          "page": 7,
+          "quote": "The patient remains under close observation with ongoing evaluation to monitor disease progression and response to treatment."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

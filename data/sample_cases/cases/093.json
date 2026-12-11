@@ -1,0 +1,584 @@
+{
+  "case_id": "093",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2023",
+    "country": "Egyptian",
+    "age": 43,
+    "sex": "male",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "March 2019",
+      "phase": "pre-treatment",
+      "event": "First presented with cough and chest tightness; assessed as allergic bronchitis/asthma and had several re-presentations over the following months.",
+      "src": {
+        "page": 2,
+        "quote": "Mar 2019: First presented with cough, chest tightness. Assessed as allergic bronchitis/asthma. Several re-presentations with same complaints over 3 months. Later travelled to Egypt"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "August–September 2019",
+      "phase": "pre-treatment",
+      "event": "Presented to the institution with thyroid and sternal mass; neck ultrasound, chest CT, ultrasound-guided FNA biopsy, and PET-CT were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Aug-Sept 2019: Presented at our institution with thyroid and sternal mass. US Neck, CT Thorax were undertaken; US guided FNA Biopsy of thyroid mass showed FLUS; PET CT done; biopsy from sternal mass showed follicular neoplasia."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "September 2019",
+      "phase": "pre-treatment",
+      "event": "First multidisciplinary team meeting recommended total thyroidectomy with possible neck dissection and sternectomy.",
+      "src": {
+        "page": 2,
+        "quote": "Sep 2019: First MDT meeting, recommended total thyroidectomy +/- neck dissection + sternectomy"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "September 2019",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy was performed; the patient was discharged without events on levothyroxine 125 mcg daily.",
+      "src": {
+        "page": 2,
+        "quote": "Sep 2019: Total thyroidectomy, discharged without events, on LT4 125 mcg daily"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "October 2019",
+      "phase": "post-treatment",
+      "event": "Histopathology reported tumour invading the entire thyroid and positive lymph-node invasion.",
+      "src": {
+        "page": 2,
+        "quote": "Oct 2019: Histopathology report: tumour invading entire thyroid + positive LN invasion"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "October–November 2019",
+      "phase": "post-treatment",
+      "event": "A second multidisciplinary team recommended high-dose radioactive iodine therapy before excision of the sternal mass; 150 mCi was administered and the post-treatment scan showed a large thyroid remnant.",
+      "src": {
+        "page": 2,
+        "quote": "Oct-Nov 2019: Second MDT, recommended high-dose RAI therapy before excision of sternal mass; Patient travelled to Egypt, received 150 mCi I-131; Post RAI scan showed large thyroid remnant; Increased LT4 dose to 200 mcg daily"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "December 2019–January 2020",
+      "phase": "pre-treatment",
+      "event": "A third multidisciplinary team meeting recommended sternectomy; the patient opted to postpone it, and next-generation sequencing reported an NRAS mutation in exon 3.",
+      "src": {
+        "page": 2,
+        "quote": "Dec 2019-Jan 2020: Returned to Qatar; third MDT meeting recommended sternectomy; patient opted to postpone sternectomy; NGS report - RAS mutation in Exon 3 of NRAS gene"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "February–July 2020",
+      "phase": "post-treatment",
+      "event": "Travelled to Egypt for a second opinion and received 350 mCi radioactive iodine and external beam radiotherapy to the sternal mass.",
+      "src": {
+        "page": 2,
+        "quote": "Feb-Jul 2020: Travelled to Egypt for second opinion, patient received 350 mCi RAI, and XRT to sternal mass"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Later follow-up after radioactive iodine therapy",
+      "phase": "post-treatment",
+      "event": "After receiving another 200 mCi of radioactive iodine, the post-therapy scan showed mild regression of the sternal mass; follow-up CT confirmed regression and showed mixed pulmonary nodule findings, with some nodules regressing and new ones appearing.",
+      "src": {
+        "page": 3,
+        "quote": "Ten months later, after receiving another 200 mCi RAI, post-therapy scan showed mild regression in the cephalocaudal axis of the sternal mass lesion from 4.0 cm to 2.6 cm. Follow up CT four months later reconfirmed the sternal mass regression but demonstrated mixed pulmonary nodule findings with some nodules showing regression and new ones appearing."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "April 2021",
+      "phase": "post-treatment",
+      "event": "Returned to Qatar for excision of the left thyroid remnant, left neck dissection, sternectomy, and reconstruction; discharged without events on levothyroxine 175 mcg daily. Histopathology showed FTC in the sternum with negative margins and tumour deposits in 3 of 8 lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "Apr 2021: Return to Qatar; Excision of left side thyroid remnant, left neck dissection + sternectomy with reconstruction. Discharged without events with receiving LT4 175 mcg daily. Histopathology showed FTC in sternum with negative margins + tumour deposits in LN identified (3/8)"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "May 2021",
+      "phase": "post-treatment",
+      "event": "A fifth multidisciplinary team meeting recommended further courses of radioactive iodine; 150 mCi was administered in Egypt, for a cumulative dose of 650 mCi.",
+      "src": {
+        "page": 2,
+        "quote": "May 2021: 5th MDT meeting recommended further courses of RAI. Patient travelled to Egypt to receive RAI, 150 mCi received (cumulative 650 mCi)"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "September 2021",
+      "phase": "post-treatment",
+      "event": "Returned with negative post-therapy whole-body scan; systemic therapy was started with lenvatinib 18 mg daily.",
+      "src": {
+        "page": 2,
+        "quote": "Sep 2021: Patient returned with negative post-therapy WBS. 6th MDT meeting; proceed with systemic therapy, started on Lenvatinib 18 mg daily"
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "January 2022–December 2022",
+      "phase": "post-treatment",
+      "event": "Follow-up CTs showed reduction in the recurrent left thyroid-bed lesion, with remaining features stable; lenvatinib was increased to 20 mg daily.",
+      "src": {
+        "page": 2,
+        "quote": "Follow up CTs Jan 2022–Dec 2022: Reduction in recurrent left thyroid bed lesion. Remaining features stable. Lenvatinib dose increased to 20 mg daily"
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "June 2023",
+      "phase": "post-treatment",
+      "event": "Follow-up showed a mildly reduced left recurrent-bed lesion; remaining features were stable, with diffuse osteopenia and osteoporosis on DEXA.",
+      "src": {
+        "page": 2,
+        "quote": "June 2023: Mildly reduced left recurrent bed lesion mass. Remaining features stable. Diffuse osteopenia. DEXA scan found clear osteoporosis."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "Most recent follow-up",
+      "phase": "post-treatment",
+      "event": "Disease was controlled with low-volume cancer; the patient tolerated systemic therapy well without reported symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "Most recent follow up showed TG= 92.8 ng/ml, disease was controlled (low volume cancer), and tolerating systemic therapy well without any reported symptoms"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid",
+      "findings": "Right lobe measuring 26 mm with multiple nodules; the largest was complex heterogeneous (hyperechoic and cystic), measuring 27 × 23 × 31 mm, with calcifications and increased vascularity around the nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2. US Thyroid: right lobe (26 mm) with multiple nodules, the largest being complex heterogeneous (hyperechoic and cystic) nodule (27 × 23 × 31 mm) with calcifications within, and increased vascularity around the nodule."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid",
+      "findings": "Left lobe measuring 33 mm with a complex heterogeneous (hyperechoic and cystic) nodule measuring 37 × 40 × 48 mm, with increased vascularity around and within the nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3. US Thyroid: left lobe (33 mm), with complex heterogenous (hyperechoic and cystic) nodule (37 × 40 × 48 mm), with increased vascularity around and within the nodule."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and chest",
+      "findings": "Multinodular goitre with approximately 2.8 cm retrosternal extension, an expansile lytic lesion in the sternum measuring 5.1 × 4.9 × 9 cm, and bilateral lung metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest CT demonstrated a multinodular goitre with retrosternal extension, expansile lytic lesion in the sternum (5.1 × 4.9 × 9 cm), and bilateral lung metastases."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Enlarged nodular thyroid with 2.8 cm retrosternal extension.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 4. CT scan: showing enlarged nodular thyroid with 2.8 cm retro-sternal extension."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "Several bilateral pulmonary nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 5. CT scan of the chest: demonstrating several nodules"
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid, sternum, and lungs",
+      "findings": "Enlarged multinodular thyroid compressing the trachea to the right side, an intensely hypermetabolic expansile lytic lesion in the sternum, and bilateral lung nodules with detectable uptake.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography and computed tomography (PET-CT) scan showed an enlarged multi-nodular thyroid gland compressing the trachea to the right side, an intensely hypermetabolic expansile lytic lesion in the sternum, and bilateral lung nodules with detectable uptake."
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Sternum",
+      "findings": "Intensely hypermetabolic expansile lytic lesion in the sternum.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 6. PET-CT scan: showing intensely hypermetabolic expansile lytic lesion in the sternum."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Sternum, thyroid bed, lymph nodes, and lungs",
+      "findings": "After radioactive iodine, mild regression of the sternal mass was seen; later CT showed mixed pulmonary nodule findings, with some nodules regressing and new nodules appearing. Subsequent imaging showed persistent disease in the left thyroid bed, recurrent or residual cervical and mediastinal lymphadenopathy, and bilateral lung nodules.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Post-RAI therapy scan showed no uptake, and demonstrated the sternal mass. A repeat CT scan showed growth in the sternal mass, thyroid bed remnant, and bilateral cervical lymph nodes, and some steadily static pulmonary nodules."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck and chest",
+      "findings": "Mild reduction in the left paratracheal or recurrent thyroid-bed mass, less tracheal encroachment, stable cervical and mediastinal lymph nodes, and bilateral lung nodules; later follow-up also described stable subcentimetric bilateral cervical lymphadenopathy, multiple bilateral lung nodules, and small subcentimetric mediastinal lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The next follow-up CT showed reduction in the size of the recurrent left thyroid bed lesion, less tracheal encroachment, with redemonstration of stable, cervical and mediastinal LNs, and bilateral lung nodules."
+      }
+    },
+    {
+      "modality": "DEXA",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Lumbar spine",
+      "findings": "Bone mineral density was markedly low, with an indication of osteoporosis; reported AP spine L1-L4 T-score was -3.1.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "DEXA scan (Fig. 9) showed that bone mineral density was markedly low, an indication of osteoporosis."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Follicular lesion of undetermined significance (FLUS).",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration and cytology (FNAC) showed a multinodular goitre with the cytology of the left thyroid lobe nodule, consistent with follicular lesion of undetermined significance (FLUS)."
+      }
+    },
+    {
+      "specimen": "Sternal mass biopsy",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Follicular neoplasia.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "biopsy from sternal mass showed follicular neoplasia."
+      }
+    },
+    {
+      "specimen": "Excised thyroid",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Widely invasive follicular thyroid carcinoma with positive margins and lymph nodes; stage II (T4aN1aM1).",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Pathology report on the excised thyroid was consistent with widely invasive FTC with positive margins and lymph nodes, stage II (T4aN1aM1)."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Recurrent FTC measuring 6 × 5 × 2.9 cm in the left thyroid bed, with three tumour deposits in level VII measuring 1.8 to 4.2 cm and vascular invasion; 0/5 lymph nodes in level V were positive.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The pathology report on the left thyroid nodule specimen was consistent with recurrent FTC (6 × 5 × 2.9 cm) in the left thyroid bed, three tumour deposits in left level VII (1.8 to 4.2 cm) with vascular invasion, 0/5 lymph nodes (LN) in level V, and a 15 × 6 × 2.5 cm metastatic deposit in the sternum with negative margins."
+      }
+    },
+    {
+      "specimen": "Sternum and lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "FTC in the sternum with negative margins; tumour deposits were identified in 3 of 8 lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology showed FTC in sternum with negative margins + tumour deposits in LN identified (3/8)"
+      }
+    },
+    {
+      "test": "Next-generation sequencing",
+      "examination_category": "Other",
+      "result": "NRAS mutation in exon 3.",
+      "src": {
+        "page": 2,
+        "quote": "NGS report - RAS mutation in Exon 3 of NRAS gene"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 2.13,
+      "unit": "mIU/L",
+      "interpretation": "Within normal limits.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests showed thyroid-stimulating hormone levels within normal (2.13 mIU/L)"
+      }
+    },
+    {
+      "test": "Free thyroxine T4",
+      "examination_category": "Laboratory Testing",
+      "value": 10.3,
+      "unit": "pmol/L",
+      "interpretation": "Mildly decreased.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "and mildly decreased FT4 (10.3 pmol/L)."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 2030,
+      "unit": "ng/mL",
+      "interpretation": "Significantly elevated.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "His thyroglobulin (TG) levels were significantly elevated (2030 ng/mL)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 0.01,
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Lab values improved (TSH = 0.01 mIU/L, TG = 132.1 ng/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 132.1,
+      "unit": "ng/mL",
+      "interpretation": "Improved compared with the previously reported value.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Lab values improved (TSH = 0.01 mIU/L, TG = 132.1 ng/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 106.5,
+      "unit": "ng/mL",
+      "interpretation": "Further improvement reported.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "and continued to improve, with TG down to 106.5 ng/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 92.8,
+      "unit": "ng/mL",
+      "interpretation": "Disease was reported as controlled with low-volume cancer.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Most recent follow up showed TG = 92.8 ng/ml, disease was controlled (low volume cancer)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Recommended because of the multinodular thyroid disease and respiratory complaints.",
+      "src": {
+        "page": 2,
+        "quote": "The case was discussed at our thyroid multidisciplinary team (MDT) meeting, and the decision was to undertake a total thyroidectomy due to the patient’s respiratory complaints"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left neck dissection with excision of left thyroid remnant.",
+      "dose_or_extent": "Left thyroid remnant excision and left neck dissection",
+      "sessions": "1",
+      "rationale": "Performed as part of treatment for recurrent thyroid-bed and cervical disease.",
+      "src": {
+        "page": 2,
+        "quote": "Apr 2021: Return to Qatar; Excision of left side thyroid remnant, left neck dissection + sternectomy with reconstruction."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Sternectomy with reconstruction using polymethyl methacrylate bone cement between two layers of prolene mesh.",
+      "dose_or_extent": "Excision of sternal mass and reconstruction",
+      "sessions": "1",
+      "rationale": "Recommended to excise the recurrent tumour and treat the large sternal metastasis.",
+      "src": {
+        "page": 3,
+        "quote": "the case was brought to another MDT meeting, which recommended surgical debulking treatment combining General Surgery and Thoracic Surgery to excise the recurrent tumour with left neck dissection and sternectomy with reconstruction."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 therapy administered in multiple courses.",
+      "dose_or_extent": "150 mCi initially, another 200 mCi, 350 mCi, and a further 150 mCi; cumulative dose 650 mCi reported.",
+      "sessions": "Multiple courses",
+      "rationale": "High-dose therapy was recommended before excision of the sternal mass and for subsequent treatment of persistent disease.",
+      "src": {
+        "page": 2,
+        "quote": "May 2021: 5th MDT meeting recommended further courses of RAI. Patient travelled to Egypt to receive RAI, 150 mCi received (cumulative 650 mCi)"
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine.",
+      "dose_or_extent": "125 mcg daily initially; later 175 mcg, 200 mcg, and 250 mcg daily reported.",
+      "sessions": "Continuous daily therapy",
+      "rationale": "Replacement after thyroidectomy and continuation of TSH-suppressive treatment.",
+      "src": {
+        "page": 7,
+        "quote": "Prescribing LT4 after thyroidectomy is not only to replace the essential hormone that is no longer endogenously produced, but also to sustain a negative-feedback mechanism on TSH production"
+      }
+    },
+    {
+      "type": "External beam radiotherapy",
+      "detail": "External beam radiotherapy to the sternal mass.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Administered during treatment of the sternal metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Feb-Jul 2020: Travelled to Egypt for second opinion, patient received 350 mCi RAI, and XRT to sternal mass"
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib.",
+      "dose_or_extent": "18 mg daily initially, increased to 20 mg daily.",
+      "sessions": "Continuous daily therapy",
+      "rationale": "Recommended because the metastatic lesions were considered most likely radioactive-iodine refractory.",
+      "src": {
+        "page": 4,
+        "quote": "most likely RAI-refractory and recommended systemic therapy. The patient was started on Lenvatinib 18 mg daily"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-radioactive iodine scan",
+        "result": "No uptake was seen on the post-therapy scan; the sternal mass remained evident.",
+        "src": {
+          "page": 3,
+          "quote": "Post-RAI therapy scan showed no uptake, and demonstrated the sternal mass."
+        }
+      },
+      {
+        "assessment": "Postoperative pathology",
+        "result": "Sternal FTC metastasis had negative margins; tumour deposits were identified in 3 of 8 lymph nodes.",
+        "src": {
+          "page": 2,
+          "quote": "Histopathology showed FTC in sternum with negative margins + tumour deposits in LN identified (3/8)"
+        }
+      },
+      {
+        "assessment": "Follow-up CT",
+        "result": "Mild reduction in the recurrent left thyroid-bed or paratracheal lesion, less tracheal encroachment, and stable cervical and mediastinal lymph nodes and bilateral lung nodules.",
+        "src": {
+          "page": 4,
+          "quote": "The next follow-up CT showed reduction in the size of the recurrent left thyroid bed lesion, less tracheal encroachment, with redemonstration of stable, cervical and mediastinal LNs, and bilateral lung nodules."
+        }
+      },
+      {
+        "assessment": "Laboratory follow-up",
+        "result": "Thyroglobulin decreased from 2030 ng/mL to 132.1 ng/mL, then 106.5 ng/mL and 92.8 ng/mL in later follow-up.",
+        "src": {
+          "page": 5,
+          "quote": "Lab values improved (TSH = 0.01 mIU/L, TG = 132.1 ng/mL), and continued to improve, where TG dropped to 106.5 ng/mL."
+        }
+      },
+      {
+        "assessment": "DEXA scan",
+        "result": "Bone mineral density was markedly low, consistent with osteoporosis.",
+        "src": {
+          "page": 5,
+          "quote": "DEXA scan (Fig. 9) showed that bone mineral density was markedly low, an indication of osteoporosis."
+        }
+      },
+      {
+        "assessment": "Most recent follow-up",
+        "result": "Low-volume cancer was reported as controlled; the patient tolerated systemic therapy well without reported symptoms.",
+        "src": {
+          "page": 2,
+          "quote": "Most recent follow up showed TG = 92.8 ng/ml, disease was controlled (low volume cancer), and tolerating systemic therapy well with no reported symptoms"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "March 2019 to June 2023, with most recent follow-up reported in 2023.",
+      "src": {
+        "page": 2,
+        "quote": "June 2023: Mildly reduced left recurrent bed lesion mass. Remaining features stable."
+      }
+    },
+    "adverse_events": {
+      "value": "Diffuse osteopenia and osteoporosis were identified on follow-up; no surgical complications were reported.",
+      "src": {
+        "page": 5,
+        "quote": "Diffuse osteopenia was also noted on CT imaging. Lab values improved... DEXA scan (Fig. 9) showed that bone mineral density was markedly low, an indication of osteoporosis."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Tolerated systemic therapy well with no reported symptoms.",
+      "src": {
+        "page": 5,
+        "quote": "The patient is currently on daily LT4 250 μg and Lenvatinib 20 mg. He is tolerating systemic therapy very well without any reported symptoms"
+      }
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "case_id": "320",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": 58,
+    "sex": "female",
+    "licence": "Creative Commons Attribution Non-Commercial License (http://creativecommons.org/licenses/by-nc/3.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "A thyroid mass was incidentally detected on routine ultrasonography at a primary clinic.",
+      "src": {
+        "page": 1,
+        "quote": "A 58-year-old woman presented with an incidentally detected mass in the thyroid on routine ultrasonography (US) at a primary clinic."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a firm right anterior neck mass, and laboratory tests were performed.",
+      "src": {
+        "page": 1,
+        "quote": "Physical examination revealed a firm mass of approximately 3 cm in size in the right anterior neck. Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody, thyroglobulin, calcitonin, T3, free T4, and thyroid-stimulating hormone levels were within normal ranges."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial thyroid ultrasonography",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed an ovoid right thyroid lesion with a smooth margin, heterogeneous echogenicity, curtain-like hyperechoic posterior shadowing, and no Doppler vascular signal.",
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography revealed an ovoid lesion with a smooth margin of approximately 2.9 x 2.1 x 1.3 cm in size. The nodule was generally hyperechoic, with the peripheral portion more hyperechoic than the central area. Posterior to the mass, curtain-like hyperechoic shadowing was observed... Doppler US did not show any vascular signals in the nodule."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Fine-needle aspiration",
+      "phase": "pre-treatment",
+      "event": "US-guided fine-needle aspiration was performed with a 23-gauge needle, and cytology was reported as atypia of undetermined significance or a follicular lesion of undetermined significance.",
+      "src": {
+        "page": 2,
+        "quote": "A board-certified radiologist performed US-guided fine needle aspiration using a freehand technique with a 23-gauge needle... Cytologic evaluation revealed atypia of undetermined significance or a follicular lesion of"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Computed tomography evaluation",
+      "phase": "pre-treatment",
+      "event": "Pre-contrast and contrast-enhanced CT demonstrated a well-defined thyroid mass with low attenuation, reticular and thick septa-like structures, early enhancement, and delayed washout; no extrathyroidal extension or pathological lymph nodes were identified.",
+      "src": {
+        "page": 3,
+        "quote": "Pre-contrast CT showed markedly low attenuation (mean CT number, -80 Hounsfield units [HU]), in a well-defined mass with fine reticular and thick septa-like structures... The tumor was enhanced in the early phase (mean CT number, 16 HU) and was washed out in the delayed phase (mean CT number, -13 HU)... completely encapsulated in the thyroid parenchyma, with no evidence of extrathyroidal extension. No pathological lymph nodes were identified."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": "A right lobectomy was performed because a malignant lesion could not be excluded based on the cytology and gene mutation findings.",
+      "src": {
+        "page": 3,
+        "quote": "Considering the results from cytopathology and the gene mutation analysis, we could not rule out the possibility of a malignant lesion. Therefore, we performed a right lobectomy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative pathological evaluation",
+      "phase": "post-treatment",
+      "event": "Histopathology, immunohistochemistry, and gene analysis confirmed follicular variant papillary thyroid carcinoma with mature fat.",
+      "src": {
+        "page": 3,
+        "quote": "We reconfirmed positive NRAS 61 mutation, negative BRAF and negative KRAS mutation. The final pathologic diagnosis was follicular variant papillary thyroid carcinoma with mature fat."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid",
+      "findings": "Ovoid lesion measuring approximately 2.9 x 2.1 x 1.3 cm with a smooth margin; generally hyperechoic, with the peripheral portion more hyperechoic than the central area; curtain-like hyperechoic posterior shadowing; no Doppler vascular signal.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography revealed an ovoid lesion with a smooth margin of approximately 2.9 x 2.1 x 1.3 cm in size. The nodule was generally hyperechoic, with the peripheral portion more hyperechoic than the central area. Posterior to the mass, curtain-like hyperechoic shadowing was observed... Doppler US did not show any vascular signals in the nodule."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right mid-to-upper thyroid",
+      "findings": "Well-defined, lobular, completely encapsulated thyroid mass with markedly low pre-contrast attenuation, fine reticular and thick septa-like structures, early-phase enhancement, and delayed-phase washout; no extrathyroidal extension or pathological lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Pre-contrast CT showed markedly low attenuation (mean CT number, -80 Hounsfield units [HU]), in a well-defined mass with fine reticular and thick septa-like structures in the parenchyma of the right mid-to-upper portion of the thyroid... The tumor was enhanced in the early phase (mean CT number, 16 HU) and was washed out in the delayed phase (mean CT number, -13 HU)... completely encapsulated in the thyroid parenchyma, with no evidence of extrathyroidal extension. No pathological lymph nodes were identified."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypia of undetermined significance or a follicular lesion of undetermined significance.",
+      "src": {
+        "page": 2,
+        "quote": "Cytologic evaluation revealed atypia of undetermined significance or a follicular lesion of"
+      }
+    },
+    {
+      "specimen": "Right thyroid lobectomy specimen",
+      "method": "Gross examination and microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Yellowish, homogeneous, well-demarcated nodular lesion measuring 2.5 x 2.2 x 1.5 cm in the upper-to-middle pole; 1.5 cm from the isthmic resection margin. Microscopically, a well-circumscribed, thin, fibrous, capsulated nodule with mature fat and atypical follicular cells showing nuclear enlargement, nuclear overlapping, chromatin clearing, and nuclear grooves without papillary structures.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The gross specimen was fixed with formalin solution. It showed a yellowish, homogeneous, and well-demarcated nodular lesion measuring 2.5 x 2.2 x 1.5 cm at the upper-to-mid pole. The mass was 1.5 cm away from the isthmic resection margin. Microscopic examination revealed a well-circumscribed, thin, fibrous, and capsulated nodule with mature fat. There were atypical follicular cells with nuclear enlargement, nuclear overlapping, chromatin clearing, and nuclear grooves without papillary structures in the nodule."
+      }
+    },
+    {
+      "specimen": "Tumor tissue",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Tumor cells with enlarged nuclei, chromatin clearing, and nuclear grooves were surrounded by mature adipose tissue.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "E. High-power magnification (x 1,400, hematoxylin and eosin staining) reveals tumor cells with enlarged nuclei, chromatin clearing, and nuclear grooves. Tumor cells are surrounded by mature adipose tissue."
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "On immunohistochemistry, the tumor cells stained positive for HBME-1 (DAKO, Glostrup, Denmark, 1:100)"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "On immunohistochemistry, the tumor cells stained positive for HBME-1 (DAKO, Glostrup, Denmark, 1:100) and galectin-3 (Novocastra, Newcastle Upon Tyne, UK, 1:2000)."
+      }
+    },
+    {
+      "test": "BRAF V600E and K601E mutation testing; NRAS codon 61 and KRAS codons 12, 13, and 61 mutation testing",
+      "examination_category": "Other",
+      "result": "Positive NRAS 61 mutation; negative BRAF mutation; negative KRAS mutation.",
+      "src": {
+        "page": 3,
+        "quote": "We reconfirmed positive NRAS 61 mutation, negative BRAF and negative KRAS mutation."
+      }
+    },
+    {
+      "test": "Serum anti-microsomal antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody... levels were within normal ranges."
+      }
+    },
+    {
+      "test": "Serum anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody... levels were within normal ranges."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody, thyroglobulin... levels were within normal ranges."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody, thyroglobulin, calcitonin... levels were within normal ranges."
+      }
+    },
+    {
+      "test": "T3",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody, thyroglobulin, calcitonin, T3, free T4, and thyroid-stimulating hormone levels were within normal ranges."
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody, thyroglobulin, calcitonin, T3, free T4, and thyroid-stimulating hormone levels were within normal ranges."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal ranges",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests revealed that serum anti-microsomal antibody, anti-thyroglobulin antibody, thyroglobulin, calcitonin, T3, free T4, and thyroid-stimulating hormone levels were within normal ranges."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy",
+      "dose_or_extent": "Right lobectomy",
+      "sessions": "1",
+      "rationale": "A malignant lesion could not be ruled out based on cytopathology and gene mutation analysis.",
+      "src": {
+        "page": 3,
+        "quote": "Considering the results from cytopathology and the gene mutation analysis, we could not rule out the possibility of a malignant lesion. Therefore, we performed a right lobectomy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

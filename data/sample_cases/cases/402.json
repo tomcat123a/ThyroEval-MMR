@@ -1,0 +1,520 @@
+{
+  "case_id": "402",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2008",
+    "country": "not reported",
+    "age": 31,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Several years before admission",
+      "phase": "unspecified",
+      "event": "A prior diagnosis of Hashimoto thyroiditis was made; the patient received no medication.",
+      "src": {
+        "page": 2,
+        "quote": "A prior diagnosis of Hashimoto thyroiditis (HT) was made several years ago for which the patient did not receive any medication."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "One and a half years before admission",
+      "phase": "pre-treatment",
+      "event": "The patient was diagnosed with differentiated thyroid cancer and underwent total thyroidectomy and regional neck dissection.",
+      "src": {
+        "page": 2,
+        "quote": "One and a half year ago the patient was diagnosed with differentiated thyroid cancer and treated with total thyroidectomy and regional neck dissection."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At thyroid surgery",
+      "phase": "intra-operative",
+      "event": "The thyroid tumor measured 3.5 cm, had a mainly follicular pattern of development, showed capsular and vascular invasion, and one of seven dissected regional lymph nodes was invaded by tumor cells.",
+      "src": {
+        "page": 2,
+        "quote": "On histology, the tumor was a 3.5 cm papillary cancer, showed a mainly follicular pattern of development, capsula and vascular invasion. One of the seven dissected regional nodes was also invaded by tumor cells."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "The patient received levothyroxine 225 µg daily for thyroid-stimulating hormone suppression and 100 mCi of iodine-131 after recombinant human TSH preparation for thyroid remnant ablation.",
+      "src": {
+        "page": 2,
+        "quote": "The patient received hormone suppression with 225 μg of levothyroxine daily with Thyroid Stimulating Hormone (TSH) values ranging from 0.01 – 1 mU/L and six months postoperatively, 100 mCi of 131I were administered to thyroid remnant ablation, after preparation with a two-dose regimen of recombinant human TSH."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "One year postoperatively",
+      "phase": "post-treatment",
+      "event": "Whole-body scanning with 5 mCi of radioiodine showed no residual or metastatic disease.",
+      "src": {
+        "page": 2,
+        "quote": "One year post-operatively, a whole body scan with 5 mCi radioiodine was negative for residual or metastatic disease"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Approximately one and a half years after thyroidectomy; about 2 months before admission",
+      "phase": "unspecified",
+      "event": "The patient developed myalgias of the shoulder and neck muscles with progressive proximal muscle weakness.",
+      "src": {
+        "page": 1,
+        "quote": "A 31-year-old woman was admitted to our hospital complaining of about 2-month duration myalgias of the shoulder and neck muscles and progressive difficulty combing her hair, climbing stairs, walking uphill and rising from a chair."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "At current admission",
+      "phase": "unspecified",
+      "event": "Laboratory testing, MRI, EMG, and muscle biopsy were performed during evaluation of the muscle weakness.",
+      "src": {
+        "page": 2,
+        "quote": "At the present admission, laboratory investigation showed... A Magnetic resonance imaging (MRI)... The Electromyography (EMG)... Finally, we performed an open biopsy of her left deltoid muscle"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After diagnostic evaluation",
+      "phase": "post-treatment",
+      "event": "Prednisone, azathioprine, calcium, and vitamin D supplementation were started.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was started on prednisone 0.5 mg/kg/d and azathioprine 2 mg/kg/d along with calcium and vitamin D supplementation."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After approximately 6 months of immunosuppressive therapy",
+      "phase": "post-treatment",
+      "event": "The patient improved slowly but steadily; prednisone was stopped after tapering, azathioprine was continued, muscle strength returned to almost normal, and muscle enzymes normalized.",
+      "src": {
+        "page": 2,
+        "quote": "She improved very slowly but steadily and after about 6 months of slow tapering the prednisone was stopped while continuing the same azathioprine dose. She had regained almost normal muscular strength, along with complete normalization of the muscle enzymes."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "unspecified",
+      "site": "Gluteal and posterior femoral muscles",
+      "findings": "Increased signal intensity on T1 sequencing, attributed to edema and/or inflammation.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Magnetic resonance imaging (MRI) of the gluteal and posterior femoral muscles revealed increased signal intensity on T1 sequencing, attributed to edema and/or inflammation. Along with MRI, electromyography and muscle biopsy findings were compatible with the diagnosis of polymyositis"
+      }
+    },
+    {
+      "modality": "Whole-body radioiodine scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "No evidence of residual or metastatic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a whole body scan with 5 mCi radioiodine was negative for residual or metastatic disease"
+      }
+    },
+    {
+      "modality": "Whole-body radioiodine scan",
+      "examination_category": "Other",
+      "phase": "current admission",
+      "site": "Whole body",
+      "findings": "No evidence of disease during evaluation for persistent or recurrent thyroid disease or a new underlying malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "With the aim of localizing persistent and/or recurring thyroid disease or a new underlying malignancy, the patient was evaluated with whole body radioiodine scan, neck ultrasound, chest X-ray, abdominal Computed tomography, transvaginal ultrasound and mammography, with no evidence of disease."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "No evidence of disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the patient was evaluated with whole body radioiodine scan, neck ultrasound, chest X-ray, abdominal Computed tomography, transvaginal ultrasound and mammography, with no evidence of disease."
+      }
+    },
+    {
+      "modality": "Chest X-ray",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Chest",
+      "findings": "No evidence of disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "chest X-ray... with no evidence of disease."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Abdomen",
+      "findings": "No evidence of disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "abdominal Computed tomography... with no evidence of disease."
+      }
+    },
+    {
+      "modality": "Transvaginal ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Pelvis",
+      "findings": "No evidence of disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "transvaginal ultrasound and mammography, with no evidence of disease."
+      }
+    },
+    {
+      "modality": "Mammography",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Breasts",
+      "findings": "No evidence of disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "transvaginal ultrasound and mammography, with no evidence of disease."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor and regional lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "A 3.5 cm papillary cancer with a mainly follicular pattern of development, capsular and vascular invasion, and tumor invasion of one of seven dissected regional lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On histology, the tumor was a 3.5 cm papillary cancer, showed a mainly follicular pattern of development, capsula and vascular invasion. One of the seven dissected regional nodes was also invaded by tumor cells."
+      }
+    },
+    {
+      "specimen": "Left deltoid muscle",
+      "method": "Open muscle biopsy",
+      "examination_category": "Pathology",
+      "findings": "Mild fiber atrophy and necrosis, degeneration and regeneration, with an inflammatory infiltrate composed mainly of CD4+ lymphocytes scattered between muscle fibers and within the fascicles. No evidence of vasculitis or other metabolic myopathy was detected, and dystrophin staining did not show dystrophic changes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "open biopsy of her left deltoid muscle... showed mild fiber atrophy and necrosis, degeneration and regeneration, as well as an inflammatory infiltrate composed mainly of CD4+ lymphocytes scattered in between the muscle fibers and within the fascicles. No evidence of vasculitis or other metabolic myopathy was detected and the dystrophin staining did not detect dystrophic changes."
+      }
+    },
+    {
+      "marker": "Immune deposits in skin or muscle",
+      "examination_category": "Pathology",
+      "result": "No immune deposits detected by immunofluorescence.",
+      "src": {
+        "page": 2,
+        "quote": "Assessment with immunofluorescence did not reveal any immune deposits at the skin or muscle."
+      }
+    },
+    {
+      "test": "Creatine kinase (CK)",
+      "examination_category": "Laboratory Testing",
+      "value": "40-fold elevation",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "laboratory investigation showed a 40-fold elevation of plasma creatine kinase (CK) level"
+      }
+    },
+    {
+      "test": "Aldolase",
+      "examination_category": "Laboratory Testing",
+      "value": "approximately 5-fold elevation",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "as well as about 5-fold elevation of aldolase"
+      }
+    },
+    {
+      "test": "Transaminases",
+      "examination_category": "Laboratory Testing",
+      "value": "3-fold elevation",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "and 3-fold transaminase and lactic dehydrogenase (LDH) levels"
+      }
+    },
+    {
+      "test": "Lactic dehydrogenase (LDH)",
+      "examination_category": "Laboratory Testing",
+      "value": "3-fold elevation",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "and 3-fold transaminase and lactic dehydrogenase (LDH) levels"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "7.8",
+      "unit": "mg/dl",
+      "interpretation": "Mild hypocalcaemia",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "A mild hypocalcaemia was found (7.8 mg/dl, normal 8.1–10.2)"
+      }
+    },
+    {
+      "test": "Serum phosphorus",
+      "examination_category": "Laboratory Testing",
+      "value": "4.5",
+      "unit": "mg/dl",
+      "interpretation": "High-normal",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Serum phosphorus was high-normal (4.5 mg/dl, normal 2.3–4.6)"
+      }
+    },
+    {
+      "test": "Serum creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": "0.9",
+      "unit": "mg/dl",
+      "interpretation": "Normal",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "serum creatinine was 0.9 mg/dl"
+      }
+    },
+    {
+      "test": "Serum magnesium",
+      "examination_category": "Laboratory Testing",
+      "value": "0.6",
+      "unit": "mmol/l",
+      "interpretation": "Low",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "serum magnesium was low: 0.6 mmol/l (normal 0.7–1.1)"
+      }
+    },
+    {
+      "test": "Serum parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "23",
+      "unit": "pg/ml",
+      "interpretation": "Normal",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Serum Parathyroid hormone was normal (23 pg/ml, normal 15–75)"
+      }
+    },
+    {
+      "test": "25(OH) vitamin D",
+      "examination_category": "Laboratory Testing",
+      "value": "30",
+      "unit": "nmol/l",
+      "interpretation": "Normal",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "and 25(OH) vitamin D was normal (30 nmol/l, normal 25–75)"
+      }
+    },
+    {
+      "test": "Antinuclear antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "1/80",
+      "unit": "titer",
+      "interpretation": "Low-titer positive",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Antinuclear antibodies were detected in low titer (1/80)"
+      }
+    },
+    {
+      "test": "Anti-Jo-1 antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The myositis-specific antibody anti-Jo-1 and the ENAs were negative."
+      }
+    },
+    {
+      "test": "Extractable nuclear antigens (ENAs)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The myositis-specific antibody anti-Jo-1 and the ENAs were negative."
+      }
+    },
+    {
+      "test": "Anti-acetylcholine receptor (anti-AChR) antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The anti-AChR antibodies were also negative."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.01",
+      "unit": "mU/L",
+      "interpretation": "Suppressed",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The TSH level was < 0.01 mU/L."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "ng/ml",
+      "interpretation": "Undetectable or below assay threshold",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her serum thyroglobulin was < 0.1 ng/ml (normal range 0.1 – 1)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and regional neck dissection for differentiated thyroid cancer.",
+      "dose_or_extent": "Total thyroidectomy and regional neck dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "the patient was diagnosed with differentiated thyroid cancer and treated with total thyroidectomy and regional neck dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 administered for thyroid remnant ablation after preparation with a two-dose regimen of recombinant human TSH.",
+      "dose_or_extent": "100 mCi of 131I",
+      "sessions": "not reported",
+      "rationale": "Thyroid remnant ablation",
+      "src": {
+        "page": 2,
+        "quote": "100 mCi of 131I were administered to thyroid remnant ablation, after preparation with a two-dose regimen of recombinant human TSH."
+      }
+    },
+    {
+      "type": "Hormone therapy",
+      "detail": "Levothyroxine thyroid-stimulating hormone suppression.",
+      "dose_or_extent": "225 μg daily",
+      "sessions": "daily",
+      "rationale": "Thyroid-stimulating hormone suppression",
+      "src": {
+        "page": 2,
+        "quote": "The patient received hormone suppression with 225 μg of levothyroxine daily"
+      }
+    },
+    {
+      "type": "Immunosuppressive therapy",
+      "detail": "Prednisone with azathioprine, calcium, and vitamin D supplementation for polymyositis.",
+      "dose_or_extent": "Prednisone 0.5 mg/kg/day; azathioprine 2 mg/kg/day",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was started on prednisone 0.5 mg/kg/d and azathioprine 2 mg/kg/d along with calcium and vitamin D supplementation."
+      }
+    },
+    {
+      "type": "Immunosuppressive therapy",
+      "detail": "Prednisone was slowly tapered and stopped after approximately 6 months; azathioprine was continued at the same dose.",
+      "dose_or_extent": "Prednisone stopped; same azathioprine dose continued",
+      "sessions": "approximately 6 months to prednisone discontinuation",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "after about 6 months of slow tapering the prednisone was stopped while continuing the same azathioprine dose."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Whole-body radioiodine scan",
+        "result": "Negative for residual or metastatic disease one year postoperatively.",
+        "src": {
+          "page": 2,
+          "quote": "One year post-operatively, a whole body scan with 5 mCi radioiodine was negative for residual or metastatic disease"
+        }
+      },
+      {
+        "assessment": "Evaluation for persistent or recurrent thyroid disease or new malignancy",
+        "result": "No evidence of disease on whole-body radioiodine scan, neck ultrasound, chest X-ray, abdominal CT, transvaginal ultrasound, and mammography.",
+        "src": {
+          "page": 2,
+          "quote": "with no evidence of disease."
+        }
+      },
+      {
+        "assessment": "Muscle strength",
+        "result": "Regained almost normal muscular strength after treatment.",
+        "src": {
+          "page": 2,
+          "quote": "She had regained almost normal muscular strength"
+        }
+      },
+      {
+        "assessment": "Muscle enzymes",
+        "result": "Complete normalization of the muscle enzymes.",
+        "src": {
+          "page": 2,
+          "quote": "along with complete normalization of the muscle enzymes."
+        }
+      }
+    ],
+    "follow_up_duration": "about 6 months of immunosuppressive therapy to prednisone discontinuation; longer duration not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

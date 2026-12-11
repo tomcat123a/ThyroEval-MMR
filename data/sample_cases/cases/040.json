@@ -1,0 +1,351 @@
+{
+  "case_id": "040",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "35 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Preoperative",
+      "phase": "pre-treatment",
+      "event": "The patient was diagnosed with medullary thyroid carcinoma and had preoperative right vocal cord palsy, a large right level 4/6 nodal mass and a solitary metastatic deposit in the L2 lumbar vertebra.",
+      "src": {
+        "page": 2,
+        "quote": "A thirty-five-year-old male patient underwent elective total thyroidectomy and bilateral level 2–7 neck dissection for a primary right medullary thyroid cancer with preoperative right vocal cord palsy, a large conglomerate nodal mass in right level 4/6 and a solitary metastatic deposit in the L2 lumbar vertebra."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial operation",
+      "phase": "intra-operative",
+      "event": "Elective total thyroidectomy and bilateral level 2–7 neck dissection were performed. The tumour invaded the trachea and adjacent structures; a decision was made to shave the tumour from the trachea and treat the residual disease with systemic treatment after the operation, although subsequent delivery is not reported.",
+      "src": {
+        "page": 2,
+        "quote": "A thirty-five-year-old male patient underwent elective total thyroidectomy and bilateral level 2–7 neck dissection... Extensive dissection was performed, and a decision was made to “shave” off the tumour from the trachea and treat the residual disease with systemic treatment."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During initial operation",
+      "phase": "intra-operative",
+      "event": "Loss of the left recurrent laryngeal nerve signal occurred during level 6 dissection.",
+      "src": {
+        "page": 2,
+        "quote": "During the dissection of level 6, the signal was lost on the left recurrent laryngeal nerve."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Immediately after initial operation",
+      "phase": "post-treatment",
+      "event": "The patient failed extubation because of bilateral vocal cord palsy and was re-intubated.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient failed extubation due to bilateral cord palsy and was re-intubated immediately in operating theatre."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative day 5",
+      "phase": "post-treatment",
+      "event": "The patient developed neck cellulitis, surgical emphysema and sepsis.",
+      "src": {
+        "page": 2,
+        "quote": "On the fifth postoperative day, he developed neck cellulitis, surgical emphysema and sepsis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative day 5",
+      "phase": "post-treatment",
+      "event": "Wound exploration identified an infective collection and a large cervical tracheal defect with the endotracheal tube exposed in the neck; drainage and debridement were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Wound exploration revealed an infective collection and a large defect in the cervical trachea with a slough wall with the endotracheal tube being exposed in the neck. Intra-operatively, there was bubbling and frank pus within the neck wound..."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Four days after wound exploration",
+      "phase": "post-treatment",
+      "event": "The wound was re-explored; a 180-degree low cervical tracheal defect was found, direct repair had failed, and a corrugated drain was inserted while the patient remained intubated.",
+      "src": {
+        "page": 3,
+        "quote": "...a 180-degree tracheal defect was identified at very low level in the neck. Tissues were very friable and unhealthy and attempts of direct repair failed. Decision was made to insert corrugated drains and keep patient intubated until a further plan is decided after MDT discussion."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Four days after wound re-exploration",
+      "phase": "intra-operative",
+      "event": "Laryngopharyngoesophagectomy with resection of damaged trachea and cervical oesophagus was performed, followed by anterior mediastinal tracheostomy using the viable distal third of the trachea and a pedicled right pectoralis major muscle flap.",
+      "src": {
+        "page": 3,
+        "quote": "Surgery was performed four days later. The pharyngo-laryngectomy along with resection of damaged trachea and cervical oesophagus was performed... The distal third of viable trachea was mobilized... A pedicled pectoralis major muscle flap was raised..."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "During salvage operation",
+      "phase": "intra-operative",
+      "event": "The tracheal stump was secured to the pectoralis muscle flap to create the mediastinal tracheostomy, and a free jejunal graft was used for cervical oesophageal reconstruction but failed because of poor circulation.",
+      "src": {
+        "page": 3,
+        "quote": "The muscle layer of the flap was interposed between the trachea and the innominate artery. The flap was dropped into the mediastinum... The cervical oesophagus was reconstructed using a free jejunal graft at the same sitting, but this failed due to poor circulation."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative period after salvage surgery",
+      "phase": "post-treatment",
+      "event": "The patient was transferred to intensive care, remained mechanically ventilated, received parenteral nutrition initially and then enteral nutrition through a jejunostomy tube, and was weaned from ventilatory support one week later.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was transferred back to intensive care mechanically ventilated... Total parenteral nutrition was started on the first postoperative day and changed to enteral nutrition through the jejunostomy tube. The patient was weaned off ventilatory support and transferred to the ward one week later."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "One month after salvage surgery",
+      "phase": "post-treatment",
+      "event": "Cervical oesophageal reconstruction was performed using an anterolateral fasciocutaneous free flap with vascular reconstruction.",
+      "src": {
+        "page": 4,
+        "quote": "The laryngo-oesophageal reconstruction was performed electively one month later, using an anterolateral fasciocutaneous free flap (ALT) with vascular reconstruction."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Second postoperative day after oesophageal reconstruction",
+      "phase": "post-treatment",
+      "event": "The patient was extubated and stepped down to the ward.",
+      "src": {
+        "page": 4,
+        "quote": "Patient was extubated, stepped down to the ward in the second post-operative day..."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Two weeks after oesophageal reconstruction",
+      "phase": "post-treatment",
+      "event": "The patient was discharged home.",
+      "src": {
+        "page": 4,
+        "quote": "...and discharged home two weeks later."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "Four weeks after hospital discharge",
+      "phase": "post-treatment",
+      "event": "Early postoperative appearance of the tracheostomy and neck wound was documented photographically.",
+      "src": {
+        "page": 4,
+        "quote": "Fig. 5 Early post-operative appearances four weeks post discharge from hospital: AP view (A), left lateral view (B)"
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "Three years postoperatively",
+      "phase": "post-treatment",
+      "event": "The patient had no sign of locoregional recurrence, had returned to work, phonated well using a Servox electrolarynx and managed a full diet.",
+      "src": {
+        "page": 4,
+        "quote": "At 3 years post operatively, the patient has shown no sign of locoregional recurrence. He has returned to work and phonates well using a Servox electrolarynx. He manages a full diet."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Pre-operative CT neck/thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck/thorax",
+      "findings": "Axial section of CT neck/thorax showing a mediastinal mass invading the posterior trachea; a level IV lymph node compressing the right internal jugular vein.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Axial section of CT neck/thorax; red arrow highlights invasion of mediastinal mass into posterior trachea (A). Level IV lymph node compressing the right internal jugular vein (B)"
+      }
+    },
+    {
+      "modality": "Post-operative CT scan",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Surgical bed, retrosternal space and superior mediastinum",
+      "findings": "On day 5, collections were present in the surgical bed, with fluid and gas locules in the retrosternal space and collection extending into the superior mediastinum.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2 Post-operative CT scan on day 5 (axial section) demonstrates collections in the surgical bed (red arrow) (A). Fluid and gas locules within the retrosternal space (red arrow – panel B). Collection extending into the superior mediastinum (B)"
+      }
+    },
+    {
+      "modality": "Post-operative CT scan after anterior mediastinal tracheostomy",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Mediastinum and tracheostomy",
+      "findings": "Axial and sagittal sections demonstrated the mediastinal tracheostomy through the circular opening in the pectoralis major flap, with the tracheostomy tube entering the distal trachea; an axial section below the level of the tracheostoma was also shown.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Post-operative CT scan post AMT; A and B demonstrate the mediastinal tracheostomy, through the circular opening in the Pectoralis Major flap (red arrow). Sagittal sections (C and D) demonstrating tracheostomy tube entering distal trachea through the flap. Axial section below level of the tracheostoma (panel E)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and bilateral level 2–7 neck dissection for right medullary thyroid cancer; the tumour was sharply dissected from the trachea and residual disease was shaved off the trachea.",
+      "dose_or_extent": "Total thyroidectomy; bilateral level 2–7 neck dissection",
+      "sessions": "1 operation",
+      "rationale": "The patient had a primary right medullary thyroid cancer with nodal disease and the tumour was invading the trachea and adjacent structures.",
+      "src": {
+        "page": 2,
+        "quote": "A thirty-five-year-old male patient underwent elective total thyroidectomy and bilateral level 2–7 neck dissection for a primary right medullary thyroid cancer... Extensive dissection was performed, and a decision was made to “shave” off the tumour from the trachea and treat the residual disease with systemic treatment."
+      }
+    },
+    {
+      "type": "Airway management",
+      "detail": "Postoperative intubation and re-intubation after failed extubation due to bilateral vocal cord palsy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient failed extubation due to bilateral vocal cord palsy.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient failed extubation due to bilateral cord palsy and was re-intubated immediately in operating theatre."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Wound exploration with drainage and debridement of the infective collection and tracheal defect.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient developed neck cellulitis, surgical emphysema and sepsis, with an infective collection and a large cervical tracheal defect.",
+      "src": {
+        "page": 2,
+        "quote": "Wound exploration revealed an infective collection and a large defect in the cervical trachea... drainage with debridement was performed."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Re-exploration of the wound and insertion of corrugated drains; the patient was kept intubated pending multidisciplinary team discussion.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Direct repair failed because the tissues were very friable and unhealthy.",
+      "src": {
+        "page": 3,
+        "quote": "Tissues were very friable and unhealthy and attempts of direct repair failed. Decision was made to insert corrugated drains and keep patient intubated until a further plan is decided after MDT discussion."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Laryngopharyngoesophagectomy with resection of damaged trachea and cervical oesophagus, bilateral excision of the manubrium with attached clavicles and first and second ribs to expose the middle mediastinum, anterior mediastinal tracheostomy using the viable distal trachea, and reconstruction with a pedicled right pectoralis major muscle flap. A free jejunal graft was attempted for cervical oesophageal reconstruction but failed because of poor circulation, followed by creation of a temporary cervical oesophagostomy.",
+      "dose_or_extent": "Resection of damaged trachea and cervical oesophagus; bilateral manubrium, attached clavicles, first and second ribs, distal third of trachea mobilized and transposed into the mediastinum; pedicled right pectoralis major flap; temporary cervical oesophagostomy",
+      "sessions": "1 operation",
+      "rationale": "The multidisciplinary team advised laryngo-pharyngo-oesophagectomy to secure the airway, followed by oesophageal substitution; extensive bony resection exposed the middle mediastinum for the anterior mediastinal tracheostomy, and the failed jejunal graft required temporary cervical oesophagostomy.",
+      "src": {
+        "page": 3,
+        "quote": "The manubrium with the attached clavicles, first and second ribs bilaterally were all excised to expose the middle mediastinum and viable distal third of the trachea. The cervical oesophagus was reconstructed using a free jejunal graft at the same sitting, but this failed due to poor circulation. A cervical oesophagostomy was performed..."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Cervical oesophageal reconstruction using a free jejunal graft, which failed because of poor circulation.",
+      "dose_or_extent": "Free jejunal graft",
+      "sessions": "1 attempt",
+      "rationale": "Oesophageal substitution was performed at the same sitting as the salvage operation.",
+      "src": {
+        "page": 3,
+        "quote": "The cervical oesophagus was reconstructed using a free jejunal graft at the same sitting, but this failed due to poor circulation."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Delayed laryngo-oesophageal reconstruction using an anterolateral fasciocutaneous free flap with vascular reconstruction.",
+      "dose_or_extent": "Anterolateral thigh free flap with vascular reconstruction",
+      "sessions": "1 operation",
+      "rationale": "The reconstruction was performed electively after recovery from the anterior mediastinal tracheostomy and failed jejunal anastomosis.",
+      "src": {
+        "page": 4,
+        "quote": "The laryngo-oesophageal reconstruction was performed electively one month later, using an anterolateral fasciocutaneous free flap (ALT) with vascular reconstruction."
+      }
+    },
+    {
+      "type": "Nutritional support",
+      "detail": "Parenteral nutrition followed by enteral nutrition through a jejunostomy tube.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient required nutritional support during postoperative recovery.",
+      "src": {
+        "page": 4,
+        "quote": "Total parenteral nutrition was started on the first postoperative day and changed to enteral nutrition through the jejunostomy tube."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "The multidisciplinary team planned stereotactic ablative radiotherapy for the solitary L2 spinal metastasis.",
+      "dose_or_extent": "SABR to the L2 spinal lesion",
+      "sessions": "Planned; delivery not reported",
+      "rationale": "The patient had a solitary metastatic deposit in the L2 lumbar vertebra.",
+      "src": {
+        "page": 2,
+        "quote": "...offer surgery to the neck with stereotactic ablative radiotherapy (SABR) to the spinal lesion."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Airway and postoperative recovery",
+        "result": "After the anterior mediastinal tracheostomy salvage surgery, the patient was weaned from ventilatory support and transferred to the ward one week later. After elective laryngo-oesophageal reconstruction one month later, he was extubated on the second postoperative day and discharged home two weeks later.",
+        "src": {
+          "page": 4,
+          "quote": "The patient was weaned off ventilatory support and transferred to the ward one week later... discharged home two weeks later."
+        }
+      },
+      {
+        "assessment": "Locoregional recurrence at 3 years",
+        "result": "No sign of locoregional recurrence.",
+        "src": {
+          "page": 4,
+          "quote": "At 3 years post operatively, the patient has shown no sign of locoregional recurrence."
+        }
+      },
+      {
+        "assessment": "Voice and oral intake at 3 years",
+        "result": "The patient had returned to work, phonated well using a Servox electrolarynx and managed a full diet.",
+        "src": {
+          "page": 4,
+          "quote": "He has returned to work and phonates well using a Servox electrolarynx. He manages a full diet."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "over two years of follow-up in the abstract; 3 years postoperatively in the case report",
+      "src": {
+        "page": 1,
+        "quote": "The patient was discharged and has had an excellent recovery with good quality of life over two years of follow up."
+      }
+    },
+    "adverse_events": {
+      "value": "Bilateral vocal cord palsy, tracheal necrosis and perforation, neck cellulitis, surgical emphysema, sepsis, infective collection, cervical tracheal defect, failed direct repair and failed free jejunal graft due to poor circulation.",
+      "src": {
+        "page": 2,
+        "quote": "On the fifth postoperative day, he developed neck cellulitis, surgical emphysema and sepsis."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "The patient was discharged home after two weeks."
+      }
+    }
+  }
+}

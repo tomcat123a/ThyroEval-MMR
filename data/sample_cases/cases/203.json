@@ -1,0 +1,665 @@
+{
+  "case_id": "203",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 63,
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "Presentation",
+        "src": {
+          "page": 2,
+          "quote": "A 63-year-old male presented to the First Hospital of Jilin University with a 2-month history of a cervical mass."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Presented with a 2-month history of a cervical mass.",
+        "src": {
+          "page": 2,
+          "quote": "A 63-year-old male presented to the First Hospital of Jilin University with a 2-month history of a cervical mass."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Initial evaluation",
+        "src": {
+          "page": 2,
+          "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels (56 μIU/mL) and decreased T3 (2.4 pmol/L) and T4 (10 pmol/L) levels."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Blood tests and computed tomography were performed; CT showed a thyroid mass.",
+        "src": {
+          "page": 2,
+          "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels (56 μIU/mL) and decreased T3 (2.4 pmol/L) and T4 (10 pmol/L) levels. Computed tomography imaging showed a mass"
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Preoperative imaging",
+        "src": {
+          "page": 2,
+          "quote": "Neck MRI showed that the epicenter of the left lobe mass was in the thyroid gland and that it did not originate from the surrounding thyroid cartilage"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Neck MRI evaluated the origin and extent of the left thyroid lobe mass.",
+        "src": {
+          "page": 2,
+          "quote": "Neck MRI showed that the epicenter of the left lobe mass was in the thyroid gland and that it did not originate from the surrounding thyroid cartilage"
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Surgery",
+        "src": {
+          "page": 1,
+          "quote": "The patient underwent total thyroidectomy and cervical lymph node resection."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Underwent total thyroidectomy and cervical lymph node resection.",
+        "src": {
+          "page": 1,
+          "quote": "The patient underwent total thyroidectomy and cervical lymph node resection."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "Postoperative treatment",
+        "src": {
+          "page": 4,
+          "quote": "The patient received postoperative radiotherapy"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Received postoperative radiotherapy.",
+        "src": {
+          "page": 4,
+          "quote": "The patient received postoperative radiotherapy"
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "8-month follow-up",
+        "src": {
+          "page": 6,
+          "quote": "free of local and regional recurrence or distant metastases at the 8-month follow-up evaluation"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Was free of local and regional recurrence or distant metastases at the 8-month follow-up evaluation.",
+        "src": {
+          "page": 6,
+          "quote": "free of local and regional recurrence or distant metastases at the 8-month follow-up evaluation"
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Computed tomography",
+        "src": {
+          "page": 2,
+          "quote": "Computed tomography imaging showed a mass, approximately 4.5 × 4.0 × 4.5 cm in size, with calcification in the left thyroid lobe and two smooth and homogeneous nodules in the right thyroid lobe."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Thyroid and neck",
+        "src": {
+          "page": 2,
+          "quote": "Computed tomography imaging showed a mass, approximately 4.5 × 4.0 × 4.5 cm in size, with calcification in the left thyroid lobe and two smooth and homogeneous nodules in the right thyroid lobe."
+        }
+      },
+      "findings": {
+        "value": "A mass approximately 4.5 × 4.0 × 4.5 cm with calcification occupied the left thyroid lobe; two smooth and homogeneous nodules were present in the right thyroid lobe. The trachea was compressed and deflected toward the left side.",
+        "src": {
+          "page": 2,
+          "quote": "Computed tomography imaging showed a mass, approximately 4.5 × 4.0 × 4.5 cm in size, with calcification in the left thyroid lobe and two smooth and homogeneous nodules in the right thyroid lobe. The trachea was compressed and deflected toward the left side"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1a. Computed tomography image showing a mass, 4.5 × 4.0 × 4.5 cm in size, with calcification in the left thyroid lobe and two smooth and homogeneous nodules in the right thyroid lobe. The trachea is compressed and deflected toward the right side."
+      }
+    },
+    {
+      "modality": {
+        "value": "Neck MRI",
+        "src": {
+          "page": 2,
+          "quote": "Neck MRI showed that the epicenter of the left lobe mass was in the thyroid gland and that it did not originate from the surrounding thyroid cartilage"
+        }
+      },
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Left thyroid lobe and surrounding thyroid cartilage",
+        "src": {
+          "page": 2,
+          "quote": "Neck MRI showed that the epicenter of the left lobe mass was in the thyroid gland and that it did not originate from the surrounding thyroid cartilage"
+        }
+      },
+      "findings": {
+        "value": "The epicenter of the left lobe mass was in the thyroid gland; it did not originate from the surrounding thyroid cartilage.",
+        "src": {
+          "page": 2,
+          "quote": "Neck MRI showed that the epicenter of the left lobe mass was in the thyroid gland and that it did not originate from the surrounding thyroid cartilage"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1b. Neck MRI showed that the epicenter of the left lobe mass was in the thyroid gland and it did not originate from the surrounding thyroid cartilage."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Resected left thyroid lobe tumor",
+        "src": {
+          "page": 2,
+          "quote": "Histopathologically, the majority of the tumor in the left thyroid lobe comprised low-grade hyaline-type cartilage"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining",
+        "src": {
+          "page": 3,
+          "quote": "We carefully examined all hematoxylin and eosin-stained sections"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "The majority of the tumor comprised low-grade hyaline-type cartilage, with some spindle cells around the cartilage. In some areas, the tumor infiltrated the remaining thyroid tissue. High-grade spindle cell sarcoma was present in some areas, with extensive pleomorphism, atypia, and a high mitotic rate. Abundant cartilage matrix production and irregularly shaped lobules of cartilage separated by fibrous bands were observed; chondrocytes were mildly to moderately atypical with enlarged, hyperchromatic nucleoli. No definite necrosis was observed.",
+        "src": {
+          "page": 4,
+          "quote": "In other areas, there was abundant cartilage matrix production and irregularly shaped lobules of cartilage, sometimes separated by fibrous bands, were present. The chondrocytes were mildly/moderately atypical with enlarged, hyperchromatic nucleoli."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2a. Pathological section (hematoxylin and eosin [HE] staining, × 100) showing an area with features of low-grade chondrosarcoma. b. The tumor in the left thyroid lobe infiltrating the remaining thyroid tissue (HE, × 40). c. A high-grade spindle cell sarcoma can be seen in some areas (HE, × 200). d. The spindle cells exhibit extensive pleomorphism, atypia, and a high mitotic rate (HE, × 400)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Resected gray-white nodule in the right thyroid lobe",
+        "src": {
+          "page": 3,
+          "quote": "One of the two nodules in the right thyroid lobe had a gray-white appearance, and it comprised a prominently collagenous stroma with some bland spindle cells infiltrating the surrounding thyroid tissue"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining",
+        "src": {
+          "page": 3,
+          "quote": "Fig. 2e. The gray-white nodule in the right thyroid lobe has a prominently collagenous stroma and some bland spindle cells infiltrating the surrounding thyroid tissue"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "A clear boundary was present; some bland spindle cells were observed in a prominently collagenous stroma and infiltrated the surrounding thyroid tissue.",
+        "src": {
+          "page": 3,
+          "quote": "One of the two nodules in the right thyroid lobe had a gray-white appearance, and it comprised a prominently collagenous stroma with some bland spindle cells infiltrating the surrounding thyroid tissue"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2e. The gray-white nodule in the right thyroid lobe has a prominently collagenous stroma and some bland spindle cells infiltrating the surrounding thyroid tissue (HE, × 100)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Resected brown nodule in the right thyroid lobe",
+        "src": {
+          "page": 3,
+          "quote": "The other nodule had a brown appearance; it was completely enclosed within a thin, fibrous capsule and exhibited normofollicular and microfollicular architecture"
+        }
+      },
+      "method": {
+        "value": "Hematoxylin and eosin staining",
+        "src": {
+          "page": 3,
+          "quote": "Fig. 2f. The brown nodule in the right thyroid lobe is a follicular adenoma"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "The nodule was completely enclosed within a thin fibrous capsule and exhibited normofollicular and microfollicular architecture; it was identified as a follicular adenoma.",
+        "src": {
+          "page": 3,
+          "quote": "The other nodule had a brown appearance; it was completely enclosed within a thin, fibrous capsule and exhibited normofollicular and microfollicular architecture"
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2f. The brown nodule in the right thyroid lobe is a follicular adenoma (HE, × 40)."
+      }
+    },
+    {
+      "marker": {
+        "value": "Vimentin",
+        "src": {
+          "page": 4,
+          "quote": "Vimentin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in 90% of spindle cells of the left thyroid tumor, positive in 90% of the low-grade hyaline-type cartilage, and positive in 90% of spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "Vimentin + 90% ... + 90% ... + 90%"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Cytokeratin",
+        "src": {
+          "page": 4,
+          "quote": "Cytokeratin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor, the low-grade hyaline-type cartilage, and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "Cytokeratin – ... – ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "EMA",
+        "src": {
+          "page": 4,
+          "quote": "EMA"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor, the low-grade hyaline-type cartilage, and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "EMA – ... – ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Ki-67",
+        "src": {
+          "page": 4,
+          "quote": "Ki-67"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in 50% of spindle cells of the left thyroid tumor and positive in 20% of spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "Ki-67 + 50% ... / ... + 20%"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Calcitonin",
+        "src": {
+          "page": 4,
+          "quote": "Calcitonin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "Calcitonin – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroglobulin",
+        "src": {
+          "page": 4,
+          "quote": "Thyroglobulin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "Thyroglobulin – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Desmin",
+        "src": {
+          "page": 4,
+          "quote": "Desmin"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "Desmin – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "SMA",
+        "src": {
+          "page": 4,
+          "quote": "SMA"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "SMA – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "CD34",
+        "src": {
+          "page": 4,
+          "quote": "CD34"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "CD34 – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "S100",
+        "src": {
+          "page": 4,
+          "quote": "S100"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "S100 – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "PAX8",
+        "src": {
+          "page": 4,
+          "quote": "PAX8"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells of the left thyroid tumor and the spindle cells of the gray-white nodule in the right thyroid tumor.",
+        "src": {
+          "page": 4,
+          "quote": "PAX8 – ... / ... –"
+        }
+      }
+    },
+    {
+      "marker": {
+        "value": "Thyroid transcription factor-1 (TTF-1)",
+        "src": {
+          "page": 1,
+          "quote": "thyroid transcription factor-1"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in the spindle cells.",
+        "src": {
+          "page": 1,
+          "quote": "Immunohistochemically, these spindle cells were positive for vimentin and negative for cytokeratin, paired box-8, epithelial membrane antigen, calcitonin, thyroglobulin, and thyroid transcription factor-1."
+        }
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroid stimulating hormone",
+        "src": {
+          "page": 2,
+          "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels (56 μIU/mL)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 56,
+      "unit": {
+        "value": "μIU/mL",
+        "src": {
+          "page": 2,
+          "quote": "thyroid stimulating hormone levels (56 μIU/mL)"
+        }
+      },
+      "interpretation": {
+        "value": "Slightly increased",
+        "src": {
+          "page": 2,
+          "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels (56 μIU/mL)"
+      }
+    },
+    {
+      "test": {
+        "value": "T3",
+        "src": {
+          "page": 2,
+          "quote": "decreased T3 (2.4 pmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 2.4,
+      "unit": {
+        "value": "pmol/L",
+        "src": {
+          "page": 2,
+          "quote": "T3 (2.4 pmol/L)"
+        }
+      },
+      "interpretation": {
+        "value": "Decreased",
+        "src": {
+          "page": 2,
+          "quote": "decreased T3"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels (56 μIU/mL) and decreased T3 (2.4 pmol/L) and T4 (10 pmol/L) levels."
+      }
+    },
+    {
+      "test": {
+        "value": "T4",
+        "src": {
+          "page": 2,
+          "quote": "decreased T4 (10 pmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 10,
+      "unit": {
+        "value": "pmol/L",
+        "src": {
+          "page": 2,
+          "quote": "T4 (10 pmol/L)"
+        }
+      },
+      "interpretation": {
+        "value": "Decreased",
+        "src": {
+          "page": 2,
+          "quote": "decreased T4"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed slightly increased thyroid stimulating hormone levels (56 μIU/mL) and decreased T3 (2.4 pmol/L) and T4 (10 pmol/L) levels."
+      }
+    },
+    {
+      "test": {
+        "value": "Antithyroglobulin antibody",
+        "src": {
+          "page": 2,
+          "quote": "His antithyroglobulin antibody levels were within the normal range."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": {
+        "value": "Within the normal range",
+        "src": {
+          "page": 2,
+          "quote": "His antithyroglobulin antibody levels were within the normal range."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "His antithyroglobulin antibody levels were within the normal range."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 1,
+          "quote": "The patient underwent total thyroidectomy and cervical lymph node resection."
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy and cervical lymph node resection",
+        "src": {
+          "page": 1,
+          "quote": "The patient underwent total thyroidectomy and cervical lymph node resection."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent total thyroidectomy and cervical lymph node resection."
+      }
+    },
+    {
+      "type": {
+        "value": "Radiotherapy",
+        "src": {
+          "page": 4,
+          "quote": "The patient received postoperative radiotherapy"
+        }
+      },
+      "detail": {
+        "value": "Postoperative radiotherapy",
+        "src": {
+          "page": 4,
+          "quote": "The patient received postoperative radiotherapy"
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "The patient received postoperative radiotherapy"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "8-month follow-up evaluation",
+          "src": {
+            "page": 6,
+            "quote": "at the 8-month follow-up evaluation"
+          }
+        },
+        "result": {
+          "value": "Free of local and regional recurrence or distant metastases",
+          "src": {
+            "page": 6,
+            "quote": "free of local and regional recurrence or distant metastases at the 8-month follow-up evaluation"
+          }
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "8 months",
+      "src": {
+        "page": 6,
+        "quote": "at the 8-month follow-up evaluation"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

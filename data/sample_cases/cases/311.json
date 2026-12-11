@@ -1,0 +1,240 @@
+{
+  "case_id": "311",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2016",
+    "country": "not reported",
+    "age": "73 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The patient was referred from endocrinology with medullary thyroid cancer and cervical metastases and had a 3 cm palpable firm right thyroid mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 73-year-old woman referred to our service from the endocrinology department suffering from medullary thyroid cancer with cervical metastases. The patient presented a 3 cm palpable, firm mass on the right lobe of the thyroid gland."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound and CT demonstrated right cervical lymph nodes and a right paratracheal mass; thyroid function tests were normal and fine-needle aspiration biopsy was consistent with medullary carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography (U/S) and computerized tomography (CT) revealed palpable lymph nodes in the right cervical area at level III and a right paratracheal mass displacing but without invading the carotid artery, the esophagus, and the trachea. Thyroid function tests gave normal results. Fine-needle aspiration biopsy (FNA) of the nodule was consistent with the diagnosis of medullary carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Operation",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy, modified neck dissection type III on the right, and elective dissection of levels II, III, and IV on the left were performed.",
+      "src": {
+        "page": 1,
+        "quote": "A total thyroidectomy was performed along with a modified neck dissection type III at the right side and an elective dissection at levels II, III, and IV at the left side of the neck."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intraoperative period",
+      "phase": "intra-operative",
+      "event": "The patient developed bradycardia secondary to carotid manipulation and was managed with atropine.",
+      "src": {
+        "page": 1,
+        "quote": "Intraoperatively, the patient suffered from bradycardia secondary to carotid manipulation and managed with atropine administration."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "First postoperative day",
+      "phase": "post-treatment",
+      "event": "Right blepharoptosis and miosis developed, typical of Horner’s syndrome; right vocal cord palsy was also detected.",
+      "src": {
+        "page": 2,
+        "quote": "In the first postoperative day, the patient presented right blepharoptosis (Müller muscle) and miosis (stimuli were slower in the affected pupil) typical of Horner’s syndrome... after laryngeal endoscopy, a palsy of the right vocal cord to the paramedian position was detected"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Seven days after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was discharged from the hospital.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was discharged from the hospital seven days later."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Four weeks after operation",
+      "phase": "post-treatment",
+      "event": "Ptosis and miosis disappeared.",
+      "src": {
+        "page": 2,
+        "quote": "Ptosis and miosis disappeared after four weeks"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Two months after operation",
+      "phase": "post-treatment",
+      "event": "Stroboscopic examination of the larynx showed restoration of laryngeal mobility.",
+      "src": {
+        "page": 2,
+        "quote": "Stroboscopic examination of the larynx two months after operation revealed restoration of the laryngeal mobility."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography (U/S)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right cervical region and thyroid",
+      "findings": "Palpable lymph nodes in the right cervical area at level III and a right paratracheal mass.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography (U/S) and computerized tomography (CT) revealed palpable lymph nodes in the right cervical area at level III and a right paratracheal mass"
+      }
+    },
+    {
+      "modality": "Computerized tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right cervical region and paratracheal area",
+      "findings": "A right paratracheal mass displaced but did not invade the carotid artery, esophagus, or trachea.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "a right paratracheal mass displacing but without invading the carotid artery, the esophagus, and the trachea"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration biopsy was consistent with medullary carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "Fine-needle aspiration biopsy (FNA) of the nodule was consistent with the diagnosis of medullary carcinoma."
+      }
+    },
+    {
+      "specimen": "Thyroid gland",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 4.3 cm well-circumscribed, tan-white, indurated lesion with a gritty consistency was identified. Histology revealed medullary carcinoma with nests or chords of cells penetrating dense pink stroma and a lobular or trabecular growth pattern. Calcification areas were also noted. Tumor cells were round and relatively uniform with punctuate chromatin.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathological examination of the thyroid gland revealed a 4.3 cm well circumscribed, tan-white, indurated lesion with a gritty consistency... Microscopy revealed the histological features of medullary carcinoma, such as nests or chords of cells penetrating dense pink stroma with a lobular or trabecular growth pattern... On higher power examination, the neoplastic cells were round, relatively uniform with a punctuate chromatin"
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Nests or chords of cells penetrated dense pink stroma; tumor cells were round and relatively uniform with punctuate chromatin.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1: Medullary carcinoma (H + E): nests or chords of cells penetrating dense pink stroma ((a) ×200). Tumor cells were round, relatively uniform with a punctuate chromatin ((b) ×400)."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive in tumor cells.",
+      "src": {
+        "page": 2,
+        "quote": "On immunohistochemistry tumor cells were positive for calcitonin (Figure 2(a))."
+      }
+    },
+    {
+      "marker": "CEA",
+      "examination_category": "Pathology",
+      "result": "Positive in tumor cells.",
+      "src": {
+        "page": 2,
+        "quote": "On immunohistochemistry tumor cells were positive for calcitonin (Figure 2(a)) and CEA (Figure 2(b))."
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal thyroid function tests.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid function tests gave normal results."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with modified neck dissection type III on the right and elective dissection of levels II, III, and IV on the left.",
+      "dose_or_extent": "Total thyroidectomy; right modified neck dissection type III; left elective neck dissection at levels II-IV.",
+      "sessions": "1 operation",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "A total thyroidectomy was performed along with a modified neck dissection type III at the right side and an elective dissection at levels II, III, and IV at the left side of the neck."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Atropine administration for intraoperative bradycardia secondary to carotid manipulation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of intraoperative bradycardia.",
+      "src": {
+        "page": 1,
+        "quote": "Intraoperatively, the patient suffered from bradycardia secondary to carotid manipulation and managed with atropine administration."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Horner’s syndrome symptoms",
+        "result": "Right ptosis and miosis disappeared after four weeks.",
+        "src": {
+          "page": 2,
+          "quote": "Ptosis and miosis disappeared after four weeks"
+        }
+      },
+      {
+        "assessment": "Laryngeal mobility",
+        "result": "Stroboscopic examination two months after operation revealed restoration of laryngeal mobility.",
+        "src": {
+          "page": 2,
+          "quote": "Stroboscopic examination of the larynx two months after operation revealed restoration of the laryngeal mobility."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "2 months after operation",
+      "src": {
+        "page": 2,
+        "quote": "Stroboscopic examination of the larynx two months after operation revealed restoration of the laryngeal mobility."
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative right Horner’s syndrome with blepharoptosis and miosis, right vocal cord palsy, and intraoperative bradycardia secondary to carotid manipulation.",
+      "src": {
+        "page": 1,
+        "quote": "Intraoperatively, the patient suffered from bradycardia secondary to carotid manipulation"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

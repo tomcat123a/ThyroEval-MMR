@@ -1,0 +1,321 @@
+{
+  "case_id": "355",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2013",
+    "country": "not reported",
+    "age": "17 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 9",
+      "phase": "pre-treatment",
+      "event": "Subtotal thyroidectomy performed for dyshormonogenetic goiter.",
+      "src": {
+        "page": 1,
+        "quote": "The case had undergone a subtotal thyroidectomy for dyshormonogenetic goiter at the age of 9"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Eight years later",
+      "phase": "unspecified",
+      "event": "Presented at age 17 with cough, sputum, fatigue, and chest pain and was admitted to the department of chest diseases.",
+      "src": {
+        "page": 1,
+        "quote": "The 17-year-old nonsmoking female patient was admitted to the department of chest diseases with cough, sputum, fatigue, and chest pain."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During current workup",
+      "phase": "unspecified",
+      "event": "Chest radiography showed bilateral nodular opacity; thorax CT showed multiple nodule formations scattered along both lungs; neck USG showed multiple thyroid nodules and left cervical-chain lymphadenopathies.",
+      "src": {
+        "page": 2,
+        "quote": "In the chest radiograph, a bilateral nodular opacity was detected (Figure 1). Thorax CT revealed multiple nodule formations that were atypically scattered along bilateral lungs (Figure 2). The neck USG displayed multiple hypoechoic and isoechoic nodules that have the greatest size of >13 × 12 mm in the thyroid gland. There were also multiple lymphadenopathies in the left cervical chain which has the greatest diameter of 13 × 11 mm."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During current workup",
+      "phase": "unspecified",
+      "event": "Diagnostic bronchoscopy was attempted but was not tolerated; the patient developed a left pneumothorax and received tube thoracostomy.",
+      "src": {
+        "page": 2,
+        "quote": "A diagnostic bronchoscopy was tried, but the patient could not tolerate it. The case underwent CT guided trucut biopsy on the left lung. The patient had respiratory insufficiency during followup due to pneumothorax on the left hemithorax. Therefore, she received a tube thoracostomy for pneumothorax treatment."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During current workup",
+      "phase": "post-treatment",
+      "event": "CT-guided left-lung trucut biopsy was consistent with thyroid papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The result of biopsy was consistent with thyroid papillary carcinoma (Figures 3 and 4)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After biopsy diagnosis",
+      "phase": "unspecified",
+      "event": "Referred to the Endocrinology and General Surgery Outpatient Clinic; completion thyroidectomy, neck lymph-node dissection, and radioactive iodine treatment were planned.",
+      "src": {
+        "page": 2,
+        "quote": "Then, she was referred to the Endocrinology and General Surgery Outpatient Clinic. Completion thyroidectomy, neck lymph node dissection, and radioactive iodine treatment were planned to the patient."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest radiograph",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Chest and lungs",
+      "findings": "Widespread nodular opacities in all zones, intensified in the lower zones.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: In the chest radiography, widespread nodular opacities are seen in all the zones, which are intensified in the lower zones."
+      }
+    },
+    {
+      "modality": "Thorax CT",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Both lungs",
+      "findings": "Multiple atypically located nodule formations in bilateral lungs.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 2: In thoracic CT, multiple atypically located nodule formations are seen in bilateral lungs."
+      }
+    },
+    {
+      "modality": "Neck USG",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Thyroid gland and left cervical chain",
+      "findings": "Multiple hypoechoic and isoechoic thyroid nodules, largest 13 × 12 mm, and multiple left cervical-chain lymphadenopathies, largest 13 × 11 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The neck USG displayed multiple hypoechoic and isoechoic nodules that have the greatest size of 13 × 12 mm in the thyroid gland. There were also multiple lymphadenopathies in the left cervical chain which has the greatest diameter of 13 × 11 mm."
+      }
+    },
+    {
+      "specimen": "Prior thyroidectomy surgical material",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Dyshormonogenetic goiter with irregular nodular structures separated by fibrous bands; colloid-containing follicles and papillary structures with nuclear hyperchromasia of the follicular epithelium; secondary follicles in the papillary structures; atherosclerotic changes in the thyroidal arteries; and hyperplastic thyroid tissue in one area. The nuclei did not have the features of papillary carcinoma in the papillary areas.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The histopathologic examination of surgical material had revealed dyshormonogenetic goiter. Histopathologic examination revealed irregular nodular structures separated by fibrous bands; colloid containing follicles and papillary structures had nuclear hyperchromasia with the follicular epithelium, secondary follicles in the papillary structures, atherosclerotic changes in the thyroidal arteries, and hyperplastic thyroid tissue in one area. The nuclei were not in the feature of papillary carcinoma in the papillary areas."
+      }
+    },
+    {
+      "specimen": "CT-guided trucut biopsy from the left lung",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Consistent with thyroid papillary carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The result of biopsy was consistent with thyroid papillary carcinoma (Figures 3 and 4)."
+      }
+    },
+    {
+      "specimen": "Lung metastasis",
+      "method": "Histology, H&E ×100",
+      "examination_category": "Pathology",
+      "findings": "A focus of thyroid papillary carcinoma penetrating into an alveolar lumen near the arteriole; follicles and papillary structures with colloid in their lumens and psammoma bodies.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: A focus of thyroid papillary carcinoma is seen while penetrating into an alveolar lumen near the arteriole. In the focus of the metastasis, the follicles and papillary structures presenting with colloid in their lumens are displayed along with the psammoma body (H&E ×100)."
+      }
+    },
+    {
+      "specimen": "Lung metastasis",
+      "method": "Histology, H&E ×200",
+      "examination_category": "Pathology",
+      "findings": "Follicular and papillary structures, psammoma body, and intranuclear inclusions.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 4: In a closer look, follicular and papillary structures, psammoma body, and intranuclear inclusions become visible as well (H&E ×200)."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "12.5",
+      "unit": "g/dL",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory parameters were as follows: Hb: 12.5 g/dL"
+      }
+    },
+    {
+      "test": "Hematocrit",
+      "examination_category": "Laboratory Testing",
+      "value": "39.0",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 1,
+        "quote": "Htc: 39.0%"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "10900",
+      "unit": "/µL",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 1,
+        "quote": "WBC: 10900/µL"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": "303000",
+      "unit": "/µL",
+      "interpretation": "not reported",
+      "phase": "unspecified",
+      "src": {
+        "page": 1,
+        "quote": "PLT: 303000/µL"
+      }
+    },
+    {
+      "test": "Free T3",
+      "examination_category": "Laboratory Testing",
+      "value": "4.18",
+      "unit": "2.5–3.9 pg/mL",
+      "interpretation": "Above the reported reference range",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "(2.5–3.9) pg/mL, free T4: 0.76 (0.61–1.12) ng/dL, and TSH: 3.69 (0.34–5.60) uIU/mL."
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.76",
+      "unit": "0.61–1.12 ng/dL",
+      "interpretation": "Within the reported reference range",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "free T4: 0.76 (0.61–1.12) ng/dL"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "3.69",
+      "unit": "0.34–5.60 uIU/mL",
+      "interpretation": "Within the reported reference range",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "TSH: 3.69 (0.34–5.60) uIU/mL"
+      }
+    },
+    {
+      "test": "Other biochemical parameters and tumor markers",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Reported as normal",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The other biochemical parameters and tumor markers were also normal."
+      }
+    },
+    {
+      "test": "Tuberculous bacilli in sputum",
+      "examination_category": "Laboratory Testing",
+      "value": "not seen",
+      "unit": "not reported",
+      "interpretation": "Negative finding",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Tuberculosis bacilli were not seen in sputum examination."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Subtotal thyroidectomy for dyshormonogenetic goiter",
+      "dose_or_extent": "Subtotal thyroidectomy",
+      "sessions": "1",
+      "rationale": "For dyshormonogenetic goiter",
+      "src": {
+        "page": 1,
+        "quote": "The case had undergone a subtotal thyroidectomy for dyshormonogenetic goiter at the age of 9"
+      }
+    },
+    {
+      "type": "Tube thoracostomy",
+      "detail": "Treatment of left pneumothorax after CT-guided lung biopsy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "For pneumothorax treatment",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, she received a tube thoracostomy for pneumothorax treatment."
+      }
+    },
+    {
+      "type": "Planned surgery",
+      "detail": "Completion thyroidectomy and neck lymph-node dissection",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Completion thyroidectomy, neck lymph node dissection, and radioactive iodine treatment were planned to the patient."
+      }
+    },
+    {
+      "type": "Planned radioactive iodine treatment",
+      "detail": "Radioactive iodine treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Completion thyroidectomy, neck lymph node dissection, and radioactive iodine treatment were planned to the patient."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Left pneumothorax with respiratory insufficiency after CT-guided lung biopsy",
+      "src": {
+        "page": 2,
+        "quote": "The patient had respiratory insufficiency during followup due to pneumothorax on the left hemithorax."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

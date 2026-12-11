@@ -1,0 +1,215 @@
+{
+  "case_id": "394",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2009",
+    "country": "Japanese",
+    "age": "75 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "The patient was admitted because of a thyroid mass; imaging revealed four thyroid nodules.",
+      "src": {
+        "page": 2,
+        "quote": "A 75-year-old Japanese woman was admitted to our hospital because of thyroid mass. Imaging modalities revealed four clear cut nodules in the thyroid"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial treatment",
+      "phase": "intra-operative",
+      "event": "Tumorectomies of all four thyroid nodules were performed under the clinical diagnosis of benign thyroid nodules.",
+      "src": {
+        "page": 2,
+        "quote": "Tumorectomies of the four nodules were performed under the clinical diagnosis of benign thyroid nodules."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial postoperative assessment",
+      "phase": "post-treatment",
+      "event": "The largest thyroid nodule was diagnosed as follicular thyroid adenoma, and the remaining three were diagnosed as adenomatous nodules (goiters).",
+      "src": {
+        "page": 2,
+        "quote": "Thus, the largest tumor was diagnosed as follicular adenoma. The remaining three small nodules were typical adenomatous nodules (goiters). Therefore, the diagnosis was adenomatous nodules (goiters)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Six years later",
+      "phase": "pre-treatment",
+      "event": "The patient complained of headache; CT and MRI revealed a brain tumor in the frontal lobe near the skull.",
+      "src": {
+        "page": 2,
+        "quote": "However, the patient complained of headache six years later. Imaging (CT and MRI) revealed a brain tumor in the frontal lobe near the skull."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Six years after initial thyroid surgery",
+      "phase": "intra-operative",
+      "event": "A tumorectomy of the brain tumor was performed under the clinical diagnosis of a primary brain tumor.",
+      "src": {
+        "page": 2,
+        "quote": "A tumorectomy was performed under the clinical diagnosis of primary brain tumor."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After brain tumor resection",
+      "phase": "post-treatment",
+      "event": "The brain tumor was diagnosed as metastatic follicular thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A diagnosis of metastatic follicular thyroid carcinoma was made."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Imaging modalities",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Four distinct thyroid nodules were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Imaging modalities revealed four distinct nodules in the thyroid"
+      }
+    },
+    {
+      "modality": "CT and MRI",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "A brain tumor was identified in the frontal lobe near the skull.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Imaging (CT and MRI) revealed a brain tumor in the frontal lobe near the skull."
+      }
+    },
+    {
+      "specimen": "Largest thyroid nodule",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A completely encapsulated follicular adenoma composed only of normofollicles and microfollicles surrounded by a fibrous capsule. No capsular invasion or vascular permeation by tumor cells was recognized. The parenchyma lacked nuclear atypia, mitotic figures, degenerative changes, papillary structures, nuclear inclusions, nuclear ground-glass features, and nuclear grooves.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopically, the largest tumor was a completely encapsulated follicular adenoma. The tumor consisted of only normofollicles and microfollicles surrounded by a fibrous capsule (Figure 1). Neither capsular invasion nor vascular permeation by tumor cells was recognized. The parenchyma lacked nuclear atypia, mitotic figures, degenerative changes, papillary structures, nuclear inclusions, nuclear ground-glass features, and nuclear grooves."
+      }
+    },
+    {
+      "specimen": "Four thyroid nodules",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "The submitted materials were four thyroid nodules. One was a completely encapsulated tumor measuring 35 mm in diameter. The other three were non-encapsulated nodules measuring 10 mm, 8 mm, and 7 mm in diameter.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Grossly, the submitted materials were the four thyroid nodules. One of them was completely encapsulated tumor (35 mm in diameter). Other three nodules were non-encapsulated nodules (10 mm, 8 mm, and 7 mm in diameters)."
+      }
+    },
+    {
+      "specimen": "Three smaller thyroid nodules",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Typical adenomatous nodules composed of normofollicles and macrofollicles without structural and nuclear atypia, mitosis, degenerative changes, papillary structures, nuclear inclusions, nuclear ground-glass features, or nuclear grooves.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The remaining three small nodules were typical adenomatous nodules (goiters) composed of normofollicles and macrofollicles without structural and nuclear atypia, mitosis, degenerative changes, papillary structures, nuclear inclusions, nuclear ground-glass features, and nuclear grooves."
+      }
+    },
+    {
+      "specimen": "Brain tumor",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "Brown colored soft tumor.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Gross features of brain tumor. It is a brown colored soft tumor."
+      }
+    },
+    {
+      "specimen": "Brain tumor",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "The resected brain tumor was a brown tumor measuring 6 × 6 × 4 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Grossly, the submitted material was a brown tumor measuring 6 × 6 × 4 cm (Figure 2)."
+      }
+    },
+    {
+      "specimen": "Brain tumor",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "The tumor was composed of macrofollicles without structural and nuclear atypia, mitotic figures, degenerative changes, papillary structures, nuclear inclusions, nuclear ground-glass features, and nuclear grooves.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopically, the brain tumor was composed of macrofollicles without structural and nuclear atypia, mitotic figures, degenerative changes, papillary structures, nuclear inclusions, nuclear ground-glass features, and nuclear grooves."
+      }
+    },
+    {
+      "specimen": "Brain tumor",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Macrofollicles without atypia.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. Brain tumor. It consists of macrofollicles without atypia. HE, ×40."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Thyroid surgery",
+      "detail": "Tumorectomies of all four thyroid nodules",
+      "dose_or_extent": "All four thyroid nodules",
+      "sessions": "not reported",
+      "rationale": "Performed under the clinical diagnosis of benign thyroid nodules.",
+      "src": {
+        "page": 2,
+        "quote": "Tumorectomies of the four nodules were performed under the clinical diagnosis of benign thyroid nodules."
+      }
+    },
+    {
+      "type": "Brain surgery",
+      "detail": "Tumorectomy of the brain tumor",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Performed under the clinical diagnosis of primary brain tumor.",
+      "src": {
+        "page": 2,
+        "quote": "A tumorectomy was performed under the clinical diagnosis of primary brain tumor."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Brain metastasis",
+        "result": "Six years after the initial thyroid surgery, the patient developed a brain tumor that was diagnosed as metastatic follicular thyroid carcinoma.",
+        "src": {
+          "page": 1,
+          "quote": "However, six years later, the patient showed a brain metastasis of thyroid tumor composed of macrofollicles without cellular and nuclear atypia. A diagnosis of metastatic follicular thyroid carcinoma was made."
+        }
+      }
+    ],
+    "follow_up_duration": "Six years until detection of the brain metastasis",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

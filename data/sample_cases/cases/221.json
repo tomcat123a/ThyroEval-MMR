@@ -1,0 +1,466 @@
+{
+  "case_id": "221",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "52 years",
+    "sex": "female",
+    "licence": "CC BY license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Presented with diffuse thyroid swelling for 8 months",
+        "src": {
+          "page": 1,
+          "quote": "A 52 year old female, presented with diffuse thyroid swelling since 8 months."
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "A 52 year old female, presented with diffuse thyroid swelling since 8 months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Fine-needle aspiration cytology showed clusters of atypical follicular cells; serum thyroglobulin was elevated to 23,500 ng/ml; CT demonstrated extensive thyroid growth with intravascular extension to the right atrium",
+        "src": {
+          "page": 2,
+          "quote": "Fine-needle aspiration cytological examination revealed clusters of atypical follicular cells. The serum thyroglobulin level was elevated to 23,500 ng/ml. Axial post contrast computed tomography (CT) scan images of the neck demonstrated diffuse large thyroid growth involving both lobes and intra-venular extension of the malignant growth into the IJV, left innominate vein, SVC and reaching to the RA"
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "Fine-needle aspiration cytological examination revealed"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "2D echocardiography showed tumor thrombus formation; cardiac functions were normal",
+        "src": {
+          "page": 3,
+          "quote": "2D echo-cardiography for cardiac evaluation showed tumor thrombus formation as mentioned above. Surprisingly rests of the cardiac functions were normal."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "2D echo-cardiography for cardiac evaluation showed tumor thrombus formation as mentioned above. Surprisingly rests of the cardiac functions were normal."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Stage 1",
+      "phase": "intra-operative",
+      "event": {
+        "value": "Median sternotomy, pericardiotomy, cardiopulmonary bypass, right atriotomy, extraction of right atrial and superior vena cava tumor thrombus, and closure of the venotomies",
+        "src": {
+          "page": 3,
+          "quote": "Stage 1: Median sternotomy for removal of RA & SVC thrombus. Stage 1-: To avoid the sudden death due to pulmonary embolism, it was decided to resect the intracardiac extension of the tumor before going to definitive neck surgery."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Stage 1: Median sternotomy for removal of RA & SVC thrombus. Stage 1-: To avoid the sudden death due to pulmonary embolism, it was decided to resect the intracardiac extension of the tumor before going to definitive neck surgery."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Four days after cardiothoracic surgery",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Recovered in the intensive care unit for 4 days after cardiothoracic surgery",
+        "src": {
+          "page": 4,
+          "quote": "Cardiothoracic surgery part was done first followed by 4 days recovery in intensive care unit."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Cardiothoracic surgery part was done first followed by 4 days recovery in intensive care unit."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Ten days after first surgery",
+      "phase": "intra-operative",
+      "event": {
+        "value": "Total thyroidectomy with prophylactic bilateral neck and central compartment dissection; right internal jugular vein tumor thrombus extraction and inferior thyroid vein thrombus extraction through inferior thyroid venotomy",
+        "src": {
+          "page": 4,
+          "quote": "vein we found 2nd tumor thrombus, so again inferior thyroid venotomy performed and thrombus was extracted through the venotomy."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "vein we found 2nd tumor thrombus, so again inferior thyroid venotomy performed and thrombus was extracted through the venotomy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Recovery without complications; discharged 7 days after the second surgery; total hospital stay was 17 days",
+        "src": {
+          "page": 4,
+          "quote": "Patient recovered without any complication and discharged from the hospital 7 days after the second surgery. The total hospital stay was around 17 days."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Patient recovered without any complication and discharged from the hospital 7 days after the second surgery. The total hospital stay was around 17 days."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One month after surgery",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Radioiodine-131 ablation was performed at a dose of 100 mCi",
+        "src": {
+          "page": 4,
+          "quote": "Patient followed closely, and after 1 month, radio-iodine isotope-scan followed by Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Patient followed closely, and after 1 month, radio-iodine isotope-scan followed by Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "End of 12 months follow-up",
+      "phase": "post-treatment",
+      "event": {
+        "value": "No evidence of recurrence on RAI scan",
+        "src": {
+          "page": 4,
+          "quote": "Patient is asymptomatic with no evidence of recurrence on RAI scan at the end of 12 months follow-up."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Patient is asymptomatic with no evidence of recurrence on RAI scan at the end of 12 months follow-up."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Neck and thorax",
+        "src": {
+          "page": 2,
+          "quote": "Axial post contrast computed tomography (CT) scan images of the neck demonstrated diffuse large thyroid growth... Contrast enhanced CT scan thorax axial image showing tumor thrombus in the RA with Ring sign."
+        }
+      },
+      "findings": {
+        "value": "Diffuse large thyroid growth involving both lobes with intravascular extension into the internal jugular vein, left innominate vein and superior vena cava, reaching the right atrium; tumor thrombus occupied 80% of the total right atrial volume with suspicious adherence to the right atrial wall",
+        "src": {
+          "page": 2,
+          "quote": "Axial post contrast computed tomography (CT) scan images of the neck demonstrated diffuse large thyroid growth involving both lobes and intra-venular extension of the malignant growth into the IJV, left innominate vein, SVC and reaching to the RA. ... tumor thrombus extending into the RA occupying 80% of the total RA volume with suspicious adherence."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. (A) Contrast enhanced CT scan coronal section showing intravenous tumor thrombus extension in the neck vein and thorax. (B) Contrast enhanced CT scan thorax axial image showing tumor thrombus in the RA with Ring sign. (C) Artistic representation of thyroid tumor and intravenous tumor thrombus extension in cervical veins, SVC and RA."
+      }
+    },
+    {
+      "modality": "2D echocardiography",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Heart and right atrium",
+        "src": {
+          "page": 3,
+          "quote": "2D echo-cardiography for cardiac evaluation showed tumor thrombus formation as mentioned above."
+        }
+      },
+      "findings": {
+        "value": "Tumor thrombus formation; remaining cardiac functions were normal",
+        "src": {
+          "page": 3,
+          "quote": "2D echo-cardiography for cardiac evaluation showed tumor thrombus formation as mentioned above. Surprisingly rests of the cardiac functions were normal."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "2D echo-cardiography for cardiac evaluation showed tumor thrombus formation as mentioned above. Surprisingly rests of the cardiac functions were normal."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Thyroid fine-needle aspiration specimen",
+        "src": {
+          "page": 2,
+          "quote": "Fine-needle aspiration cytological examination revealed clusters of atypical follicular cells."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Clusters of atypical follicular cells",
+        "src": {
+          "page": 2,
+          "quote": "Fine-needle aspiration cytological examination revealed clusters of atypical follicular cells."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytological examination revealed clusters of atypical follicular cells."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Total thyroidectomy specimen removed in continuity with internal jugular vein and inferior thyroid vein thrombus",
+        "src": {
+          "page": 4,
+          "quote": "Total thyroidectomy specimen was removed in continuity with IJV and inferior thyroid vein thrombus."
+        }
+      },
+      "method": {
+        "value": "Final pathological examination",
+        "src": {
+          "page": 4,
+          "quote": "Final pathological diagnosis was follicular thyroid carcinoma with extensive intravenous tumor thrombosis."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Follicular thyroid carcinoma with extensive intravenous tumor thrombosis",
+        "src": {
+          "page": 4,
+          "quote": "Final pathological diagnosis was follicular thyroid carcinoma with extensive intravenous tumor thrombosis."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Final pathological diagnosis was follicular thyroid carcinoma with extensive intravenous tumor thrombosis."
+      }
+    },
+    {
+      "test": {
+        "value": "Serum thyroglobulin",
+        "src": {
+          "page": 2,
+          "quote": "The serum thyroglobulin level was elevated to 23,500 ng/ml."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "23,500",
+      "unit": {
+        "value": "ng/ml",
+        "src": {
+          "page": 2,
+          "quote": "The serum thyroglobulin level was elevated to 23,500 ng/ml."
+        }
+      },
+      "interpretation": {
+        "value": "Elevated",
+        "src": {
+          "page": 2,
+          "quote": "The serum thyroglobulin level was elevated to 23,500 ng/ml."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum thyroglobulin level was elevated to 23,500 ng/ml."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Cardiothoracic surgery",
+        "src": {
+          "page": 3,
+          "quote": "Stage 1: Median sternotomy for removal of RA & SVC thrombus."
+        }
+      },
+      "detail": {
+        "value": "Median sternotomy, pericardiotomy, cardiopulmonary bypass, right atriotomy, separation and removal of tumor thrombus from the right atrial wall and superior vena cava, followed by closure of the venotomies and right atriotomy",
+        "src": {
+          "page": 3,
+          "quote": "Median sternotomy was performed and pericardium was opened. Patient was given heparin sodium 2 mg/kg before handling of vessels. ... Right atriotomy was performed ... and tumor adheres were separated from RA wall. SVC venotomy was done ... and tumor thrombus along with its extensions was removed out through right atriotomy."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Removal of right atrial and superior vena cava tumor thrombus",
+        "src": {
+          "page": 3,
+          "quote": "Stage 1: Median sternotomy for removal of RA & SVC thrombus."
+        }
+      },
+      "sessions": {
+        "value": "First stage",
+        "src": {
+          "page": 3,
+          "quote": "We planned the surgery in two sequential stages by a team of head-neck and cardiovascular surgeons: Stage 1, Median sternotomy for removal of RA & SVC thrombus."
+        }
+      },
+      "rationale": {
+        "value": "To avoid sudden death due to pulmonary embolism, the intracardiac extension of the tumor was resected before definitive neck surgery",
+        "src": {
+          "page": 3,
+          "quote": "To avoid the sudden death due to pulmonary embolism, it was decided to resect the intracardiac extension of the tumor before going to definitive neck surgery."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "To avoid the sudden death due to pulmonary embolism, it was decided to resect the intracardiac extension of the tumor before going to definitive neck surgery."
+      }
+    },
+    {
+      "type": {
+        "value": "Neck surgery",
+        "src": {
+          "page": 3,
+          "quote": "Stage 2: Neck surgery for thyroid cancer was planned after complete recovery from cardio-thoracic procedure."
+        }
+      },
+      "detail": {
+        "value": "Total thyroidectomy with prophylactic bilateral neck and central compartment dissection; right internal jugular vein venotomy and tumor thrombus extraction; inferior thyroid venotomy and extraction of a second tumor thrombus extending to the left innominate vein",
+        "src": {
+          "page": 4,
+          "quote": "vein we found 2nd tumor thrombus, so again inferior thyroid venotomy performed and thrombus was extracted through the venotomy."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy with bilateral neck and central compartment dissection and extraction of internal jugular and inferior thyroid vein thrombi",
+        "src": {
+          "page": 3,
+          "quote": "Prophylactic Bilateral neck and central compartment dissection was done; which was followed by dissection for total thyroidectomy."
+        }
+      },
+      "sessions": {
+        "value": "Second stage",
+        "src": {
+          "page": 3,
+          "quote": "Stage 2: Neck surgery for thyroid cancer was planned after complete recovery from cardio-thoracic procedure."
+        }
+      },
+      "rationale": {
+        "value": "Planned after complete recovery from the cardiothoracic procedure",
+        "src": {
+          "page": 3,
+          "quote": "Neck surgery for thyroid cancer was planned after complete recovery from cardio-thoracic procedure."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Prophylactic Bilateral neck and central compartment dissection was done; which was followed by dissection for total thyroidectomy."
+      }
+    },
+    {
+      "type": {
+        "value": "Radioactive iodine ablation",
+        "src": {
+          "page": 4,
+          "quote": "Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+        }
+      },
+      "detail": {
+        "value": "Radioactive iodine-131 ablation following a radioiodine isotope scan",
+        "src": {
+          "page": 4,
+          "quote": "After 1 month, radio-iodine isotope-scan followed by Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+        }
+      },
+      "dose_or_extent": {
+        "value": "100 mCi",
+        "src": {
+          "page": 4,
+          "quote": "Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+        }
+      },
+      "sessions": {
+        "value": "One reported treatment",
+        "src": {
+          "page": 4,
+          "quote": "After 1 month, radio-iodine isotope-scan followed by Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+        }
+      },
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "After 1 month, radio-iodine isotope-scan followed by Radioactive-iodine-131 (RAI-131) ablation with 100 mCi dose was done."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Perioperative recovery",
+          "src": {
+            "page": 4,
+            "quote": "Patient recovered without any complication and discharged from the hospital 7 days after the second surgery."
+          }
+        },
+        "result": {
+          "value": "Recovered without complications; discharged 7 days after the second surgery",
+          "src": {
+            "page": 4,
+            "quote": "Patient recovered without any complication and discharged from the hospital 7 days after the second surgery."
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "Patient recovered without any complication and discharged from the hospital 7 days after the second surgery."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Radioiodine scan at 12 months",
+          "src": {
+            "page": 4,
+            "quote": "Patient is asymptomatic with no evidence of recurrence on RAI scan at the end of 12 months follow-up."
+          }
+        },
+        "result": {
+          "value": "Asymptomatic with no evidence of recurrence",
+          "src": {
+            "page": 4,
+            "quote": "Patient is asymptomatic with no evidence of recurrence on RAI scan at the end of 12 months follow-up."
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "Patient is asymptomatic with no evidence of recurrence on RAI scan at the end of 12 months follow-up."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months",
+      "src": {
+        "page": 4,
+        "quote": "At the end of 12 months follow-up."
+      }
+    },
+    "adverse_events": {
+      "value": "No complications reported",
+      "src": {
+        "page": 4,
+        "quote": "Patient recovered without any complication"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "case_id": "075",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 66,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "During a medical checkup",
+      "phase": "pre-treatment",
+      "event": "Elevated serum CA19-9 levels were identified.",
+      "src": {
+        "page": 2,
+        "quote": "A 66-year-old woman with no history of malignant tumors was found to have elevated serum CA19-9 levels during a medical checkup."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before referral",
+      "phase": "pre-treatment",
+      "event": "Pancreatic and biliary examinations at a nearby primary hospital revealed no abnormal findings.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent pancreatic and biliary examinations at a nearby primary hospital, which revealed no abnormal findings."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before and after referral",
+      "phase": "pre-treatment",
+      "event": "Before referral to the authors' hospital, CT at the primary hospital revealed a tumor at the level of the suprasternal notch, which was diagnosed as papillary thyroid carcinoma by fine-needle aspiration cytology. Subsequently, the patient was referred to the authors' hospital; serum CA19-9 was 78.2 IU/mL, serum thyroglobulin was within the normal range, and TgAb was negative, and ultrasonography was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) revealed a tumor at the level of the suprasternal notch, which was diagnosed as PTC by fine-needle aspiration cytology. Subsequently, the patient was referred to our hospital for further examination and treatment. The serum CA19-9 level was elevated to 78.2 IU/mL (normal range, ≤ 37 IU/mL). Serum Tg level was within the normal range, and TgAb tested negative. Ultrasonography revealed a 34×31 mm hypoechoic nodule with an indistinct border extending caudally from the left lobe of the thyroid gland."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy, tracheal sleeve resection with concurrent end-to-end tracheal anastomosis, and left cervical and superior mediastinal lymph node dissection were performed through a reversed T-shaped upper sternotomy.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient underwent total thyroidectomy, tracheal sleeve resection with concurrent end-to-end tracheal anastomosis, and left cervical and superior mediastinal node dissection (D3c) with a reversed T-shaped upper sternotomy down to the third intercostal level."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "At surgery",
+      "phase": "intra-operative",
+      "event": "A 3.5-cm segment of the trachea was resected and reconstructed with end-to-end anastomosis; the anastomosis site was covered with thymic tissue.",
+      "src": {
+        "page": 2,
+        "quote": "Tracheal sleeve resection of 3.5 cm length, followed by end-to-end anastomosis of the trachea, was performed, and the anastomosis site was covered with thymic tissue."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "The postoperative course was uneventful, and the patient was discharged 12 days postoperatively.",
+      "src": {
+        "page": 3,
+        "quote": "The postoperative course was uneventful, and the patient was discharged 12 days postoperatively."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "One month after surgery",
+      "phase": "post-treatment",
+      "event": "Serum CA19-9 decreased to 7.1 IU/mL, within the normal range.",
+      "src": {
+        "page": 3,
+        "quote": "The serum CA19-9 level decreased to the normal range (7.1 IU/mL) 1 month postoperatively."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Three months after surgery",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was administered at 100 mCi.",
+      "src": {
+        "page": 3,
+        "quote": "Three months after the surgery, the patient received radioactive iodine (RAI) therapy (100 mCi)."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Following RAI therapy; recurrence assessment 18 months after surgery",
+      "phase": "post-treatment",
+      "event": "Following RAI therapy administered three months after surgery, 131-I scintigraphy showed accumulation in the thyroid bed alone. Separately, at 18 months after surgery, no signs of recurrence were observed.",
+      "src": {
+        "page": 3,
+        "quote": "On 131-I scintigraphy following RAI therapy, the accumulation of 131-I was observed in the thyroid bed alone. However, 18 months had passed since the surgery, and the patient showed no signs of recurrence."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "A 34 × 31 mm hypoechoic nodule with an indistinct border extending caudally from the left thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography revealed a 34×31 mm hypoechoic nodule with an indistinct border extending caudally from the left lobe of the thyroid gland."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe, trachea, neck and mediastinum",
+      "findings": "A heterogeneously enhanced mass extended from the lower pole of the left thyroid lobe to the posterior sternal region, significantly compressed the trachea, and invaded the entire tracheal wall. No enlarged or suspicious metastatic lymph nodes were identified from the neck to the mediastinum, and there were no distant metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT revealed a heterogeneously enhanced mass extending from the lower pole of the left thyroid lobe to the posterior sternal region. The tumor significantly compressed the trachea and an irregular lesion was observed in the tracheal lumen, indicating that the tumor had invaded the entire tracheal wall. CT did not reveal any enlarged or suspicious metastatic lymph nodes from the neck to the mediastinum or any distant metastases."
+      }
+    },
+    {
+      "modality": "Bronchoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Tracheal lumen",
+      "findings": "An exposed papillary structure approximately 3 cm in length was visible within the left side of the tracheal lumen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Bronchoscopy revealed an exposed tumor approximately 3 cm in length on the left side of the tracheal lumen."
+      }
+    },
+    {
+      "modality": "131-I scintigraphy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed",
+      "findings": "Accumulation of 131-I was observed in the thyroid bed following radioactive iodine therapy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "On 131-I scintigraphy following RAI therapy, the accumulation of 131-I was observed in the thyroid bed."
+      }
+    },
+    {
+      "specimen": "Thyroid lesion fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Fine-needle aspiration cytology led to a diagnosis of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology led to a diagnosis of PTC."
+      }
+    },
+    {
+      "specimen": "Excised thyroid and tracheal-invasion specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with tracheal invasion in the left thyroid lobe (pT4a and pEx2). The majority of the tumor was well-differentiated PTC, with a portion showing a solid pattern. Intrathyroidal metastases measuring 7 mm and 4 mm were detected in the left and right lobes, respectively. No lymph node metastases were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Histopathological examination of the excised specimen revealed PTC with tracheal invasion in the left thyroid lobe (pT4a and pEx2). While the majority of the tumor was composed of well-differentiated PTC, a portion of the tumor exhibited a solid pattern. In addition, intrathyroidal metastases measuring 7 and 4 mm in the left and right lobes, respectively, were detected. No lymph node metastases (pN0) were observed."
+      }
+    },
+    {
+      "specimen": "Resected tracheal specimen",
+      "method": "Intraoperative rapid histopathological diagnosis",
+      "examination_category": "Pathology",
+      "findings": "The thyroid tumor had invaded beyond the tracheal mucosa.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The absence of tumor exposure in both tracheal stumps using intraoperative rapid histopathological diagnosis was confirmed. In the resected specimen, the thyroid tumor had invaded beyond the tracheal mucosa (Fig. 2B, C)."
+      }
+    },
+    {
+      "marker": "CA19-9",
+      "examination_category": "Pathology",
+      "result": "Expression was demonstrated in the primary tumor and cancer cells; expression was higher in the solid component than in the well-differentiated areas.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical staining of the primary tumor demonstrated the expression of CA19-9 on cancer cells. The expression level of CA19-9 was higher in the solid portion than in the well-differentiated areas."
+      }
+    },
+    {
+      "marker": "Thyroglobulin (Tg)",
+      "examination_category": "Pathology",
+      "result": "Thyroglobulin levels were diminished in the solid portion of the tumor relative to the well-differentiated portion.",
+      "src": {
+        "page": 3,
+        "quote": "Conversely, thyroglobulin levels were diminished in the solid portion of the tumor relative to the well-differentiated portion."
+      }
+    },
+    {
+      "test": "CA19-9",
+      "examination_category": "Laboratory Testing",
+      "value": 78.2,
+      "unit": "IU/mL",
+      "interpretation": "Elevated; reported normal range ≤37 IU/mL.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum CA19-9 level was elevated to 78.2 IU/mL (normal range, ≤ 37 IU/mL)."
+      }
+    },
+    {
+      "test": "Thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Within the normal range.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum Tg level was within the normal range"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TgAb tested negative."
+      }
+    },
+    {
+      "test": "CA19-9",
+      "examination_category": "Laboratory Testing",
+      "value": 7.1,
+      "unit": "IU/mL",
+      "interpretation": "Within the normal range.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The serum CA19-9 level decreased to the normal range (7.1 IU/mL) 1 month postoperatively."
+      }
+    },
+    {
+      "test": "CA19-9",
+      "examination_category": "Laboratory Testing",
+      "value": 4.7,
+      "unit": "IU/mL",
+      "interpretation": "Postoperative serum CA19-9 value shown in the time-course figure.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Fig. 4 Time course of serum CA19-9 levels. Post-surgical changes in serum CA19-9 levels. Serum CA19-9 decreased post-surgery, falling within normal limits"
+      }
+    },
+    {
+      "test": "CA19-9",
+      "examination_category": "Laboratory Testing",
+      "value": 6.9,
+      "unit": "IU/mL",
+      "interpretation": "Postoperative serum CA19-9 value shown in the time-course figure.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Fig. 4 Time course of serum CA19-9 levels. Post-surgical changes in serum CA19-9 levels. Serum CA19-9 decreased post-surgery, falling within normal limits"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, tracheal sleeve resection with concurrent end-to-end tracheal anastomosis, and left cervical and superior mediastinal lymph node dissection (D3c) through a reversed T-shaped upper sternotomy.",
+      "dose_or_extent": "Tracheal sleeve resection length 3.5 cm; the anastomosis site was covered with thymic tissue.",
+      "sessions": "one operation",
+      "rationale": "Curative resection for locally advanced PTC with tracheal invasion.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient underwent total thyroidectomy, tracheal sleeve resection with concurrent end-to-end tracheal anastomosis, and left cervical and superior mediastinal node dissection (D3c) with a reversed T-shaped upper sternotomy down to the third intercostal level... Tracheal sleeve resection of 3.5 cm length, followed by end-to-end anastomosis of the trachea, was performed."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine (RAI) therapy.",
+      "dose_or_extent": "100 mCi",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "Three months after the surgery, the patient received radioactive iodine (RAI) therapy (100 mCi)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative clinical course",
+        "result": "The postoperative course was uneventful; the patient was discharged 12 days postoperatively.",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative course was uneventful, and the patient was discharged 12 days postoperatively."
+        }
+      },
+      {
+        "assessment": "Serum CA19-9 one month after surgery",
+        "result": "Decreased to 7.1 IU/mL, within the normal range.",
+        "src": {
+          "page": 3,
+          "quote": "The serum CA19-9 level decreased to the normal range (7.1 IU/mL) 1 month postoperatively."
+        }
+      },
+      {
+        "assessment": "131-I scintigraphy after RAI therapy",
+        "result": "Accumulation of 131-I was observed in the thyroid bed.",
+        "src": {
+          "page": 3,
+          "quote": "On 131-I scintigraphy following RAI therapy, the accumulation of 131-I was observed in the thyroid bed."
+        }
+      },
+      {
+        "assessment": "Disease recurrence at 18 months after surgery",
+        "result": "No signs of recurrence were observed.",
+        "src": {
+          "page": 3,
+          "quote": "However, 18 months had passed since the surgery, and the patient showed no signs of recurrence."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "18 months after surgery",
+      "src": {
+        "page": 3,
+        "quote": "18 months had passed since the surgery, and the patient showed no signs of recurrence."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

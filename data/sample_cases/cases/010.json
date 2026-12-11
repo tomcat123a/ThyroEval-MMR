@@ -1,0 +1,327 @@
+{
+  "case_id": "010",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "22 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately two months before presentation",
+      "phase": "pre-treatment",
+      "event": "The patient noticed swelling in the submental region.",
+      "src": {
+        "page": 1,
+        "quote": "The swelling, which was noticed approximately two months prior to presentation..."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial hospital visit",
+      "phase": "pre-treatment",
+      "event": "Clinical examination, blood testing, ultrasonography, CT, and MRI were performed for evaluation of the submental mass.",
+      "src": {
+        "page": 2,
+        "quote": "Given the absence of specific clinical features, diagnostic evaluation was primarily guided by imaging findings, which raised suspicion of malignancy... Blood tests revealed thyroid function within normal ranges... Ultrasonography revealed... Computed tomography (CT) revealed... Contrast-enhanced magnetic resonance imaging (CE-MRI) showed..."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "FNAC was performed on two separate occasions; the second evaluation also included core needle biopsy.",
+      "src": {
+        "page": 3,
+        "quote": "FNAC was performed on two separate occasions. On the first occasion, FNA was used to collect cystic fluid and smear samples... On the second occasion, both FNA and core needle biopsy (CNB) were performed..."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "The patient underwent a Sistrunk procedure, and the tumor was excised en bloc without rupture.",
+      "src": {
+        "page": 3,
+        "quote": "Surgery was performed using the Sistrunk procedure. Intraoperatively, the tumor was found to adhere to the hyoid bone... The tumor was successfully excised en bloc without rupture."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative histopathological examination",
+      "phase": "post-treatment",
+      "event": "Histopathological examination confirmed papillary carcinoma arising in a thyroglossal duct cyst.",
+      "src": {
+        "page": 4,
+        "quote": "Histopathological examination revealed a unilocular cystic lesion measuring 32 mm, located just above the hyoid bone. The cyst contained a 9-mm solid component, which was confirmed to be a papillary carcinoma (Figure 4)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "One-year follow-up",
+      "phase": "post-treatment",
+      "event": "Postoperative recovery was uneventful, with no recurrence or metastasis observed.",
+      "src": {
+        "page": 4,
+        "quote": "The patient's postoperative recovery was uneventful, and she was discharged on postoperative day 7. No recurrence or metastasis was observed during the one-year follow-up period."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Midline above the hyoid bone",
+      "findings": "A well-defined, lobulated, cystic lesion measuring 45 × 38 × 23 mm, with internal features suggestive of microcalcifications and sand-like echogenicity. The thyroid gland showed no abnormalities.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "A well-defined, lobulated, cystic lesion measuring 45 × 38 × 23 mm is observed in the midline above the hyoid bone. The lesion exhibits features suggestive of microcalcifications and sand-like echogenicity."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Anterior to the hyoid bone",
+      "findings": "A mass anterior to the hyoid bone with internal calcifications.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "A mass is seen anterior to the hyoid bone with internal calcifications. The yellow arrow indicates the cystic component of the lesion."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced magnetic resonance imaging (CE-MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Midline neck mass",
+      "findings": "Slightly high signal intensity on T1-weighted images and high signal intensity on T2-weighted images, consistent with a hemorrhagic cyst. Solid components showed contrast enhancement and mild reduction in apparent diffusion coefficient values.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Contrast-enhanced magnetic resonance imaging (CE-MRI) showed a mass with slightly high signal intensity on T1-weighted images and high signal intensity on T2-weighted images, suggesting a hemorrhagic cyst. The solid components of the mass showed enhancement and mild reduction in apparent diffusion coefficient (ADC) values."
+      }
+    },
+    {
+      "specimen": "Cystic fluid and smear samples",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The cytological findings were nondiagnostic, showing only benign-appearing cyst contents without atypical cells.",
+      "src": {
+        "page": 3,
+        "quote": "On the first occasion, FNA was used to collect cystic fluid and smear samples, but the cytological findings were nondiagnostic, showing only benign-appearing cyst contents without atypical cells."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration sample",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The FNA result remained inconclusive.",
+      "src": {
+        "page": 3,
+        "quote": "Again, the FNA result remained inconclusive..."
+      }
+    },
+    {
+      "specimen": "Core needle biopsy sample",
+      "method": "Core needle biopsy",
+      "examination_category": "Pathology",
+      "findings": "The biopsy suggested a suspicious lesion but did not provide a definitive diagnosis of malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "CNB suggested a suspicious lesion but did not provide a definitive diagnosis of malignancy."
+      }
+    },
+    {
+      "specimen": "Excised unilocular cystic lesion",
+      "method": "Postoperative histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "A 32-mm unilocular cystic lesion located just above the hyoid bone contained a 9-mm solid component confirmed as papillary carcinoma. Tumor cells were confined within the cyst wall. There was no invasion of the hyoid bone or surrounding muscles. The surgical margins were negative, and no vascular or neural invasion was observed, either histologically or intraoperatively. Histopathological findings included dysmorphic epithelial cells in the fluid component, a tumor cell with an intranuclear cytoplasmic inclusion, and characteristic features of papillary carcinoma including ground-glass nuclei, nuclear grooves, and intranuclear cytoplasmic inclusions.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Histopathological examination revealed a unilocular cystic lesion measuring 32 mm, located just above the hyoid bone. The cyst contained a 9-mm solid component, which was confirmed to be a papillary carcinoma (Figure 4). The final diagnosis was a TGDCa, with the tumor cells confined within the cyst wall. There was no invasion of the hyoid bone or surrounding muscles. The surgical margins were negative. No vascular or neural invasion was observed, either histologically or intraoperatively. Histopathological findings of the tumor. Dysmorphic epithelial cells are seen in the fluid component. The white arrowhead indicates a tumor cell with an intranuclear cytoplasmic inclusion. The cells show characteristic features of papillary carcinoma, including ground-glass nuclei, nuclear grooves, and intranuclear cytoplasmic inclusions."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Labeling index approximately 35%",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical analysis of the CNB specimen revealed a Ki-67 labeling index of approximately 35%."
+      }
+    },
+    {
+      "marker": "Cytokeratin AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 3,
+        "quote": "with positive staining for cytokeratin AE1/AE3, CK7, and CK20."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 3,
+        "quote": "with positive staining for cytokeratin AE1/AE3, CK7, and CK20."
+      }
+    },
+    {
+      "marker": "CK20",
+      "examination_category": "Pathology",
+      "result": "Positive staining",
+      "src": {
+        "page": 3,
+        "quote": "with positive staining for cytokeratin AE1/AE3, CK7, and CK20."
+      }
+    },
+    {
+      "marker": "Cytokeratin 5/6",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "The sample was negative for cytokeratin 5/6, PAX8, thyroglobulin, TTF-1, and p53..."
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "The sample was negative for cytokeratin 5/6, PAX8, thyroglobulin, TTF-1, and p53..."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "The sample was negative for cytokeratin 5/6, PAX8, thyroglobulin, TTF-1, and p53..."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "The sample was negative for cytokeratin 5/6, PAX8, thyroglobulin, TTF-1, and p53..."
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "The sample was negative for cytokeratin 5/6, PAX8, thyroglobulin, TTF-1, and p53..."
+      }
+    },
+    {
+      "marker": "p40",
+      "examination_category": "Pathology",
+      "result": "Weak focal positivity",
+      "src": {
+        "page": 3,
+        "quote": "while p40 showed weak focal positivity."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "2.38",
+      "unit": "μIU/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH 2.38 μIU/mL 0.5-5.0 μIU/mL"
+      }
+    },
+    {
+      "test": "FT3",
+      "examination_category": "Laboratory Testing",
+      "value": "3.81",
+      "unit": "pg/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT3 3.81 pg/mL 2.3-4.0 pg/mL"
+      }
+    },
+    {
+      "test": "FT4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.53",
+      "unit": "ng/dL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT4 1.53 ng/dL 0.9-1.7 ng/dL"
+      }
+    },
+    {
+      "test": "SCC",
+      "examination_category": "Laboratory Testing",
+      "value": "0.6",
+      "unit": "ng/mL",
+      "interpretation": "Within reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "SCC 0.6 ng/mL <1.5 ng/mL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Sistrunk procedure with en bloc excision of the tumor without rupture",
+      "dose_or_extent": "Tumor excision including dissection from the hyoid bone, anterior belly of the digastric muscle, and mylohyoid muscle",
+      "sessions": "1",
+      "rationale": "Imaging findings suggested malignancy, and surgery was prioritized despite inconclusive FNAC and CNB.",
+      "src": {
+        "page": 4,
+        "quote": "The tumor was successfully excised en bloc without rupture."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Uneventful; the patient was discharged on postoperative day 7.",
+        "src": {
+          "page": 4,
+          "quote": "The patient's postoperative recovery was uneventful, and she was discharged on postoperative day 7."
+        }
+      },
+      {
+        "assessment": "Recurrence and metastasis during follow-up",
+        "result": "No recurrence or metastasis was observed.",
+        "src": {
+          "page": 4,
+          "quote": "No recurrence or metastasis was observed during the one-year follow-up period."
+        }
+      }
+    ],
+    "follow_up_duration": "one year",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

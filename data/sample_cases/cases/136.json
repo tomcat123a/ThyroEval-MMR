@@ -1,0 +1,395 @@
+{
+  "case_id": "136",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "73 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Prior to the reported brain metastasis",
+      "phase": "pre-treatment",
+      "event": "The patient had papillary thyroid cancer with lung metastases that was refractory to radioiodine therapy.",
+      "src": {
+        "page": 1,
+        "quote": "She had previously been diagnosed with papillary thyroid cancer with lung metastases, which was refractory to radioiodine therapy."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Prior to the reported brain metastasis",
+      "phase": "pre-treatment",
+      "event": "She underwent total thyroidectomy and right-sided radical neck dissection, followed by postoperative radioactive remnant ablation and radiotherapy.",
+      "src": {
+        "page": 1,
+        "quote": "At that time, she underwent a total thyroidectomy and right sided radical neck dissection with post-operative radioactive remnant ablation and radiotherapy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "17 years after treatment of the primary malignancy",
+      "phase": "pre-treatment",
+      "event": "She presented with sudden-onset left-sided facial weakness.",
+      "src": {
+        "page": 1,
+        "quote": "We report a case of PTC brain metastasis 17-years after successful treatment of the primary malignancy with no local or locoregional recurrence. ... A 73-year-old lady with a background of papillary thyroid cancer with lung metastases presented to the stroke team with sudden onset left-sided facial weakness."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "CT head demonstrated a right frontal lesion compressing the right lateral pre-central sulcus; CT of the chest, abdomen and pelvis showed no primary lesion.",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent a plain CT head which demonstrated a right frontal lesion that was compressing the right lateral pre-central sulcus. ... She was to have no primary lesion on CT chest, abdomen, and pelvis."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "MRI brain with contrast favored a metastatic lesion, with an undiagnosed primary lung tumour as the differential; FDG CT PET showed no evidence of a primary lung tumour.",
+      "src": {
+        "page": 1,
+        "quote": "MRI brain with contrast was felt, by the local oncology MDT, to demonstrate a metastatic lesion, with the favoured differential of an undiagnosed primary lung tumour. However, no evidence of a primary lung tumour was confirmed on FDG CT PET"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "The case was discussed at the Network Thyroid cancer MDT because of the history of metastatic papillary thyroid carcinoma with lung metastases refractory to radioiodine therapy.",
+      "src": {
+        "page": 1,
+        "quote": "She was hence discussed at the Network Thyroid cancer MDT. 17-years ago, she had been treated for metastatic papillary thyroid carcinoma with lung metastases, which was refractory to radioiodine therapy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "During the reported admission",
+      "phase": "intra-operative",
+      "event": "The patient underwent image-guided surgical resection of the brain lesion with intraoperative neuro-monitoring.",
+      "src": {
+        "page": 1,
+        "quote": "Presently, the patient underwent surgical resection utilising image guidance systems to provide accurate localisation of the tumour and minimise incisions when accessing the lesion. ... The surgical team also utilised intraoperative neuro-monitoring (IONM)."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperatively",
+      "phase": "post-treatment",
+      "event": "Brain biopsy showed metastatic papillary carcinoma with tall columnar cytoplasm and apical microvacuolation; the patient died 16 weeks postoperatively.",
+      "src": {
+        "page": 2,
+        "quote": "Brain biopsy showed a metastatic papillary carcinoma with tall columnar cytoplasm and apical microvacuolation. ... Unfortunately, the patient expired 16-weeks postoperatively."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Plain CT head",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Right frontal lesion compressing the right lateral pre-central sulcus.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent a plain CT head which demonstrated a right frontal lesion that was compressing the right lateral pre-central sulcus."
+      }
+    },
+    {
+      "modality": "CT chest, abdomen and pelvis",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest, abdomen and pelvis",
+      "findings": "No primary lesion identified.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "She was to have no primary lesion on CT chest, abdomen, and pelvis."
+      }
+    },
+    {
+      "modality": "MRI brain with contrast",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Demonstrated a lesion considered metastatic by the local oncology multidisciplinary team.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "MRI brain with contrast was felt, by the local oncology MDT, to demonstrate a metastatic lesion"
+      }
+    },
+    {
+      "modality": "MRI sequences",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "T2 axial, T1 post-gadolinium axial, bottom T1 post-gadolinium coronal and sagittal sequences showed the brain lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. (A) shows MRI sequences (top left) T2 axial, (top right) T1 post gadolinium axial, (bottom) T1 post-gadolinium coronal and sagittal."
+      }
+    },
+    {
+      "modality": "FDG CT PET",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Whole body/primary tumour assessment",
+      "findings": "No evidence of a primary lung tumour was confirmed.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "However, no evidence of a primary lung tumour was confirmed on FDG CT PET"
+      }
+    },
+    {
+      "modality": "3D preoperative modelling and MRI-PET FDG fusion",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Brain lesion",
+      "findings": "Light is tumour and dark green is cortico-spinal tracts. Red dots are positive motor responses.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "(B) 3D preoperative modelling and MRI-PET FDG fusion. Light is tumour and dark green is cortico-spinal tracts. Red dots are positive motor responses"
+      }
+    },
+    {
+      "modality": "Intraoperative image guidance",
+      "examination_category": "Other",
+      "phase": "intra-operative",
+      "site": "Brain lesion",
+      "findings": "Image guidance showed the tumour and post-resection tumour cavity.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "(C and D) show intraoperative macroscopic images of the tumour (C) and the post-resection tumour cavity (D)."
+      }
+    },
+    {
+      "specimen": "Brain biopsy",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastatic papillary carcinoma with tall columnar cytoplasm and apical microvacuolation. Occasional nuclear pseudoinclusions were seen and mitotic figures were rare.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Brain biopsy showed a metastatic papillary carcinoma with tall columnar cytoplasm and apical microvacuolation. Occasional nuclear pseudoinclusions were seen and mitotic figures were rare."
+      }
+    },
+    {
+      "specimen": "Brain biopsy",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary growth pattern with delicate branching of papillae; tumour cells at least three times their widths and with apical microvacuolation.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Brain biopsy: (A) Metastatic papillary carcinoma, tall cell variant (haematoxylin-eosin). Papillary growth pattern with delicate branching of papillae. The heights of the tumour cells are at least three times their widths and have apical microvacuolation."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry demonstrated positivity with CK7, PAX8, Cyclin-D1, thyroglobulin and TTF1"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry demonstrated positivity with CK7, PAX8, Cyclin-D1, thyroglobulin and TTF1"
+      }
+    },
+    {
+      "marker": "Cyclin-D1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry demonstrated positivity with CK7, PAX8, Cyclin-D1, thyroglobulin and TTF1"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry demonstrated positivity with CK7, PAX8, Cyclin-D1, thyroglobulin and TTF1"
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry demonstrated positivity with CK7, PAX8, Cyclin-D1, thyroglobulin and TTF1"
+      }
+    },
+    {
+      "marker": "CK20",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK20, CDX2, chromogranin, GATA3 and GCCDFP15 were negative."
+      }
+    },
+    {
+      "marker": "CDX2",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK20, CDX2, chromogranin, GATA3 and GCCDFP15 were negative."
+      }
+    },
+    {
+      "marker": "Chromogranin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK20, CDX2, chromogranin, GATA3 and GCCDFP15 were negative."
+      }
+    },
+    {
+      "marker": "GATA3",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK20, CDX2, chromogranin, GATA3 and GCCDFP15 were negative."
+      }
+    },
+    {
+      "marker": "GCCDFP15",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CK20, CDX2, chromogranin, GATA3 and GCCDFP15 were negative."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Brain biopsy: ... (B) Immunohistochemistry for thyroglobulin is positive."
+      }
+    },
+    {
+      "test": "Targeted next-generation sequencing, 20-gene panel",
+      "examination_category": "Other",
+      "result": "Detected BRAF V600E, TERT promoter and PIK3CA mutations.",
+      "src": {
+        "page": 2,
+        "quote": "Targeted next generation sequencing (NGS) 20-gene panel detected BRAF V600E, TERT promoter and PIK3CA mutations."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Corticosteroid therapy",
+      "detail": "Administration of corticosteroids for facial palsy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "Her facial palsy improved with the administration of corticosteroids."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and right-sided radical neck dissection.",
+      "dose_or_extent": "Total thyroidectomy; right-sided radical neck dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "At that time, she underwent a total thyroidectomy and right sided radical neck dissection"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Postoperative radioactive remnant ablation.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "with post-operative radioactive remnant ablation and radiotherapy."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Postoperative radiotherapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "with post-operative radioactive remnant ablation and radiotherapy."
+      }
+    },
+    {
+      "type": "Neurosurgical resection",
+      "detail": "Surgical resection of the brain tumour using image guidance and intraoperative neuro-monitoring.",
+      "dose_or_extent": "Gross surgical resection",
+      "sessions": "not reported",
+      "rationale": "Image guidance was used to provide accurate tumour localisation and minimise incisions; gross total resection was considered to give the best chance of long-term survival.",
+      "src": {
+        "page": 1,
+        "quote": "Presently, the patient underwent surgical resection utilising image guidance systems to provide accurate localisation of the tumour and minimise incisions when accessing the lesion. ... Given more than a 50% probability of 5-year survival, it was felt that our case warranted gross total resection to give the best chance of a long-term survival."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-therapy imaging after prior thyroid cancer treatment",
+        "result": "Suggested no iodine-avid disease.",
+        "src": {
+          "page": 1,
+          "quote": "Post-therapy imaging suggested no iodine avid disease."
+        }
+      },
+      {
+        "assessment": "Postoperative survival",
+        "result": "The patient expired 16 weeks postoperatively.",
+        "src": {
+          "page": 2,
+          "quote": "Unfortunately, the patient expired 16-weeks postoperatively."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "16 weeks postoperatively",
+      "src": {
+        "page": 2,
+        "quote": "the patient expired 16-weeks postoperatively"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

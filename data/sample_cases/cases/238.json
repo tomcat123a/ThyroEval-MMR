@@ -1,0 +1,319 @@
+{
+  "case_id": "238",
+  "metadata": {
+    "subtype": "CASTLE",
+    "year": "2019",
+    "country": "not reported",
+    "age": 58,
+    "sex": "male",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Three years before the current presentation",
+      "phase": "unspecified",
+      "event": "Presented with progressive anterior neck swelling and hoarseness of voice for one month.",
+      "src": {
+        "page": 1,
+        "quote": "A 58-year-old man presented to us three years ago with a history of progressive anterior neck swelling and hoarseness of voice for the past one month."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial presentation three years before the current presentation",
+      "phase": "pre-treatment",
+      "event": "Core needle biopsy revealed invasive poorly differentiated carcinoma; left hemithyroidectomy was subsequently performed at another institution, with histopathology reported as intrathyroid thymic carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "A core needle biopsy of the lesion revealed invasive poorly differentiated carcinoma. He underwent a left hemithyroidectomy at another institution. The histopathological report was intrathyroid thymic carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After the initial hemithyroidectomy",
+      "phase": "post-treatment",
+      "event": "Refused adjuvant radiotherapy despite counselling and subsequently defaulted follow-up.",
+      "src": {
+        "page": 1,
+        "quote": "He refused adjuvant radiotherapy despite being counselled and subsequently defaulted follow-up."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Recently, before the reported operation",
+      "phase": "pre-treatment",
+      "event": "Re-presented with progressive hoarseness, intermittent haemoptysis, and shortness of breath when lying flat.",
+      "src": {
+        "page": 1,
+        "quote": "Recently, the patient presented to us again with progressive hoarseness of voice and intermittent haemoptysis. He had shortness of breath, especially when lying flat, but no difficulty in swallowing."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Preoperative work-up during the current presentation",
+      "phase": "pre-treatment",
+      "event": "Contrast-enhanced CT of the neck and thorax demonstrated a lobulated hypodense soft tissue mass with tracheal luminal narrowing, retrosternal extension, and displacement of the left common carotid artery and internal jugular vein; FNAC was suggestive of CASTLE.",
+      "src": {
+        "page": 2,
+        "quote": "We proceeded with a contrasted computed tomography (CECT) of the neck and thorax, which revealed a lobulated hypodense soft tissue mass measuring 4.3 × 3.9 × 5.2 cm. It occupied the left thyroid bed from the C7/T1 to the T2/T3 vertebral level, with left retrosternal extension and lateral deviation to the right. The soft tissue mass had displaced the left common carotid artery and internal jugular vein laterally. As the CECT showed more than 80% of tracheal luminal narrowing, ... Image-guided fine needle aspiration cytology (FNAC) of the soft tissue mass at the left thyroid bed showed malignant cells suggestive of intrathyroid thymic carcinoma (CASTLE)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Intraoperative",
+      "phase": "intra-operative",
+      "event": "Underwent tumour debulking and tracheostomy; intraoperative tracheoscopy showed a 3 cm soft tissue mass at the posterior tracheal wall, 2.1 cm from the vocal cord, and the mass was debrided to achieve an adequate diameter of tracheal lumen distal to the tracheostomy insertion.",
+      "src": {
+        "page": 2,
+        "quote": "Hence, we planned for curative resection and tracheostomy. Intraoperative tracheoscopic examination showed a soft tissue mass measuring 3 cm in length at the posterior tracheal wall, 2.1 cm from the vocal cord. The mass was debrided to achieve an adequate diameter of tracheal lumen distal to the tracheostomy insertion."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "Histopathology and immunohistochemistry supported CASTLE; no immediate postoperative complications were noted.",
+      "src": {
+        "page": 2,
+        "quote": "The histopathology report showed a nonencapsulated tumour that displayed lobular architecture. ... Immunohistochemical studies were immunoreactive for CD5 (membranous pattern) and CD117 but negative for thyroglobulin and TTF1. ... Postoperative care was unremarkable, and no immediate complications were noted."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Six months after the operation",
+      "phase": "post-treatment",
+      "event": "During regular follow-up, there was no disease progression; the patient was well and symptom-free.",
+      "src": {
+        "page": 2,
+        "quote": "He is currently under regular follow-up with no disease progression six months after the operation."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography of the neck and thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thorax",
+      "findings": "Lobulated hypodense soft tissue mass measuring 4.3 × 3.9 × 5.2 cm occupying the left thyroid bed from the C7/T1 to the T2/T3 vertebral level, with left retrosternal extension and tracheal deviation to the right; displacement of the left common carotid artery and internal jugular vein laterally; more than 80% tracheal luminal narrowing.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The CECT showed a lobulated hypodense soft tissue mass measuring 4.3 × 3.9 × 5.2 cm. It occupied the left thyroid bed from the C7/T1 to the T2/T3 vertebral level, with left retrosternal extension and tracheal deviation to the right. The soft tissue mass had displaced the left common carotid artery and internal jugular vein laterally. ... the soft tissue mass, causing more than 80% of tracheal luminal narrowing."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography, axial view",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Lobulated hypodense soft tissue mass measuring 4.3 cm × 3.9 cm × 5.2 cm, occupying the left thyroid bed from the C7/T1 to the T2/T3 vertebral level.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. Axial view of the CECT neck showing a lobulated hypodense soft tissue mass measuring 4.3 cm × 3.9 cm × 5.2 cm. It occupies the left thyroid bed from C7/T1 to T2/T3 vertebral level."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography, coronal view",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Lobulated hypodense soft tissue mass causing more than 80% of tracheal luminal narrowing.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 2. Coronal view of the CECT neck showing the lobulated hypodense soft tissue mass, causing more than 80% of tracheal luminal narrowing."
+      }
+    },
+    {
+      "modality": "Indirect laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Larynx and trachea",
+      "findings": "Left vocal cord palsy, likely from his previous presentation; an intraluminal mass over the posterior tracheal wall occupying a third of the tracheal lumen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An indirect laryngoscopy examination revealed a left vocal cord palsy, likely from his previous presentation. An intraluminal mass was seen over the posterior tracheal wall, occupying a third of the tracheal lumen."
+      }
+    },
+    {
+      "modality": "Intraoperative tracheoscopy",
+      "examination_category": "Other",
+      "phase": "intra-operative",
+      "site": "Trachea",
+      "findings": "Soft tissue mass measuring 3 cm in length at the posterior tracheal wall, 2.1 cm from the vocal cord.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 3. Fibreoptic endoscopic view of trachea showing soft tissue mass measuring 3cm in length at the posterior tracheal wall."
+      }
+    },
+    {
+      "specimen": "Soft tissue mass at the left thyroid bed",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Malignant cells suggestive of intrathyroid thymic carcinoma (CASTLE).",
+      "src": {
+        "page": 2,
+        "quote": "Image-guided fine needle aspiration cytology (FNAC) of the soft tissue mass at the left thyroid bed showed malignant cells suggestive of intrathyroid thymic carcinoma (CASTLE)."
+      }
+    },
+    {
+      "specimen": "Left thyroid soft tissue tumour",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Nonencapsulated tumour with lobular architecture. Tumour lobules were composed of sheets of neoplastic polygonal cells intermixed with variable amounts of mature lymphocytes. Neoplastic cells were mildly pleomorphic, with lymphovascular invasion and focal tumour cell infiltration of skeletal muscle bundles at the periphery.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathology report showed a nonencapsulated tumour that displayed lobular architecture. The tumour lobules were composed of sheets of neoplastic polygonal cells rimmed by a variable amount of mature lymphocytes. The neoplastic cells were mildly pleomorphic, and lymphovascular invasion was present. Skeletal muscle bundles attached at the periphery showed focal tumour cell infiltration."
+      }
+    },
+    {
+      "specimen": "Left thyroid soft tissue tumour",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Unencapsulated tumour displaying lobular architecture; tumour lobules composed of sheets of neoplastic polygonal cells rimmed by variable amounts of mature lymphocytes; neoplastic cells mildly pleomorphic.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 4. Microscopic examination of the sections from left thyroid soft tissue mass at 1.25 × and 20× magnification showing the unencapsulated tumour that displayed lobular architecture. The tumour lobules were composed of sheets of neoplastic polygonal cells rimmed by a variable amount of mature lymphocytes. The neoplastic cells were mildly pleomorphic."
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "Immunoreactive with membranous pattern.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical studies were immunoreactive for CD5 (membranous pattern) and CD117 but negative for thyroglobulin and TTF1."
+      }
+    },
+    {
+      "marker": "CD117",
+      "examination_category": "Pathology",
+      "result": "Immunoreactive.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical studies were immunoreactive for CD5 (membranous pattern) and CD117 but negative for thyroglobulin and TTF1."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical studies were immunoreactive for CD5 (membranous pattern) and CD117 but negative for thyroglobulin and TTF1."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical studies were immunoreactive for CD5 (membranous pattern) and CD117 but negative for thyroglobulin and TTF1."
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "Approximately 20% proliferative index.",
+      "src": {
+        "page": 2,
+        "quote": "The proliferative index, Ki67, was approximately 20%."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Tumour debulking surgery for the recurrent left thyroid-bed/supraclavicular tumour; complete resection was not performed because of dense adherence to the left great vessels.",
+      "dose_or_extent": "Debulking only",
+      "sessions": "1 operation",
+      "rationale": "Due to a high risk of injury to the great vessels, the authors proceeded with tumour debulking only.",
+      "src": {
+        "page": 2,
+        "quote": "The left supraclavicular solid tumour densely adhered to the left great vessels. Due to a high risk of injury to the great vessels, we proceeded with tumour debulking only."
+      }
+    },
+    {
+      "type": "Tracheostomy",
+      "detail": "Tracheostomy performed after intraoperative tracheoscopy identified a posterior tracheal wall mass.",
+      "dose_or_extent": "The mass was debrided to achieve an adequate diameter of tracheal lumen distal to the tracheostomy insertion.",
+      "sessions": "1 procedure",
+      "rationale": "Management of the tracheal mass and airway narrowing.",
+      "src": {
+        "page": 2,
+        "quote": "Hence, we planned for curative resection and tracheostomy. ... The mass was debrided to achieve an adequate diameter of tracheal lumen distal to the tracheostomy insertion."
+      }
+    },
+    {
+      "type": "Adjuvant chemoradiotherapy",
+      "detail": "The patient was counselled for adjuvant chemoradiotherapy but was not amenable to this course of action.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient was not amenable to the proposed adjuvant treatment.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was counselled for adjuvant chemoradiotherapy, but he was not amenable to this course of action."
+      }
+    },
+    {
+      "type": "Adjuvant radiotherapy",
+      "detail": "Refused after the initial hemithyroidectomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient refused adjuvant radiotherapy despite being counselled.",
+      "src": {
+        "page": 1,
+        "quote": "He refused adjuvant radiotherapy despite being counselled and subsequently defaulted follow-up."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Immediate postoperative course",
+        "result": "Unremarkable; no immediate complications were noted.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative care was unremarkable, and no immediate complications were noted."
+        }
+      },
+      {
+        "assessment": "Serial follow-up six months after the operation",
+        "result": "No disease progression; the patient was well and symptom-free.",
+        "src": {
+          "page": 2,
+          "quote": "He is currently under regular follow-up with no disease progression six months after the operation."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "six months after the operation",
+      "src": {
+        "page": 2,
+        "quote": "He is currently under regular follow-up with no disease progression six months after the operation."
+      }
+    },
+    "adverse_events": {
+      "value": "No immediate postoperative complications were noted.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative care was unremarkable, and no immediate complications were noted."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient refused adjuvant chemoradiotherapy.",
+      "src": {
+        "page": 1,
+        "quote": "The patient refused adjuvant chemoradiotherapy"
+      }
+    }
+  }
+}

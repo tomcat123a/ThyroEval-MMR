@@ -1,0 +1,346 @@
+{
+  "case_id": "373",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2012",
+    "country": "South Korea",
+    "age": "63 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "General health checkup",
+      "phase": "pre-treatment",
+      "event": "Thyroid nodules were detected incidentally by ultrasonography.",
+      "src": {
+        "page": 1,
+        "quote": "thyroid nodules that were found incidentally by US at a general health checkup"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination and blood, serum biochemical, and urine testing were performed.",
+      "src": {
+        "page": 1,
+        "quote": "The results of a complete blood count, serum biochemistry, and urine analysis were normal."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial thyroid workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasonography identified right and left thyroid nodules, and ultrasound-guided fine-needle aspiration biopsy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid US showed a 0.79 × 0.75cm hypoechoic, homogeneous nodule with clear margins in the right lobe and a 1.25 × 1.38cm markedly hypoechoic, microcalcified, extracapsular extension nodule with irregular margins in the mid-portion of the left lobe. A US-guided fine-needle aspiration biopsy (FNAB) was performed on the thyroid nodule."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology diagnosed papillary thyroid carcinoma; brain magnetic resonance imaging did not indicate hydrocephalus.",
+      "src": {
+        "page": 2,
+        "quote": "FNA cytology diagnosed suspicious PTC. Magnetic resonance imaging of the brain did not indicate hydrocephalus."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with central compartment neck dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Our patient underwent a total thyroidectomy with central compartment neck dissection"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative pathological assessment",
+      "phase": "post-treatment",
+      "event": "The left thyroid tumor was diagnosed as papillary thyroid carcinoma, and metastasis of seven central lymph nodes at left level VI was confirmed; the right thyroid nodule was diagnosed as nodular hyperplasia.",
+      "src": {
+        "page": 2,
+        "quote": "The left thyroid tumor was diagnosed as PTC. The nodule in the right thyroid gland was microscopically diagnosed as nodular hyperplasia. Metastasis of seven central lymph nodes at left level VI was confirmed."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative molecular assessment",
+      "phase": "post-treatment",
+      "event": "The B isoform of the BRAF V600E mutation was identified by multiplex real-time polymerase chain reaction assay.",
+      "src": {
+        "page": 3,
+        "quote": "B isoform of the Raf V600E mutation was identified by multiplex real-time polymerase chain reaction (PCR) assay"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Follow-up",
+      "phase": "post-treatment",
+      "event": "The patient was being followed as an outpatient, and radioactive iodine treatment was planned as adjuvant therapy for papillary carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "At present, our patient is following up as an outpatient. Radioactive iodine treatment is planned for adjuvant therapy of the papillary carcinoma."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "A 0.79 × 0.75 cm hypoechoic, homogeneous nodule with clear margins; a halo was observed.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "In the right lobe, a 0.79 × 0.75cm hypoechoic and homogeneous nodule with a halo was observed."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Mid-portion of left thyroid lobe",
+      "findings": "A 1.25 × 1.38 cm markedly hypoechoic nodule with irregular margins, microcalcification, and extracapsular extension.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "In the left lobe, a markedly hypoechoic 1.25 × 1.38cm nodule with irregular margins, microcalcification, and extracapsular extension was observed in the middle portion."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "Did not indicate hydrocephalus.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Magnetic resonance imaging of the brain did not indicate hydrocephalus."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule fine-needle aspiration specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "FNA cytology diagnosed suspicious PTC."
+      }
+    },
+    {
+      "specimen": "Left thyroid tumor",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Dense tumor mass containing pink-staining colloid, clear overlapping nuclei, and nuclear grooves; diagnosed as papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopically, the left thyroid tumor mass was dense and contained pink-staining colloid, clear overlapping nuclei, and nuclear grooves. The left thyroid tumor was diagnosed as PTC."
+      }
+    },
+    {
+      "specimen": "Right thyroid nodule",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Nodular hyperplasia.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The nodule in the right thyroid gland was microscopically diagnosed as nodular hyperplasia."
+      }
+    },
+    {
+      "specimen": "Central lymph nodes",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastasis of seven central lymph nodes at left level VI was confirmed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Metastasis of seven central lymph nodes at left level VI was confirmed."
+      }
+    },
+    {
+      "specimen": "Solid skin tumor",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "The tumor consisted of spindle-shaped cells with wavy and tapered nuclei; cells were positive for S-100, and a neurofibroma was diagnosed.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A microscopic examination showed that this tumor consisted of spindle-shaped cells with wavy and tapered nuclei. The cells showed positive staining for S-100, and a neurofibroma was diagnosed."
+      }
+    },
+    {
+      "marker": "S-100",
+      "examination_category": "Pathology",
+      "result": "Positive staining in the skin tumor.",
+      "src": {
+        "page": 3,
+        "quote": "The cells showed positive staining for S-100, and a neurofibroma was diagnosed."
+      }
+    },
+    {
+      "test": "Multiplex real-time polymerase chain reaction using Anyplex BRAF V600E Real-time Detection",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation identified.",
+      "src": {
+        "page": 3,
+        "quote": "B isoform of the Raf V600E mutation was identified by multiplex real-time polymerase chain reaction (PCR) assay using Anyplex BRAF V600E Real-time Detection"
+      }
+    },
+    {
+      "test": "Complete blood count",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The results of a complete blood count, serum biochemistry, and urine analysis were normal."
+      }
+    },
+    {
+      "test": "Serum biochemistry",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The results of a complete blood count, serum biochemistry, and urine analysis were normal."
+      }
+    },
+    {
+      "test": "Urine analysis",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The results of a complete blood count, serum biochemistry, and urine analysis were normal."
+      }
+    },
+    {
+      "test": "Free thyroxine (T4)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.83",
+      "unit": "ng/dL",
+      "interpretation": "Within the stated normal range of 0.78 to 1.54 ng/dL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Our patient was euthyroid and had serum levels of free Thyroxine (T4) at 0.83ng/dL (normal range was 0.78 to 1.54ng/dL)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "3.495",
+      "unit": "μIU/mL",
+      "interpretation": "Within the stated normal range of 0.55 to 4.78 μIU/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "thyroid-stimulating hormone levels of 3.495μIU/mL (normal range was 0.55 to 4.78μIU/mL)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "43.05",
+      "unit": "ng/mL",
+      "interpretation": "Within the stated normal range of 1.4 to 78.0 ng/mL",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "and thyroglobulin of 43.05ng/mL (normal range was 1.4 to 78.0ng/mL)."
+      }
+    },
+    {
+      "test": "Antithyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "Within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Autoimmune antibodies such as antithyroglobulin and anti-microsomal antibodies were within the normal limits."
+      }
+    },
+    {
+      "test": "Anti-microsomal antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "Within normal limits",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Autoimmune antibodies such as antithyroglobulin and anti-microsomal antibodies were within the normal limits."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central compartment neck dissection.",
+      "dose_or_extent": "Total thyroidectomy and central compartment neck dissection",
+      "sessions": "1",
+      "rationale": "The article reports that the procedure was performed after FNA cytology indicated suspicious papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Our patient underwent a total thyroidectomy with central compartment neck dissection for the thyroid tumor."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Planned adjuvant radioactive iodine treatment for papillary thyroid carcinoma.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Adjuvant therapy of the papillary carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Radioactive iodine treatment is planned for adjuvant therapy of the papillary carcinoma."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative outpatient follow-up",
+        "result": "The patient was being followed as an outpatient.",
+        "src": {
+          "page": 3,
+          "quote": "At present, our patient is following up as an outpatient."
+        }
+      },
+      {
+        "assessment": "Adjuvant treatment planning",
+        "result": "Radioactive iodine treatment was planned.",
+        "src": {
+          "page": 3,
+          "quote": "Radioactive iodine treatment is planned for adjuvant therapy of the papillary carcinoma."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

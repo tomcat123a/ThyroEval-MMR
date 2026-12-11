@@ -1,0 +1,288 @@
+{
+  "case_id": "242",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 68,
+    "sex": "Male",
+    "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "3 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Thyroidectomy was performed because of papillary thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "a medical history of thyroidectomy 3 years ago because of PTC"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Levothyroxine suppression therapy was administered.",
+      "src": {
+        "page": 1,
+        "quote": "After that, he received suppression therapy with levothyroxine."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "1 year after thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Whole-body I-131 scan showed no residual thyroid tissue in the thyroid bed and was negative for local and distant metastasis.",
+      "src": {
+        "page": 1,
+        "quote": "One year later, follow-up in the whole body scan with I-131 showed no evidence of residual thyroid tissue in thyroid bed and negative for local and distant metastasis."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2 years after thyroidectomy",
+      "phase": "unspecified",
+      "event": "The patient developed swelling of the mandible and was admitted.",
+      "src": {
+        "page": 1,
+        "quote": "On the second year after thyroidectomy, he complained of swelling in the mandible then admitted."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During evaluation of mandibular swelling",
+      "phase": "unspecified",
+      "event": "Imaging and laboratory evaluation were performed, followed by an incisional biopsy.",
+      "src": {
+        "page": 2,
+        "quote": "Then, the incisional biopsy was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After diagnosis of mandibular metastasis",
+      "phase": "intra-operative",
+      "event": "Hemimandibulectomy and right neck dissection at levels I–V were performed; the mandible was reconstructed with a costochondral rib graft.",
+      "src": {
+        "page": 2,
+        "quote": "The patient undergoes hemimandibulectomy and the right neck dissection level I-V. The mandible was reconstructed with a costochondral rib graft"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "12 months after treatment",
+      "phase": "post-treatment",
+      "event": "The patient was alive.",
+      "src": {
+        "page": 7,
+        "quote": "Present case, 2017 ... Alive (12 months)"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Whole-body I-131 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed and whole body",
+      "findings": "No evidence of residual thyroid tissue in the thyroid bed; negative for local and distant metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "One year later, follow-up in the whole body scan with I-131 showed no evidence of residual thyroid tissue in thyroid bed and negative for local and distant metastasis."
+      }
+    },
+    {
+      "modality": "Abdominal-computed tomography",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Abdomen and lungs",
+      "findings": "Abdominal CT with and without contrast was normal; lung CT showed sparse hypodense nodules in bilateral hemithorax that suspected metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Abdominal-computed tomography (CT) scan with and without contrast was normal although lung CT shows sparse hypodense nodules in bilateral hemithorax that suspect metastasis."
+      }
+    },
+    {
+      "modality": "Neck sonography",
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": "Mandible and neck",
+      "findings": "Disruption of the mandibular cortex and a hypoechoic lesion in the mandibular bone associated with a bony mass and pathological fracture; hyperechoic related soft tissue and multiple lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Neck sonography revealed disruption of the mandibular cortex and a hypoechoic lesion in the mandibular bone that posed to bony mass with a pathological fracture. Furthermore, hyperechoic of related soft tissue and multiple lymph nodes was observed."
+      }
+    },
+    {
+      "modality": "Whole-body Tc-99 bone scan",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Right mandible and skeleton",
+      "findings": "Hyperactive hotspots in the right side of the mandible and degenerative changes in the body joints; no other marked abnormality in the skeleton.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "For the second time, the whole body scan with TC-99 shows hyperactive hotspots in the right side of mandible and degenerative changes in the body joints. No other markable abnormality in other skeletal bones were reported."
+      }
+    },
+    {
+      "modality": "Panoramic radiography",
+      "examination_category": "Other",
+      "phase": "unspecified",
+      "site": "Right mandible",
+      "findings": "Invasive ill-defined radiolucent lesion in the body, angle and ascending ramus of the right mandible, with destruction of the lower cortex and pathological fracture of the medial border of the ramus; cortical border of the inferior alveolar canal was not detected.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Panoramic radiography shows an invasive ill-defined radiolucent lesion in the body, angle and ascending ramus of the right side of the mandible. The destruction of lower cortex and pathological fracture of medial border of ramus was also observed. The cortical border of the inferior alveolar canal was not detected"
+      }
+    },
+    {
+      "modality": "CT without contrast",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Right mandibular region",
+      "findings": "Expansile lesion measuring approximately 50 mm × 32 mm, extending laterally and destroying the mandibular body and causing thinning of the buccal plate, with medial extension to the mylohyoid muscle; involvement of the mandibular canal and mental foramen; perforation of the lingual plate and inferior mandibular border.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "CT scan without contrast from maxillofacial region shows an expansile lesion that measured about 50 mm × 32 mm which laterally extends and destructs the mandibular body and causes thinning buccal plate, medially extension to the mylohyoid muscle is seen. The lesion also involved the mandibular canal and mental foramen. Perforation of the lingual plate and inferior border of the mandible were also observed"
+      }
+    },
+    {
+      "modality": "Three-dimensional reformatted computed tomography",
+      "examination_category": "CT",
+      "phase": "unspecified",
+      "site": "Right mandible",
+      "findings": "Expansile destructive lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 5: Three-dimensional reformatted computed tomography shows expansile destructive lesion"
+      }
+    },
+    {
+      "specimen": "Incisional biopsy of the mandibular lesion",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Bone trabeculae infiltrated by a malignant epithelial neoplasm composed of papillary structures with distinctive nuclear features. Papillae had fibrovascular cores covered by cuboidal to columnar neoplastic epithelial cells. Crowded round-to-ovoid nuclei showed frequent indentations and typical clefted or grooved appearance; some nuclei had empty or clear appearance. Fibrous stroma showed lymphoplasmacytic infiltration, with perineural and lymphovascular invasion identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopic examination shows bone trabeculae infiltrated by a malignant epithelial neoplasm composed of papillary structures which are characterized by distinctive nuclear features. The papillae are formed by fibrovascular cores, which are covered by cuboidal to columnar neoplastic epithelial cells. The crowded cells show round-to-ovoid nuclei with frequent indentations and typical clefted or grooved appearance. Furthermore, some nuclei have an empty or clear appearance. The fibrous stroma shows lymphoplasmacytic infiltration. Perineural and lymphovascular invasion are identified"
+      }
+    },
+    {
+      "specimen": "Mandibular surgical specimen and lymph nodes",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "One reactive lymph node in level I; pathology was reported as metastatic papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathology showed one reactive lymph node in level I. It was reported metastatic papillary thyroid carcinoma."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1",
+      "examination_category": "Pathology",
+      "result": "Positive; thyroid differentiation of tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "The mentioned diagnosis was confirmed immunohistochemically by thyroid transcription factor 1 and thyroglobulin markers"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive; thyroid differentiation of tumor cells",
+      "src": {
+        "page": 3,
+        "quote": "Thyroglobulin immunostaining reveals thyroid differentiation of the tumor cells"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "elevated",
+      "unit": "not reported",
+      "interpretation": "Subclinical hypothyroidism",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory tests were normal except elevated thyroid-stimulating hormone level that showed subclinical hypothyroid."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Thyroidectomy for papillary thyroid carcinoma",
+      "dose_or_extent": "Thyroidectomy",
+      "sessions": "1",
+      "rationale": "Because of papillary thyroid carcinoma",
+      "src": {
+        "page": 1,
+        "quote": "a medical history of thyroidectomy 3 years ago because of PTC"
+      }
+    },
+    {
+      "type": "Hormonal therapy",
+      "detail": "Levothyroxine suppression therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Suppression therapy after thyroidectomy",
+      "src": {
+        "page": 1,
+        "quote": "After that, he received suppression therapy with levothyroxine."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Hemimandibulectomy and right neck dissection",
+      "dose_or_extent": "Right neck dissection levels I–V",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient undergoes hemimandibulectomy and the right neck dissection level I-V."
+      }
+    },
+    {
+      "type": "Reconstruction",
+      "detail": "Mandibular reconstruction with a costochondral rib graft",
+      "dose_or_extent": "Costochondral rib graft",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The mandible was reconstructed with a costochondral rib graft"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Survival status",
+        "result": "Alive at 12 months",
+        "src": {
+          "page": 7,
+          "quote": "Present case, 2017 ... Alive (12 months)"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months",
+      "src": {
+        "page": 7,
+        "quote": "Alive (12 months)"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

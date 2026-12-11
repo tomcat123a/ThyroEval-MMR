@@ -1,0 +1,234 @@
+{
+  "case_id": "365",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2013",
+    "country": "not reported",
+    "age": "69 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution Non-Commercial License (CC BY-NC 3.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "February 17, 2011",
+      "phase": "unspecified",
+      "event": "Presented to a previous hospital with hoarseness for a few months.",
+      "src": {
+        "page": 1,
+        "quote": "He had visited the previous hospital on February 17, 2011 with hoarseness for a few months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before referral to the reporting institution",
+      "phase": "pre-treatment",
+      "event": "Computed tomography showed a huge, ill-marginated mass involving the left thyroid lobe and isthmus, with tracheal and esophageal invasion; fine-needle aspiration of the left thyroid mass and left neck nodes was diagnosed as papillary thyroid carcinoma with lymph node metastases.",
+      "src": {
+        "page": 1,
+        "quote": "By further evaluation with computed tomography scan, a huge, ill-marginated mass was found, invading the left thyroid lobe and isthmus. Tracheal and esophageal invasion was suggested. Multiple enlarged lymph nodes were present in the left neck. At previous hospital, fine-needle aspiration was done to the mass in the left thyroid and left neck nodes, diagnosed as papillary thyroid carcinoma with lymph node metastases."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After referral to the reporting institution",
+      "phase": "pre-treatment",
+      "event": "The thyroid and lymph node aspiration cytology were reviewed, and the diagnosis of papillary thyroid carcinoma with lymph node metastases was rendered.",
+      "src": {
+        "page": 1,
+        "quote": "In our institution, the aspiration cytology slides of thyroid and lymph nodes were reviewed, and also the diagnosis of papillary thyroid carcinoma with lymph node metastases was rendered."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Unspecified date after referral",
+      "phase": "intra-operative",
+      "event": "Underwent bilateral total thyroidectomy with central compartment neck node dissection.",
+      "src": {
+        "page": 1,
+        "quote": "After referred to our institution, he received bilateral total thyroidectomy with central compartment neck node dissection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "17 days after surgery",
+      "phase": "post-treatment",
+      "event": "Expired due to asphyxia caused by unexplained bleeding in the gastrointestinal tract.",
+      "src": {
+        "page": 1,
+        "quote": "After 17 days from the operation, the patient expired due to asphyxia caused by an unexplained bleeding in the gastrointestinal tract."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, trachea, esophagus, and left neck",
+      "findings": "Huge, ill-marginated mass invading the left thyroid lobe and isthmus; tracheal and esophageal invasion was suggested; multiple enlarged left neck lymph nodes were present.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "By further evaluation with computed tomography scan, a huge, ill-marginated mass was found, invading the left thyroid lobe and isthmus. Tracheal and esophageal invasion was suggested. Multiple enlarged lymph nodes were present in the left neck."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and trachea",
+      "findings": "Ill-defined irregular mass in the thyroid gland with tracheal invasion.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. CT scan showed ill-defined irregular mass in thyroid gland with tracheal invasion."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the left thyroid mass and left neck lymph nodes",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Diagnosed as papillary thyroid carcinoma with lymph node metastases.",
+      "src": {
+        "page": 1,
+        "quote": "At previous hospital, fine-needle aspiration was done to the mass in the left thyroid and left neck nodes, diagnosed as papillary thyroid carcinoma with lymph node metastases."
+      }
+    },
+    {
+      "specimen": "Resected thyroid",
+      "method": "Hematoxylin-eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Diffuse, vaguely nodular tumor with micro- and macrofollicular growth pattern infiltrating the thyroid parenchyma, extrathyroidal skeletal muscle, and fibroadipose tissue; dense collagenous fibrosis accompanied the tumor cells. Tumor cells showed vesicular nuclei with nuclear clearing and grooves, with rare nuclear pseudoinclusion, psammomatous calcification, and discrete papillary structures.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Hematoxylin-eosin (HE) stain revealed diffuse, vaguely nodular tumor in left thyroid (Fig. 2A). The tumor showed micro- and macrofollicular growth pattern, which was infiltrating into the thyroid parenchyma, extrathyroidal skeletal muscle and fibroadipose tissue. Dense collagenous fibrosis was accompanied by tumor cells (Fig. 2B). ... Cytologically, each of tumor cells revealed vesicular nuclei with nuclear clearing and grooves, which are histologic findings of papillary thyroid carcinoma (PTC) (Fig. 2C). The other histologic features, such as nuclear pseudoinclusion, psammomatous calcification, or discrete papillary structure were rarely seen."
+      }
+    },
+    {
+      "specimen": "Regional cervical lymph nodes",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Six of 60 lymph nodes from neck dissection contained metastases; the largest metastatic focus measured 2.2 cm and showed the same histologic features as the thyroid tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Six of 60 lymph nodes metastases were found from neck dissection, of which the largest size was 2.2 cm. Metastatic carcinoma in lymph nodes showed same histologic features as in the thyroid, like micro- and macrofollicular growth pattern of tumor cells harboring nuclear features of PTC (Fig. 2D)."
+      }
+    },
+    {
+      "specimen": "Trachea, esophagus, and adjacent structures",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Permeating tumor cells were found in separately sent esophagus and tracheal cartilage, which also exhibited the same histologic features as in the thyroid tumor.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Permeating tumor cells were found in separately sent esophagus and tracheal cartilage, which also exhibited the same histologic features as in the thyroid (Fig. 3A-C)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "The entire thyroid weighed 29.8 g; the right lobe measured 3.5 × 3.8 × 1 cm and the left lobe 6 × 4 × 2.3 cm. The left thyroid was firm and fibrotic. A 3.7-cm poorly marginated yellowish and fibrotic tumor infiltrated and totally replaced the left lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "29.8 g, right lobe: 3.5 × 3.8 × 1 cm, left: 6 × 4 × 2.3 cm) with regional lymph nodes, and multiple biopsies from tracheal, esophageal, sternum, and mandibular area. Left thyroid was firm and fibrotic in consistency. Sectioned surface showed poorly marginated yellowish and fibrotic tumor (3.7 cm), which was infiltrative and totally replacing the entire lobe (Fig. 1B)."
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Diffuse positive in tumor area.",
+      "src": {
+        "page": 3,
+        "quote": "Diffuse positive for galectin-3, CK19, and negative for CD56 were seen in tumor area."
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Diffuse positive in tumor area.",
+      "src": {
+        "page": 3,
+        "quote": "Diffuse positive for galectin-3, CK19, and negative for CD56 were seen in tumor area."
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Negative in tumor area; positive in normal thyroid tissue.",
+      "src": {
+        "page": 3,
+        "quote": "Diffuse positive for galectin-3, CK19, and negative for CD56 were seen in tumor area, which was vice versa in normal thyroid tissue."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Decreased staining intensity in tumor compared with normal thyroid tissue.",
+      "src": {
+        "page": 3,
+        "quote": "Tumor showed decreased stain intensity for thyroglobulin than normal thyroid tissue."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Labeled about 5% of tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "Ki67 labeled tumor cells were about 5% (found up to 37 high power field)."
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Expressed in about 10% of tumor cells.",
+      "src": {
+        "page": 3,
+        "quote": "p53 nuclear expression was about 10% of tumor cells."
+      }
+    },
+    {
+      "test": "BRAF mutation analysis by sequencing",
+      "examination_category": "Other",
+      "result": "BRAF point mutation (V600E) detected.",
+      "src": {
+        "page": 3,
+        "quote": "Additionally, BRAF point mutation (V600E) was detected by sequencing analysis."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Bilateral total thyroidectomy with central compartment neck node dissection.",
+      "dose_or_extent": "Bilateral total thyroidectomy and central compartment neck node dissection",
+      "sessions": "1",
+      "rationale": "Management of the neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 69-year-old man was referred to our institution for the management of his neck mass. ... After referred to our institution, he received bilateral total thyroidectomy with central compartment neck node dissection."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Survival outcome after surgery",
+        "result": "The patient expired 17 days after the operation due to asphyxia caused by unexplained bleeding in the gastrointestinal tract.",
+        "src": {
+          "page": 1,
+          "quote": "After 17 days from the operation, the patient expired due to asphyxia caused by an unexplained bleeding in the gastrointestinal tract."
+        }
+      }
+    ],
+    "follow_up_duration": "17 days after surgery",
+    "adverse_events": "Unexplained bleeding in the gastrointestinal tract followed by asphyxia.",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "case_id": "235",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 53,
+    "sex": "female",
+    "licence": "Creative Commons Non Commercial CC BY-NC: Creative Commons Attribution-NonCommercial 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2002",
+      "phase": "pre-treatment",
+      "event": "The patient underwent thyroidectomy; the postoperative pathological report indicated a benign tumor. A right thyroid adenoma was also reported as having been removed in 2002.",
+      "src": {
+        "page": 2,
+        "quote": "she underwent thyroidectomy in 2002. The postoperative pathological report indicated a benign tumor... A right thyroid adenoma had been performed in 2002."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Ultrasound revealed thyroid nodules and chest nodules without tenderness or redness. The patient underwent a second thyroid surgery, and postoperative pathology was reported as follicular carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "In 2015, an ultrasound revealed that she had thyroid nodules and chest nodules with no tenderness or redness. Therefore, the patient underwent a second surgery, and the postoperative pathological report was follicular carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Two years after the 2015 surgery",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified progressive enlargement of the left chest wall mass with hard quality, poor activity, unclear boundary, pressure pain, and percussion pain.",
+      "src": {
+        "page": 2,
+        "quote": "Two years later, the physical examination of the left chest wall revealed the following: progressive enlargement, hard quality, poor activity, unclear boundary, pressure pain, and percussion pain."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before 26 June 2017",
+      "phase": "pre-treatment",
+      "event": "Thyroglobulin was 8582 ng/mL. CT of the outer cortex of the lower ribs on the left side showed local soft tissue masses of approximately 6 × 4 cm. MRI showed a mass on the left thoracic dorsal abdominal wall measuring approximately 5.4 × 4.2 × 4.0 cm with unclear boundaries.",
+      "src": {
+        "page": 2,
+        "quote": "The thyroglobulin level was 8582 ng/mL. Chest computed tomography (CT) of the outer cortex in the lower ribs on the left side... revealed local soft tissue masses of approximately 6 × 4 cm. Magnetic resonance imaging (MRI) revealed a mass on the left side of the thoracic dorsal abdominal wall, which was approximately 5.4 × 4.2 × 4.0 cm and it had unclear boundaries."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Before 26 June 2017",
+      "phase": "pre-treatment",
+      "event": "Neck ultrasound showed previous thyroid surgery, a left area with a low echo at approximately 0.6 × 0.3 cm, uneven internal echo, and no obvious blood flow; no clear occupying lesion was seen in the right operative area, and no obviously enlarged lymph nodes were found in the neck or clavicle.",
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasound revealed the previous thyroid surgery, and the left area had a low echo at approximately 0.6 × 0.3 cm, the internal echo was uneven, and no obvious blood flow signals were found; there was also no clear occupying lesion in the right operative area. Additionally, there were no obviously enlarged lymph nodes in either the neck or the clavicle."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "26 June 2017",
+      "phase": "intra-operative",
+      "event": "Left rib tumor resection was performed under general anesthesia. The tumor was mainly below the ninth rib near the posterior axillary line, approximately 6 cm long, and had invaded adjacent intercostal muscles.",
+      "src": {
+        "page": 2,
+        "quote": "On 26 June 2017, left rib tumor resection with general anesthesia was performed. Intraoperative exploration of visible tumors showed that they were mainly located on the left chest below the ninth rib, near the posterior axillary line and they were approximately 6 cm in length... the tumor was observed to have invaded the adjacent intercostal muscles."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Three months postoperatively",
+      "phase": "post-treatment",
+      "event": "Whole-body bone imaging revealed multiple foci in the left clavicle, posterior segment of the sixth left rib near the vertebral body, right humerus, and right iliac bone; multiple bone metastases were considered.",
+      "src": {
+        "page": 3,
+        "quote": "A review of the whole body bone imaging was performed after 3 months, and it revealed multiple foci on the left side of the clavicle, the posterior segment of the sixth left rib near the vertebral body, the right side of the humerus, and the right iliac bone. Multiple bone metastases were considered."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "At follow-up after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was receiving iodine-131 and thyroid hormone suppression therapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient is presently receiving iodine-131 and thyroid hormone suppression therapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Outer cortex of the lower ribs on the left side",
+      "findings": "Local soft tissue masses of approximately 6 × 4 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest computed tomography (CT) of the outer cortex in the lower ribs on the left side (approximately the same area as the ninth rib) revealed local soft tissue masses of approximately 6 × 4 cm."
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left thoracic dorsal abdominal wall",
+      "findings": "Mass measuring approximately 5.4 × 4.2 × 4.0 cm with unclear boundaries.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Magnetic resonance imaging (MRI) revealed a mass on the left side of the thoracic dorsal abdominal wall, which was approximately 5.4 × 4.2 × 4.0 cm and it had unclear boundaries."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid operative areas",
+      "findings": "Previous thyroid surgery; left low-echo area approximately 0.6 × 0.3 cm with uneven internal echo and no obvious blood-flow signals; no clear occupying lesion in the right operative area; no obviously enlarged lymph nodes in the neck or clavicle; bilateral submandibular and parotid glands were not clearly occupied.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasound revealed the previous thyroid surgery, and the left area had a low echo at approximately 0.6 × 0.3 cm, the internal echo was uneven, and no obvious blood flow signals were found; there was also no clear occupying lesion in the right operative area. Additionally, there were no obviously enlarged lymph nodes in either the neck or the clavicle. The bilateral submandibular gland and parotid gland were not clearly occupied."
+      }
+    },
+    {
+      "modality": "Whole-body bone imaging",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Skeleton",
+      "findings": "Multiple foci in the left clavicle, posterior segment of the sixth left rib near the vertebral body, right humerus, and right iliac bone.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A review of the whole body bone imaging was performed after 3 months, and it revealed multiple foci on the left side of the clavicle, the posterior segment of the sixth left rib near the vertebral body, the right side of the humerus, and the right iliac bone."
+      }
+    },
+    {
+      "specimen": "Thyroid surgical specimen from 2015",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Reported as follicular carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the postoperative pathological report was follicular carcinoma."
+      }
+    },
+    {
+      "specimen": "Thyroid tissue and surrounding fat from the primary thyroid carcinoma mass",
+      "method": "Microscopic pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicle nodules were microscopically observed within the thyroid tissue and surrounding fat; some were dysplastic nodules. A few cells presented with nuclear grooves, and papillary structures were not obvious.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Follicle nodules were microscopically observed within the thyroid tissue and the surrounding fat in the sections of the primary thyroid carcinoma mass, some of which were dysplastic nodules. A few cells presented with nuclear grooves, and the papillary structures were not obvious."
+      }
+    },
+    {
+      "specimen": "Left chest wall/rib tumor",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "The tumor morphology was similar to the thyroid tumor; the lesion had a small follicular or trabecular structure and a similar cell morphology, with hemorrhage, necrosis, infarction, and splitting reported in both lesions.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "the metastatic tumor on her chest wall was consistent with the morphology of the thyroid tumor... Microscopically, the tumor had a small follicular or trabecular structure and a similar cell morphology, and both presented with hemorrhage, necrosis, infarction, and splitting."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 8582,
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The thyroglobulin level was 8582 ng/mL."
+      }
+    },
+    {
+      "test": "Routine blood tests, biochemistry, blood coagulation, infectious disease screening, thyroid function, electrocardiogram, and pulmonary function",
+      "examination_category": "Laboratory Testing",
+      "value": "generally normal",
+      "unit": "not reported",
+      "interpretation": "generally normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Results of routine blood tests, biochemistry, blood coagulation, screening for infectious diseases, thyroid function, electrocardiogram, and pulmonary function were generally normal."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Thyroid surgery",
+      "detail": "Thyroidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "one operation reported in 2002",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "she underwent thyroidectomy in 2002."
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Second thyroid surgery",
+      "dose_or_extent": "not reported",
+      "sessions": "one operation reported in 2015",
+      "rationale": "Thyroid nodules and chest nodules were identified on ultrasound.",
+      "src": {
+        "page": 2,
+        "quote": "In 2015, an ultrasound revealed that she had thyroid nodules and chest nodules... Therefore, the patient underwent a second surgery"
+      }
+    },
+    {
+      "type": "Surgical resection",
+      "detail": "Left rib tumor resection under general anesthesia",
+      "dose_or_extent": "Tumor approximately 6 cm in length; tumor invaded the rib and surrounding striated muscle.",
+      "sessions": "one operation on 26 June 2017",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "On 26 June 2017, left rib tumor resection with general anesthesia was performed... they were approximately 6 cm in length... The tumor invaded the rib and the surrounding striated muscle."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient is presently receiving iodine-131 and thyroid hormone suppression therapy."
+      }
+    },
+    {
+      "type": "Hormonal therapy",
+      "detail": "Thyroid hormone suppression therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient is presently receiving iodine-131 and thyroid hormone suppression therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative whole-body bone imaging at 3 months",
+        "result": "Multiple foci were identified in the left clavicle, posterior segment of the sixth left rib near the vertebral body, right humerus, and right iliac bone; multiple bone metastases were considered.",
+        "src": {
+          "page": 3,
+          "quote": "A review of the whole body bone imaging was performed after 3 months, and it revealed multiple foci on the left side of the clavicle, the posterior segment of the sixth left rib near the vertebral body, the right side of the humerus, and the right iliac bone. Multiple bone metastases were considered."
+        }
+      },
+      {
+        "assessment": "Postoperative treatment status",
+        "result": "The patient was receiving iodine-131 and thyroid hormone suppression therapy.",
+        "src": {
+          "page": 3,
+          "quote": "The patient is presently receiving iodine-131 and thyroid hormone suppression therapy."
+        }
+      },
+      {
+        "assessment": "Immediate postoperative recovery",
+        "result": "Recovery after surgery was uneventful.",
+        "src": {
+          "page": 2,
+          "quote": "After surgery, the patient’s recovery was uneventful."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months postoperatively",
+      "src": {
+        "page": 3,
+        "quote": "A review of the whole body bone imaging was performed after 3 months"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

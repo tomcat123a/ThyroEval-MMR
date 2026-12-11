@@ -1,0 +1,441 @@
+{
+  "case_id": "115",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 71,
+    "sex": "woman",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before hospital referral",
+      "phase": "pre-treatment",
+      "event": "The patient consulted her physician for hoarseness and was referred for suspected thyroid cancer with recurrent laryngeal nerve invasion and cervical lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "A 71-year-old woman consulted her physician complaining of hoarseness. She was referred to our hospital with suspected thyroid cancer with recurrent laryngeal nerve invasion and cervical lymph node metastasis based on the results of ultrasonography."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Examination showed diffuse goiter and cervical lymphadenopathy; laboratory testing and imaging were performed.",
+      "src": {
+        "page": 2,
+        "quote": "A diffuse goiter and cervical lymphadenopathy were noted on examination. Blood testing demonstrated a white blood cell count of 5440 /μL... Ultrasonography revealed... Computed tomography (CT) demonstrated..."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before lenvatinib treatment",
+      "phase": "pre-treatment",
+      "event": "Fine needle aspiration of the left cervical lymph node indicated lymph node metastasis of ATC, and biopsy testing identified a BRAF mutation with negative RET mutation testing.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration of the left cervical lymph node indicated the lymph node metastasis of ATC. Biopsy of the left cervical lymph node was performed to screen for RET mutations... the sampled lymph node tissue was negative for RET mutations; however, a BRAF mutation was identified."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Day 1 of lenvatinib treatment",
+      "phase": "pre-treatment",
+      "event": "Lenvatinib was initiated at 24 mg/day for unresectable ATC.",
+      "src": {
+        "page": 1,
+        "quote": "As the tumor had widely invaded the trachea and esophagus, unresectable ATC was diagnosed and treatment with lenvatinib was initiated at a dose of 24 mg/day."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Day 2 of lenvatinib treatment",
+      "phase": "pre-treatment",
+      "event": "Grade 3 hypertension developed and treatment with a calcium channel blocker and an angiotensin receptor blocker was initiated.",
+      "src": {
+        "page": 4,
+        "quote": "On day 2 of lenvatinib administration, the patient developed grade 3 hypertension and treatment with a calcium channel blocker and an angiotensin receptor blocker was initiated accordingly."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Day 7 of lenvatinib treatment",
+      "phase": "pre-treatment",
+      "event": "Grade 2 palmar-plantar erythrodysesthesia developed and was managed conservatively.",
+      "src": {
+        "page": 4,
+        "quote": "On day 7 of lenvatinib treatment, the patient developed grade 2 palmar–plantar erythrodysesthesia that was managed conservatively."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Day 13 of lenvatinib treatment",
+      "phase": "pre-treatment",
+      "event": "The primary tumor and lymph node metastases demonstrated a partial response, and the tumor was considered resectable.",
+      "src": {
+        "page": 4,
+        "quote": "On day 13 of lenvatinib treatment, the primary tumor and lymph node metastases demonstrated a partial response... As the tumor was now considered resectable, the decision was made to perform conversion surgery."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Day 14 of lenvatinib treatment",
+      "phase": "pre-treatment",
+      "event": "The patient was discharged and the lenvatinib dose was reduced to 14 mg/day to reduce the risk of further adverse events such as fistula formation.",
+      "src": {
+        "page": 4,
+        "quote": "On day 14 of lenvatinib administration, the patient was discharged and the lenvatinib dose was reduced to 14 mg/day to reduce the risk of further adverse events (AEs) such as fistula formation."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Seven days after lenvatinib withdrawal",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy and left lateral neck node dissection were performed 7 days after withdrawal of lenvatinib.",
+      "src": {
+        "page": 1,
+        "quote": "Total thyroidectomy and left lateral neck node dissection were performed 7 days after the withdrawal of lenvatinib."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative day 5",
+      "phase": "post-treatment",
+      "event": "The patient was discharged without complications.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was discharged on postoperative day 5 with no complications."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Postoperative day 30",
+      "phase": "post-treatment",
+      "event": "Postoperative radiotherapy was planned, and lenvatinib was restarted at 30 days postoperatively because of tumor recurrence in the subcutaneous tissues and lymph nodes of the right neck.",
+      "src": {
+        "page": 4,
+        "quote": "Postoperative radiotherapy was planned; however, lenvatinib was restarted at 30 days postoperatively due to tumor recurrence in the subcutaneous tissues and lymph nodes of the right neck."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe and cervical lymph nodes",
+      "findings": "A hypoechoic mass was present in the left lobe of the thyroid, with lymphadenopathy suspicious for metastasis in the right paratracheal and left cervical regions.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography revealed a hypoechoic mass in the left lobe of the thyroid and lymphadenopathy suspicious for metastasis in the right paratracheal and left cervical regions (Fig. 1a–c)."
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Left thyroid lobe and cervical lymph nodes",
+      "findings": "The hypoechoic mass in the left lobe of the thyroid and lymph node metastases in the right paratracheal and left cervical regions shrank after lenvatinib treatment.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. Ultrasonography before and after lenvatinib treatment. a–c Ultrasonography revealed a hypoechoic mass in the left lobe of the thyroid and lymph node metastases in the right paratracheal and left cervical regions. d–f A hypoechoic mass in the left lobe of the thyroid and lymph node metastases in the right paratracheal and left cervical regions shrank after lenvatinib treatment."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, trachea, esophagus and cervical lymph nodes",
+      "findings": "The thyroid tumor measured 4.3 × 3.3 cm and the left cervical lymph node metastasis measured 1.9 × 1.6 cm; the tumor invaded the trachea and esophagus, with no evidence of distant metastasis.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Computed tomography before and after lenvatinib treatment. a–c Computed tomography demonstrated the presence of a thyroid tumor measuring 4.3 × 3.3 cm and left cervical lymph node metastasis measuring 1.9 × 1.6 cm. The thyroid tumor widely invaded the trachea and esophagus. There was no evidence of distant metastasis."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid tumor and left cervical lymph node",
+      "findings": "After lenvatinib treatment, the thyroid tumor and left cervical lymph node metastasis shrank to 3.3 × 2.1 cm and 0.8 × 0.8 cm, respectively.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "d–f The thyroid tumor and left cervical lymph node metastasis shrank to 3.3 × 2.1 cm and 0.8 × 0.8 cm, respectively, after lenvatinib treatment."
+      }
+    },
+    {
+      "modality": "Fluorodeoxyglucose positron emission tomography",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid tumor and left cervical lymph node",
+      "findings": "Significant uptake was present in the thyroid tumor and a left cervical lymph node, without uptake in distant organs.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Fluorodeoxyglucose positron emission tomography revealed significant uptake by the thyroid tumor and a left cervical lymph node without uptake in distant organs."
+      }
+    },
+    {
+      "specimen": "Fine needle aspirate from the left cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Indicated lymph node metastasis of anaplastic thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration of the left cervical lymph node indicated the lymph node metastasis of ATC."
+      }
+    },
+    {
+      "specimen": "Resected thyroid tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "The tumor contained components of papillary thyroid carcinoma, squamoid anaplastic thyroid carcinoma cells, and granulation tissue. In areas of granulation tissue, atypical cells with spindle-shaped or polygonal morphology, pyknotic nuclei, and scant cytoplasm were observed. The tracheal invasion area had similar findings containing squamoid ATC cells and granulation tissue.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Histopathological examination demonstrated that the tumor contained the component of papillary thyroid carcinoma (PTC), squamoid ATC cells, and granulation tissue... In areas of granulation tissue, atypical cells with spindle-shaped or polygonal morphology, pyknotic nuclei, and scant cytoplasm were observed... The tracheal invasion area also had similar findings that contained squamoid ATC cells and granulation tissues."
+      }
+    },
+    {
+      "specimen": "Resected thyroid tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Approximately 50% of the resected tumor comprised anaplastic thyroid carcinoma, and approximately 70% of the ATC component had changed to granulation tissue.",
+      "from_figure": true,
+      "src": {
+        "page": 1,
+        "quote": "In total, approximately 50% of resected tumor comprised ATC, and 70% of them had been changed to granulation tissue."
+      }
+    },
+    {
+      "marker": "Cytokeratin AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive in squamoid ATC cells and in atypical cells in granulation tissue.",
+      "src": {
+        "page": 4,
+        "quote": "Those squamoid ATC cells with prominent nuclear atypia were found to be weakly positive for cytokeratin AE1/AE3... Immunohistochemically, these cells were positive for cytokeratin AE1/AE3"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive in squamoid ATC cells and in atypical cells in granulation tissue.",
+      "src": {
+        "page": 4,
+        "quote": "Those squamoid ATC cells with prominent nuclear atypia were found to be weakly positive for cytokeratin AE1/AE3, thyroid transcription factor 1 (TTF-1), and thyroglobulin... these cells were positive for cytokeratin AE1/AE3, TTF-1"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive in squamoid ATC cells; negative in atypical cells in granulation tissue.",
+      "src": {
+        "page": 4,
+        "quote": "Those squamoid ATC cells with prominent nuclear atypia were found to be weakly positive for cytokeratin AE1/AE3, thyroid transcription factor 1 (TTF-1), and thyroglobulin... these cells were... negative for thyroglobulin and PAX8."
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Positive in atypical cells in granulation tissue.",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemically, these cells were positive for cytokeratin AE1/AE3, TTF-1, and p53 and negative for thyroglobulin and PAX8."
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Negative in atypical cells in granulation tissue; negative in squamoid ATC cells as reported with thyroglobulin and PAX8.",
+      "src": {
+        "page": 4,
+        "quote": "these cells were positive for cytokeratin AE1/AE3, TTF-1, and p53 and negative for thyroglobulin and PAX8."
+      }
+    },
+    {
+      "test": "RET mutation testing",
+      "examination_category": "Other",
+      "result": "Negative in sampled left cervical lymph node tissue.",
+      "src": {
+        "page": 2,
+        "quote": "The sampled lymph node tissue was negative for RET mutations"
+      }
+    },
+    {
+      "test": "BRAF mutation testing",
+      "examination_category": "Other",
+      "result": "BRAF mutation identified in sampled left cervical lymph node tissue.",
+      "src": {
+        "page": 2,
+        "quote": "however, a BRAF mutation was identified."
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": 5440,
+      "unit": "/μL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood testing demonstrated a white blood cell count of 5440 /μL"
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 0.44,
+      "unit": "μIU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid stimulating hormone level of 0.44 μIU/ml"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": 3.01,
+      "unit": "pg/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine level of 3.01 pg/ml"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": 1.05,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine level of 1.05 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 285,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin level of 285 ng/ml"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<10",
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin antibody level of less than 10 IU/ml"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Systemic anticancer therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "24 mg/day initially; reduced to 14 mg/day on day 14",
+      "sessions": "13 days before conversion surgery; treatment withdrawn 7 days before surgery",
+      "rationale": "The tumor was diagnosed as unresectable ATC; the dose was reduced to reduce the risk of further adverse events such as fistula formation.",
+      "src": {
+        "page": 2,
+        "quote": "As the tumor had widely invaded the trachea and esophagus, unresectable ATC was diagnosed and treatment with lenvatinib was initiated at a dose of 24 mg/day."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Conversion surgery consisting of total thyroidectomy and left lateral neck node dissection, with combined resection of the tumor and left recurrent laryngeal nerve; tracheal shaving was performed to preserve the trachea.",
+      "dose_or_extent": "Operative duration 163 min with minimal blood loss",
+      "sessions": "One operation",
+      "rationale": "The primary tumor and lymph node metastases showed a partial response and the tumor was considered resectable.",
+      "src": {
+        "page": 4,
+        "quote": "As the tumor was now considered resectable, the decision was made to perform conversion surgery... Total thyroidectomy and left lateral neck node dissection were performed 7 days after the withdrawal of lenvatinib."
+      }
+    },
+    {
+      "type": "Postoperative radiotherapy",
+      "detail": "Postoperative radiotherapy was planned.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "Postoperative radiotherapy was planned"
+      }
+    },
+    {
+      "type": "Systemic anticancer therapy",
+      "detail": "Lenvatinib was restarted postoperatively.",
+      "dose_or_extent": "not reported",
+      "sessions": "Restarted 30 days postoperatively",
+      "rationale": "Tumor recurrence in the subcutaneous tissues and lymph nodes of the right neck.",
+      "src": {
+        "page": 4,
+        "quote": "lenvatinib was restarted at 30 days postoperatively due to tumor recurrence in the subcutaneous tissues and lymph nodes of the right neck."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor response to lenvatinib",
+        "result": "The primary tumor and lymph node metastases demonstrated a partial response by day 13 of treatment.",
+        "src": {
+          "page": 4,
+          "quote": "On day 13 of lenvatinib treatment, the primary tumor and lymph node metastases demonstrated a partial response"
+        }
+      },
+      {
+        "assessment": "Postoperative recovery",
+        "result": "The patient was discharged on postoperative day 5 without complications.",
+        "src": {
+          "page": 4,
+          "quote": "The patient was discharged on postoperative day 5 with no complications."
+        }
+      },
+      {
+        "assessment": "Postoperative disease course",
+        "result": "Tumor recurrence occurred in the subcutaneous tissues and lymph nodes of the right neck, prompting restart of lenvatinib at 30 days postoperatively.",
+        "src": {
+          "page": 4,
+          "quote": "lenvatinib was restarted at 30 days postoperatively due to tumor recurrence in the subcutaneous tissues and lymph nodes of the right neck."
+        }
+      },
+      {
+        "assessment": "Adverse events during lenvatinib treatment",
+        "result": "Grade 3 hypertension and grade 2 palmar-plantar erythrodysesthesia occurred; all adverse events were manageable.",
+        "src": {
+          "page": 5,
+          "quote": "In the present case, all AEs were manageable"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "Grade 3 hypertension and grade 2 palmar-plantar erythrodysesthesia during lenvatinib treatment.",
+    "adherence_tolerability": "All adverse events were manageable; lenvatinib therapy was not immediately restarted given the successful resection.",
+    "src": {
+      "page": 5,
+      "quote": "In the present case, all AEs were manageable and lenvatinib therapy was not immediately restarted given the successful resection"
+    }
+  }
+}

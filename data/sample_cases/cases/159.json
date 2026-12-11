@@ -1,0 +1,345 @@
+{
+  "case_id": "159",
+  "metadata": {
+    "subtype": "PDTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "61 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 30 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Schizophrenia was diagnosed.",
+      "src": {
+        "page": 2,
+        "quote": "She was diagnosed with schizophrenia approximately 30 years ago."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Approximately 10 years after starting lithium",
+      "phase": "pre-treatment",
+      "event": "A slowly growing goiter began to develop.",
+      "src": {
+        "page": 2,
+        "quote": "She had a slowly growing goiter that began to develop approximately 10 years after taking lithium."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Approximately 3 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Dysphagia and dyspnea worsened as the goiter increased in size.",
+      "src": {
+        "page": 1,
+        "quote": "Three months before her visit, her dysphagia and dyspnea worsened as the size of her goiter increased rapidly."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Day before presentation",
+      "phase": "pre-treatment",
+      "event": "Dyspnea when lying down began to increase.",
+      "src": {
+        "page": 2,
+        "quote": "Furthermore, she experienced increasing dyspnea when lying down from the day before the visit."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "At admission",
+      "phase": "pre-treatment",
+      "event": "A large anterior neck mass and airway obstruction were identified; thyroid hormone and TSH levels were within normal ranges.",
+      "src": {
+        "page": 2,
+        "quote": "On physical examination, a nontender and hard, huge anterior neck mass of approximately 10 × 12 cm in size was observed... Laboratory examination showed serum triiodothyronine, free thyroxine, and TSH levels within the normal ranges."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed; an approximately 11.5 × 9 cm right thyroid mass was removed, with no mass in the left thyroid gland and no gross extra-thyroidal extension.",
+      "src": {
+        "page": 2,
+        "quote": "During surgery, an approximately 11.5 × 9 cm mass in the right thyroid gland was removed, and no other mass was found in the left thyroid gland. No other extra-thyroidal extensions were noted on gross examination"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Approximately 6 hours postoperatively",
+      "phase": "post-treatment",
+      "event": "Emergency surgery was performed for a postoperative hematoma and bleeding causing dyspnea and anterior neck swelling.",
+      "src": {
+        "page": 3,
+        "quote": "Approximately 6h postoperatively, the patient complained of dyspnea and anterior neck swelling in the general ward. Emergency surgery was performed to remove postoperative hematoma and control bleeding."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Two months postoperatively",
+      "phase": "post-treatment",
+      "event": "High-dose radioactive iodine therapy was administered at 150 mCi.",
+      "src": {
+        "page": 3,
+        "quote": "The patient received high-dose radioactive iodine therapy (150 mCi) 2 months postoperatively."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Four months postoperatively",
+      "phase": "post-treatment",
+      "event": "At follow-up, the patient was taking thyroid hormone replacement and was in relatively good health with a serum thyroglobulin level of 0.55 ng/ml.",
+      "src": {
+        "page": 3,
+        "quote": "At a recent follow-up 4 months postoperatively, she was taking TH replacement and remained in a relatively good health with a serum thyroglobulin level of 0.55 ng/ml."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid gland and anterior neck",
+      "findings": "A large thyroid mass was identified; the article does not provide further ultrasonographic measurements or descriptive findings.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A neck ultrasound and enhanced thyroid computed tomography (CT) examination revealed a 10.9 × 9.2 × 12.8 cm size multi-lobulated mass on the right thyroid gland"
+      }
+    },
+    {
+      "modality": "Enhanced thyroid computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid gland and anterior neck",
+      "findings": "A multilobulated mass measuring 10.9 × 9.2 × 12.8 cm, with leftward deviation of the trachea due to internal calcification and mass; the mass caused airway obstruction.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "B, C Preoperative thyroid CT. It shows a 10.9 × 9.2 cm size lobular shaped mass on the right thyroid gland, and a leftward deviation of the trachea owing to internal calcification and mass"
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Regional and distant sites",
+      "findings": "No regional or distant metastases were shown.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Postoperative 18F-FDG PET/CT showed no regional or distant metastases."
+      }
+    },
+    {
+      "specimen": "Right thyroid mass",
+      "method": "Histopathological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The tumor showed a trabecular, insular, and solid growth pattern with necrosis, hemorrhage, and ossification. Atypical cells had hyperchromatic convoluted nuclei and increased mitotic figures.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Microscopically, the tumor showed a trabecular, insular, and solid growth pattern with necrosis, hemorrhage, and ossification. Additionally, atypical cells with hyperchromatic convoluted nuclei and increased mitotic figures were observed."
+      }
+    },
+    {
+      "specimen": "Right thyroid mass",
+      "method": "Histopathological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The poorly differentiated thyroid carcinoma showed a trabecular, insular, and solid growth pattern; the tumor cells had an increased mitotic count without nuclear features of a papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The poorly differentiated thyroid carcinoma showed a trabecular, insular, and solid growth pattern. The tumor cells had an increased mitotic count without nuclear features of a papillary thyroid carcinoma (hematoxylin and eosin, ×400)"
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Diffuse positivity.",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemical stains of the PDTC revealed: A diffuse positivity for p53 immunostaining."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Focal positivity with loss of poorly differentiated area.",
+      "src": {
+        "page": 3,
+        "quote": "B Focal positivity for TTF1 immunostaining with loss of poorly differentiated area."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Labeling index was more than 10% in the highest area.",
+      "src": {
+        "page": 2,
+        "quote": "The Ki-67 labeling index was more than 10% in the highest area"
+      }
+    },
+    {
+      "test": "BRAF mutation analysis",
+      "examination_category": "Other",
+      "result": "No BRAF gene mutations were detected.",
+      "src": {
+        "page": 3,
+        "quote": "No BRAF gene mutations were detected"
+      }
+    },
+    {
+      "test": "TERT promoter mutation analysis",
+      "examination_category": "Other",
+      "result": "A TERT promoter C228T point mutation was detected in the PDTC.",
+      "src": {
+        "page": 3,
+        "quote": "the TERT promoter C228T point mutation was present in the PDTC"
+      }
+    },
+    {
+      "test": "Serum triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory examination showed serum triiodothyronine, free thyroxine, and TSH levels within the normal ranges."
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory examination showed serum triiodothyronine, free thyroxine, and TSH levels within the normal ranges."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory examination showed serum triiodothyronine, free thyroxine, and TSH levels within the normal ranges."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.55",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At a recent follow-up 4 months postoperatively, she was taking TH replacement and remained in a relatively good health with a serum thyroglobulin level of 0.55 ng/ml."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Total thyroidectomy",
+      "detail": "Total thyroidectomy was performed for the large right thyroid mass.",
+      "dose_or_extent": "Total thyroidectomy; approximately 11.5 × 9 cm right thyroid mass removed",
+      "sessions": "1",
+      "rationale": "The authors planned surgery without additional diagnostic procedures because of the high risk of airway obstruction.",
+      "src": {
+        "page": 2,
+        "quote": "We consequently planned total thyroidectomy without additional diagnostic procedures considering the high risk of airway obstruction."
+      }
+    },
+    {
+      "type": "Emergency surgery",
+      "detail": "Emergency reoperation was performed to remove a postoperative hematoma and control bleeding.",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "Postoperative dyspnea and anterior neck swelling were attributed to postoperative hematoma and bleeding.",
+      "src": {
+        "page": 3,
+        "quote": "Emergency surgery was performed to remove postoperative hematoma and control bleeding."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "High-dose radioactive iodine therapy was administered.",
+      "dose_or_extent": "150 mCi",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient received high-dose radioactive iodine therapy (150 mCi) 2 months postoperatively."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Thyroid hormone replacement was being taken at postoperative follow-up.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "At a recent follow-up 4 months postoperatively, she was taking TH replacement"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative 18F-FDG PET/CT",
+        "result": "No regional or distant metastases.",
+        "src": {
+          "page": 3,
+          "quote": "Postoperative 18F-FDG PET/CT showed no regional or distant metastases."
+        }
+      },
+      {
+        "assessment": "Four-month postoperative clinical follow-up",
+        "result": "The patient remained in relatively good health while taking thyroid hormone replacement.",
+        "src": {
+          "page": 3,
+          "quote": "At a recent follow-up 4 months postoperatively, she was taking TH replacement and remained in a relatively good health"
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin at four-month postoperative follow-up",
+        "result": "0.55 ng/ml",
+        "src": {
+          "page": 3,
+          "quote": "with a serum thyroglobulin level of 0.55 ng/ml."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "4 months postoperatively",
+      "src": {
+        "page": 3,
+        "quote": "At a recent follow-up 4 months postoperatively"
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative hematoma and bleeding causing dyspnea and anterior neck swelling, requiring emergency surgery.",
+      "src": {
+        "page": 3,
+        "quote": "Approximately 6h postoperatively, the patient complained of dyspnea and anterior neck swelling... Emergency surgery was performed to remove postoperative hematoma and control bleeding."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

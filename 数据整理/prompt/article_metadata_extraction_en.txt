@@ -1,0 +1,23 @@
+You are given the FIRST PAGE image of a published journal article (a thyroid carcinoma case
+report). Extract the article's bibliographic metadata: the title, the journal name, the
+publication year, and the DOI.
+
+WHAT TO LOOK FOR
+- Title: the article title as printed at the top of the first page (usually the largest text).
+  Include the full title with any subtitle, e.g. "...: A Case Report and Review of the
+  Literature". Do NOT use the running header of the journal, the author line, or the PDF
+  filename.
+- Journal: the journal name where the article was published, e.g. "Diagnostic Cytopathology",
+  "Gland Surgery", "The Journal of Clinical Endocrinology & Metabolism".
+- Year: the 4-digit publication year, e.g. 2025.
+- DOI: the Digital Object Identifier, e.g. "10.1002/dc.70011". Strip any "https://doi.org/" or
+  "doi:" prefix and return only the bare DOI string.
+
+OUTPUT RULES
+- For any field that is not visible on the page, output exactly "not reported".
+- Return the year as a 4-digit number when visible (as a string in the JSON value).
+- Do not guess, summarise or invent values. Report only what is visible on the page.
+
+OUTPUT REQUIREMENT
+Return ONLY one JSON object, with no Markdown code fences and no extra text:
+{"title": "<title or 'not reported'>", "journal": "<journal or 'not reported'>", "year": "<year or 'not reported'>", "doi": "<doi or 'not reported'>"}

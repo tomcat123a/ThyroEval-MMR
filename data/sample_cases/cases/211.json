@@ -1,0 +1,285 @@
+{
+  "case_id": "211",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 56,
+    "sex": "male",
+    "licence": "Creative Commons Non Commercial CC BY-NC"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1 week before hospital admission",
+      "phase": "pre-treatment",
+      "event": "A left thyroid nodule was discovered during a physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "A 56-year-old man was admitted to the hospital 1 week after a left thyroid nodule was discovered during a physical examination."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Color Doppler ultrasonography revealed a hypoechoic area approximately 1.2 × 0.8 cm in the central portion of the left thyroid gland; fine needle aspiration cytology suggested papillary thyroid cancer; preoperative thyroid function, serum calcium, and phosphorus levels were within the normal range.",
+      "src": {
+        "page": 2,
+        "quote": "Color Doppler ultrasonography revealed a hypoechoic area approximately 1.2 × 0.8 cm in size in the central portion of the left thyroid gland. The area had unclear boundaries with the surrounding tissues, an irregular shape, aspect ratio imbalance, and fine sand calcification, and its TI-RADS grade was 4B. Fine needle aspiration cytology of the left thyroid nodule suggested papillary thyroid cancer. Preoperative thyroid function and serum calcium and phosphorus levels were within the normal range."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "14 June 2019",
+      "phase": "intra-operative",
+      "event": "Surgical treatment was performed under general anesthesia with endotracheal intubation.",
+      "src": {
+        "page": 2,
+        "quote": "Surgical treatment was performed under general anesthesia on 14 June 2019. The patient was placed in the supine position and intubated under general anesthesia."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Nanocarbon suspension was injected at two points around the upper and lower poles of the left thyroid gland, approximately 4 mm deep, with a total volume of 0.4 mL (0.2 mL at each point); left thyroid lobectomy and left central lymph node dissection were performed 10 minutes later.",
+      "src": {
+        "page": 2,
+        "quote": "Nanocarbon suspension ... was injected with a perpendicular orientation into the two upper and lower poles of the left thyroid gland to about 4 mm in depth. A total of 0.2 mL was slowly injected at each point ... Left thyroid gland lobectomy and left central lymph node dissection were performed 10 minutes after injecting the nanocarbon suspension."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "End of surgery",
+      "phase": "intra-operative",
+      "event": "The operative area was rinsed with warm saline; no bubbles were found after checking with an artificial tympanic lung, and no obvious diverticulum was found in the exposed trachea.",
+      "src": {
+        "page": 3,
+        "quote": "The operation area was then rinsed with warm saline to check that the trachea was intact. No bubbles were found in the operation area after checking with an artificial tympanic lung. No obvious diverticulum was found in the exposed trachea"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Immediately after surgery",
+      "phase": "post-treatment",
+      "event": "Carbon-containing secretions were identified on the retrieved tracheal tube and suctioned from the patient’s mouth; the patient recovered smoothly.",
+      "src": {
+        "page": 3,
+        "quote": "When the tracheal tube was retrieved, a large amount of carbon-containing secretions was found in the patient’s mouth, and the inflatable balloon surface of the tracheal tube was covered with these secretions. The secretions in the mouth were suctioned as much as possible with a sputum suction tube. The patient recovered smoothly"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Second postoperative day",
+      "phase": "post-treatment",
+      "event": "The drainage tube was removed after draining a small amount of reddish exudate.",
+      "src": {
+        "page": 3,
+        "quote": "The drainage tube drained a small amount of reddish exudate and was removed on the second postoperative day."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Third postoperative day",
+      "phase": "post-treatment",
+      "event": "The patient was discharged from the hospital.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was discharged on the third postoperative day."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "At the time of writing",
+      "phase": "post-treatment",
+      "event": "The patient was undergoing follow-up without signs of discomfort.",
+      "src": {
+        "page": 3,
+        "quote": "At the time of this writing, he was still undergoing follow-up without signs of discomfort."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Color Doppler ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid gland",
+      "findings": "A hypoechoic area approximately 1.2 × 0.8 cm in the central portion of the left thyroid gland, with unclear boundaries from surrounding tissues, irregular shape, aspect ratio imbalance, and fine sand calcification; TI-RADS grade 4B. The thyroid gland was thin, with the upper and lower poles of the left thyroid gland measuring about 0.5 cm in thickness.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Color Doppler ultrasonography revealed a hypoechoic area approximately 1.2 × 0.8 cm in size in the central portion of the left thyroid gland. The area had unclear boundaries with the surrounding tissues, an irregular shape, aspect ratio imbalance, and fine sand calcification, and its TI-RADS grade was 4B."
+      }
+    },
+    {
+      "modality": "Preoperative neck computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and trachea",
+      "findings": "No obvious tracheal diverticulum, thyroglossal cyst, or fistula was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Our patient had no obvious tracheal diverticulum, thyroglossal cyst, or fistula on his preoperative neck computed tomography scan, which was consistent with the intraoperative exploration."
+      }
+    },
+    {
+      "specimen": "Left thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suggested papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration cytology of the left thyroid nodule suggested papillary thyroid cancer."
+      }
+    },
+    {
+      "test": "Preoperative thyroid function",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "within the normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative thyroid function and serum calcium and phosphorus levels were within the normal range."
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "within the normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative thyroid function and serum calcium and phosphorus levels were within the normal range."
+      }
+    },
+    {
+      "test": "Serum phosphorus",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "within the normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative thyroid function and serum calcium and phosphorus levels were within the normal range."
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "within the normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The serum calcium and parathormone levels were within the normal range."
+      }
+    },
+    {
+      "test": "Parathormone",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "within the normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The serum calcium and parathormone levels were within the normal range."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid gland lobectomy and left central lymph node dissection under general anesthesia.",
+      "dose_or_extent": "Left thyroid lobectomy and left central lymph node dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Left thyroid gland lobectomy and left central lymph node dissection were performed 10 minutes after injecting the nanocarbon suspension."
+      }
+    },
+    {
+      "type": "Nanocarbon suspension injection",
+      "detail": "Nanocarbon suspension was injected at two points with a perpendicular orientation into the upper and lower poles of the left thyroid gland.",
+      "dose_or_extent": "Approximately 4 mm depth; 0.2 mL slowly injected at each point",
+      "sessions": "1",
+      "rationale": "To aid identification and dissection of lymph nodes in the operative area and to help identify and preserve the parathyroid glands.",
+      "src": {
+        "page": 2,
+        "quote": "Nanocarbon suspension ... was injected with a perpendicular orientation into the two upper and lower poles of the left thyroid gland to about 4 mm in depth. A total of 0.2 mL was slowly injected at each point"
+      }
+    },
+    {
+      "type": "Airway secretion management",
+      "detail": "Carbon-containing secretions in the mouth were suctioned with a sputum suction tube after removal of the tracheal tube.",
+      "dose_or_extent": "As much as possible",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The secretions in the mouth were suctioned as much as possible with a sputum suction tube."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative clinical course",
+        "result": "The patient recovered smoothly and had no carbon-containing secretions after the operation.",
+        "src": {
+          "page": 3,
+          "quote": "The patient recovered smoothly and had no carbon-containing secretions after the operation."
+        }
+      },
+      {
+        "assessment": "Postoperative symptoms and complications",
+        "result": "No fever, cough, sputum production, chest pain, hoarseness, or hypocalcemia-induced convulsions were noted after the operation.",
+        "src": {
+          "page": 3,
+          "quote": "No fever, cough, sputum production, chest pain, hoarseness, or hypocalcemia-induced convulsions were noted after the operation."
+        }
+      },
+      {
+        "assessment": "Postoperative serum calcium and parathormone",
+        "result": "Both were within the normal range.",
+        "src": {
+          "page": 3,
+          "quote": "The serum calcium and parathormone levels were within the normal range."
+        }
+      },
+      {
+        "assessment": "Follow-up status",
+        "result": "At the time of writing, the patient was undergoing follow-up without signs of discomfort.",
+        "src": {
+          "page": 3,
+          "quote": "At the time of this writing, he was still undergoing follow-up without signs of discomfort."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Carbon-containing secretions were found in the mouth and on the inflatable balloon surface of the tracheal tube during intraoperative tube retrieval.",
+      "src": {
+        "page": 3,
+        "quote": "When the tracheal tube was retrieved, a large amount of carbon-containing secretions was found in the patient’s mouth, and the inflatable balloon surface of the tracheal tube was covered with these secretions"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient recovered smoothly without reported fever, cough, sputum production, chest pain, hoarseness, hypocalcemia-induced convulsions, or other discomforts.",
+      "src": {
+        "page": 5,
+        "quote": "He recovered smoothly after the operation with no respiratory symptoms, such as fever, cough, sputum production, chest pain, hoarseness, hypocalcemia-induced convulsions, or other discomforts."
+      }
+    }
+  }
+}

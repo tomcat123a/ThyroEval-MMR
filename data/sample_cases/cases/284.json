@@ -1,0 +1,276 @@
+{
+  "case_id": "284",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2017",
+    "country": "not reported",
+    "age": 71,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "1972",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy and radioactive iodine ablation",
+      "src": {
+        "page": 3,
+        "quote": "1972    Total thyroidectomy, Radioactive iodine ablation"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "03/2015",
+      "phase": "pre-treatment",
+      "event": "Presented to clinic with a 2-month history of neck mass",
+      "src": {
+        "page": 3,
+        "quote": "03/2015    Presents to clinic with 2 month history of neck mass"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "03/2015",
+      "phase": "pre-treatment",
+      "event": "Ultrasound identifying solid mass, appropriately unable to detect thyroid",
+      "src": {
+        "page": 3,
+        "quote": "03/2015    Ultrasound identifying solid mass, appropriately unable to detect thyroid"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "04/2015",
+      "phase": "pre-treatment",
+      "event": "CT of the head, neck and thorax identified a left-sided level III mass",
+      "src": {
+        "page": 3,
+        "quote": "04/2015    CT head, neck, and thorax identifying left-sided level III mass"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "04/2015",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration performed on the level III mass with immunohistochemical features consistent with metastatic papillary thyroid cancer",
+      "src": {
+        "page": 3,
+        "quote": "04/2015    FNA performed on level III mass with immunohistochemical features consistent with metastatic papillary thyroid cancer"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "05/2015",
+      "phase": "pre-treatment",
+      "event": "PET/CT scan performed with FDG orbits-to-mid-thighs protocol; local-regional recurrence was identified",
+      "src": {
+        "page": 3,
+        "quote": "05/2015    PET/CT scan performed with FDG (orbits to the mid-thighs) Local regional recurrence identified"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "07/2015",
+      "phase": "intra-operative",
+      "event": "Left selective neck dissection, level III",
+      "src": {
+        "page": 3,
+        "quote": "07/2015    Left selective neck dissection level III"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Three weeks after left neck dissection",
+      "phase": "post-treatment",
+      "event": "Recovered well from the operation",
+      "src": {
+        "page": 2,
+        "quote": "The patient recovered well from the operation and was seen for follow-up three weeks following the left neck dissection."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "Referred for adjuvant radioactive iodine therapy",
+      "src": {
+        "page": 2,
+        "quote": "Given the findings from surgical pathology, it was decided that the patient would benefit from radioactive iodine ablation and the patient was referred for adjuvant therapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid bed",
+      "findings": "Absence of normal thyroid tissue, consistent with the history of distant thyroidectomy; solid mass on the left side of the neck superolateral to the expected location of the thyroid, in level III; the mass was inhomogeneous, vascular, and measured 2.8 cm by 1.7 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography of the neck revealed an absence of normal thyroid tissue, consistent with patient’s history of distant thyroidectomy, and a solid mass in the left side of the neck superolateral to the expected location of the thyroid, in level III. This inhomogeneous mass appeared vascular and measured 2.8 cm in length by 1.7 cm in diameter."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left lateral neck",
+      "findings": "Mass measuring 2.8 × 1.7 cm in the patient's left lateral neck.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Computed tomography (transverse plane) revealing a 2.8 × 1.7 cm mass in patient's left lateral neck"
+      }
+    },
+    {
+      "modality": "Computed tomography of the head, neck and thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid bed and neck",
+      "findings": "No evidence of recurrence in the thyroid bed; findings consistent with an enlarged lymph node.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed Tomography (CT) ruled out non-nodal neck pathology, and identified the mass as being consistent with an enlarged lymph node. Again, this study revealed no evidence of recurrence in the thyroid bed, nor other evidence of neoplastic disease."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography (PET/CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Whole-body assessment from orbits to mid-thighs",
+      "findings": "No other fluorodeoxyglucose-avid lesions apart from the known mass in the left neck.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A positron emission tomography (PET) study was performed to rule out distant disease. Apart from the known mass in the left neck, the PET study showed no other Fluorodeoxyglucose (FDG) avid lesions."
+      }
+    },
+    {
+      "modality": "Positron emission tomography (PET)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Whole body",
+      "findings": "Apart from the known mass in the left neck, no other fluorodeoxyglucose-avid lesions were seen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A positron emission tomography (PET) study was performed to rule out distant disease. Apart from the known mass in the left neck, the PET study showed no other Fluorodeoxyglucose (FDG) avid lesions."
+      }
+    },
+    {
+      "specimen": "Two fine-needle aspiration specimens from the left level III mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cellular specimens consisting of groups of epithelial cells in flat sheets and papillary-like clusters; cells showed enlarged nuclei with nuclear grooves and a few intranuclear inclusions.",
+      "src": {
+        "page": 2,
+        "quote": "Two fine needle aspiration biopsies (FNAs) were performed. The specimens were cellular and consisted of groups of epithelial cells in flat sheets and papillary-like clusters. The cells showed enlarged nuclei with nuclear grooves and a few intranuclear inclusions."
+      }
+    },
+    {
+      "specimen": "Ten lymph nodes from the level II-III lymphadenectomy specimen",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Two of ten lymph nodes were positive for metastatic papillary thyroid carcinoma, tall cell variant. The larger positive node measured 3.5 cm and had focal extranodal extension.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Two of the 10 nodes sent for surgical pathology in the lymphadenectomy specimen returned positive for metastatic papillary thyroid carcinoma of tall cell variant. The larger of the 2 nodes measured 3.5 cm with focal extra-nodal extension."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive on the cell block, consistent with thyroid origin",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry on the cell block was positive for TTF-1 (thyroid transcription factor 1), consistent with thyroid origin."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy for the initial papillary thyroid carcinoma",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "Initial definitive treatment",
+      "src": {
+        "page": 3,
+        "quote": "1972    Total thyroidectomy, Radioactive iodine ablation"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Postoperative radioactive iodine ablation for the initial papillary thyroid carcinoma",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Postoperative adjuvant treatment after total thyroidectomy",
+      "src": {
+        "page": 2,
+        "quote": "Her treatment consisted of a total thyroidectomy with post-operative radioactive iodine ablation therapy."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left selective neck dissection for the recurrent left lateral neck disease",
+      "dose_or_extent": "Level III; narrative also describes an uncomplicated left level II-III neck dissection",
+      "sessions": "not reported",
+      "rationale": "The patient was scheduled for left lateral neck dissection after obtaining informed consent based on the diagnostic findings.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent an uncomplicated left level II-III neck dissection under general anesthesia."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Adjuvant radioactive iodine ablation was planned and the patient was referred for adjuvant therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Surgical pathology findings indicated that the patient would benefit from radioactive iodine ablation.",
+      "src": {
+        "page": 2,
+        "quote": "Given the findings from surgical pathology, it was decided that the patient would benefit from radioactive iodine ablation and the patient was referred for adjuvant therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative recovery",
+        "result": "Recovered well from the operation",
+        "src": {
+          "page": 2,
+          "quote": "The patient recovered well from the operation"
+        }
+      },
+      {
+        "assessment": "Postoperative follow-up",
+        "result": "Seen three weeks after the left neck dissection",
+        "src": {
+          "page": 2,
+          "quote": "was seen for follow-up three weeks following the left neck dissection"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Three weeks following the left neck dissection",
+      "src": {
+        "page": 2,
+        "quote": "was seen for follow-up three weeks following the left neck dissection"
+      }
+    },
+    "adverse_events": {
+      "value": "No postoperative adverse events reported; the neck dissection was described as uncomplicated.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent an uncomplicated left level II-III neck dissection under general anesthesia."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

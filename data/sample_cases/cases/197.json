@@ -1,0 +1,314 @@
+{
+  "case_id": "197",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "50 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Two months before presentation",
+      "phase": "pre-treatment",
+      "event": "The patient first noticed the right parotid mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 50-year-old African American woman presented to our otolaryngology clinic for a right parotid mass that she had first noticed two months prior."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "The patient presented with a right parotid mass and associated right facial pain, weakness, numbness, and dry eye.",
+      "src": {
+        "page": 1,
+        "quote": "She had associated right facial pain, weakness, numbness, and dry eye."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "A contrasted CT neck study was obtained.",
+      "src": {
+        "page": 1,
+        "quote": "A contrasted CT of the neck study was obtained"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Right-sided radical parotidectomy with facial nerve sacrifice, ipsilateral selective neck dissection of levels Ib through V, right hemithyroidectomy, and intrathoracic thyroidectomy were performed.",
+      "src": {
+        "page": 3,
+        "quote": "A right-sided radical parotidectomy was performed en bloc with the facial nerve due to gross infiltration and absent stimulation of all divisions except the cervical branch. Frozen section specimen analysis confirmed malignancy intraoperatively. An ipsilateral selective neck dissection was performed involving levels Ib through V with the preservation of the spinal accessory nerve, internal jugular vein, and sternocleidomastoid muscle. In addition, a right hemithyroidectomy and an intrathoracic thyroidectomy were performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Pathology identified lymphoepithelial carcinoma of the right parotid gland and follicular variant papillary thyroid carcinoma of the right thyroid mass; the intrathoracic mass showed nodular hyperplasia.",
+      "src": {
+        "page": 5,
+        "quote": "The right thyroid mass was found to be of the follicular variant of primary PTC and the intrathoracic mass was a nodular hyperplasia."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Adjuvant treatment",
+      "phase": "post-treatment",
+      "event": "The patient received adjuvant and concomitant chemoradiotherapy with high-dose cisplatin and 64 Gy of intensity-modulated radiation therapy to the right side of the neck and face.",
+      "src": {
+        "page": 5,
+        "quote": "The patient received adjuvant and concomitant chemoradiotherapy with high-dose cisplatin and 64 Gray of intensity-modulated radiation therapy (IMRT) to the right side of the neck and face."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "24 months after completion of treatment",
+      "phase": "post-treatment",
+      "event": "PET-CT showed no evidence of disease in the parotid; there was no evidence of lymph node or extrathyroidal spread related to the PTC, and radioiodine was not indicated.",
+      "src": {
+        "page": 5,
+        "quote": "Following 24 months after completion of therapy, the positron emission tomography-computed tomography (PET-CT) showed no evidence of disease in the parotid. Since the PTC was fully removed and there was no evidence of lymph node or extrathyroidal spread, radioiodine was not indicated for this patient."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "24-month follow-up",
+      "phase": "post-treatment",
+      "event": "Complete facial paralysis was managed with gold weight placement; the patient recovered well with no clinical or radiographic evidence of disease.",
+      "src": {
+        "page": 5,
+        "quote": "The complete facial paralysis was managed with gold weight placement. She has recovered well and has shown no clinical or radiographic evidence of disease 24 months after surgery."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrasted CT of the neck",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right parotid gland and neck",
+      "findings": "Poorly defined, heterogeneously enhancing, infiltrative mass involving the superficial and deep lobes of the right parotid gland, with cervical lymphadenopathy.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A contrasted CT of the neck study was obtained and showed a poorly defined, heterogeneously enhancing, infiltrative mass involving the superficial and deep lobes of the right parotid gland"
+      }
+    },
+    {
+      "modality": "Contrasted CT neck image in axial view",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right parotid gland and cervical lymph nodes",
+      "findings": "Infiltrating heterogeneously enhancing mass of the superficial and deep lobes of the right parotid gland with cervical lymphadenopathy of level 2.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Contrasted CT neck image in axial view. The image shows an infiltrating heterogeneously enhancing mass of the superficial and deep lobes of the right parotid gland with cervical lymphadenopathy of level 2 (arrow)"
+      }
+    },
+    {
+      "modality": "Contrasted CT neck image in the coronal plane",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Incidental calcifications in the right thyroid lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: Contrasted CT neck image in the coronal plane. The image shows incidental calcifications in the right thyroid lobe (arrow)"
+      }
+    },
+    {
+      "modality": "CT of the neck",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "Slightly enlarged cervical lymph nodes involving levels Ib, II, and V; a heterogeneously enhancing, cystic right thyroid mass measuring 2.5 x 3.4 x 3.0 cm; and a mass inferior to the left thyroid lobe measuring 4.4 x 2.8 x 2.7 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "There were slightly enlarged cervical lymph nodes involving levels Ib, II, and V, with the largest lymph node measuring 1.7 x 1.3cm. In addition, a heterogeneously enhancing, cystic mass in the right lobe of the thyroid measuring 2.5 x 3.4 x 3.0cm and a mass lying inferior to the left lobe of the thyroid measuring 4.4 x 2.8 x 2.7cm were identified as being found."
+      }
+    },
+    {
+      "modality": "CT thorax",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thorax",
+      "findings": "No metastatic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A CT thorax showed no metastatic disease."
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Parotid",
+      "findings": "No evidence of disease in the parotid.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Following 24 months after completion of therapy, the positron emission tomography-computed tomography (PET-CT) showed no evidence of disease in the parotid."
+      }
+    },
+    {
+      "specimen": "Right parotid gland",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Poorly differentiated carcinoma with extraparanchymal extension involving lymphoid stroma with sheets of epithelioid cells and pleomorphism; histologic patterns and staining were consistent with lymphoepithelial carcinoma. Facial nerve trunk infiltration was confirmed and tumor margins were negative.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Pathology showed a poorly differentiated carcinoma of the right parotid gland with extraparanchymal extension. The tumor involved the lymphoid stroma with sheets of epithelioid cells and pleomorphism, the histologic patterns and staining were consistent with LEC"
+      }
+    },
+    {
+      "specimen": "Right thyroid mass",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, follicular variant.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "The right thyroid mass was found to be of the follicular variant of primary PTC"
+      }
+    },
+    {
+      "specimen": "Right parotid gland",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Diffuse tumor growth pattern with sheets of malignant cells and large vesicular nuclei with prominent nucleoli; some lymphocytes were present.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3: H&E stained slide. The slide shows a diffuse tumor growth pattern with sheets of malignant cells and large vesicular nuclei with prominent nucleoli. There are some lymphocytes present (400X)"
+      }
+    },
+    {
+      "specimen": "Intrathoracic mass",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Nodular hyperplasia.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "The intrathoracic mass was a nodular hyperplasia."
+      }
+    },
+    {
+      "specimen": "Cervical lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Metastatic disease in one lymph node in level IIA and two lymph nodes in level IIB.",
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Metastatic disease was identified in one lymph node in level IIA and two lymph nodes in IIB."
+      }
+    },
+    {
+      "marker": "Epstein-Barr-encoded RNA",
+      "examination_category": "Pathology",
+      "result": "Negative in tumor cells by in-situ hybridization",
+      "src": {
+        "page": 4,
+        "quote": "Immunohistochemical staining was performed, which was negative for Epstein-Barr-encoded RNA. Tumor cells negative (no stain) for EBV-encoded RNA by in-situ hybridization (400X)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right-sided radical parotidectomy en bloc with the facial nerve, ipsilateral selective neck dissection of levels Ib through V, right hemithyroidectomy, and intrathoracic thyroidectomy.",
+      "dose_or_extent": "Radical parotidectomy with facial nerve sacrifice; selective neck dissection levels Ib-V; right hemithyroidectomy and intrathoracic thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "Gross facial nerve infiltration and absent stimulation of all divisions except the cervical branch; treatment of the parotid and thyroid disease.",
+      "src": {
+        "page": 3,
+        "quote": "A right-sided radical parotidectomy was performed en bloc with the facial nerve due to gross infiltration and absent stimulation of all divisions except the cervical branch. Frozen section specimen analysis confirmed malignancy intraoperatively. An ipsilateral selective neck dissection was performed involving levels Ib through V with the preservation of the spinal accessory nerve, internal jugular vein, and sternocleidomastoid muscle. In addition, a right hemithyroidectomy and an intrathoracic thyroidectomy were performed."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "High-dose cisplatin administered as part of concomitant chemoradiotherapy.",
+      "dose_or_extent": "High-dose cisplatin",
+      "sessions": "not reported",
+      "rationale": "Adjuvant and concomitant treatment for the parotid carcinoma.",
+      "src": {
+        "page": 5,
+        "quote": "The patient received adjuvant and concomitant chemoradiotherapy with high-dose cisplatin"
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Intensity-modulated radiation therapy to the right side of the neck and face.",
+      "dose_or_extent": "64 Gy",
+      "sessions": "not reported",
+      "rationale": "Adjuvant and concomitant treatment for the parotid carcinoma.",
+      "src": {
+        "page": 5,
+        "quote": "64 Gray of intensity-modulated radiation therapy (IMRT) to the right side of the neck and face"
+      }
+    },
+    {
+      "type": "Supportive procedure",
+      "detail": "Gold weight placement for complete facial paralysis.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of complete facial paralysis.",
+      "src": {
+        "page": 5,
+        "quote": "The complete facial paralysis was managed with gold weight placement."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "PET-CT at 24 months after completion of therapy",
+        "result": "No evidence of disease in the parotid.",
+        "src": {
+          "page": 5,
+          "quote": "Following 24 months after completion of therapy, the positron emission tomography-computed tomography (PET-CT) showed no evidence of disease in the parotid."
+        }
+      },
+      {
+        "assessment": "Clinical and radiographic follow-up",
+        "result": "The patient recovered well and showed no clinical or radiographic evidence of disease 24 months after surgery.",
+        "src": {
+          "page": 5,
+          "quote": "She has recovered well and has shown no clinical or radiographic evidence of disease 24 months after surgery."
+        }
+      },
+      {
+        "assessment": "Facial paralysis",
+        "result": "Managed with gold weight placement.",
+        "src": {
+          "page": 5,
+          "quote": "The complete facial paralysis was managed with gold weight placement."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "24 months",
+      "src": {
+        "page": 5,
+        "quote": "She has recovered well and has shown no clinical or radiographic evidence of disease 24 months after surgery."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

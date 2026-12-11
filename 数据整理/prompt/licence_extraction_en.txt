@@ -1,0 +1,22 @@
+You are given the FIRST PAGE image of a published journal article (a thyroid carcinoma case
+report). Determine the copyright / licence statement of this article.
+
+WHAT TO LOOK FOR
+- A Creative Commons licence statement, for example: "Creative Commons Attribution License",
+  "CC BY", "CC BY 4.0", "CC BY-NC", "CC BY-NC-ND 4.0", "CC BY-NC 4.0", "Open Access".
+- A copyright line such as "(c) The Author(s) 2025", "Copyright 2024 by ...", or
+  "Published by ...".
+- A licence line such as "This article is licensed under ..." or "Distributed under the terms
+  of the Creative Commons Attribution ... License".
+
+OUTPUT RULES
+- If a Creative Commons licence is present, output its standard short name and, when stated,
+  the version, e.g. "Creative Commons Attribution 4.0 International License (CC BY 4.0)".
+- If only a copyright line without a Creative Commons licence is present, output that
+  copyright statement verbatim.
+- If neither a licence nor a copyright statement is visible, output exactly "not reported".
+- Do not guess, summarise or invent a licence. Report only what is visible on the page.
+
+OUTPUT REQUIREMENT
+Return ONLY one JSON object, with no Markdown code fences and no extra text:
+{"licence": "<licence or copyright text, or 'not reported'>"}

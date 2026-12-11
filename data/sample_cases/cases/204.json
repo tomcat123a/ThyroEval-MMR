@@ -1,0 +1,451 @@
+{
+  "case_id": "204",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "11 years",
+    "sex": "male",
+    "licence": "CC BY license (http://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with worsening respiratory symptoms for two weeks, weight loss, and cervical lymphadenopathy.",
+      "src": {
+        "page": 1,
+        "quote": "An 11-year-old male presented with worsening respiratory symptoms for two weeks, weight loss, and cervical lymphadenopathy."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial clinical examination",
+      "phase": "pre-treatment",
+      "event": "Hypoxaemia, respiratory distress, and enlarged non-tender cervical lymphadenopathy were found.",
+      "src": {
+        "page": 1,
+        "quote": "Clinical examination revealed hypoxaemia (oxygen saturation <92% in room air), respiratory distress and enlarged non-tender cervical lymphadenopathy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial imaging",
+      "phase": "pre-treatment",
+      "event": "Chest roentgenogram demonstrated bilateral diffuse micronodular opacities.",
+      "src": {
+        "page": 1,
+        "quote": "The chest roentgenogram showed bilateral diffuse micronodular opacities (Fig. 1)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Miliary tuberculosis was the leading diagnostic consideration; microbiological investigation, including mycobacterial culture and polymerase chain reaction, did not demonstrate Mycobacterium tuberculosis.",
+      "src": {
+        "page": 2,
+        "quote": "The leading diagnostic consideration at this point was miliary tuberculosis... However, thorough microbiological investigation, including mycobacterial culture and polymerase chain reaction (PCR) failed to demonstrate Mycobacterium tuberculosis."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Cervical lymph node biopsy",
+      "phase": "pre-treatment",
+      "event": "A core biopsy of an enlarged cervical lymph node showed focal metastatic carcinoma with papillary-cystic growth, scattered solid islands, psammoma bodies, and nuclear features supporting metastatic papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Tissue was obtained from one of the enlarged cervical lymph nodes to investigate the possibility of lymphoma. Histopathology of the core biopsy showed focal involvement by metastatic carcinoma demonstrating papillary-cystic growth with scattered solid islands and psammoma bodies. The neoplastic cells displayed nuclear enlargement with irregular nuclear membranes, nuclear overlap and “Orphan Annie eye” nuclear inclusions. Immunohistochemical interrogation revealed positivity with cytokeratin (CK) 7, thyroid transcription factor 1 (TTF1) and thyroglobulin. These findings supported the pathological diagnosis of metastatic PTC."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Further examination",
+      "phase": "pre-treatment",
+      "event": "A 2.5 × 1.5 cm ill-defined left thyroid nodule was identified; ultrasonography showed a heterogeneous left thyroid nodule with internal calcifications.",
+      "src": {
+        "page": 2,
+        "quote": "Retrospectively, further clinical examination revealed an ill-defined 2.5 × 1.5 cm left thyroid nodule. Ultrasonography confirmed a heterogeneous left thyroid nodule with internal calcifications."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Preoperative imaging",
+      "phase": "pre-treatment",
+      "event": "Uncontrasted MRI of the mediastinum and neck showed a lobulated, predominantly solid thyroid mass returning heterogeneous T2 high signal and T1 low signal, with associated bilateral cervical lymphadenopathy.",
+      "src": {
+        "page": 2,
+        "quote": "Uncontrasted magnetic resonance imaging (MRI) of the mediastinum and neck revealed a lobulated, predominantly solid thyroid mass that returned heterogeneous T2 high signal and T1 low signal, with associated bilateral cervical lymphadenopathy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with central and modified left cervical lymph node dissection was performed, preserving the sternocleidomastoid muscle, accessory nerve, internal jugular vein, and removing nodes from zones 2–6.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with central and modified left cervical lymph node dissection was performed, preserving the sternocleidomastoid muscle, accessory nerve and internal jugular vein, and removing nodes from zones 2–6."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Pathology showed extensive multifocal papillary thyroid carcinoma with extrathyroidal extension and widespread involvement of cervical lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "Pathological evaluation of the resection specimen revealed extensive multifocal involvement by PTC, with extrathyroidal extension and widespread involvement of cervical lymph nodes."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Postoperative assessment",
+      "phase": "post-treatment",
+      "event": "Calcium-phosphate metabolism was normal and no further adverse events occurred.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative calcium-phosphate metabolism was normal, and the patient did not experience any further adverse events."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Postoperative diagnostic scan",
+      "phase": "post-treatment",
+      "event": "Before thyroid hormone replacement, a whole-body diagnostic I-131 scan showed extensive bilateral pulmonary iodine uptake, confirming widespread pulmonary metastases.",
+      "src": {
+        "page": 2,
+        "quote": "Prior to initiation of thyroid hormone replacement, a whole-body diagnostic I-131 scan revealed extensive uptake of iodine in the lungs bilaterally. This finding confirmed the preoperative impression of widespread pulmonary metastases."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Postoperative thyroid assessment",
+      "phase": "post-treatment",
+      "event": "Levothyroxine was initiated because of the hiatus in receiving radioactive iodine therapy for metastatic lung disease.",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative levothyroxine was initiated because of the hiatus in receiving radioactive iodine therapy for the metastatic lung disease."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Discharge",
+      "phase": "post-treatment",
+      "event": "The patient was discharged pending the first course of therapeutic radioactive iodine to treat metastatic lung disease.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was discharged from hospital pending the first course of therapeutic radioactive iodine (RAI) to treat the metastatic lung disease."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest roentgenogram",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest/lungs",
+      "findings": "Bilateral diffuse micronodular opacities",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1. Chest roentgenogram shows bilateral diffuse micronodular opacities."
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid",
+      "findings": "Heterogeneous left thyroid nodule with internal calcifications",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography confirmed a heterogeneous left thyroid nodule with internal calcifications."
+      }
+    },
+    {
+      "modality": "Uncontrasted magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Mediastinum and neck",
+      "findings": "Lobulated, predominantly solid thyroid mass with heterogeneous T2 high signal and T1 low signal, with associated bilateral cervical lymphadenopathy",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Uncontrasted magnetic resonance imaging (MRI) of the mediastinum and neck revealed a lobulated, predominantly solid thyroid mass that returned heterogeneous T2 high signal and T1 low signal, with associated bilateral cervical lymphadenopathy."
+      }
+    },
+    {
+      "modality": "Preoperative thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Not performed due to local unavailability of radioactive iodine during the Covid19 pandemic",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Preoperative thyroid scintigraphy was not performed due to local unavailability of radioactive iodine during the Covid19 pandemic."
+      }
+    },
+    {
+      "modality": "Whole-body diagnostic I-131 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Lungs",
+      "findings": "Extensive uptake of iodine in the lungs bilaterally, confirming the preoperative impression of widespread pulmonary metastases",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Prior to initiation of thyroid hormone replacement, a whole-body diagnostic I-131 scan revealed extensive uptake of iodine in the lungs bilaterally. This finding confirmed the preoperative impression of widespread pulmonary metastases."
+      }
+    },
+    {
+      "specimen": "Core biopsy of an enlarged cervical lymph node",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Focal involvement by metastatic carcinoma demonstrating papillary-cystic growth with scattered solid islands and psammoma bodies. Neoplastic cells had nuclear enlargement with irregular nuclear membranes, nuclear overlap, and Orphan Annie eye nuclear inclusions.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology of the core biopsy showed focal involvement by metastatic carcinoma demonstrating papillary-cystic growth with scattered solid islands and psammoma bodies. The neoplastic cells displayed nuclear enlargement with irregular nuclear membranes, nuclear overlap and “Orphan Annie eye” nuclear inclusions."
+      }
+    },
+    {
+      "specimen": "Thyroid resection specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Extensive multifocal papillary thyroid carcinoma with extrathyroidal extension and widespread involvement of cervical lymph nodes. Seven of nine central-compartment lymph nodes and 15 of 59 lateral-compartment lymph nodes were positive.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathological evaluation of the resection specimen revealed extensive multifocal involvement by PTC, with extrathyroidal extension and widespread involvement of cervical lymph nodes. Seven out of 9 nodes in the central compartment were positive, and 15 out of 59 nodes were positive in the lateral compartment."
+      }
+    },
+    {
+      "specimen": "Core biopsy of an enlarged cervical lymph node",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Malignant glands and papillary structures with psammoma bodies and cells with classic papillary thyroid carcinoma nuclear features",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2. Histopathology shows malignant glands and papillary structures with psammoma bodies and cells with classic papillary thyroid carcinoma nuclear features (H&E, 400× magnification)."
+      }
+    },
+    {
+      "marker": "Cytokeratin 7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical interrogation revealed positivity with cytokeratin (CK) 7..."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "...thyroid transcription factor 1 (TTF1)... These findings supported the pathological diagnosis of metastatic PTC."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "...and thyroglobulin. These findings supported the pathological diagnosis of metastatic PTC."
+      }
+    },
+    {
+      "marker": "BRAF V600E",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry for BRAF V600E was negative."
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Labels the neoplastic cells",
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3. TTF1 immunohistochemistry labels the neoplastic cells (400× magnification)."
+      }
+    },
+    {
+      "test": "Oxygen saturation",
+      "examination_category": "Laboratory Testing",
+      "value": "<92",
+      "unit": "% on room air",
+      "interpretation": "Hypoxaemia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Clinical examination revealed hypoxaemia (oxygen saturation <92% in room air)..."
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "16.47",
+      "unit": "mU/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative thyroid hormone status was as follows: thyroid stimulating hormone (TSH) 16.47 mU/L (normal range 0.57–4.03)..."
+      }
+    },
+    {
+      "test": "Thyroxine (T4)",
+      "examination_category": "Laboratory Testing",
+      "value": "9.0",
+      "unit": "pmol/L",
+      "interpretation": "Not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroxine (T4) 9.0 pmol/L (8.5–13.6)"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "4081.0",
+      "unit": "ug/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroglobulin 4081.0 ug/L (reference range 3.57–77.0)"
+      }
+    },
+    {
+      "test": "Antithyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "15",
+      "unit": "U/mL",
+      "interpretation": "Within the reported reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and antithyroglobulin 15 (normal <115 U/mL)."
+      }
+    },
+    {
+      "test": "Mycobacterial culture",
+      "examination_category": "Laboratory Testing",
+      "value": "Failed to demonstrate Mycobacterium tuberculosis",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "However, thorough microbiological investigation, including mycobacterial culture and polymerase chain reaction (PCR) failed to demonstrate Mycobacterium tuberculosis."
+      }
+    },
+    {
+      "test": "Polymerase chain reaction (PCR) for Mycobacterium tuberculosis",
+      "examination_category": "Laboratory Testing",
+      "value": "Failed to demonstrate Mycobacterium tuberculosis",
+      "unit": "not reported",
+      "interpretation": "Negative",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "However, thorough microbiological investigation, including mycobacterial culture and polymerase chain reaction (PCR) failed to demonstrate Mycobacterium tuberculosis."
+      }
+    },
+    {
+      "test": "Calcium-phosphate metabolism",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative calcium-phosphate metabolism was normal..."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central and modified left cervical lymph node dissection",
+      "dose_or_extent": "Central and modified left cervical lymph node dissection; nodes removed from zones 2–6",
+      "sessions": "1",
+      "rationale": "Not reported",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with central and modified left cervical lymph node dissection was performed, preserving the sternocleidomastoid muscle, accessory nerve and internal jugular vein, and removing nodes from zones 2–6."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Because of the hiatus in receiving radioactive iodine therapy for the metastatic lung disease",
+      "src": {
+        "page": 2,
+        "quote": "Postoperative levothyroxine was initiated because of the status in receiving radioactive iodine therapy for the metastatic lung disease."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Therapeutic radioactive iodine (RAI) planned for metastatic lung disease",
+      "dose_or_extent": "not reported",
+      "sessions": "First course pending at discharge",
+      "rationale": "To treat the metastatic lung disease",
+      "src": {
+        "page": 2,
+        "quote": "The patient was discharged from hospital pending the first course of therapeutic radioactive iodine (RAI) to treat the metastatic lung disease."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative calcium-phosphate metabolism",
+        "result": "Normal",
+        "src": {
+          "page": 2,
+          "quote": "Postoperative calcium-phosphate metabolism was normal..."
+        }
+      },
+      {
+        "assessment": "Postoperative adverse events",
+        "result": "No further adverse events were experienced",
+        "src": {
+          "page": 2,
+          "quote": "The patient did not experience any further adverse events."
+        }
+      },
+      {
+        "assessment": "Discharge status",
+        "result": "Discharged pending the first course of therapeutic radioactive iodine",
+        "src": {
+          "page": 2,
+          "quote": "The patient was discharged from hospital pending the first course of therapeutic radioactive iodine (RAI) to treat the metastatic lung disease."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "No further adverse events reported postoperatively",
+      "src": {
+        "page": 2,
+        "quote": "The patient did not experience any further adverse events."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

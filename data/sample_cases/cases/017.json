@@ -1,0 +1,437 @@
+{
+  "case_id": "017",
+  "metadata": {
+    "subtype": "FTC,PDTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "48 years",
+    "sex": "female",
+    "licence": "CC BY"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "11 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Thyroid nodule was diagnosed as a benign follicular nodule by fine needle aspiration at a local hospital.",
+      "src": {
+        "page": 2,
+        "quote": "She had a thyroid nodule diagnosed as a benign follicular nodule by fine needle aspiration (FNA) at a local hospital 11 years prior."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "3 years after initial thyroid nodule diagnosis",
+      "phase": "pre-treatment",
+      "event": "Follow-up ultrasound showed an increase in thyroid nodule size; repeat FNA was recommended but declined.",
+      "src": {
+        "page": 2,
+        "quote": "A follow-up US 3 years later showed an increase in the size of the thyroid nodule, and repeat FNA was recommended, though the patient declined."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with a 3-month history of right-sided visual disturbance and partial nasal obstruction, with nausea and vomiting over several weeks.",
+      "src": {
+        "page": 2,
+        "quote": "A 48-year-old female presented to the otorhinolaryngology department with a 3-month history of right-sided visual disturbance and partial nasal obstruction, with episodes of nausea and vomiting over several weeks."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "CT revealed a heterogeneous enhancing mass in the right sphenoid sinus with adjacent bone destruction.",
+      "src": {
+        "page": 2,
+        "quote": "A paranasal sinus computed tomography (CT) scan revealed a heterogeneously enhancing mass measuring approximately 3.8 × 3.6 × 3.3 cm in the right sphenoid sinus, with adjacent bony destruction in the cervical spine"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial paranasal sinus biopsy",
+      "phase": "pre-treatment",
+      "event": "Biopsy histology showed nodular follicular cells and hyperplasia; immunohistochemical staining was positive for TTF-1 and PAX8.",
+      "src": {
+        "page": 2,
+        "quote": "A right sphenoidotomy with biopsy was performed, and histology showed nodular follicular cells and hyperplasia. Additional immunohistochemical staining indicated positivity for thyroid transcription factor-1 (TTF-1) and paired box gene 8 in the tumor cells."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Subsequent thyroid evaluation",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound showed multiple thyroid nodules and enlargement of the primary nodule; repeat FNA indicated a follicular neoplasm.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid US demonstrated multiple thyroid nodules and enlargement of the primary nodule, which exhibited incomplete rim calcification and an increase in size from 3.2 cm to 4.2 cm compared to the US conducted 8 years prior. Cytology from repeat FNA indicated a follicular neoplasm."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After diagnostic workup",
+      "phase": "post-treatment",
+      "event": "Endoscopic sinus surgery with sphenoidotomy and right orbital decompression was performed, followed by total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "Endoscopic sinonasal surgery with sphenoidotomy and right orbital decompression was performed to remove the metastatic tumor and relieve symptoms, followed by total thyroidectomy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Histopathological analysis identified a 4.5 cm minimally invasive FTC and PDTC with lymphovascular invasion, central lymph node metastasis, and sphenoid sinus metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "The histopathological analysis identified a 4.5 cm minimally invasive FTC and poorly differentiated thyroid carcinoma (PDTC) with lymphovascular invasion, central lymph node metastasis, and sphenoid sinus metastasis (pT3aN1aM1)."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Received 150 mCi radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "A dose of 150 mCi of radioactive iodine (RAI)-131 was administered."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After initial treatments",
+      "phase": "post-treatment",
+      "event": "PET/CT revealed multiple bone metastases; palliative radiation therapy was administered to the sphenoid sinus, spine, cervical and lumbosacral regions, and left pelvic bone.",
+      "src": {
+        "page": 2,
+        "quote": "A whole-body fluorodeoxyglucose-18F ((18)F-FDG) positron emission tomography/CT scan revealed multiple bone metastases and palliative radiotherapy was administered to the sphenoid sinus, spine (cervical and lumbosacral), and left pelvic bone."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After prior treatments",
+      "phase": "post-treatment",
+      "event": "Additional palliative radiation therapy was administered to the T7 and T12 vertebrae and the left tibia.",
+      "src": {
+        "page": 2,
+        "quote": "Additional palliative radiation therapy was administered to the T7 and T12 vertebrae, as well as the left tibia."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "2 months after the initial diagnosis",
+      "phase": "post-treatment",
+      "event": "Lenvatinib therapy was initiated at 24 mg.",
+      "src": {
+        "page": 2,
+        "quote": "Lenvatinib therapy was initiated at a dose of 24 mg 2 months after the initial diagnosis"
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "During lenvatinib therapy",
+      "phase": "post-treatment",
+      "event": "Lenvatinib dose was reduced to 14 mg because of uncontrolled proteinuria, hypertension, and diarrhea.",
+      "src": {
+        "page": 2,
+        "quote": "however, due to uncontrolled hypotension, hypertension, and diarrhea, the dose was reduced to 14 mg."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "During the 29-month lenvatinib treatment period",
+      "phase": "post-treatment",
+      "event": "Disease remained stable; local symptom management included nerve blocks and ophthalmologic consultation.",
+      "src": {
+        "page": 2,
+        "quote": "During the 29-month lenvatinib treatment, the disease remained stable. The otorhinolaryngology department provided local symptom management. Ophthalmology consultation was conducted for vertical diplopia and ptosis, and a facial nerve block was administered to control pain."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "One month after the last regular visit",
+      "phase": "post-treatment",
+      "event": "Presented to the emergency department with altered mental status and subsequently died from cerebral infarction in the basal ganglia, frontal bone, and uncus, with newly detected brain metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "However, 1 month after the last regular visit, the patient presented to the emergency department with altered mental status and subsequently died due to cerebral infarction in basal ganglia, frontal bone, and uncus, along with newly detected brain metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right sphenoid sinus and cervical spine",
+      "findings": "Heterogeneously enhancing mass measuring approximately 3.8 × 3.6 × 3.3 cm in the right sphenoid sinus with adjacent bony destruction in the cervical spine.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A paranasal sinus computed tomography (CT) scan revealed a heterogeneously enhancing mass measuring approximately 3.8 × 3.6 × 3.3 cm in the right sphenoid sinus, with adjacent bony destruction in the cervical spine, suggestive of paranasal sinus cancer"
+      }
+    },
+    {
+      "modality": "Ultrasonography (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Multiple thyroid nodules and enlargement of the primary nodule, with incomplete rim calcification; the nodule increased from 3.2 cm to 4.2 cm compared with ultrasound 8 years earlier.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid US demonstrated multiple thyroid nodules and enlargement of the primary nodule, which exhibited incomplete rim calcification and an increase in size from 3.2 cm to 4.2 cm compared to the US conducted 8 years prior."
+      }
+    },
+    {
+      "modality": "Whole-body fluorodeoxyglucose-18F ((18)F-FDG) positron emission tomography/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Sphenoid sinus, C3 and T12 vertebrae, and multiple bones",
+      "findings": "Multiple bone metastases; high (18)F-FDG uptake in lesions in the sphenoid sinus and C3 and T12 vertebrae.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A whole-body fluorodeoxyglucose-18F ((18)F-FDG) positron emission tomography/CT scan revealed multiple bone metastases and ... showed high (18)F-FDG uptake in lesions in the sphenoid and C3 and T12 vertebrae"
+      }
+    },
+    {
+      "modality": "Chest CT and spine MRI",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Paranasal sinuses, chest, and spine",
+      "findings": "Performed at intervals of 3 to 6 months during lenvatinib therapy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "After lenvatinib therapy initiation, paranasal sinus, chest CT, and spine MRI were performed at intervals of 3 to 6 months."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule fine needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Follicular neoplasm",
+      "src": {
+        "page": 2,
+        "quote": "Cytology from repeat FNA indicated a follicular neoplasm."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule fine needle aspiration performed 11 years before presentation",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Benign follicular nodule",
+      "src": {
+        "page": 2,
+        "quote": "She had a thyroid nodule diagnosed as a benign follicular nodule by fine needle aspiration (FNA) at a local hospital 11 years prior."
+      }
+    },
+    {
+      "specimen": "Right sphenoid sinus biopsy",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Nodular follicular cells and hyperplasia.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A right sphenoidotomy with biopsy was performed, and histology showed nodular follicular cells and hyperplasia."
+      }
+    },
+    {
+      "specimen": "Thyroid and metastatic lesion",
+      "method": "Histopathological analysis",
+      "examination_category": "Pathology",
+      "findings": "A 4.5 cm minimally invasive follicular thyroid carcinoma and poorly differentiated thyroid carcinoma with lymphovascular invasion, central lymph node metastasis, and sphenoid sinus metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathological analysis identified a 4.5 cm minimally invasive FTC and poorly differentiated thyroid carcinoma (PDTC) with lymphovascular invasion, central lymph node metastasis, and sphenoid sinus metastasis (pT3aN1aM1)."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive in the tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "Additional immunohistochemical staining indicated positivity for thyroid transcription factor-1 (TTF-1) and paired box gene 8 in the tumor cells."
+      }
+    },
+    {
+      "marker": "Paired box gene 8 (PAX8)",
+      "examination_category": "Pathology",
+      "result": "Positive in the tumor cells",
+      "src": {
+        "page": 2,
+        "quote": "Additional immunohistochemical staining indicated positivity for thyroid transcription factor-1 (TTF-1) and paired box gene 8 in the tumor cells."
+      }
+    },
+    {
+      "test": "Next-generation sequencing",
+      "examination_category": "Other",
+      "result": "Neuroblastoma RAS viral oncogene homolog mutation with a low tumor mutation burden",
+      "src": {
+        "page": 2,
+        "quote": "Next-generation sequencing analysis identified a RAS viral oncogene homolog mutation with a low tumor mutation burden."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": ">5000",
+      "unit": "not reported",
+      "interpretation": "Measured above 5000 after surgery and palliative radiation therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum thyroglobulin level, which had been measured above 5000 after surgery and palliative radiation therapy, decreased to 2040 after RAI therapy."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "2040",
+      "unit": "not reported",
+      "interpretation": "Decreased after radioactive iodine therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "decreased to 2040 after RAI therapy."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "97.8 ng/dL",
+      "unit": "ng/dL",
+      "interpretation": "Lowest level after 1 year of lenvatinib therapy",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "It rapidly decreased after starting lenvatinib therapy and showed the lowest level at 97.8 ng/dL after one year of lenvatinib therapy"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Endoscopic sinonasal surgery",
+      "detail": "Sphenoidotomy with right orbital decompression and removal of the metastatic tumor",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To remove the metastatic tumor and relieve symptoms",
+      "src": {
+        "page": 2,
+        "quote": "Endoscopic sinonasal surgery with sphenoidotomy and right orbital decompression was performed to remove the metastatic tumor and relieve symptoms"
+      }
+    },
+    {
+      "type": "Thyroidectomy",
+      "detail": "Total thyroidectomy with central lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy; central lymph node dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "Total thyroidectomy with central LN dissection"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine-131 therapy",
+      "dose_or_extent": "150 mCi",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A dose of 150 mCi of radioactive iodine (RAI)-131 was administered."
+      }
+    },
+    {
+      "type": "Radiation therapy",
+      "detail": "Palliative radiotherapy to the sphenoid sinus, spine, cervical and lumbosacral regions, left pelvic bone, T7 and T12 vertebrae, and left tibia",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Palliative treatment of metastatic lesions",
+      "src": {
+        "page": 2,
+        "quote": "palliative radiotherapy was administered to the sphenoid sinus, spine (cervical and lumbosacral), and left pelvic bone. ... Additional palliative radiation therapy was administered to the T7 and T12 vertebrae, as well as the left tibia."
+      }
+    },
+    {
+      "type": "Tyrosine kinase inhibitor",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "Initiated at 24 mg and reduced to 14 mg",
+      "sessions": "29 months of treatment",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Lenvatinib therapy was initiated at a dose of 24 mg 2 months after the initial diagnosis; however, due to uncontrolled proteinuria, hypertension, and diarrhea, the dose was reduced to 14 mg."
+      }
+    },
+    {
+      "type": "Local symptom management",
+      "detail": "Nerve blocks, ophthalmology consultation, and facial nerve block",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of facial pain, vertical diplopia, and ptosis",
+      "src": {
+        "page": 2,
+        "quote": "Ophthalmology consultation was conducted for vertical diplopia and ptosis, and a facial nerve block was administered to control pain."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease status during lenvatinib treatment",
+        "result": "Disease remained stable during 29 months of lenvatinib treatment.",
+        "src": {
+          "page": 2,
+          "quote": "During the 29-month lenvatinib treatment, the disease remained stable."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin after radioactive iodine therapy",
+        "result": "Decreased from above 5000 after surgery and palliative radiation therapy to 2040 after radioactive iodine therapy.",
+        "src": {
+          "page": 2,
+          "quote": "The serum thyroglobulin level, which had been measured above 5000 after surgery and palliative radiation therapy, decreased to 2040 after RAI therapy."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin after lenvatinib therapy",
+        "result": "Rapidly decreased after starting lenvatinib and reached a lowest level of 97.8 ng/dL after 1 year.",
+        "src": {
+          "page": 2,
+          "quote": "It rapidly decreased after starting lenvatinib therapy and showed the lowest level at 97.8 ng/dL after one year of lenvatinib therapy"
+        }
+      },
+      {
+        "assessment": "Final outcome",
+        "result": "The patient died after presenting with altered mental status; cerebral infarction and newly detected brain metastasis were reported.",
+        "src": {
+          "page": 2,
+          "quote": "the patient presented to the emergency department with altered mental status and subsequently died due to cerebral infarction in basal ganglia, frontal bone, and uncus, along with newly detected brain metastasis."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "31 months from the initial diagnosis",
+      "src": {
+        "page": 1,
+        "quote": "31 months after the initial diagnosis."
+      }
+    },
+    "adverse_events": {
+      "value": "Uncontrolled proteinuria, hypertension, and diarrhea during lenvatinib therapy; subsequent cerebral infarction and death",
+      "src": {
+        "page": 2,
+        "quote": "due to uncontrolled proteinuria, hypertension, and diarrhea, the dose was reduced to 14 mg. ... subsequently died due to cerebral infarction"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

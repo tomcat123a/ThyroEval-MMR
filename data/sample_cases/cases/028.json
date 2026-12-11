@@ -1,0 +1,361 @@
+{
+  "case_id": "028",
+  "metadata": {
+    "subtype": "MTC,PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "44 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "August 12, 2023",
+      "phase": "pre-treatment",
+      "event": "Admission for bilateral thyroid nodules discovered during physical examination.",
+      "src": {
+        "page": 2,
+        "quote": "On August 12, 2023, a 44-year-old female patient was admitted due to the discovery of bilateral thyroid nodules during a physical examination for more than four years"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "August 15–16, 2023",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided FNAB of the left thyroid nodule showed a small amount of glandular epithelium without evidence of malignancy; genetic testing was performed on the puncture-cell fluid.",
+      "src": {
+        "page": 3,
+        "quote": "US-FNAB: no evidence of malignancy; Gene detection: RET p.C634R, 4.9%"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "August 23, 2023",
+      "phase": "pre-treatment",
+      "event": "Serum calcitonin and CEA were abnormally elevated.",
+      "src": {
+        "page": 3,
+        "quote": "Serum CEA(16.3 ng/ml) and Ctn(130pg/ml) were increased abnormally."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "August 25, 2023",
+      "phase": "intra-operative",
+      "event": "Surgery was performed; intraoperative frozen section indicated medullary carcinoma in the left nodule and nodular goiter in the right lobe.",
+      "src": {
+        "page": 3,
+        "quote": "During the operation, frozen tissue sections revealed ten lymph nodes in the “Left Zone III”, and no cancer metastasis has been detected yet. The left thyroid gland lobe and isthmus suggest epithelial-derived malignant tumor, considering medullary carcinoma. Intraoperative frozen sections showed nodular goiter in the right lobe of the thyroid gland."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "August 25, 2023",
+      "phase": "post-treatment",
+      "event": "The patient underwent total thyroidectomy with bilateral central lymph node dissection and left zone III lymph node biopsy; molecular testing was performed on postoperative tissue from the right nodule.",
+      "src": {
+        "page": 3,
+        "quote": "Therefore, the patient underwent total thyroidectomy with bilateral central lymph node dissection and left zone III lymph node biopsy. We also conducted molecular testing on the postoperative tissue of the right nodule"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "August 29, 2023",
+      "phase": "post-treatment",
+      "event": "Calcitonin decreased to 2 pg/mL; CEA was 11.03 ng/mL and remained above the normal range.",
+      "src": {
+        "page": 4,
+        "quote": "On August 29, 2023, the patient's Ctn significantly decreased to 2pg/ml, and CEA was 11.03ng/ml, still not decreased to the normal range."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "August 31, 2023",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology identified medullary thyroid carcinoma in the left nodule and papillary thyroid carcinoma in the right nodule.",
+      "src": {
+        "page": 3,
+        "quote": "2024/08/31 Postoperative pathology: Left: MTC; Right: PTC"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "September 26, 2023",
+      "phase": "post-treatment",
+      "event": "Calcitonin remained below 2 pg/mL and CEA decreased to 2.09 ng/mL, returning to normal levels.",
+      "src": {
+        "page": 4,
+        "quote": "On September 26, 2023, the patient's Ctn remained below 2pg/ml, and CEA significantly decreased to 2.09ng/ml, returning to normal levels"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Solid nodule measuring 1.2 × 0.8 × 0.9 cm; low echo, clear boundary, full shape, and irregular edge; classified as TI-RADS 4A.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A solid nodule on the left side of the thyroid gland with a size of 1.2 * 0.8 * 0.9cm, low echo, clear boundary, full shape, not smooth edge and TI-RADS classification (10) 4A."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Solid nodule measuring 1.3 × 0.7 × 0.9 cm; medium echo with weak echo, clear boundary, slightly full shape, and smooth edge; classified as TI-RADS 3.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A solid nodule on the right side of the thyroid gland had a size of 1.3 * 0.7 * 0.9 cm, medium echo with weak echo, clear boundary, slightly full shape, smooth edge and was classified as Class 3 by TI-RADS"
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid and bilateral adnexal regions",
+      "findings": "Slightly increased FDG metabolism in the left thyroid nodule; increased FDG metabolism in the bilateral adnexal region was considered physiological uptake; no other abnormal FDG metabolism was observed.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The PET-CT whole-body bone imaging results showed a slight increase in FDG metabolism in the left thyroid nodule. An increase in FDG metabolism in the bilateral adnexal region (Figure 3C) was considered physiological uptake. No other abnormal signs of FDG metabolism were observed."
+      }
+    },
+    {
+      "specimen": "Ultrasound-guided fine-needle aspiration specimen from the left thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "A small amount of glandular epithelium was observed without evidence of malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided biopsy was performed on the left 4a nodule, and a few glandular epitheliums were observed without evidence of malignancy."
+      }
+    },
+    {
+      "specimen": "Intraoperative frozen section of left Zone III lymph nodes",
+      "method": "Frozen section",
+      "examination_category": "Pathology",
+      "findings": "Ten lymph nodes in the left Zone III were examined, and no cancer metastasis was detected at that time.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "During the operation, frozen tissue sections revealed ten lymph nodes in the “Left Zone III”, and no cancer metastasis has been detected yet."
+      }
+    },
+    {
+      "specimen": "Postoperative left thyroid lobe tissue",
+      "method": "Paraffin section examination",
+      "examination_category": "Pathology",
+      "findings": "Medullary thyroid carcinoma invaded the surrounding thyroid gland; no cancer thrombus in the vasculature, no cancer invasion in the nerve tissue, and no metastases in the left central lymph nodes or left lateral thyroid region.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Postoperative paraffin tissue examination indicated that the left thyroid lobe was MTC, and it had invaded the surrounding thyroid gland, but there was no cancer invasion in the thyroid capsule, no cancer thrombus in the vasculature, and no cancer invasion in the nerve tissue. No metastases were identified in the left central lymph nodes, suggesting regional lymph node involvement was absent."
+      }
+    },
+    {
+      "specimen": "Postoperative right thyroid nodule tissue",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma was present in the residual right thyroid lobe; no neurovascular invasion was identified, and no metastasis was found in lymph nodes of the right central region and the left third region.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Postoperative pathological examination showed PTC in the residual lobe of the right thyroid gland, with no evidence of neurovascular invasion. No metastasis of cancer was found in the lymph nodes of the right central region and the left third region."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "Postoperative immunohistochemical markers showed: Calcitonin (+)"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "TTF-1 (+)"
+      }
+    },
+    {
+      "marker": "CgA",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "CgA (+)"
+      }
+    },
+    {
+      "marker": "Syn",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "Syn (+)"
+      }
+    },
+    {
+      "marker": "CEA",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "CEA (+)"
+      }
+    },
+    {
+      "marker": "TG",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 4,
+        "quote": "TG (-)"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "3% positive",
+      "src": {
+        "page": 4,
+        "quote": "Ki-67 (3%+)"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 4,
+        "quote": "CK19 (-)"
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "CD56 (+)"
+      }
+    },
+    {
+      "marker": "P53",
+      "examination_category": "Pathology",
+      "result": "Wild type",
+      "src": {
+        "page": 4,
+        "quote": "P53 (wild type)"
+      }
+    },
+    {
+      "test": "RET mutation testing on left thyroid nodule puncture-cell fluid",
+      "examination_category": "Other",
+      "result": "RET p.C634R somatic mutation; mutation rate 4.9%.",
+      "src": {
+        "page": 3,
+        "quote": "The genetic testing showed a RET p.C634R somatic mutation in the left nodule and the mutation rate was 4.9%."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation testing on postoperative right thyroid nodule tissue",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation; mutation rate 14.53%.",
+      "src": {
+        "page": 4,
+        "quote": "The BRAF V600E mutation was also reported by molecular examination of postoperative tissue from the right nodule and the mutation rate was 14.53%."
+      }
+    },
+    {
+      "test": "Calcitonin (Ctn)",
+      "examination_category": "Laboratory Testing",
+      "value": 130.0,
+      "unit": "pg/mL",
+      "interpretation": "Abnormally elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Ctn: 130.00 pg/mL (reference range < 5 pg/mL), both abnormally elevated"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": 16.13,
+      "unit": "ng/mL",
+      "interpretation": "Abnormally elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA:16.13 ng/ml (reference range < 5 ng/ml), both abnormally elevated"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral central lymph node dissection and left zone III lymph node biopsy.",
+      "dose_or_extent": "Total thyroidectomy; bilateral central lymph node dissection; left zone III lymph node biopsy",
+      "sessions": "1",
+      "rationale": "The proposed surgical approach was based on the intraoperative frozen-section findings identifying medullary carcinoma in the left nodule and nodular goiter in the right lobe.",
+      "src": {
+        "page": 3,
+        "quote": "Therefore, the patient underwent total thyroidectomy with bilateral central lymph node dissection and left zone III lymph node biopsy."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine sodium tablets to inhibit TSH.",
+      "dose_or_extent": "75 μg",
+      "sessions": "not reported",
+      "rationale": "To inhibit TSH.",
+      "src": {
+        "page": 4,
+        "quote": "The patient's postoperative condition was stable and treated with oral administration of 75 ug, oral levothyroxine sodium tablets to inhibit TSH"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative serum calcitonin",
+        "result": "Decreased to 2 pg/mL by August 29, 2023 and remained below 2 pg/mL on September 26, 2023.",
+        "src": {
+          "page": 4,
+          "quote": "On August 29, 2023, the patient's Ctn significantly decreased to 2pg/ml... On September 26, 2023, the patient's Ctn remained below 2pg/ml"
+        }
+      },
+      {
+        "assessment": "Postoperative serum CEA",
+        "result": "11.03 ng/mL on August 29, 2023, still above the normal range; decreased to 2.09 ng/mL and returned to normal levels by September 26, 2023.",
+        "src": {
+          "page": 4,
+          "quote": "CEA was 11.03ng/ml, still not decreased to the normal range... CEA significantly decreased to 2.09ng/ml, returning to normal levels"
+        }
+      },
+      {
+        "assessment": "Postoperative condition",
+        "result": "Stable.",
+        "src": {
+          "page": 4,
+          "quote": "The patient's postoperative condition was stable"
+        }
+      }
+    ],
+    "follow_up_duration": "Follow-up reported through September 26, 2023",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

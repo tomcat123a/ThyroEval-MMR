@@ -1,0 +1,250 @@
+{
+  "case_id": "307",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2016",
+    "country": "not reported",
+    "age": 59,
+    "sex": "male",
+    "licence": "Creative Commons Attribution Non Commercial (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "One year before presentation",
+      "phase": "pre-treatment",
+      "event": "Fine needle aspiration of a thyroid nodule revealed papillary carcinoma; the patient refused treatment at that time.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration of a thyroid nodule a year before revealed papillary carcinoma; however, due to serious health issues concerning his son and subsequent development of depression, he refused treatment at that time."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "The following year",
+      "phase": "pre-treatment",
+      "event": "The patient presented with advanced disease and symptoms.",
+      "src": {
+        "page": 4,
+        "quote": "A year later he presented with advanced disease and symptoms warranting treatment."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Emergency tracheostomy was performed to secure the airway.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent emergency tracheostomy, to secure the airway."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "Biopsies from the neck mass, a left level VI lymph node and the first tracheal cartilage confirmed papillary thyroid carcinoma with metastatic lymph nodes at level VI.",
+      "src": {
+        "page": 2,
+        "quote": "Biopsies taken from the neck mass itself, a lymph node at level VI on the left side and from the first tracheal cartilage, confirmed the mass to be thyroid papillary carcinoma with metastatic lymph nodes at level VI."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After multidisciplinary team review",
+      "phase": "pre-treatment",
+      "event": "The team decided to proceed with total laryngectomy, total thyroidectomy and selective bilateral neck dissection of levels II-IV and VI; postoperative radioactive iodine was suggested.",
+      "src": {
+        "page": 2,
+        "quote": "The multidisciplinary team meeting decided to proceed with a total laryngectomy, a total thyroidectomy and a selective bilateral neck dissection of levels II-IV and VI. The oncologists suggested an ablative dose of radioactive iodine post-operatively."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Intra-operative",
+      "phase": "intra-operative",
+      "event": "Wide-field total laryngectomy was performed; a tracheo-oesophageal puncture was made with primary placement of a voice prosthesis.",
+      "src": {
+        "page": 2,
+        "quote": "A wide-field total laryngectomy approach was followed. A tracheo-oesophageal puncture was made with primary placement of a voice prosthesis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "Histology of the completely excised mass and larynx established well-differentiated papillary thyroid carcinoma infiltrating the thyroid and cricoid cartilages and the true and false vocal cords bilaterally, with left level II lymph-node metastases and dermal metastasis; surgical limits and lymph nodes at levels III-IV on the left, levels II-IV on the right, and centrally were clear of metastases.",
+      "src": {
+        "page": 2,
+        "quote": "Histology, from the completely excised mass and larynx, further established a well-differentiated papillary thyroid carcinoma that was infiltrating thyroid and cricoid cartilages of the larynx, the true and false vocal cords bilaterally with level II lymph nodes metastases on the left side and an area with dermal metastasis."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "13 months postoperatively",
+      "phase": "post-treatment",
+      "event": "The patient completed his radioactive iodine treatment course without signs of relapse and had weekly speech and language therapy while using his speech valve to communicate.",
+      "src": {
+        "page": 2,
+        "quote": "At 13 mo post-op, the patient had completed his radioactive iodine treatment course, without any signs of relapse. He had weekly sessions with the speech and language therapists and was using his speech valve to communicate."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography scan of the neck",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, thyroid and larynx",
+      "findings": "A 5.5 cm × 2.5 cm irregular soft-tissue mass at the level of the thyroid cartilage, with bilateral thyroid and cricoid cartilage infiltration, more extensive on the left thyroid cartilage lamina; infiltration of the laryngeal lumen reduced the airway diameter to approximately 0.5 cm, with bilateral detectable lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A neck computed tomography scan revealed a 5.5 cm × 2.5 cm irregular soft tissue mass at the level of the thyroid cartilage. Bilateral thyroid and cricoid cartilage infiltration was evident, more on the left thyroid cartilage lamina than the right. The mass had infiltrated the lumen of the larynx, decreasing the diameter of the airway to approximately 0.5 cm, with associated lymph nodes detectable bilaterally."
+      }
+    },
+    {
+      "modality": "Axial computed tomography imaging",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, cricoid cartilage and larynx",
+      "findings": "The thyroid mass infiltrated both thyroid and cricoid cartilages. The thyroid cartilage on the left side and the left lateral side of the cricoid cartilage were completely infiltrated, with extensive infiltration on the right side.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Axial computed tomography imaging revealed the thyroid mass has infiltrated both thyroid and cricoid cartilages (A and B). The thyroid cartilage on the left side and the left lateral side of the cricoid cartilage were completely infiltrated with the right side showing extensive infiltration."
+      }
+    },
+    {
+      "modality": "Intra-operative photograph",
+      "examination_category": "Other",
+      "phase": "intra-operative",
+      "site": "Thyroid cartilage, cricoid cartilage and excised larynx",
+      "findings": "Absence of the thyroid cartilage and posterior view of the excised larynx; complete absence of the thyroid cartilage on the left, some remnants of the thyroid cartilage on the right, and posterior infiltration of the cricoid cartilage.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 Intra-operative image showing the extent of the thyroid mass with absence of the thyroid cartilage (white arrow) (A) and the posterior view of the excised larynx with the epiglottis (†) showing complete absence of the thyroid cartilage on the left (black arrow) some remnants of the thyroid cartilage on the right (+) and posterior infiltration of the cricoid cartilage (arrow heads) (B)."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary carcinoma",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration of a thyroid nodule a year before revealed papillary carcinoma"
+      }
+    },
+    {
+      "specimen": "Neck mass, left level VI lymph node and first tracheal cartilage",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Thyroid papillary carcinoma with metastatic lymph nodes at level VI.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Biopsies taken from the neck mass itself, a lymph node at level VI on the left side and from the first tracheal cartilage, confirmed the mass to be thyroid papillary carcinoma with metastatic lymph nodes at level VI."
+      }
+    },
+    {
+      "specimen": "Completely excised thyroid mass and larynx",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Well-differentiated papillary thyroid carcinoma infiltrating the thyroid and cricoid cartilages of the larynx and the true and false vocal cords bilaterally, with level II lymph-node metastases on the left side and an area with dermal metastasis. The surgical limits and lymph nodes at levels III and IV on the left side, levels II-IV on the right side, and centrally were clear of metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histology, from the completely excised mass and larynx, further established a well-differentiated papillary thyroid carcinoma that was infiltrating thyroid and cricoid cartilages of the larynx, the true and false vocal cords bilaterally with level II lymph nodes metastases on the left side and an area with dermal metastasis. The surgical limits and lymph nodes, at levels III and IV on the left side, levels II-IV on the right side and centrally, were clear of metastases."
+      }
+    },
+    {
+      "test": "Blood tests",
+      "examination_category": "Laboratory Testing",
+      "value": "Hypochromic, normocytic anaemia; elevated glucose; elevated serum cholesterol levels",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Initial blood tests revealed a hypochromic, normocytic anaemia, elevated glucose and serum cholesterol levels."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Tracheostomy",
+      "detail": "Emergency tracheostomy to secure the airway.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To secure the airway.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent emergency tracheostomy, to secure the airway."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Wide-field total laryngectomy with total thyroidectomy and selective bilateral neck dissection of levels II-IV and VI; primary tracheo-oesophageal puncture and voice prosthesis placement.",
+      "dose_or_extent": "Total laryngectomy, total thyroidectomy and selective bilateral neck dissection of levels II-IV and VI",
+      "sessions": "not reported",
+      "rationale": "The multidisciplinary team decided to proceed with surgery for the extensive thyroid and laryngeal infiltration.",
+      "src": {
+        "page": 2,
+        "quote": "The multidisciplinary team meeting decided to proceed with a total laryngectomy, a total thyroidectomy and a selective bilateral neck dissection of levels II-IV and VI."
+      }
+    },
+    {
+      "type": "Radioactive iodine treatment",
+      "detail": "Postoperative radioactive iodine treatment course.",
+      "dose_or_extent": "Ablative dose",
+      "sessions": "not reported",
+      "rationale": "The oncologists suggested postoperative radioactive iodine treatment.",
+      "src": {
+        "page": 2,
+        "quote": "The oncologists suggested an ablative dose of radioactive iodine post-operatively."
+      }
+    },
+    {
+      "type": "Speech and language therapy",
+      "detail": "Weekly sessions with speech and language therapists while using a speech valve.",
+      "dose_or_extent": "not reported",
+      "sessions": "Weekly",
+      "rationale": "To support speech and communication after laryngectomy.",
+      "src": {
+        "page": 2,
+        "quote": "He had weekly sessions with the speech and language therapists and was using his speech valve to communicate."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Disease relapse",
+        "result": "No signs of relapse at 13 months postoperatively.",
+        "src": {
+          "page": 2,
+          "quote": "At 13 mo post-op, the patient had completed his radioactive iodine treatment course, without any signs of relapse."
+        }
+      },
+      {
+        "assessment": "Communication",
+        "result": "Using his speech valve to communicate.",
+        "src": {
+          "page": 2,
+          "quote": "He had weekly sessions with the speech and language therapists and was using his speech valve to communicate."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "13 months postoperatively",
+      "src": {
+        "page": 2,
+        "quote": "At 13 mo post-op"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "case_id": "032",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "Northeastern Colombia",
+    "age": "88 years",
+    "sex": "female",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Two years before presentation",
+      "phase": "pre-treatment",
+      "event": "Progressive growth of the left frontal mass began and continued.",
+      "src": {
+        "page": 1,
+        "quote": "with proptosis and loss of ipsilateral vision, and a two-year progression."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Physical examination documented the large left frontotemporal mass, ocular impairment, and enlarged left thyroid lobe.",
+      "src": {
+        "page": 1,
+        "quote": "The head-neck area showed evidence of an enlarged left frontal, temporal region from an indurated mass measuring approximately 10x10 cm, with an inability to open and move the eyes. In the thyroid region, the enlarged left lobe was palpated"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound showed a multinodular goiter with hyperechoic, solid, circumscribed, multifocal nodules and a larger left-lobe nodule measuring 13 x 8.2 x 7.6 mm, with no suspicious lymph nodes.",
+      "src": {
+        "page": 1,
+        "quote": "A thyroid ultrasound was performed, which reported a multinodular goiter with hyperechoic, solid, circumscribed, and multifocal nodules and a larger nodule in the left lobe measuring 13x8.2x7.6mm, with no suspicious lymph nodes."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative imaging",
+      "phase": "pre-treatment",
+      "event": "Contrast CT of the skull demonstrated a large neoplastic-appearing lesion with calvarial, orbital, dural, and intracranial involvement.",
+      "src": {
+        "page": 2,
+        "quote": "The CAT report of the skull showed the presence of a lesion with a neoplastic appearance, with well-defined contours measuring 85x76.6x91 mm... infiltrative involvement of the orbital roof and likely extending to the ipsilateral dura"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": "Craniotomy with supratentorial tumor resection, complete orbital excision, and reconstruction with a neurovascular island flap was performed.",
+      "src": {
+        "page": 2,
+        "quote": "In light of these findings, it was decided to perform a surgical approach in conjunction with neurosurgery, craniotomy for supratentorial tumor resection with complete orbital excision and reconstruction with neurovascular island flap."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After skull tumor resection",
+      "phase": "post-treatment",
+      "event": "Histopathology identified a metastatic tumor originating from the thyroid with compromised bone margins.",
+      "src": {
+        "page": 2,
+        "quote": "The histopathological report showed a metastatic tumor originating from the thyroid with compromised bone margins."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Later treatment",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy with central emptying was performed; thyroid histopathology was reported as negative for malignancy.",
+      "src": {
+        "page": 1,
+        "quote": "We decided to perform a total thyroidectomy with central emptying, which resulted in a negative pathology report for malignancy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Follow-up",
+      "phase": "post-treatment",
+      "event": "The patient died from decompensation of underlying cardiovascular disease, independent of the oncologic pathology.",
+      "src": {
+        "page": 2,
+        "quote": "During follow-up, the patient died secondary to decompensation of underlying cardiovascular diseases, independent of the oncologic pathology."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Multinodular goiter with hyperechoic, solid, circumscribed, multifocal nodules; a larger left-lobe nodule measuring 13 x 8.2 x 7.6 mm; no suspicious lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A thyroid ultrasound was performed, which reported a multinodular goiter with hyperechoic, solid, circumscribed, and multifocal nodules and a larger nodule in the left lobe measuring 13x8.2x7.6mm, with no suspicious lymph nodes."
+      }
+    },
+    {
+      "modality": "Contrast CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Skull, left fronto-orbital region and intracranial compartment",
+      "findings": "Large solid, hypervascular, infiltrative lesion measuring 85 x 76.6 x 91 mm, involving the bony tables of the left fronto-orbital region and major wing of the sphenoid, with infiltration of the orbital roof and likely extension to the ipsilateral dura. It caused compressive effect on the ipsilateral frontal parenchyma, slight midline deviation, and collapse of the frontal horn of the lateral ventricle. Significant thick peripheral enhancement was observed after contrast administration. A previous skull study from one year earlier showed a 65 x 65 x 60 mm lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "C: Contrast CT demonstrates a large tumor mass measuring 85x76.6x91 mm, infiltrating the bone tables of the left fronto-orbital region and major wing of the sphenoid. D: Contrast CT shows a solid, hypervascular, infiltrative lesion involving the calvarium in the left frontal region, causing compressive effect on the ipsilateral frontal parenchyma, with slight midline deviation and collapse of the frontal horn of the lateral ventricle. Significant thick peripheral enhancement is observed after administering the contrast agent."
+      }
+    },
+    {
+      "specimen": "Skull tumor and bone tissue",
+      "method": "Histology, hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Malignant epithelial tumor originating from the thyroid, with oval nuclei and intranuclear inclusions, infiltrating the bone tissue of the skull.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Illustrates a malignant epithelial tumor originating from the thyroid, with oval nuclei cells and intranuclear inclusions infiltrating the bone tissue of the skull (40x microscopy, H&E)."
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The immunohistochemistry was positive for AE1/AE3, TTF 1, CK 19, thyroglobulin and CK 7 markers."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The immunohistochemistry was positive for AE1/AE3, TTF 1, CK 19, thyroglobulin and CK 7 markers."
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The immunohistochemistry was positive for AE1/AE3, TTF 1, CK 19, thyroglobulin and CK 7 markers."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "F: Shows antigenic expression of thyroglobulin (40x microscopy, Immunohistochemistry)."
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "The immunohistochemistry was positive for AE1/AE3, TTF 1, CK 19, thyroglobulin and CK 7 markers."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Proliferation index was 10%",
+      "src": {
+        "page": 2,
+        "quote": "The Ki 67 proliferation index was 10%."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "3,147",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "Thyroglobulin 3.147 ng/ml"
+      }
+    },
+    {
+      "test": "Antithyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "42",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "antithyroglobulin antibodies 42 ng/ml"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.39",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "TSH 0.39 ng/ml"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Neurosurgical resection",
+      "detail": "Craniotomy for supratentorial tumor resection with complete orbital excision and reconstruction with a neurovascular island flap. Intraoperatively, an approximately 20 x 20 cm protruding lesion was identified, completely destroying the skull, invading the epidural, subdural, and dura mater regions, with significant ipsilateral temporal lobe compression. The patient tolerated the procedure without complications.",
+      "dose_or_extent": "Complete orbital excision; supratentorial tumor resection; reconstruction with neurovascular island flap",
+      "sessions": "not reported",
+      "rationale": "The surgical approach was selected because imaging showed a large infiltrative lesion involving the skull, orbit, dura, and intracranial structures.",
+      "src": {
+        "page": 2,
+        "quote": "In light of these findings, it was decided to perform a surgical approach in conjunction with neurosurgery, craniotomy for supratentorial tumor resection with complete orbital excision and reconstruction with neurovascular island flap. A giant protruding lesion was identified, measuring approximately 20x20 cm, completely destroying the skull, invading the epidural, subdural, and dura mater regions, with significant ipsilateral compression of the temporal lobe. The patient tolerated the procedure without complications."
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Total thyroidectomy with central emptying.",
+      "dose_or_extent": "Total thyroidectomy with central emptying",
+      "sessions": "not reported",
+      "rationale": "The procedure was decided after ultrasound demonstrated a multinodular goiter and a larger left-lobe nodule.",
+      "src": {
+        "page": 1,
+        "quote": "It was decided to perform a total thyroidectomy with central emptying, which resulted in a negative pathology report for malignancy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Thyroidectomy pathology",
+        "result": "Negative pathology report for malignancy in the thyroid gland.",
+        "src": {
+          "page": 1,
+          "quote": "which resulted in a negative pathology report for malignancy."
+        }
+      },
+      {
+        "assessment": "Follow-up survival outcome",
+        "result": "Patient died secondary to decompensation of underlying cardiovascular diseases, independent of the oncologic pathology.",
+        "src": {
+          "page": 2,
+          "quote": "During follow-up, the patient died secondary to decompensation of underlying cardiovascular diseases, independent of the oncologic pathology."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "Death secondary to decompensation of underlying cardiovascular diseases.",
+    "adherence_tolerability": "not reported"
+  }
+}

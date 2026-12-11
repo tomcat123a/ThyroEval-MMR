@@ -1,0 +1,450 @@
+{
+  "case_id": "109",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 61,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "November 2021",
+      "phase": "pre-treatment",
+      "event": "Presented with a rapidly enlarging neck mass",
+      "src": {
+        "page": 2,
+        "quote": "A 61-year-old female presented with a rapidly enlarging neck mass in November 2021."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "January 25, 2022",
+      "phase": "pre-treatment",
+      "event": "Underwent surgical resection of part of the right thyroid lobe and the left thyroid lobe",
+      "src": {
+        "page": 2,
+        "quote": "The underwent surgical resection of partial thyroid right lobe and thyroid left lobe mass on Jan 25th, 2022."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Two months after surgery",
+      "phase": "post-treatment",
+      "event": "A progressively enlarging mass appeared in the right neck, indicating disease progression",
+      "src": {
+        "page": 2,
+        "quote": "Two months later, a progressively enlarging mass appeared in her right neck, indicating disease progression"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "May 13, 2022",
+      "phase": "post-treatment",
+      "event": "Started anlotinib 10 mg once daily, 2 weeks on and 1 week off",
+      "src": {
+        "page": 2,
+        "quote": "the patient was treated with anlotinib (10mg, QD, 2 weeks on/1 week off), a multi-targeted tyrosine kinase inhibitor ... from May 13th."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "May 21, 2022",
+      "phase": "post-treatment",
+      "event": "Sintilimab 200 mg every 3 weeks was added to anlotinib",
+      "src": {
+        "page": 2,
+        "quote": "sintilimab (200 mg, Q3W) was added on May 21st, 2022."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "June 3, 2022",
+      "phase": "post-treatment",
+      "event": "Disease progression occurred with neck mass enlargement to 4.4 × 3.0 cm, reappearance of breathing difficulty, and choking with deglutition",
+      "src": {
+        "page": 2,
+        "quote": "Unfortunately, disease progression occurred, including neck mass enlargement to 4.4×3.0 cm, the reappearance of breathing difficulty, and choking with deglutition."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "June 10, 2022",
+      "phase": "post-treatment",
+      "event": "Started salvage dabrafenib, trametinib, and sintilimab",
+      "src": {
+        "page": 2,
+        "quote": "the patient was then treated with a salvage regime consisting of dabrafenib (75 mg, BID), trametinib (2 mg, QD), and sintilimab (200mg, Q3W) from Jun 10th, 2022."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After two cycles of treatment",
+      "phase": "post-treatment",
+      "event": "Radical surgery was evaluated as feasible",
+      "src": {
+        "page": 3,
+        "quote": "After two cycles (six weeks) of treatment, radical surgery was evaluated as feasible."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "August 11, 2022",
+      "phase": "post-treatment",
+      "event": "Dabrafenib and trametinib were discontinued",
+      "src": {
+        "page": 3,
+        "quote": "The patient discontinued dabrafenib and trametinib on Aug 11th, 2022."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "August 12, 2022",
+      "phase": "post-treatment",
+      "event": "Bilateral residual thyroidectomy and neck lymph node dissection were performed",
+      "src": {
+        "page": 3,
+        "quote": "Bilateral residual thyroidectomy plus neck lymph node dissection were performed the next day."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "September 20, 2022 to March 2023",
+      "phase": "post-treatment",
+      "event": "Continued the triplet regimen and remained in remission with excellent quality of life until the last follow-up",
+      "src": {
+        "page": 3,
+        "quote": "The patient continued on the triplet regimen from Sep 20th and remained in remission with an excellent quality of life until the last follow-up in March 2023."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "A 1.9 × 1.8 cm nodule in the left thyroid lobe and a 3.2 × 2.6 cm nodule in the right thyroid lobe",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced computed tomography (CT) revealed a 1.9x1.8 cm nodule and a 3.2x2.6 cm nodule in the left and right thyroid lobes, respectively."
+      }
+    },
+    {
+      "modality": "PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Cervical region VI and right neck",
+      "findings": "Multiple hypoechoic nodules in cervical region VI, with the largest located in the center of a 4.0 × 2.8 cm mass",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "PET-CT imaging revealed multiple hypoechoic nodules in cervical region VI, with the largest located in the center of 4.0×2.8 cm mass."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right neck",
+      "findings": "Images showing the patient's recurrence before treatment and response to the triplet regimen after 20 and 60 days of treatment",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Computed tomography images showing the patient's recurrence (A), as well as response to the triplet regime of sintilimab, dabrafenib, and trametinib after 20 (B), 60 (C) days of treatment."
+      }
+    },
+    {
+      "specimen": "Resected right and left thyroid tissue",
+      "method": "Postoperative histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal anaplastic thyroid carcinoma with areas of necrosis and calcifications in the right lobe, and nodular goiter in the left lobe",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative histopathological examination confirmed multifocal anaplastic thyroid carcinoma with areas of necrosis and calcifications in the right lobe, and nodular goiter in the left."
+      }
+    },
+    {
+      "specimen": "Residual thyroidectomy and neck lymph node dissection specimens",
+      "method": "Pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Pathological complete response",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The pathological report indicated that she had a pathological complete response (pCR)."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "80%",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical (IHC) staining was positive for Ki-67 (80%)"
+      }
+    },
+    {
+      "marker": "Vimentin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Vimentin"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "TTF-1"
+      }
+    },
+    {
+      "marker": "P53",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "P53"
+      }
+    },
+    {
+      "marker": "Cyclin D1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Cyclin D1"
+      }
+    },
+    {
+      "marker": "Pax-8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Pax-8"
+      }
+    },
+    {
+      "marker": "TG",
+      "examination_category": "Pathology",
+      "result": "Weak, 1+",
+      "src": {
+        "page": 2,
+        "quote": "TG (weak, 1+)"
+      }
+    },
+    {
+      "marker": "BRAF V600E",
+      "examination_category": "Pathology",
+      "result": "Weak, 1+",
+      "src": {
+        "page": 2,
+        "quote": "BRAF V600E (weak, 1+)"
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "negative for AE1/AE3"
+      }
+    },
+    {
+      "marker": "CD56",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "CD56"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Calcitonin"
+      }
+    },
+    {
+      "marker": "LCA",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "LCA"
+      }
+    },
+    {
+      "marker": "HMB45",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "HMB45"
+      }
+    },
+    {
+      "marker": "PD-L1",
+      "examination_category": "Pathology",
+      "result": "Positive; tumor proportion score 60% and combined positive score 80",
+      "src": {
+        "page": 2,
+        "quote": "The PD-L1 IHC assay (PD-L1 IHC 22C3 pharmDx assay, Agilent Technologies, Santa Clara, CA, USA) showed a TPS of 60% and a CPS of 80"
+      }
+    },
+    {
+      "test": "Multi-gene next-generation sequencing panel",
+      "examination_category": "Other",
+      "result": "Tumor mutational burden 1.41 mutations per megabase, microsatellite stable, TERT promoter mutation, NRAS Q61R mutation with variant allele fraction 10.6%, and BRAF D594N mutation with variant allele fraction 12.6%",
+      "src": {
+        "page": 2,
+        "quote": "Genetic testing of the resected tumor tissue with a multi-gene next-generation sequencing (NGS) panel ... revealed a tumor mutational burden of 1.41 mutations per megabase (mut/Mb), microsatellite status stable (MSS), TERT promoter mutation, and NRAS Q61R mutation with a variant allele fraction (VAF) of 10.6%, and a BRAF D594N mutation with a VAF of 12.6%."
+      }
+    },
+    {
+      "test": "NGS analysis",
+      "examination_category": "Other",
+      "result": "Somatic BRAF c.1782T>G, NRAS c.182A>G, CDK8 c.524G>C, and TERT c.-124C>T mutations; microsatellite stable; tumor mutational burden low (1.41 mutations/MB)",
+      "src": {
+        "page": 4,
+        "quote": "TABLE 1 Summary of NGS analysis."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Partial thyroidectomy with resection of part of the right thyroid lobe and the left thyroid lobe",
+      "dose_or_extent": "Partial right and left thyroid lobectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The underwent surgical resection of partial thyroid right lobe and thyroid left lobe mass on Jan 25th, 2022."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Anlotinib",
+      "dose_or_extent": "10 mg once daily; 2 weeks on and 1 week off",
+      "sessions": "not reported",
+      "rationale": "Targeting tumor angiogenesis and proliferation",
+      "src": {
+        "page": 2,
+        "quote": "the patient was treated with anlotinib (10mg, QD, 2 weeks on/1 week off), a multi-targeted tyrosine kinase inhibitor targeting tumor angiogenesis and proliferation"
+      }
+    },
+    {
+      "type": "Immunotherapy",
+      "detail": "Sintilimab added to anlotinib",
+      "dose_or_extent": "200 mg every 3 weeks",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "sintilimab (200 mg, Q3W) was added on May 21st, 2022."
+      }
+    },
+    {
+      "type": "Targeted therapy plus immunotherapy",
+      "detail": "Salvage regimen of dabrafenib, trametinib, and sintilimab",
+      "dose_or_extent": "Dabrafenib 75 mg twice daily, trametinib 2 mg once daily, and sintilimab 200 mg every 3 weeks",
+      "sessions": "not reported",
+      "rationale": "The class 3 BRAF mutant D594N was considered sensitive to trametinib, and its oncogenic activity was considered dependent on CRAF, which can be inhibited by dabrafenib",
+      "src": {
+        "page": 2,
+        "quote": "Given the coexistence of NRAS Q61R and BRAF D594N mutations, the patient was then treated with a salvage regime consisting of dabrafenib (75 mg, BID), trametinib (2 mg, QD), and sintilimab (200mg, Q3W) from Jun 10th, 2022."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Bilateral residual thyroidectomy plus neck lymph node dissection",
+      "dose_or_extent": "Bilateral residual thyroidectomy and neck lymph node dissection",
+      "sessions": "1",
+      "rationale": "Radical surgery was evaluated as feasible after two cycles of treatment",
+      "src": {
+        "page": 3,
+        "quote": "After two cycles (six weeks) of treatment, radical surgery was evaluated as feasible. The patient discontinued dabrafenib and trametinib on Aug 11th, 2022. Bilateral residual thyroidectomy plus neck lymph node dissection were performed the next day."
+      }
+    },
+    {
+      "type": "Targeted therapy plus immunotherapy",
+      "detail": "Continued dabrafenib, trametinib, and sintilimab triplet regimen",
+      "dose_or_extent": "not reported",
+      "sessions": "Ongoing from September 20, 2022",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient continued on the triplet regimen from Sep 20th and remained in remission"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Response after salvage triplet therapy",
+        "result": "After nine days, regression of all metastases in the bilateral neck was noted, and breathing and swallowing returned to normal",
+        "src": {
+          "page": 2,
+          "quote": "After nine days, regression of all metastases in the bilateral neck was noted, and breathing/swallowing returned to normal."
+        }
+      },
+      {
+        "assessment": "Neck lesion response after one treatment cycle",
+        "result": "The neck mass continued to shrink and the ulcerated area was healed",
+        "src": {
+          "page": 3,
+          "quote": "After one cycle, the neck mass continued to shrink, and the ulcerated area was healed"
+        }
+      },
+      {
+        "assessment": "Adverse event during triplet treatment",
+        "result": "Fever of 39.5°C; temperature returned to normal within 24 hours of taking off dabrafenib, and the triplet regimen was resumed after her temperature remained normal for 24 hours",
+        "src": {
+          "page": 3,
+          "quote": "Fever (39.5°C) was the only adverse event observed during this triplet regime treatment. Her temperature returned to normal within 24 hours of taking off dabrafenib. The triplet regime was resumed after her temperature remained normal for 24 hours, and no subsequent fever occurred."
+        }
+      },
+      {
+        "assessment": "Pathological response after surgery",
+        "result": "Pathological complete response",
+        "src": {
+          "page": 3,
+          "quote": "The pathological report indicated that she had a pathological complete response (pCR)."
+        }
+      },
+      {
+        "assessment": "Disease status at last follow-up",
+        "result": "Remained in remission with excellent quality of life until the last follow-up in March 2023",
+        "src": {
+          "page": 3,
+          "quote": "The patient continued on the triplet regimen from Sep 20th and remained in remission with an excellent quality of life until the last follow-up in March 2023."
+        }
+      },
+      {
+        "assessment": "Figure 1 follow-up status",
+        "result": "No evidence of disease during ongoing follow-up",
+        "src": {
+          "page": 3,
+          "quote": "No evidence of disease"
+        }
+      }
+    ],
+    "follow_up_duration": "Until the last follow-up in March 2023",
+    "adverse_events": "Fever (39.5°C) was the only reported adverse event during the triplet regimen; temperature returned to normal within 24 hours of taking off dabrafenib, and the triplet regimen was resumed after her temperature remained normal for 24 hours",
+    "adherence_tolerability": "The triplet regimen was continued from September 20, 2022 through the last follow-up in March 2023; excellent quality of life was reported"
+  }
+}

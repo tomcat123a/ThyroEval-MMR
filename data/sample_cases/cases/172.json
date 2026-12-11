@@ -1,0 +1,321 @@
+{
+  "case_id": "172",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "71 years",
+    "sex": "female",
+    "licence": "This work is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) License."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "October 2018",
+      "phase": "pre-treatment",
+      "event": "The 71-year-old woman visited Nara Medical University Hospital with hoarseness and a 45x30 mm left-sided neck mass.",
+      "src": {
+        "page": 2,
+        "quote": "A 71-year-old woman visited Nara Medical University Hospital with complaints of hoarseness and a left-sided neck mass (45x30 mm) in October 2018."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Pre-operative workup",
+      "phase": "pre-treatment",
+      "event": "Computed tomography showed a calcified invasive thyroid tumour extending to the upper cricoid cartilage; positron emission tomography/computed tomography showed no distant metastasis. The tumour was histologically diagnosed as PTC without evidence of poorly differentiated carcinoma or ATC.",
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography showed a calcified thyroid tumour extending from the left side of the thyroid cartilage to the upper part of the cricoid cartilage (Fig. 1). Positron emission tomography/computed tomography showed no evidence of distant metastasis. The tumour was histologically diagnosed as papillary thyroid carcinoma (PTC) with no evidence of poorly differentiated carcinoma or ATC."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Pre-operative workup",
+      "phase": "pre-treatment",
+      "event": "The patient was diagnosed with PTC (cT4aN1bM0, stage III).",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient was diagnosed with PTC (cT4aN1bM0, stage III)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with hemi-laryngectomy and neck dissection was performed; laryngeal reconstruction used a prefabricated anterolateral thigh flap and free rib cartilage grafts.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with hemi-laryngectomy and neck dissection was performed. The laryngeal defect was reconstructed using a prefabricated anterolateral thigh (ALT) flap and free rib cartilage grafts in order to maintain laryngeal function."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "The tumour was resected en bloc from the thyroid cartilage to the superior edge of the cricoid cartilage; approximately 40% of the laryngeal defect was reconstructed with an ALT flap and free rib cartilage.",
+      "src": {
+        "page": 2,
+        "quote": "We resected from the thyroid cartilage to the superior edge of the cricoid cartilage in order to complete en bloc extirpation of the lesion because the tumour involved these structures. We resected approximately 40% of the laryngeal defect, which would have resulted in loss of airway and phonatory function. To compensate the laryngeal defect, grafting using an ALT flap and free rib cartilage was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Post-operative day 6",
+      "phase": "post-treatment",
+      "event": "Oral intake was started based on videofluorography findings.",
+      "src": {
+        "page": 3,
+        "quote": "On the sixth post-operative day, the patient started oral intake based on videofluorography findings."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Post-operative day 7",
+      "phase": "post-treatment",
+      "event": "The patient was able to phonate with a speech cannula.",
+      "src": {
+        "page": 3,
+        "quote": "On the seventh post-operative day, she was able to phonate with a speech cannula."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Four months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient was decannulated and the stoma spontaneously closed; one-stage reconstruction was successfully accomplished.",
+      "src": {
+        "page": 3,
+        "quote": "Four months later, the patient was decannulated, and the stoma spontaneously closed. Consequently, one-stage reconstruction was successfully accomplished (Fig. 3)."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Post-operative histopathological examination",
+      "phase": "post-treatment",
+      "event": "The tumour was diagnosed as PTC with focal anaplastic changes; surgical margins were negative; lymph node metastases were detected in the central, left lateral, left lateral retropharyngeal and superior mediastinal regions. The diagnosis was ATC (pT4aN1bM0, stage IVB).",
+      "src": {
+        "page": 3,
+        "quote": "Post-operative histopathological examination of the tumour revealed that the tumour was a PTC with focal anaplastic changes. The surgical margin was negative. Lymph node metastases were detected in the central, left lateral, left lateral retropharyngeal, and superior mediastinal regions. Consequently, the patient was diagnosed with ATC (pT4aN1bM0, stage IVB)."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Two months post-operatively",
+      "phase": "post-treatment",
+      "event": "Positron emission tomography/computed tomography showed early recurrence in the left posterior neck.",
+      "src": {
+        "page": 3,
+        "quote": "Following the histopathological diagnosis, positron emission tomography/computed tomography was performed two months post-operatively, and early recurrence in the left posterior neck was detected."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Three months post-operatively",
+      "phase": "post-treatment",
+      "event": "Daily lenvatinib administration at 24 mg was started for recurrence considered unresectable.",
+      "src": {
+        "page": 3,
+        "quote": "Three months post-operatively, daily administration of 24 mg of lenvatinib was started."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Twenty-six months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient remained in good condition without noteworthy adverse effects due to lenvatinib; positron emission tomography/computed tomography showed no tumour in the left posterior neck, and speech and swallowing functions were approximately the same as pre-operatively.",
+      "src": {
+        "page": 3,
+        "quote": "Twenty-six months after surgery, the patient's good condition had been maintained without any noteworthy adverse effects due to lenvatinib. Positron emission tomography/computed tomography was performed, and we detected no sign of the tumour in the left posterior neck. Post-operative lenvatinib therapy was highly effective and her speech and swallowing functions were approximately the same as those pre-operatively (Fig. 4)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "Calcified invasive thyroid tumour extending from the left side of the thyroid cartilage to the upper part of the cricoid cartilage.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Pre-operative computed tomography images revealed a calcified thyroid tumour (surrounded by arrowheads). The tumour was invasive and extended from the left side of the thyroid cartilage to the upper part of the cricoid cartilage."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Whole body",
+      "findings": "No evidence of distant metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Positron emission tomography/computed tomography showed no evidence of distant metastasis."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Left posterior neck",
+      "findings": "Early recurrence detected in the left posterior neck two months post-operatively.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Following the histopathological diagnosis, positron emission tomography/computed tomography was performed two months post-operatively, and early recurrence in the left posterior neck was detected."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Larynx",
+      "findings": "Post-operative images showed a patent laryngeal lumen; arrowheads indicated rib cartilages.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. Post-operative computed tomography images show a patent laryngeal lumen. Arrowheads indicate rib cartilages."
+      }
+    },
+    {
+      "modality": "Positron emission tomography/computed tomography",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Left posterior neck",
+      "findings": "No sign of tumour in the left posterior neck at 26 months after surgery.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Positron emission tomography/computed tomography was performed, and we detected no sign of the tumour in the left posterior neck."
+      }
+    },
+    {
+      "modality": "Post-operative videofluorography",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Swallowing function",
+      "findings": "The patient started oral intake based on videofluorography findings.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "On the sixth post-operative day, the patient started oral intake based on videofluorography findings."
+      }
+    },
+    {
+      "specimen": "Thyroid tumour",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with focal anaplastic changes; surgical margin negative.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Post-operative histopathological examination of the tumour revealed that the tumour was a PTC with focal anaplastic changes. The surgical margin was negative."
+      }
+    },
+    {
+      "specimen": "Lymph nodes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Lymph node metastases in the central, left lateral, left lateral retropharyngeal and superior mediastinal regions.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Lymph node metastases were detected in the central, left lateral, left lateral retropharyngeal, and superior mediastinal regions."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with hemi-laryngectomy and neck dissection; en bloc resection from the thyroid cartilage to the superior edge of the cricoid cartilage.",
+      "dose_or_extent": "Total thyroidectomy, hemi-laryngectomy, neck dissection and approximately 40% laryngeal defect resection",
+      "sessions": "1",
+      "rationale": "To complete en bloc extirpation of the lesion because the tumour involved the thyroid cartilage and cricoid cartilage.",
+      "src": {
+        "page": 2,
+        "quote": "Total thyroidectomy with hemi-laryngectomy and neck dissection was performed... We resected from the thyroid cartilage to the superior edge of the cricoid cartilage in order to complete en bloc extirpation of the lesion because the tumour involved these structures."
+      }
+    },
+    {
+      "type": "Laryngotracheal reconstruction",
+      "detail": "One-stage laryngeal reconstruction using a prefabricated anterolateral thigh flap and free rib cartilage grafts; rib cartilage was placed in a subcutaneous burrow under the ALT flap.",
+      "dose_or_extent": "Reconstruction of approximately 40% of the laryngeal defect with a 15x7 cm ALT flap and free rib cartilage grafts",
+      "sessions": "1",
+      "rationale": "To maintain laryngeal function and compensate for the laryngeal defect.",
+      "src": {
+        "page": 2,
+        "quote": "The laryngeal defect was reconstructed using a prefabricated anterolateral thigh (ALT) flap and free rib cartilage grafts in order to maintain laryngeal function... We resected approximately 40% of the laryngeal defect, grafting using an ALT flap and free rib cartilage was performed."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib therapy for early recurrence in the left posterior neck.",
+      "dose_or_extent": "24 mg daily",
+      "sessions": "Daily administration",
+      "rationale": "The recurrent lesion was considered unresectable; lenvatinib was selected with the expectation of prolonging survival and maintaining good flap condition.",
+      "src": {
+        "page": 3,
+        "quote": "Considering the properties of ATC and the location of the recurrence, the new lesion was determined to be unresectable... Finally, lenvatinib therapy was selected with the expectation of prolonging survival and maintaining good flap condition. Three months post-operatively, daily administration of 24 mg of lenvatinib was started."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Laryngeal lumen and airway",
+        "result": "Post-operative computed tomography showed a patent laryngeal lumen; at 26 months after surgery, the patient maintained an excellent airway.",
+        "src": {
+          "page": 4,
+          "quote": "Twenty-six months post-operatively, the patient maintained an excellent airway and her larynx functioned adequately."
+        }
+      },
+      {
+        "assessment": "Speech and swallowing function",
+        "result": "Speech and swallowing functions were approximately the same as pre-operatively at 26 months after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "Post-operative lenvatinib therapy was highly effective and her speech and swallowing functions were approximately the same as those pre-operatively (Fig. 4)."
+        }
+      },
+      {
+        "assessment": "Tumour recurrence",
+        "result": "No sign of tumour was detected in the left posterior neck at 26 months after surgery.",
+        "src": {
+          "page": 3,
+          "quote": "Positron emission tomography/computed tomography was performed, and we detected no sign of the tumour in the left posterior neck."
+        }
+      },
+      {
+        "assessment": "Lenvatinib tolerability",
+        "result": "The patient's good condition was maintained without any noteworthy adverse effects due to lenvatinib.",
+        "src": {
+          "page": 3,
+          "quote": "Twenty-six months after surgery, the patient's good condition had been maintained without any noteworthy adverse effects due to lenvatinib."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "26 months after surgery",
+      "src": {
+        "page": 3,
+        "quote": "Twenty-six months after surgery, the patient's good condition had been maintained..."
+      }
+    },
+    "adverse_events": {
+      "value": "No noteworthy adverse effects due to lenvatinib were reported.",
+      "src": {
+        "page": 3,
+        "quote": "The patient's good condition had been maintained without any noteworthy adverse effects due to lenvatinib."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Good tolerability; treatment was continued with maintained good condition.",
+      "src": {
+        "page": 3,
+        "quote": "Twenty-six months after surgery, the patient's good condition had been maintained without any noteworthy adverse effects due to lenvatinib."
+      }
+    }
+  }
+}

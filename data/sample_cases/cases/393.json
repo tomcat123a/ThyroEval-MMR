@@ -1,0 +1,409 @@
+{
+  "case_id": "393",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2009",
+    "country": "Mississippi, USA",
+    "age": "52 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 43",
+      "phase": "pre-treatment",
+      "event": "Sebaceous gland carcinoma of the eye was diagnosed and surgically treated.",
+      "src": {
+        "page": 2,
+        "quote": "Sebaceous gland carcinoma of the eye was diagnosed when the patient was 43-years-old and surgically treated at a hospital in Pennsylvania."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2004",
+      "phase": "pre-treatment",
+      "event": "Multifocal ductal carcinoma in situ of the right breast was diagnosed; testing was ER/PR positive and HER2 positive.",
+      "src": {
+        "page": 2,
+        "quote": "She was then diagnosed with multifocal ductal carcinoma in situ of the right breast in 2004 (T2N0M0), for which testing showed to be ER/PR+ as well as HER2+."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After breast cancer diagnosis",
+      "phase": "post-treatment",
+      "event": "She underwent simple unilateral mastectomy, followed by eight cycles of chemotherapy and tamoxifen; tamoxifen was later stopped because of fear of developing endometrial cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Following simple unilateral mastectomy, she initially underwent eight cycles of chemotherapy and tamoxifen treatment, but stopped taking tamoxifen secondary to fears of developing endometrial cancer in 2006."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2005",
+      "phase": "pre-treatment",
+      "event": "A 0.6-cm papillary thyroid carcinoma was diagnosed after a thyroid nodule was found on routine ultrasound.",
+      "src": {
+        "page": 2,
+        "quote": "In 2005, a papillary thyroid carcinoma (size: 0.6 cm) was diagnosed after she had been found to have a thyroid nodule on routine ultrasound"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2005",
+      "phase": "intra-operative",
+      "event": "Right lobectomy was initially performed and was later followed by total thyroidectomy because of her multiple prior cancers.",
+      "src": {
+        "page": 2,
+        "quote": "for which a right lobectomy was initially performed, but later followed by a total thyroidectomy in light of her multiple prior cancers."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2006",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine ablation was administered.",
+      "src": {
+        "page": 2,
+        "quote": "She subsequently received ablative therapy with 49.5 mCi of 131I in 2006."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After 2006 radioactive iodine ablation",
+      "phase": "post-treatment",
+      "event": "She remained asymptomatic and took daily calcium tablets and 150 mcg of thyroxine; neck sonography remained non-suspicious for recurrent cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Since that time, she has remained asymptomatic and is taking daily calcium tablets as well as 150 mcg of thyroxine. ... Sonographic examinations of her neck had been non-suspicious for recurrent cancer."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After evaluation for multiple cancers",
+      "phase": "post-treatment",
+      "event": "Genetic testing for Cowden syndrome was negative; screening colonoscopy was negative; breast tumor immunohistochemistry/microsatellite instability testing showed a normal mismatch-repair pattern.",
+      "src": {
+        "page": 2,
+        "quote": "the patient underwent genetic testing for Cowden syndrome (PTEN gene testing for mutations in exons 1 to 9 was negative), screening colonoscopy (negative) ... and immunohistochemistry (IHC)/microsatellite instability (MSI) testing on her breast cancer specimen for HNPCC (IHC: normal pattern for hMLH1, hMSH2, hMSH6, hPMS2; MSI: BAT25, BAT26, BAT40, BAT34c mononucleotide repeats, D17s250, D5s346, D18s55, D10s197, MycL, ACTC dinucleotide)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Routine ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "A thyroid nodule was identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "after she had been found to have a thyroid nodule on routine ultrasound"
+      }
+    },
+    {
+      "modality": "Sonographic examination",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Non-suspicious for recurrent cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Sonographic examinations of her neck had been non-suspicious for recurrent cancer."
+      }
+    },
+    {
+      "modality": "Bone mineral density study",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Spine and femur",
+      "findings": "Osteopenia at the spine and femur; femur T-score minus 1.1.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "she underwent a bone mineral density study that revealed osteopenia at the spine and the femur (T-score was minus 1.1)."
+      }
+    },
+    {
+      "modality": "Mammogram",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Breast",
+      "findings": "Unremarkable for recurrent cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A mammogram from 2008 was unremarkable for recurrent cancer"
+      }
+    },
+    {
+      "specimen": "Right breast",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Infiltrating ductal carcinoma, Grade 2.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Infiltrating ductal carcinoma of the right breast. Grade 2. H & E stain, original magnification 400x."
+      }
+    },
+    {
+      "specimen": "Thyroid",
+      "method": "not reported",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, size 0.6 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In 2005, a papillary thyroid carcinoma (size: 0.6 cm) was diagnosed"
+      }
+    },
+    {
+      "marker": "ER/PR",
+      "examination_category": "Pathology",
+      "result": "Positive in the right breast cancer specimen.",
+      "src": {
+        "page": 2,
+        "quote": "for which testing showed to be ER/PR+"
+      }
+    },
+    {
+      "marker": "HER2",
+      "examination_category": "Pathology",
+      "result": "Positive in the right breast cancer specimen.",
+      "src": {
+        "page": 2,
+        "quote": "as well as HER2+"
+      }
+    },
+    {
+      "marker": "hMLH1, hMSH2, hMSH6, hPMS2",
+      "examination_category": "Pathology",
+      "result": "Normal immunohistochemical pattern in the breast cancer specimen.",
+      "src": {
+        "page": 2,
+        "quote": "IHC: normal pattern for hMLH1, hMSH2, hMSH6, hPMS2"
+      }
+    },
+    {
+      "test": "PTEN gene testing",
+      "examination_category": "Other",
+      "result": "Mutations in exons 1 to 9 were not detected.",
+      "src": {
+        "page": 2,
+        "quote": "PTEN gene testing for mutations in exons 1 to 9 was negative"
+      }
+    },
+    {
+      "test": "Microsatellite instability testing",
+      "examination_category": "Other",
+      "result": "Normal; no microsatellite instability was reported in the breast cancer specimen.",
+      "src": {
+        "page": 3,
+        "quote": "Conventional testing on the breast cancer specimen of our patient was indicative of normal DNA mismatch repair function within the tumor."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "ng/ml",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum thyroglobulin levels had been undetectable (<0.1 ng/ml)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "12",
+      "unit": "IU/ml",
+      "interpretation": "Normal reference value reported as <4.0",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "while thyroglobulin antibodies were measured at 12 IU/ml (normal, <4.0)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "0.006",
+      "unit": "mcU/ml",
+      "interpretation": "Low",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and thyroid stimulating hormone (TSH) at 0.006 mcU/ml"
+      }
+    },
+    {
+      "test": "25-hydroxy vitamin D",
+      "examination_category": "Laboratory Testing",
+      "value": "41",
+      "unit": "ng/ml",
+      "interpretation": "Reported as normal in the context of the evaluation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her 25-hydroxy vitamin D level was normal at 41 ng/ml."
+      }
+    },
+    {
+      "test": "Estradiol",
+      "examination_category": "Laboratory Testing",
+      "value": "13.9",
+      "unit": "pg/ml",
+      "interpretation": "Low",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "her hormone levels were checked revealing a low estradiol level (13.9 pg/ml)"
+      }
+    },
+    {
+      "test": "Follicle-stimulating hormone (FSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "63",
+      "unit": "mIU/ml",
+      "interpretation": "Appropriately elevated, indicative of menopause",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "an appropriately elevated follicle-stimulating hormone (FSH) (63 mIU/ml), indicative of menopause."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Surgical treatment of sebaceous gland carcinoma of the eye.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Sebaceous gland carcinoma of the eye was diagnosed when the patient was 43-years-old and surgically treated at a hospital in Pennsylvania."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Simple unilateral mastectomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of right breast cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Following simple unilateral mastectomy"
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Eight cycles of chemotherapy and tamoxifen; tamoxifen was discontinued.",
+      "dose_or_extent": "Eight cycles of chemotherapy; tamoxifen dose not reported",
+      "sessions": "Eight cycles of chemotherapy",
+      "rationale": "Tamoxifen was stopped because of fears of developing endometrial cancer.",
+      "src": {
+        "page": 2,
+        "quote": "she initially underwent eight cycles of chemotherapy and tamoxifen treatment, but stopped taking tamoxifen secondary to fears of developing endometrial cancer in 2006."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy followed by total thyroidectomy.",
+      "dose_or_extent": "Right lobectomy, subsequently total thyroidectomy",
+      "sessions": "Two surgical procedures",
+      "rationale": "Total thyroidectomy was performed in light of her multiple prior cancers.",
+      "src": {
+        "page": 2,
+        "quote": "a right lobectomy was initially performed, but later followed by a total thyroidectomy in light of her multiple prior cancers."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Ablative therapy with iodine-131.",
+      "dose_or_extent": "49.5 mCi of 131I",
+      "sessions": "not reported",
+      "rationale": "Ablative treatment after total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "She subsequently received ablative therapy with 49.5 mCi of 131I in 2006."
+      }
+    },
+    {
+      "type": "Hormone replacement",
+      "detail": "Daily thyroxine.",
+      "dose_or_extent": "150 mcg",
+      "sessions": "Daily",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "she has remained asymptomatic and is taking daily calcium tablets as well as 150 mcg of thyroxine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Symptoms after radioactive iodine ablation",
+        "result": "She remained asymptomatic.",
+        "src": {
+          "page": 2,
+          "quote": "Since that time, she has remained asymptomatic"
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin",
+        "result": "Undetectable at <0.1 ng/ml.",
+        "src": {
+          "page": 2,
+          "quote": "Serum thyroglobulin levels had been undetectable (<0.1 ng/ml)"
+        }
+      },
+      {
+        "assessment": "Neck sonography",
+        "result": "Non-suspicious for recurrent cancer.",
+        "src": {
+          "page": 2,
+          "quote": "Sonographic examinations of her neck had been non-suspicious for recurrent cancer."
+        }
+      },
+      {
+        "assessment": "2008 mammogram",
+        "result": "Unremarkable for recurrent breast cancer.",
+        "src": {
+          "page": 2,
+          "quote": "A mammogram from 2008 was unremarkable for recurrent cancer"
+        }
+      },
+      {
+        "assessment": "Bone mineral density",
+        "result": "Osteopenia at the spine and femur; femur T-score minus 1.1.",
+        "src": {
+          "page": 2,
+          "quote": "she underwent a bone mineral density study that revealed osteopenia at the spine and the femur (T-score was minus 1.1)."
+        }
+      }
+    ],
+    "follow_up_duration": "Since radioactive iodine ablation in 2006; exact duration not reported.",
+    "adverse_events": {
+      "value": "Osteopenia was identified during follow-up; the patient was in an iatrogenically induced hyperthyroid state.",
+      "src": {
+        "page": 2,
+        "quote": "Given her postmenopausal and iatrogenically-induced hyperthyroid state, she underwent a bone mineral density study that revealed osteopenia at the spine and the femur"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "She continued daily calcium tablets and 150 mcg of thyroxine; tamoxifen had previously been discontinued because of fear of developing endometrial cancer.",
+      "src": {
+        "page": 2,
+        "quote": "she has remained asymptomatic and is taking daily calcium tablets as well as 150 mcg of thyroxine. ... stopped taking tamoxifen secondary to fears of developing endometrial cancer in 2006."
+      }
+    }
+  }
+}

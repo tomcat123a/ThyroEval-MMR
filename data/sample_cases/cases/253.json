@@ -1,0 +1,214 @@
+{
+  "case_id": "253",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": 70,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License CC-BY 3.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with increased appetite, weight loss, palpitations, and heat intolerance; examination identified a 4 cm left thyroid-lobe nodule.",
+      "src": {
+        "page": 1,
+        "quote": "A 70-year-old male, known case of diabetes mellitus, hypertension and coronary artery disease, presented with complaints of increased appetite, weight loss, palpitations and heat intolerance. Physical examination revealed 4 cm thyroid nodule in the left lobe on palpation."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial biochemical and radionuclide evaluation",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing showed suppressed TSH with elevated free thyroxine and free triiodothyronine; radioiodine uptake scanning showed a hot nodule in the left lobe.",
+      "src": {
+        "page": 2,
+        "quote": "His TSH suppressed 0.29 uIU/mL ... while free thyroxine (FT4) 2.1 ng/dL ... and free triiodothyronine (FT3) 4.2 pg/mL ... elevated. In Figure 1, the radioiodine uptake scan showed the abnormal focus of hot uptake in the left lobe"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Further workup",
+      "phase": "pre-treatment",
+      "event": "Fine needle aspiration was performed because the patient requested further workup to rule out thyroid cancer; cytology was suggestive of thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "the patient requested further workup to rule out any remote possibility of thyroid cancer. A fine needle aspiration (FNA) performed, and the cytology report was suggestive of thyroid carcinoma."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After cytologic evaluation",
+      "phase": "intra-operative",
+      "event": "The patient underwent total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "The patient then underwent total thyroidectomy."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Post-thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Histologic examination confirmed follicular architecture with nuclear features of papillary carcinoma in a 1 cm area of the thyroid nodule; no other cancerous tissue was found in the remaining thyroid gland.",
+      "src": {
+        "page": 2,
+        "quote": "histological examination revealed follicular architecture with nuclear features of papillary carcinoma in 1 cm area of the thyroid nodule. In the remaining thyroid gland, no other cancerous tissue found"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative follow-up",
+      "phase": "post-treatment",
+      "event": "No ablative radioiodine therapy was performed; levothyroxine was prescribed, and serum TSH and thyroglobulin were checked regularly. A radioactive iodine whole-body scan did not reveal distant metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Due to the small size of the tumor no ablative radioiodine therapy performed. Post surgery, the patient received levothyroxine to prevent hypothyroidism and to stop TSH stimulation. Serum TSH and serum thyroglobulin were checked regularly. On follow-up visit, radioactive iodine whole-body scan did not reveal any distant metastasis."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Radioiodine uptake scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Hot nodule in the left lobe with suppression in the remaining thyroid tissue.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Radioiodine uptake scan. The thyroid scan shows a hot nodule in the left lobe and suppression in the remaining thyroid tissue."
+      }
+    },
+    {
+      "modality": "Radioactive iodine whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Did not reveal any distant metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "On follow-up visit, radioactive iodine whole-body scan did not reveal any distant metastasis."
+      }
+    },
+    {
+      "specimen": "Fine needle aspiration specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cytology report was suggestive of thyroid carcinoma; the cytological examination suggested the possibility of thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "We performed a fine needle aspiration (FNA), and the cytological examination suggested the possibility of thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Follicular architecture with nuclear features of papillary carcinoma in a 1 cm area of the thyroid nodule; the tumor measured 3.5 cm in diameter; no other cancerous tissue was found in the remaining thyroid gland.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathology report confirmed the fine needle aspiration cytology (FNAC) finding and revealed a solitary tumor measuring 3.5 cm in diameter. The architecture was predominantly follicular, and papillary cytological features were best seen in an area of 1 cm consistent with a follicular variant of papillary thyroid carcinoma. No other cancerous tissue found in the remaining thyroid gland."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.29,
+      "unit": "uIU/mL",
+      "interpretation": "Suppressed",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "His TSH suppressed 0.29 uIU/mL (Reference range: 0.40–4.00 uIU/mL)"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": 2.1,
+      "unit": "ng/dL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine (FT4) 2.1 ng/dL (0.8–1.9 ng/dL) ... elevated"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": 4.2,
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine (FT3) 4.2 pg/mL (1.5–4.1 pg/mL) elevated"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The patient requested further workup to rule out thyroid cancer, and cytology was suggestive of thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "the patient requested further workup to rule out any remote possibility of thyroid cancer. A fine needle aspiration (FNA) performed, and the cytology report was suggestive of thyroid carcinoma. The patient then underwent total thyroidectomy."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To prevent hypothyroidism and stop TSH stimulation.",
+      "src": {
+        "page": 2,
+        "quote": "Post surgery, the patient received levothyroxine to prevent hypothyroidism and to stop TSH stimulation."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Ablative radioiodine therapy was not performed.",
+      "dose_or_extent": "None",
+      "sessions": "0",
+      "rationale": "Due to the small size of the tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Due to the small size of the tumor no ablative radioiodine therapy performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Radioactive iodine whole-body scan",
+        "result": "No distant metastasis identified.",
+        "src": {
+          "page": 2,
+          "quote": "On follow-up visit, radioactive iodine whole-body scan did not reveal any distant metastasis."
+        }
+      },
+      {
+        "assessment": "Serum TSH and serum thyroglobulin monitoring",
+        "result": "Checked regularly.",
+        "src": {
+          "page": 2,
+          "quote": "Serum TSH and serum thyroglobulin were checked regularly."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "case_id": "288",
+  "metadata": {
+    "subtype": "not reported",
+    "year": "2017",
+    "country": "not reported",
+    "age": "88 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "At presentation",
+        "src": {
+          "page": 2,
+          "quote": "The patient presented with stridor and dyspnoea during minimal physical exercise."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Presented with stridor and dyspnoea during minimal physical exercise; a CT scan showed displacement of the larynx to the left and a glottis aperture of 3 × 5 mm.",
+        "src": {
+          "page": 2,
+          "quote": "The patient presented with stridor and dyspnoea during minimal physical exercise. The CT scan of the larynx demonstrated a dislocated larynx to the left and a glottis aperture of 3 × 5 mm (Fig. 1)."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Preoperatively",
+        "src": {
+          "page": 2,
+          "quote": "Within the context of a preoperative airway evaluation by an anaesthesiologist"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Awake fiber-optic laryngoscopy showed a swollen epiglottis; visualization of the vocal cords was impossible.",
+        "src": {
+          "page": 2,
+          "quote": "Awake fiber-optic laryngoscopy proved a swollen epiglottis. During this examination ... the patient became short of breath and visualization of vocal cords was impossible."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Preoperatively",
+        "src": {
+          "page": 2,
+          "quote": "Preoperatively, continuous standard monitoring ... was applied to the patient."
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "The patient received oxygen by nasal probe at 4 L O2/min and 150 μg clonidine intravenously because of high arterial pressure, tachycardia, and the sedative side effect without compromising spontaneous respiration.",
+        "src": {
+          "page": 2,
+          "quote": "In addition, oxygen was administered by nasal probe (4L O2/min), and 150-μg clonidine was administered intravenously because of high arterial pressure, tachycardia, and the sedative side effect without compromising spontaneous respiration."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Preoperatively",
+        "src": {
+          "page": 2,
+          "quote": "we decided to schedule the patient for preoperative awake tracheostomy"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Awake tracheostomy was selected to secure the airway and ensure adequate ventilation and oxygenation.",
+        "src": {
+          "page": 1,
+          "quote": "After preoperative endoscopic airway evaluation, awake tracheotomy was considered to be the appropriate strategy for securing the airway and ensuring adequate ventilation and oxygenation."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "During the surgical procedure",
+        "src": {
+          "page": 2,
+          "quote": "Awake tracheotomy was carried out by experienced general surgeons in the operating room under local anesthesia"
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Awake tracheotomy was performed under local anaesthesia with 30 mL of prilocaine; a tracheotomy cannula was placed and bronchoscopy verified the correct intratracheal position.",
+        "src": {
+          "page": 2,
+          "quote": "Awake tracheotomy was carried out by experienced general surgeons in the operating room under local anesthesia with 30 mL of prilocaine (20 mg/mL). ... After tracheotomy was performed successfully, a tracheotomy cannula (8.0 mm) was placed and bronchoscopy verified the correct intratracheal position."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "After tracheotomy",
+        "src": {
+          "page": 2,
+          "quote": "Following this, induction of balanced anesthesia with sufentanil and sevoflurane for thyroid cancer surgery was started."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Balanced anaesthesia with sufentanil and sevoflurane was induced for thyroid cancer surgery.",
+        "src": {
+          "page": 2,
+          "quote": "Following this, induction of balanced anesthesia with sufentanil and sevoflurane for thyroid cancer surgery was started."
+        }
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "Postoperatively",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, the patient was transferred to the surgical intensive care unit."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Transferred to the surgical intensive care unit after the procedure.",
+        "src": {
+          "page": 2,
+          "quote": "Postoperatively, the patient was transferred to the surgical intensive care unit."
+        }
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "Postoperatively",
+        "src": {
+          "page": 2,
+          "quote": "At first, the tracheostomy tube could not be removed due to persistent swelling in the area of vocal cord plane."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "The tracheostomy tube could not initially be removed because of persistent swelling in the area of the vocal cord plane; suspected thyroid tumor infiltration into the trachea led to continued cannula placement.",
+        "src": {
+          "page": 2,
+          "quote": "At first, the tracheostomy tube could not be removed due to persistent swelling in the area of vocal cord plane. The otolaryngologist suspected infiltration of the thyroid tumor into the trachea. Thus, tracheal cannula was left in situ"
+        }
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "Day 8 after surgery",
+        "src": {
+          "page": 2,
+          "quote": "the patient was discharged from the intensive care unit on day 8 after surgery"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Discharged from the intensive care unit.",
+        "src": {
+          "page": 2,
+          "quote": "the patient was discharged from the intensive care unit on day 8 after surgery."
+        }
+      }
+    },
+    {
+      "order": 10,
+      "time_point": {
+        "value": "Day 17 after surgery",
+        "src": {
+          "page": 3,
+          "quote": "She left hospital on day 17 with a tracheotomy tube in place"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Left the hospital with a tracheotomy tube in place and was transferred to radiotherapy at a hospital close to her home.",
+        "src": {
+          "page": 3,
+          "quote": "She left hospital on day 17 with a tracheotomy tube in place and was transferred to radiotherapy to a hospital close to her home."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "CT scan of the larynx",
+        "src": {
+          "page": 2,
+          "quote": "The CT scan of the larynx demonstrated a dislocated larynx to the left and a glottis aperture of 3 × 5 mm (Fig. 1)."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Larynx and upper airway",
+        "src": {
+          "page": 2,
+          "quote": "The CT scan of the larynx demonstrated a dislocated larynx to the left and a glottis aperture of 3 × 5 mm"
+        }
+      },
+      "findings": {
+        "value": "Dislocated larynx to the left; glottis aperture of 3 × 5 mm; bulky tumour masses with displacement of adjacent airway structures as shown in the figure.",
+        "src": {
+          "page": 2,
+          "quote": "The CT scan demonstrates a dislocated larynx to the left due to bulky disease (A). (B) reveals a glottis aperture of 3 × 5 mm."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. The CT scan demonstrates a dislocated larynx to the left due to bulky disease (A). (B) reveals a glottis aperture of 3 × 5 mm."
+      }
+    },
+    {
+      "modality": {
+        "value": "Awake fiber-optic laryngoscopy",
+        "src": {
+          "page": 2,
+          "quote": "Awake fiber-optic laryngoscopy proved a swollen epiglottis."
+        }
+      },
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Upper airway and vocal cords",
+        "src": {
+          "page": 2,
+          "quote": "Awake fiber-optic laryngoscopy proved a swollen epiglottis. ... visualization of vocal cords was impossible."
+        }
+      },
+      "findings": {
+        "value": "Swollen epiglottis with impossibility of visualizing the vocal cords.",
+        "src": {
+          "page": 2,
+          "quote": "Awake fiber-optic laryngoscopy shows a swollen epiglottis with the impossibility of visualizing vocal cords."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Awake fiber-optic laryngoscopy shows a swollen epiglottis with the impossibility of visualizing vocal cords."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Awake tracheotomy",
+        "src": {
+          "page": 2,
+          "quote": "Awake tracheotomy was carried out by experienced general surgeons in the operating room under local anesthesia with 30 mL of prilocaine (20 mg/mL)."
+        }
+      },
+      "detail": {
+        "value": "Airway secured by tracheotomy under local anaesthesia; an 8.0-mm tracheotomy cannula was placed and bronchoscopy verified the intratracheal position.",
+        "src": {
+          "page": 2,
+          "quote": "After tracheotomy was performed successfully, a tracheotomy cannula (8.0 mm) was placed and bronchoscopy verified the correct intratracheal position."
+        }
+      },
+      "dose_or_extent": {
+        "value": "30 mL prilocaine, 20 mg/mL; 8.0-mm tracheotomy cannula",
+        "src": {
+          "page": 2,
+          "quote": "under local anesthesia with 30 mL of prilocaine (20 mg/mL) ... a tracheotomy cannula (8.0 mm) was placed"
+        }
+      },
+      "sessions": {
+        "value": "single procedure",
+        "src": {
+          "page": 2,
+          "quote": "After tracheotomy was performed successfully"
+        }
+      },
+      "rationale": {
+        "value": "To secure the patient's airway and ensure adequate ventilation and oxygenation because of anticipated difficulty maintaining airway patency under sedation or general anaesthesia.",
+        "src": {
+          "page": 1,
+          "quote": "awake tracheotomy was considered to be the appropriate strategy for securing the airway and ensuring adequate ventilation and oxygenation."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "Awake tracheotomy was carried out by experienced general surgeons in the operating room under local anesthesia with 30 mL of prilocaine (20 mg/mL)."
+      }
+    },
+    {
+      "type": {
+        "value": "Thyroid cancer surgery",
+        "src": {
+          "page": 2,
+          "quote": "induction of balanced anesthesia with sufentanil and sevoflurane for thyroid cancer surgery was started"
+        }
+      },
+      "detail": {
+        "value": "Thyroid cancer surgery was scheduled; the report does not state the completed extent of thyroid surgery.",
+        "src": {
+          "page": 2,
+          "quote": "was scheduled for total thyroidectomy ... induction of balanced anesthesia with sufentanil and sevoflurane for thyroid cancer surgery was started."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy was scheduled",
+        "src": {
+          "page": 2,
+          "quote": "was scheduled for total thyroidectomy"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "not reported",
+        "src": {
+          "page": 2,
+          "quote": "induction of balanced anesthesia with sufentanil and sevoflurane for thyroid cancer surgery was started"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The patient ... was scheduled for total thyroidectomy."
+      }
+    },
+    {
+      "type": {
+        "value": "Radiotherapy",
+        "src": {
+          "page": 3,
+          "quote": "was transferred to radiotherapy to a hospital close to her home"
+        }
+      },
+      "detail": {
+        "value": "Transferred to a hospital close to her home for radiotherapy.",
+        "src": {
+          "page": 3,
+          "quote": "She left hospital on day 17 with a tracheotomy tube in place and was transferred to radiotherapy to a hospital close to her home."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "was transferred to radiotherapy to a hospital close to her home."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Intraoperative haemodynamic and respiratory status",
+          "src": {
+            "page": 2,
+            "quote": "The patient was hemodynamically and respiratorily stable during the surgical procedure."
+          }
+        },
+        "result": {
+          "value": "The patient remained haemodynamically and respiratorily stable during the surgical procedure.",
+          "src": {
+            "page": 2,
+            "quote": "The patient was hemodynamically and respiratorily stable during the surgical procedure."
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Airway cannula position",
+          "src": {
+            "page": 2,
+            "quote": "bronchoscopy verified the correct intratracheal position"
+          }
+        },
+        "result": {
+          "value": "Correct intratracheal position was verified by bronchoscopy.",
+          "src": {
+            "page": 2,
+            "quote": "bronchoscopy verified the correct intratracheal position."
+          }
+        }
+      },
+      {
+        "assessment": {
+          "value": "Hospital discharge",
+          "src": {
+            "page": 3,
+            "quote": "She left hospital on day 17 with a tracheotomy tube in place"
+          }
+        },
+        "result": {
+          "value": "Left hospital on day 17 with a tracheotomy tube in place and was transferred to radiotherapy.",
+          "src": {
+            "page": 3,
+            "quote": "She left hospital on day 17 with a tracheotomy tube in place and was transferred to radiotherapy to a hospital close to her home."
+          }
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "17 days after surgery until hospital discharge",
+      "src": {
+        "page": 3,
+        "quote": "She left hospital on day 17 with a tracheotomy tube in place"
+      }
+    },
+    "adverse_events": {
+      "value": "Persistent swelling in the area of the vocal cord plane prevented initial removal of the tracheostomy tube.",
+      "src": {
+        "page": 2,
+        "quote": "At first, the tracheostomy tube could not be removed due to persistent swelling in the area of vocal cord plane."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

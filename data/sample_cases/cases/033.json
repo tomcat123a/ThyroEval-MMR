@@ -1,0 +1,443 @@
+{
+  "case_id": "033",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "58 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "4 years before the current presentation",
+      "phase": "pre-treatment",
+      "event": "Diagnosis of stable, indolent small lymphocytic lymphoma",
+      "src": {
+        "page": 1,
+        "quote": "a 58-year-old male with a history of stable, indolent SLL for 4 years"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "7 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Cervical mass enlargement developed",
+      "src": {
+        "page": 1,
+        "quote": "the patient presented with cervical mass enlargement for 7 months"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Physical examination and cervical ultrasound identified cervical lymphadenopathy and three thyroid nodules",
+      "src": {
+        "page": 1,
+        "quote": "Physical examination revealed a right, 2.5 cm, indurated painless lymph node and a left 2 cm painless jugular cervical lymph node. On cervical ultrasound, multiple suspicious cervical lymph nodes and three thyroid nodules were discovered"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial workup",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration of the left thyroid nodules and a cervical lymph node was performed",
+      "src": {
+        "page": 1,
+        "quote": "A fine needle aspiration (FNA) of the left thyroid nodules was performed and concluded to a Bethesda IV follicular neoplasm. Likewise, a FNA of the lymph node was carried out"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Initial treatment",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with cervical lymphadenectomy",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent total thyroidectomy with cervical lymphadenectomy."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Microscopic examination identified multifocal papillary thyroid carcinoma in the left and right thyroid lobes; the three nodules were classified pTa with no extrathyroidal extension, vascular invasion, or lymph node invasion",
+      "src": {
+        "page": 1,
+        "quote": "Microscopic examination concluded to multifocal PTC of the left and right lobes. The three nodules were classified pTa with no extra-thyroid extension, vascular or lymph nodes invasion."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Post-treatment",
+      "phase": "post-treatment",
+      "event": "Radioactive iodine therapy was administered",
+      "src": {
+        "page": 1,
+        "quote": "A 100 mCi complementary radio-iodine therapy was performed and post-treatment control scintigraphy was negative."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "2 years after initial treatment",
+      "phase": "post-treatment",
+      "event": "Cervical ultrasound showed diffuse bilateral lymphadenopathy; FNA of a lymph node showed elevated thyroglobulin in the aspirate, followed by cervical lymph node dissection",
+      "src": {
+        "page": 1,
+        "quote": "At 2 years follow-up, an ultrasound revealed diffuse bilateral lymphadenopathy related to the known hematologic disorder... The FNA of this lymph node was performed and concluded to SLL. However, the thyroglobulin level in the tissue fluid was elevated. A cervical lymph node dissection was performed."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After cervical lymph node dissection",
+      "phase": "post-treatment",
+      "event": "Immunohistochemistry confirmed a lymph node involved by papillary thyroid carcinoma in a lymphomatous background",
+      "src": {
+        "page": 1,
+        "quote": "Microscopic examination revealed a cervical lymph node with involvement by PTC developed on a lymphomatous background (Fig. 1)."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "1 year after lymph node dissection",
+      "phase": "post-treatment",
+      "event": "Thyroglobulin was negative and scintigraphy showed no specific fixation",
+      "src": {
+        "page": 2,
+        "quote": "At 1 year after lymph node dissection, thyroglobulin is negative and the scintigraphy showed no specific fixation."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After development of nasopharyngeal small lymphocytic lymphoma involvement",
+      "phase": "post-treatment",
+      "event": "Chemotherapy was started",
+      "src": {
+        "page": 2,
+        "quote": "The patient also developed a nasopharyngeal involvement of his SLL and was started on chemotherapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Cervical ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Cervical lymph nodes and thyroid",
+      "findings": "Multiple suspicious cervical lymph nodes and three thyroid nodules: one 8.5-mm right-lobe nodule classified EUTIRADS3 and two left-lobe nodules measuring 5 and 6 mm classified EUTIRADS4.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "On cervical ultrasound, multiple suspicious cervical lymph nodes and three thyroid nodules were discovered (8.5 mm EUTIRADS3 in the right lobe and 2 nodules of 5 and 6 mm in the left lobe EUTIRADS4)."
+      }
+    },
+    {
+      "modality": "Post-treatment control scintigraphy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid and cervical region",
+      "findings": "Negative after radioactive iodine therapy.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "A 100 mCi complementary radio-iodine therapy was performed and post-treatment control scintigraphy was negative."
+      }
+    },
+    {
+      "modality": "Scintigraphy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid and cervical region",
+      "findings": "No specific fixation at 1 year after lymph node dissection.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "At 1 year after lymph node dissection, thyroglobulin is negative and the scintigraphy showed no specific fixation."
+      }
+    },
+    {
+      "modality": "Cervical ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Diffuse bilateral lymphadenopathy, with lymph nodes in right level IV measuring 20 × 9 mm and right level VIb measuring 10 × 5 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "At 2 years follow-up, an ultrasound revealed diffuse bilateral lymphadenopathy related to the known hematologic disorder, with lymph nodes in right level IV (20 × 9 mm) and right level VIb (10 × 5 mm)"
+      }
+    },
+    {
+      "specimen": "Left thyroid nodules",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda IV follicular neoplasm.",
+      "src": {
+        "page": 1,
+        "quote": "A fine needle aspiration (FNA) of the left thyroid nodules was performed and concluded to a Bethesda IV follicular neoplasm."
+      }
+    },
+    {
+      "specimen": "Cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Monomorphic population of lymphocytes consistent with small lymphocytic lymphoma.",
+      "src": {
+        "page": 1,
+        "quote": "the FNA of the lymph node was carried out and revealed a monomorphic population of lymphocytes consistent with a SLL."
+      }
+    },
+    {
+      "specimen": "Cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "FNA concluded to small lymphocytic lymphoma; thyroglobulin in the tissue fluid was elevated.",
+      "src": {
+        "page": 1,
+        "quote": "The FNA of this lymph node was performed and concluded to SLL. However, the thyroglobulin level in the tissue fluid was elevated."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal papillary thyroid carcinoma involving the left and right lobes. The three nodules were classified pTa, with no extrathyroidal extension, vascular invasion, or lymph node invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Microscopic examination concluded to multifocal PTC of the left and right lobes. The three nodules were classified pTa with no extra-thyroid extension, vascular or lymph nodes invasion."
+      }
+    },
+    {
+      "specimen": "Cervical lymph node",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma metastasis in a lymph node involved by small lymphocytic lymphoma, with papillary and follicular structures lined with cells showing nuclear atypia; diffuse small-cell lymphoma proliferation.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Microscopic findings (A–B): HE X 10: A papillary thyroid carcinoma metastasis into a lymph node involved with a small lymphocytic lymphoma extending beyond lymph node capsule; (C): HE X 20: Papillary and follicular structure lined with cells showing nuclear atypia; (D): HE X 20: Diffuse small cell lymphoma proliferation."
+      }
+    },
+    {
+      "marker": "CD20",
+      "examination_category": "Pathology",
+      "result": "Diffuse and strong membranous staining of lymphomatous cells.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Immunohistochemistry findings. (A) Diffuse and strong membranous staining of lymphomatous cells for CD20"
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "Diffuse and strong membranous staining of lymphomatous cells.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Immunohistochemistry findings. (B) diffuse and strong membranous staining of lymphomatous cells for CD5"
+      }
+    },
+    {
+      "marker": "CD23",
+      "examination_category": "Pathology",
+      "result": "Diffuse and strong membranous staining of lymphomatous cells.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Immunohistochemistry findings. (C) diffuse and strong membranous staining of lymphomatous cells for CD23."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "6.8",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The postoperative thyroglobulin levels showed a decrease from 6.8 ng/ml (Day 7)"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1.4",
+      "unit": "ng/ml",
+      "interpretation": "Decreased from the day 7 value",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The postoperative thyroglobulin levels showed a decrease from 6.8 ng/ml (Day 7) to 1.4 ng/ml (24 months)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "5.8",
+      "unit": "ng/ml",
+      "interpretation": "Increased",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "However, an increase in thyroglobulin levels (5.8 ng/ml) was found."
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<6.4",
+      "unit": "UI/ml",
+      "interpretation": "Negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "the anti-thyroglobulin antibody was negative (<6.4 UI/ml)."
+      }
+    },
+    {
+      "test": "Thyroglobulin in cervical lymph node aspirate",
+      "examination_category": "Laboratory Testing",
+      "value": "elevated",
+      "unit": "not reported",
+      "interpretation": "Supported investigation for metastatic papillary thyroid carcinoma",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "However, the thyroglobulin level in the tissue fluid was elevated."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.3",
+      "unit": "ng/ml",
+      "interpretation": "Decreased after cervical lymph node dissection",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "The thyroglobulin level decreased post-operatively (0.3 ng/ml)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative at 1 year after lymph node dissection",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At 1 year after lymph node dissection, thyroglobulin is negative"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with cervical lymphadenectomy",
+      "dose_or_extent": "Total thyroidectomy and cervical lymphadenectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "The patient underwent total thyroidectomy with cervical lymphadenectomy."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Complementary radio-iodine therapy performed twice",
+      "dose_or_extent": "100 mCi per treatment",
+      "sessions": "2",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "A 100 mCi complementary radio-iodine therapy was performed ... The thyroglobulin level decreased post-operatively (0.3 ng/ml). Complementary treatment with 100 mCi radio-iodine therapy was performed."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Cervical lymph node dissection",
+      "dose_or_extent": "Cervical lymph node dissection",
+      "sessions": "1",
+      "rationale": "Elevated thyroglobulin in the lymph node aspirate prompted further investigation.",
+      "src": {
+        "page": 1,
+        "quote": "However, the thyroglobulin level in the tissue fluid was elevated. A cervical lymph node dissection was performed."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Chemotherapy for nasopharyngeal small lymphocytic lymphoma involvement",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Nasopharyngeal involvement of small lymphocytic lymphoma developed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient also developed a nasopharyngeal involvement of his SLL and was started on chemotherapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-treatment control scintigraphy",
+        "result": "Negative after radioactive iodine therapy.",
+        "src": {
+          "page": 1,
+          "quote": "post-treatment control scintigraphy was negative."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin after initial treatment",
+        "result": "Decreased from 6.8 ng/ml on day 7 to 1.4 ng/ml at 24 months.",
+        "src": {
+          "page": 1,
+          "quote": "The postoperative thyroglobulin levels showed a decrease from 6.8 ng/ml (Day 7) to 1.4 ng/ml (24 months)."
+        }
+      },
+      {
+        "assessment": "Two-year follow-up scintigraphy",
+        "result": "No specific fixation.",
+        "src": {
+          "page": 1,
+          "quote": "The follow-up iodine scan performed at 2 years revealed no specific fixation."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin at two-year follow-up",
+        "result": "Increased to 5.8 ng/ml.",
+        "src": {
+          "page": 1,
+          "quote": "However, an increase in thyroglobulin levels (5.8 ng/ml) was found."
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin after cervical lymph node dissection",
+        "result": "Decreased to 0.3 ng/ml.",
+        "src": {
+          "page": 1,
+          "quote": "The thyroglobulin level decreased post-operatively (0.3 ng/ml)."
+        }
+      },
+      {
+        "assessment": "One-year follow-up after lymph node dissection",
+        "result": "Thyroglobulin was negative and scintigraphy showed no specific fixation.",
+        "src": {
+          "page": 2,
+          "quote": "At 1 year after lymph node dissection, thyroglobulin is negative and the scintigraphy showed no specific fixation."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least 1 year after cervical lymph node dissection; follow-up also reported at 2 years",
+      "src": {
+        "page": 1,
+        "quote": "The follow-up iodine scan performed at 2 years revealed no specific fixation."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

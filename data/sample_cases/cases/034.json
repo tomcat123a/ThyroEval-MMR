@@ -1,0 +1,491 @@
+{
+  "case_id": "034",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "37 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 License (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "November 2019",
+      "phase": "pre-treatment",
+      "event": "Admission to a local hospital for shortness of breath and poor sleep quality.",
+      "src": {
+        "page": 2,
+        "quote": "A 37-year-old male patient was admitted to a local hospital in November 2019, complaining of shortness of breath and poor sleep quality"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "December 2019",
+      "phase": "pre-treatment",
+      "event": "Endotracheal stent implantation; coarse needle biopsy yielded a poorly differentiated squamous cell carcinoma of the thyroid.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent endotracheal stent implantation in December 2019, and a coarse needle biopsy revealed a poorly differentiated squamous cell carcinoma of the thyroid."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "January 2020",
+      "phase": "pre-treatment",
+      "event": "Baseline CT imaging of the thyroid and liver metastases was obtained.",
+      "src": {
+        "page": 3,
+        "quote": "In January 2020, the baseline CT imaging of thyroid and liver metastases were shown in Figure 4(a) and (f), respectively."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "January 2020",
+      "phase": "post-treatment",
+      "event": "First-line treatment with six cycles of paclitaxel liposome plus cisplatin, followed by five cycles of paclitaxel.",
+      "src": {
+        "page": 3,
+        "quote": "Then the patient received first-line treatment with six cycles of paclitaxel liposomes 300 mg (day 1) plus cisplatin 50 mg (day 2–3), 40mg (day 4), intravenously (IV) every 21 days, and ibandronate for bone metastases. Subsequently, paclitaxel 300 mg (day 1) was administered every 21 days for a total of five cycles"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "November 2020",
+      "phase": "post-treatment",
+      "event": "Second-line treatment with gemcitabine plus toripalimab was started; toripalimab was discontinued after grade 3 immune-related rash and grade 1 immune-related hepatotoxicity after the first dose.",
+      "src": {
+        "page": 3,
+        "quote": "Since November 2020, the patient has been treated with gemcitabine 1.6g plus toripalimab 240mg (a PD-1 inhibitor) IV. In response to the first dose, the patient developed grade 3 immune-related rash and grade 1 immune-related hepatotoxicity"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "March 2021",
+      "phase": "post-treatment",
+      "event": "Third-line treatment with gemcitabine plus S-1 for three cycles, followed by S-1 maintenance treatment.",
+      "src": {
+        "page": 3,
+        "quote": "From March 2021, gemcitabine 1.6g, IV (day 1) plus S-1 60 mg twice daily was administered for three cycles. Subsequent re-examination of the tumor showed SD condition, and S-1 was administered as a maintenance treatment"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "November 2021",
+      "phase": "post-treatment",
+      "event": "Imaging showed stable thyroid lesions and markedly enlarged liver lesions; fourth-line therapy with zimberelimab plus nab-paclitaxel was initiated.",
+      "src": {
+        "page": 3,
+        "quote": "In November 2021, the imaging revealed that thyroid lesions remained stable (Figure 4(b) and (c)), while the liver lesions were markedly enlarged from 1.3 × 1.1 to 2.8 × 1.8 cm (Figure 4(g) and (h)), indicating disease progression to the third-line chemotherapy. Therefore, the patient received fourth-line therapy with another PD-1 inhibitor, zimberelimab 240 mg, plus nab-paclitaxel 200 mg IV (day 1), every 2 weeks."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After three cycles of zimberelimab plus nab-paclitaxel",
+      "phase": "post-treatment",
+      "event": "Thyroid and liver lesions decreased in size; partial remission was confirmed by subsequent imaging according to RECIST v1.1.",
+      "src": {
+        "page": 3,
+        "quote": "After three cycles of the treatment, the thyroid lesion shrank from 3.3 × 1.9 to 2.3 × 2.2 cm and the liver metastases shrank from 2.8 × 1.8 to 1.5 × 1.4 cm, leading to the best overall response (BOR) of partial remission confirmed by subsequent imaging per RECIST v1.1"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After nine cycles of zimberelimab plus nab-paclitaxel",
+      "phase": "post-treatment",
+      "event": "The combination regimen was continued for a total of nine cycles, with disease remaining stable.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was kept on this combination regimen for a total of nine cycles, which remained stable"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "April 2022",
+      "phase": "post-treatment",
+      "event": "Grade 2 immune-related hypothyroidism developed, with elevated TSH and decreased free thyroxine.",
+      "src": {
+        "page": 3,
+        "quote": "In April 2022, he was found to develop hypothyroidism (grade 2 irAE) along with an elevated thyroid-stimulating hormone level of 50.10 μIU/ml ... and decreased free thyroxine level of 6.46 pmol/l"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "May 2022",
+      "phase": "post-treatment",
+      "event": "Levothyroxine sodium was administered at 150 μg daily; antitumor treatment was withheld.",
+      "src": {
+        "page": 3,
+        "quote": "Levothyroxine sodium titrated to 150 μg daily was administered from May 2022, and antitumor treatment was withheld"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "August 2022",
+      "phase": "post-treatment",
+      "event": "Thyroid function improved and zimberelimab monotherapy was resumed every 3 weeks as maintenance therapy.",
+      "src": {
+        "page": 3,
+        "quote": "In August 2022, thyroid function improved; therefore, zimberelimab monotherapy was resumed every 3 weeks."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "September 2024",
+      "phase": "post-treatment",
+      "event": "Last follow-up; the patient remained in remission for 34 months on single-agent zimberelimab maintenance therapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient followed by a single zimberelimab (240mg, Q2W) maintenance therapy, remained in remission for 34 months until September 2024 (the last follow-up)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and left lung",
+      "findings": "Thyroid mass measuring 5.2 × 7.1 cm, considered malignant; multiple left-lung nodules, with the largest measuring 1.3 × 1.0 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography (CT) revealed a thyroid mass with a maximum cross-section of 5.2 × 7.1 cm, which was considered malignant. Multiple nodules were noted in the left lung, with the most dominant measuring 1.3 × 1.0 cm"
+      }
+    },
+    {
+      "modality": "Positron emission tomography-computed tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Thyroid, lymph nodes, lung, liver and bone",
+      "findings": "Thyroid cancer with multiple metastases in lymph nodes, lung, liver and bone.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Positron emission tomography-CT further indicated thyroid cancer (6.7 × 6.1 × 4.4 cm in size) with multiple metastases in lymph nodes, lung, liver, and bone"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and liver",
+      "findings": "Thyroid lesion measured 5.2 × 7.1 cm; liver metastasis measured 4.8 × 5.8 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Thyroid lesion before the first-line chemotherapy (tumor size: 5.2 × 7.1 cm). Liver metastases before the first-line chemotherapy (tumor size: 4.8 × 5.8 cm)."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid and liver",
+      "findings": "After three cycles of gemcitabine plus S-1 and one cycle of S-1, the thyroid lesion measured 3.4 × 1.9 cm and the liver metastases measured 1.3 × 1.1 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Thyroid lesion after three cycles of gemcitabine + S-1 and one cycle of S-1 (tumor size: 3.4 × 1.9 cm). Liver metastases after three cycles of gemcitabine + S-1 and one cycle of S-1 (tumor size: 1.3 × 1.1 cm)."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid and liver",
+      "findings": "After three cycles of zimberelimab plus nab-paclitaxel, the thyroid lesion measured 2.3 × 2.2 cm and the liver metastases measured 1.5 × 1.4 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Thyroid lesion after three cycles of zimberelimab plus nab-paclitaxel (tumor size: 2.3 × 2.2 cm). Liver metastases after three cycles of zimberelimab plus nab-paclitaxel (tumor size: 1.5 × 1.4 cm)."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid and liver",
+      "findings": "After nine cycles of zimberelimab plus nab-paclitaxel, the thyroid lesion measured 3.0 × 1.6 cm and the liver metastases measured 1.5 × 1.4 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Thyroid lesion after nine cycles of zimberelimab plus nab-paclitaxel (tumor size: 3.0 × 1.6 cm). Liver metastases after nine cycles of zimberelimab plus nab-paclitaxel (tumor size: 1.5 × 1.4 cm)."
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "method": "Coarse needle biopsy",
+      "examination_category": "Pathology",
+      "findings": "Poorly differentiated squamous cell carcinoma of the thyroid.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A coarse needle biopsy revealed a poorly differentiated squamous cell carcinoma of the thyroid."
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Pathologic diagnosis of poorly differentiated thyroid squamous cell carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Pathologic diagnosis of poorly differentiated thyroid squamous cell carcinoma. (a, b) Hematoxylin and eosin staining"
+      }
+    },
+    {
+      "marker": "AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining results were positive for AE1/AE3"
+      }
+    },
+    {
+      "marker": "Pan-cytokeratin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining results were positive for AE1/AE3, pan cytokeratin"
+      }
+    },
+    {
+      "marker": "Epithelial Membrane Antigen (EMA)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining results were positive for AE1/AE3, pan cytokeratin, Epithelial Membrane Antigen (EMA)"
+      }
+    },
+    {
+      "marker": "Cytokeratin 5/6",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Cytokeratin5&6"
+      }
+    },
+    {
+      "marker": "Cytokeratin 5/14",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "and Cytokeratin5&14"
+      }
+    },
+    {
+      "marker": "P63",
+      "examination_category": "Pathology",
+      "result": "Focally positive",
+      "src": {
+        "page": 2,
+        "quote": "focal positivity for P63"
+      }
+    },
+    {
+      "marker": "P40",
+      "examination_category": "Pathology",
+      "result": "Partially positive",
+      "src": {
+        "page": 2,
+        "quote": "partial positive for P40"
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "negative for TTF-1"
+      }
+    },
+    {
+      "marker": "PD-L1",
+      "examination_category": "Pathology",
+      "result": "Tumor proportion score 30%",
+      "src": {
+        "page": 3,
+        "quote": "The PD-L1 staining (CST E1L3N) was 30%"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "50.10",
+      "unit": "μIU/ml",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "an elevated thyroid-stimulating hormone level of 50.10 μIU/ml (normal range: 0.27–4.20)"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "6.46",
+      "unit": "pmol/l",
+      "interpretation": "Decreased",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "decreased free thyroxine level of 6.46 pmol/l (normal range: 12.00–22.00)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Endotracheal stent implantation",
+      "detail": "Endotracheal stent implantation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent endotracheal stent implantation in December 2019"
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "First-line paclitaxel liposome plus cisplatin, followed by paclitaxel",
+      "dose_or_extent": "Paclitaxel liposome 300 mg IV on day 1 plus cisplatin 50 mg on days 2–3 and 40 mg on day 4, every 21 days; subsequently paclitaxel 300 mg IV on day 1 every 21 days",
+      "sessions": "Six cycles of paclitaxel liposome plus cisplatin followed by five cycles of paclitaxel",
+      "rationale": "First-line treatment for advanced disease; the article reports that paclitaxel was subsequently used to minimize cisplatin toxicity.",
+      "src": {
+        "page": 3,
+        "quote": "the patient received first-line treatment with six cycles of paclitaxel liposomes 300 mg (day 1) plus cisplatin 50 mg (day 2–3), 40mg (day 4), intravenously (IV) every 21 days ... Subsequently, paclitaxel 300 mg (day 1) was administered every 21 days for a total of five cycles"
+      }
+    },
+    {
+      "type": "Bone-directed therapy",
+      "detail": "Ibandronate",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "For bone metastases.",
+      "src": {
+        "page": 3,
+        "quote": "and ibandronate for bone metastases"
+      }
+    },
+    {
+      "type": "Immunochemotherapy",
+      "detail": "Second-line gemcitabine plus toripalimab",
+      "dose_or_extent": "Gemcitabine 1.6 g IV plus toripalimab 240 mg IV",
+      "sessions": "One cycle; toripalimab discontinued after the first dose",
+      "rationale": "Attempted as second-line treatment for PD-L1-positive disease.",
+      "src": {
+        "page": 5,
+        "quote": "the PD-1 inhibitor toripalimab combined with gemcitabine was attempted as the second-line regimen for PD-L1 positive disease, and toripalimab was discontinued due to severe irAEs after only one treatment cycle."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Third-line gemcitabine plus S-1, followed by S-1 maintenance",
+      "dose_or_extent": "Gemcitabine 1.6 g IV on day 1 plus S-1 60 mg twice daily",
+      "sessions": "Three cycles followed by S-1 maintenance",
+      "rationale": "Third-line chemotherapy after discontinuation of toripalimab.",
+      "src": {
+        "page": 3,
+        "quote": "From March 2021, gemcitabine 1.6g, IV (day 1) plus S-1 60 mg twice daily was administered for three cycles. Subsequent re-examination of the tumor showed SD condition, and S-1 was administered as a maintenance treatment"
+      }
+    },
+    {
+      "type": "Immunochemotherapy",
+      "detail": "Fourth-line zimberelimab plus nab-paclitaxel",
+      "dose_or_extent": "Zimberelimab 240 mg plus nab-paclitaxel 200 mg IV on day 1 every 2 weeks",
+      "sessions": "Nine cycles",
+      "rationale": "The liver lesions had progressed after third-line chemotherapy; the authors reported that prior paclitaxel sensitivity and the short prior exposure to PD-1 inhibition supported combining nab-paclitaxel with zimberelimab.",
+      "src": {
+        "page": 5,
+        "quote": "Therefore, the combination of nab-paclitaxel and another PD-1 inhibitor, zimberelimab, was reconsidered in November 2021 for the patient."
+      }
+    },
+    {
+      "type": "Immunotherapy",
+      "detail": "Zimberelimab monotherapy maintenance",
+      "dose_or_extent": "240 mg",
+      "sessions": "Every 2 weeks; resumed every 3 weeks in August 2022",
+      "rationale": "Maintenance therapy after response to combination treatment.",
+      "src": {
+        "page": 3,
+        "quote": "The patient followed by a single zimberelimab (240mg, Q2W) maintenance therapy"
+      }
+    },
+    {
+      "type": "Hormone replacement therapy",
+      "detail": "Levothyroxine sodium",
+      "dose_or_extent": "150 μg daily",
+      "sessions": "not reported",
+      "rationale": "Treatment of grade 2 immune-related hypothyroidism.",
+      "src": {
+        "page": 3,
+        "quote": "Levothyroxine sodium titrated to 150 μg daily was administered from May 2022"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Response after three cycles of zimberelimab plus nab-paclitaxel",
+        "result": "Partial remission by RECIST v1.1; thyroid lesion decreased from 3.3 × 1.9 cm to 2.3 × 2.2 cm and liver metastases from 2.8 × 1.8 cm to 1.5 × 1.4 cm.",
+        "src": {
+          "page": 3,
+          "quote": "leading to the best overall response (BOR) of partial remission confirmed by subsequent imaging per RECIST v1.1"
+        }
+      },
+      {
+        "assessment": "Disease status after nine cycles of zimberelimab plus nab-paclitaxel",
+        "result": "Stable disease.",
+        "src": {
+          "page": 3,
+          "quote": "The patient was kept on this combination regimen for a total of nine cycles, which remained stable"
+        }
+      },
+      {
+        "assessment": "Last follow-up in September 2024",
+        "result": "Remission maintained for 34 months on single-agent zimberelimab maintenance therapy.",
+        "src": {
+          "page": 3,
+          "quote": "remained in remission for 34 months until September 2024 (the last follow-up)"
+        }
+      },
+      {
+        "assessment": "Thyroid function after treatment of hypothyroidism",
+        "result": "Thyroid function improved by August 2022.",
+        "src": {
+          "page": 3,
+          "quote": "In August 2022, thyroid function improved"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "34 months of remission, until September 2024",
+      "src": {
+        "page": 3,
+        "quote": "remained in remission for 34 months until September 2024 (the last follow-up)"
+      }
+    },
+    "adverse_events": {
+      "value": "Grade 3 immune-related rash and grade 1 immune-related hepatotoxicity after the first toripalimab dose; grade 2 immune-related hypothyroidism during zimberelimab-based treatment.",
+      "src": {
+        "page": 3,
+        "quote": "the patient developed grade 3 immune-related rash and grade 1 immune-related hepatotoxicity ... Further, these immune-related adverse events (irAE) were resolved with symptomatic therapy ... In April 2022, he was found to develop hypothyroidism (grade 2 irAE)"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The immune-related rash and hepatotoxicity resolved with symptomatic therapy; hypothyroidism was well managed with thyroxine, and zimberelimab maintenance was resumed.",
+      "src": {
+        "page": 5,
+        "quote": "This regimen was withheld because of grade 2 immune-related hypothyroidism, which was well managed with thyroxine. For hypothyroidism, the general approach is symptomatic supportive treatment."
+      }
+    }
+  }
+}

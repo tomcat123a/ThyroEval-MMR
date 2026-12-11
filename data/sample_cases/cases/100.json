@@ -1,0 +1,257 @@
+{
+  "case_id": "100",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 71,
+    "sex": "male",
+    "licence": "Creative Commons Attribution NonCommercial 4.0 license (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "During follow-up for lung adenocarcinoma",
+      "phase": "pre-treatment",
+      "event": "18F-FDG PET-CT showed focal and intense uptake in the left thyroid lobe; ultrasound-guided biopsy confirmed papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "During follow up, the patient was referred for a positron emission tomography-computed tomography-fluorodeoxyglucose (18F-FDG PET-CT) scan, which showed focal and intense uptake of 18F-FDG in the left lobe of the thyroid gland. An ultrasound-guided biopsy confirmed the presence of an 13 mm × 17 mm × 13 mm mass (corresponding to a volume of 1.4 mL) papillary carcinoma."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "December 2021",
+      "phase": "intra-operative",
+      "event": "Microwave thermal ablation of the thyroid tumor was performed.",
+      "src": {
+        "page": 1,
+        "quote": "Microwave thermoablation was performed on December 2021."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Immediately after ablation",
+      "phase": "post-treatment",
+      "event": "The patient remained under observation for 1 hour with an ice patch at the puncture site; ultrasound was performed to exclude acute complications and the patient was discharged home.",
+      "src": {
+        "page": 4,
+        "quote": "After ablation, the patient remained under observation for 1 h, with an ice patch at the puncture site. At the end of this period, an ultrasound was performed to exclude acute complications of the procedure and the patient was discharged home."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Four months after ablation",
+      "phase": "post-treatment",
+      "event": "Repeated CT scan showed tumor disappearance.",
+      "src": {
+        "page": 1,
+        "quote": "Four months later he repeated computed tomography (CT) scan, which showed that the tumor had disappeared."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Five months after microwave ablation",
+      "phase": "post-treatment",
+      "event": "CT showed tumor disappearance and absence of locoregional or distant disease progression.",
+      "src": {
+        "page": 5,
+        "quote": "A CT scan 5 and 12 mo after MWA thermal ablation shows tumor disappearance and absence of locoregional or distant disease progression."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Six months after ablation",
+      "phase": "post-treatment",
+      "event": "18F-FDG PET-CT showed no evidence of hypermetabolic tumor lesions.",
+      "src": {
+        "page": 2,
+        "quote": "Six months after ablation he underwent a positron emission tomography/CT-fluorodeoxyglucose scan, which didn’t show any evidence of hypermetabolic tumor lesions."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Twelve months after microwave ablation",
+      "phase": "post-treatment",
+      "event": "CT showed tumor disappearance and absence of locoregional or distant disease progression; no recurrence was reported after one year of follow-up.",
+      "src": {
+        "page": 5,
+        "quote": "A CT scan 5 and 12 mo after MWA thermal ablation shows tumor disappearance and absence of locoregional or distant disease progression."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "18F-FDG PET-CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left lobe of the thyroid gland",
+      "findings": "Focal and intense uptake of 18F-FDG.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1 18F-fluorodeoxyglucose positron emission tomography/computed tomography. A: Before thermal ablation positron emission tomography (PET) shows focal and intense uptake of 18F-fluorodeoxyglucose on left lobe of the thyroid gland"
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left lobe of the thyroid",
+      "findings": "Hypoechoic mass with a diameter of 1.7 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 2 Thyroid ultrasound. A: Ultrasonography done before thermal ablation revealed a hypoechoic mass, with a diameter of 1.7 cm, on the left lobe of the thyroid"
+      }
+    },
+    {
+      "modality": "Contrast-enhanced ultrasound (CEUS)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid tumor",
+      "findings": "Solid nodule showing a fast wash-in, slow washout and homogeneous, high enhancement; the relationship between the tumor and cervical critical structures was evaluated to determine the best puncture site.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 4 Contrast enhanced ultrasound. A: Before procedure contrast-enhanced ultrasound (CEUS) shows a solid nodule showing a fast wash-in, slow washout and homogeneous and high enhancement."
+      }
+    },
+    {
+      "modality": "Neck CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Left lobe of the thyroid and cervical lymph nodes",
+      "findings": "Contrast-enhancing nodule in the left thyroid lobe and absence of locoregional lymph node metastasis.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Neck CT showed a contrast-enhancing nodule in the left lobe of the thyroid and absence of locoregional lymph node metastasis."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thyroid and regional/distant disease sites",
+      "findings": "At 5 and 12 months after microwave ablation, tumor disappearance and absence of locoregional or distant disease progression.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "A CT scan 5 and 12 mo after MWA thermal ablation shows tumor disappearance and absence of locoregional or distant disease progression."
+      }
+    },
+    {
+      "modality": "18F-FDG PET-CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Previously involved thyroid region and tumor sites",
+      "findings": "No evidence of hypermetabolic tumor lesions six months after ablation.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1 18F-fluorodeoxyglucose positron emission tomography/computed tomography. A: Before thermal ablation positron emission tomography (PET) shows focal and intense uptake of 18F-fluorodeoxyglucose on left lobe of the thyroid gland; B: Six months post thermal ablation PET did not identify hypermetabolic tumor lesions."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Previous thyroid nodule site",
+      "findings": "Avascularized hypoechoic area in the topography of the previous nodule, reflecting the ablation area.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Ultrasound showed an avascularized hypoechoic area in the topography of the previous nodule, reflecting the ablation area (Figure 2B)."
+      }
+    },
+    {
+      "specimen": "Ultrasound-guided thyroid nodule biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound-guided biopsy confirmed the presence of an 13 mm × 17 mm × 13 mm mass (corresponding to a volume of 1.4 mL) papillary carcinoma."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Microwave thermal ablation",
+      "detail": "Ultrasound-guided percutaneous microwave thermal ablation of the malignant thyroid nodule using a TATO 18-gauge microwave antenna; hydrodissection with lidocaine was used to protect neighboring structures.",
+      "dose_or_extent": "15 W microwave power; 20-minute ablation; at least a 2 mm safety margin around the nodule and in relation to vital structures.",
+      "sessions": "1",
+      "rationale": "The patient had no indication for thyroid surgery in the context of palliative treatment for lung cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Given the context of palliative treatment for lung cancer, the patient had no indication for thyroid surgery, so he was proposed for microwave thermal ablation of the thyroid tumor."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Technical success of ablation",
+        "result": "Complete nodule ablation with safety margins.",
+        "src": {
+          "page": 4,
+          "quote": "Thermoablation of the malignant thyroid nodule was performed with technical success, meaning complete nodule ablation with safety margins."
+        }
+      },
+      {
+        "assessment": "Post-ablation ultrasound",
+        "result": "Avascularized hypoechoic area in the topography of the previous nodule, reflecting the ablation area.",
+        "src": {
+          "page": 5,
+          "quote": "Ultrasound showed an avascularized hypoechoic area in the topography of the previous nodule, reflecting the ablation area"
+        }
+      },
+      {
+        "assessment": "CT at 5 and 12 months",
+        "result": "Tumor disappearance and absence of locoregional or distant disease progression.",
+        "src": {
+          "page": 5,
+          "quote": "A CT scan 5 and 12 mo after MWA thermal ablation shows tumor disappearance and absence of locoregional or distant disease progression."
+        }
+      },
+      {
+        "assessment": "18F-FDG PET-CT at 6 months",
+        "result": "No evidence of hypermetabolic tumor lesions.",
+        "src": {
+          "page": 5,
+          "quote": "A PET/CT-FDG scan 6 mo after thermal ablation had no evidence of hypermetabolic tumor lesions"
+        }
+      },
+      {
+        "assessment": "Clinical safety and thyroid function",
+        "result": "No vital cervical structures were injured; voice was unaffected; remaining thyroid parenchyma remained intact with normal thyroid function.",
+        "src": {
+          "page": 5,
+          "quote": "No vital cervical structures were injured, namely vessels, nerves or vocal cords, and the patient's voice was unaffected. The remaining thyroid parenchyma remained intact, with normal thyroid function."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "one year",
+      "src": {
+        "page": 5,
+        "quote": "This case illustrates a successful treatment of a thyroid papillary carcinoma with 17 mm, with a follow up of one year without recurrence."
+      }
+    },
+    "adverse_events": {
+      "value": "No acute complications; no major complications were reported.",
+      "src": {
+        "page": 5,
+        "quote": "The procedure was well tolerated by the patient and there were no acute complications."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The procedure was well tolerated by the patient.",
+      "src": {
+        "page": 5,
+        "quote": "The procedure was well tolerated by the patient and there were no acute complications."
+      }
+    }
+  }
+}

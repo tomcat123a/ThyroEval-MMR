@@ -1,0 +1,603 @@
+{
+  "case_id": "053",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2024",
+    "country": "Iran",
+    "age": "50 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 6 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy, central and lateral lymph node dissection, and removal of part of a mediastinal-invasive tumor were performed; microscopic evaluation established medullary thyroid cancer after an initial diagnosis of papillary thyroid cancer.",
+      "src": {
+        "page": 3,
+        "quote": "He had undergone a total thyroidectomy 6 months before with the initial diagnosis of papillary thyroid cancer. However, after the thyroidectomy, central and lateral LN dissection, and removal of a part of the tumor, which had invaded the mediastinum and microscopic evaluation, the diagnosis of MTC was made."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "October 22, 2023",
+      "phase": "pre-treatment",
+      "event": "Presented to the emergency department with diarrhea, abdominal cramps, generalized bone pain, dyspnea, cough, chest pain, painful swallowing, and weight loss.",
+      "src": {
+        "page": 3,
+        "quote": "A 50-year-old male presented to the emergency department of Shariati Hospital of Tehran (October 22, 2023) complaining of nonbloody diarrhea, abdominal cramps, and generalized bone pain... He also mentioned dyspnea, nonproductive cough, sharp chest pain, painful swallowing, and losing about 10 kg during the last month."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During initial admission",
+      "phase": "pre-treatment",
+      "event": "Was admitted with a provisional diagnosis of infectious diarrhea; received intravenous fluid and loperamide. Stool testing ruled out infectious diarrhea, and fresh frozen plasma was given for pancytopenia without remarkable improvement.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was admitted with a provisional diagnosis of infectious diarrhea. Initial stool tests for Clostridium difficile were performed, and the treatment started with intravenous (IV) fluid, which had no remarkable effect. Stool tests ruled out infectious diarrhea. The IV fluid treatment and loperamide were also started... After having the results of his laboratory exams (Table 1), fresh frozen plasma (FFP) infusion was also initiated to improve his pancytopenia, which did not cause any remarkable improvement in his platelet count."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Chest radiography, thyroid and abdominal ultrasonography, CT imaging, bone scan, PET/CT, bone marrow aspiration/biopsy, and renal mass biopsy were performed.",
+      "src": {
+        "page": 4,
+        "quote": "A chest X-ray was performed... A thyroid bed ultrasonography was performed... The abdominal US revealed an anechoic mass-like lesion in the upper pole of the left kidney. An abdominopelvic computed tomography (CT) scan... was done... Also, due to the detection of resistant pancytopenia, bone marrow aspiration and analysis were performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After bone marrow and renal mass evaluation",
+      "phase": "pre-treatment",
+      "event": "Bone marrow involvement by medullary thyroid cancer metastasis was confirmed by bone marrow biopsy; renal mass histology and immunohistochemistry were compatible with high-grade medullary thyroid cancer metastasis.",
+      "src": {
+        "page": 5,
+        "quote": "Involvement of the bone marrow due to MTC metastasis was confirmed after a bone marrow biopsy... The left renal mass was sampled using a core needle biopsy. The histological and IHC findings were compatible with the high-grade MTC metastasis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After diagnosis",
+      "phase": "post-treatment",
+      "event": "After discussion of diagnosis and therapeutic options with the patient and family, palliative therapy was initiated, supportive measures continued, and the patient was transferred to the intensive care unit.",
+      "src": {
+        "page": 6,
+        "quote": "Following discussing the diagnosis and therapeutic options with the patient and his family and aligned with their decision to initiate palliative therapy, the treatment continued with supportive methods, and he was transferred to the Intensive Care Unit (ICU)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Fifth day after admission",
+      "phase": "post-treatment",
+      "event": "Cardiac arrest occurred despite therapeutic procedures; the patient died.",
+      "src": {
+        "page": 6,
+        "quote": "Finally, despite all efforts and therapeutic procedures, the patient had a cardiac arrest on the fifth day of his admission."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest x-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Bilateral generalized nodular pattern and ground-glass opacity appearance, described as suggestive of a coincidence of COVID-19 infection and metastasis of cancer.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Bilateral generalized nodular pattern and ground glass opacity appearance in chest x-rays of the patients are suggestive of a coincidence of COVID-19 infection and metastasis to both lungs (red arrows: nodular pattern and ground glass opacity appearance)."
+      }
+    },
+    {
+      "modality": "Thyroid US",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid bed and neck",
+      "findings": "No significant mass was revealed; a few lymph nodes were present in the right second zone of the neck, with maximal short-axis diameter of 7.5 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "No significant mass was revealed, but there were a few lymph nodes (maximal SAD of 7.5 mm) in the right second zone of the neck."
+      }
+    },
+    {
+      "modality": "Abdominal US",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left kidney",
+      "findings": "Isoechoic mass-like lesion in the upper pole of the left kidney.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Demonstrated an isoechoic mass-like lesion in the upper pole of the left kidney."
+      }
+    },
+    {
+      "modality": "Chest CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Multiple pulmonary nodules with interlobular septal thickening suggestive of metastases and lymphangitic carcinomatosis; 74 x 37 mm soft-tissue mass in the upper anterior chest wall associated with destruction of the sternal manubrium; multiple mediastinal and bihilar lymphadenopathies; multiple lytic bone lesions; and a 19 x 22 mm left adrenal nodule.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Multiple pulmonary nodules with interlobular septal thickening suggestive of metastases and lymphangitic carcinomatosis were evident. Also, a 74×37 mm soft tissue mass in the upper anterior chest wall associated with the destruction of the sternal manubrium, multiple mediastinal, and bihilar LAPs, multiple lytic lesions in favor of metastasis, and a 19×22 mm nodule in the left adrenal were detected."
+      }
+    },
+    {
+      "modality": "Abdominal CT scan ± IV and oral contrast",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Abdomen, left kidney, left adrenal gland, liver, bones, lymph nodes",
+      "findings": "Large 77 x 58 x 54 mm heterogeneous enhancing lesion in the middle portion of the left kidney with multiple adjacent and para-aortic lymphadenopathies up to 15 mm; 25 x 20 mm lesion at the lateral limb of the left adrenal gland; two small hypodense lesions measuring 7–8 mm at liver segment V–VI; and diffuse lytic bone lesions, all considered in favor of metastasis.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "It showed a large (77×58×54 mm) heterogeneous enhancing lesion at the middle portion of the left kidney with multiple adjacent and para-aortic lymphadenopathies up to 15 mm, a 25×20 mm lesion at the lateral limb of the left adrenal gland, two small hypo-dense lesions (7–8 mm) at Segment V–VI of the liver, and diffuse lytic bone lesions, all of which were suspicious of metastatic involvement."
+      }
+    },
+    {
+      "modality": "Bone scan (Tc-99 diphosphate)",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Sternum, right humerus, left femur",
+      "findings": "Significant uptake in the right aspect of the sternal body, mid-shaft of the right humerus, and intertrochanteric region of the left femur.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A bone scan revealed significant uptake in the right aspect of the sternal body, mid-shaft of the right humerus, and the intertrochanteric region of the left femur."
+      }
+    },
+    {
+      "modality": "PET scan (Ga-68-DOTATATE)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Axial and appendicular skeleton, lungs, lymph nodes, left kidney, left adrenal gland",
+      "findings": "Metastatic lesions in almost all axial and appendicular bones, several bilateral pulmonary metastases, several mediastinal and a few para-aortic and aortocaval lymph nodes, a large exophytic mass originating from the left kidney, and a left adrenal nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "There are demonstrated metastatic lesions in almost all axial and appendicular bones, several bilateral pulmonary metastases, several mediastinal and a few para-aortic and aorto-caval lymph nodes, a large exophytic mass originating from the left kidney (as seen in the abdominal CT scan), and a left adrenal nodule."
+      }
+    },
+    {
+      "modality": "Spiral chest CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "Multiple pulmonary nodules with interlobular septal thickening suggestive of metastases and lymphangitic carcinomatosis.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Spiral chest CT scan showed multiple pulmonary nodules with interlobular septal thickening (blue arrow) suggestive of metastases and lymphangitic carcinomatosis."
+      }
+    },
+    {
+      "specimen": "Bone marrow biopsy",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Shoved nests of tumor cells composed of round to oval nuclei, inconspicuous nucleoli, and a moderate amount of eosinophilic cytoplasm; marrow spaces were composed of nests of nonhematopoietic cells.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Bone marrow biopsy pathology evaluation showed nests of tumoral cells composed of round to oval nuclei, inconspicuous nucleoli and a moderate amount of eosinophilic cytoplasm. Left down: hematoxylin and eosin ×40, marrow spaces composed of nests of nonhematopoietic cells; right down: hematoxylin and eosin ×400, nest of tumor cells are seen in this image."
+      }
+    },
+    {
+      "specimen": "Renal mass core needle biopsy",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Delineated and infiltrative tumors containing cells without cohesion; nests of uniform tumor cells; histological findings compatible with high-grade medullary thyroid cancer metastasis.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Renal mass biopsy containing delineated and infiltrative tumors containing cells without cohesion. Left up: chromogranin ×400, showing poorly differentiated cancerous cells infiltrating the kidney; right up: calcitonin ×400, positive immunocytochemical staining for calcitonin is suggestive of MTC; left down: hematoxylin and eosin ×100, nests of uniform tumoral cells are seen; right down: synaptophysin ×400."
+      }
+    },
+    {
+      "marker": "Synaptophysin",
+      "examination_category": "Pathology",
+      "result": "Positive in the bone marrow biopsy and renal mass biopsy.",
+      "src": {
+        "page": 5,
+        "quote": "The immunohistochemistry revealed that the bone marrow biopsy was positive for synaptophysin, chromogranin, calcitonin, and Ki67 index ≥5%."
+      }
+    },
+    {
+      "marker": "Chromogranin",
+      "examination_category": "Pathology",
+      "result": "Positive in the bone marrow biopsy and renal mass biopsy.",
+      "src": {
+        "page": 5,
+        "quote": "The immunohistochemistry revealed that the bone marrow biopsy was positive for synaptophysin, chromogranin, calcitonin, and Ki67 index ≥5%."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive in the bone marrow biopsy and renal mass biopsy.",
+      "src": {
+        "page": 5,
+        "quote": "The immunohistochemistry revealed that the bone marrow biopsy was positive for synaptophysin, chromogranin, calcitonin, and Ki67 index ≥5%."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "Index ≥5% in the bone marrow biopsy and renal mass biopsy.",
+      "src": {
+        "page": 5,
+        "quote": "The immunohistochemistry revealed that the bone marrow biopsy was positive for synaptophysin, chromogranin, calcitonin, and Ki67 index ≥5%."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive in the renal mass biopsy, suggestive of medullary thyroid cancer.",
+      "src": {
+        "page": 6,
+        "quote": "Right up: calcitonin ×400, positive immunohistochemical staining for calcitonin is suggestive of MTC."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "10.5",
+      "unit": "g/dL",
+      "interpretation": "Below the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Hemoglobin 10.5 g/dL; normal range 13.1–17.2 g/dL."
+      }
+    },
+    {
+      "test": "Peripheral blood smear",
+      "examination_category": "Laboratory Testing",
+      "value": "There is anisocytosis and polychromasia",
+      "unit": "not reported",
+      "interpretation": "Anisocytosis and polychromasia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Peripheral blood smear: There is anisocytosis and polychromasia."
+      }
+    },
+    {
+      "test": "Mean corpuscular volume",
+      "examination_category": "Laboratory Testing",
+      "value": "85",
+      "unit": "fL",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Mean corpuscular volume 85 fL; normal range 82–90 fL."
+      }
+    },
+    {
+      "test": "Reticulocyte count",
+      "examination_category": "Laboratory Testing",
+      "value": "3.8",
+      "unit": "%",
+      "interpretation": "Above the reported normal value of <0.1",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Reticulocyte count 3.8%; normal <0.1."
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "13.5",
+      "unit": "mg/dL",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Calcium 13.5 mg/dL; normal range 8.5–10.5 mg/dL."
+      }
+    },
+    {
+      "test": "Phosphorus",
+      "examination_category": "Laboratory Testing",
+      "value": "5.2",
+      "unit": "mg/dL",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Phosphorus 5.2 mg/dL; normal range 2.5–5.5 mg/dL."
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "<3",
+      "unit": "pg/mL",
+      "interpretation": "Below the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Parathyroid hormone <3 pg/mL; normal range 11–67 pg/mL."
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "13",
+      "unit": "mIU/L",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid stimulating hormone 13 mIU/L; normal range 0.32–3.20."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.2",
+      "unit": "IU/L",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum thyroglobulin 0.2 IU/L; normal <10 IU/L."
+      }
+    },
+    {
+      "test": "Serum antithyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "1",
+      "unit": "IU/L",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum antithyroglobulin 1 IU/L; normal <50 IU/L."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "810",
+      "unit": "pg/mL",
+      "interpretation": "Markedly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum calcitonin 810 pg/mL; normal <8.4 pg/mL."
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "669",
+      "unit": "ng/mL",
+      "interpretation": "Markedly elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA 669 ng/mL; normal <5 ng/mL."
+      }
+    },
+    {
+      "test": "24-h urine metanephrine",
+      "examination_category": "Laboratory Testing",
+      "value": "640",
+      "unit": "µg",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "24-h urine metanephrine 640 µg; normal <600 µg."
+      }
+    },
+    {
+      "test": "24-h urine vanillylmandelic acid",
+      "examination_category": "Laboratory Testing",
+      "value": "19",
+      "unit": "mg",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "24-h urine vanillylmandelic acid 19 mg; normal ≤13.6 mg."
+      }
+    },
+    {
+      "test": "Ferritin",
+      "examination_category": "Laboratory Testing",
+      "value": "665",
+      "unit": "ng/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Ferritin 665 ng/mL; normal range 12–300 ng/mL."
+      }
+    },
+    {
+      "test": "Erythrocyte sedimentation rate",
+      "examination_category": "Laboratory Testing",
+      "value": "Elevated",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Erythrocyte sedimentation rate: Elevated; normal: Normal."
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": "Elevated",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "C-Reactive protein: Elevated; normal: Normal."
+      }
+    },
+    {
+      "test": "Fibrin degradation products",
+      "examination_category": "Laboratory Testing",
+      "value": "Elevated",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Fibrin degradation products: Elevated; normal: Normal."
+      }
+    },
+    {
+      "test": "D-dimer",
+      "examination_category": "Laboratory Testing",
+      "value": "Elevated",
+      "unit": "not reported",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "D-Dimer: Elevated; normal: Normal."
+      }
+    },
+    {
+      "test": "Lactate dehydrogenase",
+      "examination_category": "Laboratory Testing",
+      "value": "1368",
+      "unit": "units/L",
+      "interpretation": "Above the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Lactate dehydrogenase 1368 units/L; normal range 105–233 units/L."
+      }
+    },
+    {
+      "test": "SARS-CoV-2 swab test",
+      "examination_category": "Laboratory Testing",
+      "value": "Positive",
+      "unit": "not reported",
+      "interpretation": "Positive",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 5,
+        "quote": "Regarding respiratory symptoms and fever, a swab test from the nasopharynx and PCR for COVID-19 result was positive."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central and lateral lymph node dissection and removal of part of a tumor invading the mediastinum.",
+      "dose_or_extent": "Total thyroidectomy; central and lateral lymph node dissection; partial tumor removal",
+      "sessions": "1",
+      "rationale": "Treatment for the initial diagnosis of papillary thyroid cancer; medullary thyroid cancer was established on microscopic evaluation.",
+      "src": {
+        "page": 3,
+        "quote": "He had undergone a total thyroidectomy 6 months before with the initial diagnosis of papillary thyroid cancer. However, after the thyroidectomy, central and lateral LN dissection, and removal of a part of the tumor, which had invaded the mediastinum and microscopic evaluation, the diagnosis of MTC was made."
+      }
+    },
+    {
+      "type": "Supportive care",
+      "detail": "Intravenous fluid and loperamide were administered for suspected infectious diarrhea; fresh frozen plasma was administered for pancytopenia.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Initial treatment for presumed infectious diarrhea and an attempt to improve pancytopenia.",
+      "src": {
+        "page": 4,
+        "quote": "The IV fluid treatment and loperamide were also started, which caused significant improvement in the patient's condition. After having the results of his laboratory exams (Table 1), fresh frozen plasma (FFP) infusion was also initiated to improve his pancytopenia."
+      }
+    },
+    {
+      "type": "Palliative therapy",
+      "detail": "Palliative therapy was initiated after discussion with the patient and family; treatment continued with supportive methods.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient and family decided to initiate palliative therapy after discussion of the diagnosis and therapeutic options.",
+      "src": {
+        "page": 6,
+        "quote": "Following discussing the diagnosis and therapeutic options with the patient and his family and aligned with their decision to initiate palliative therapy, the treatment continued with supportive methods."
+      }
+    },
+    {
+      "type": "Intensive care",
+      "detail": "Transferred to the Intensive Care Unit.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Progressive respiratory deterioration and declining oxygen saturation.",
+      "src": {
+        "page": 6,
+        "quote": "The treatment continued with supportive methods, and he was transferred to the Intensive Care Unit (ICU)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Response to intravenous fluid and loperamide",
+        "result": "These measures caused significant improvement in the patient's condition.",
+        "src": {
+          "page": 4,
+          "quote": "The IV fluid treatment and loperamide were also started, which caused significant improvement in the patient's condition."
+        }
+      },
+      {
+        "assessment": "Response of pancytopenia to fresh frozen plasma",
+        "result": "No remarkable improvement in platelet count.",
+        "src": {
+          "page": 4,
+          "quote": "Fresh frozen plasma (FFP) infusion was also initiated to improve his pancytopenia, which did not cause any remarkable improvement in his platelet count."
+        }
+      },
+      {
+        "assessment": "Clinical course after ICU transfer",
+        "result": "Respiratory distress worsened and oxygen saturation declined continuously.",
+        "src": {
+          "page": 6,
+          "quote": "Five days after admission, the patient's condition deteriorated, his respiratory distress got worse, and his oxygen saturation declined continuously."
+        }
+      },
+      {
+        "assessment": "Final outcome",
+        "result": "Cardiac arrest occurred on the fifth day of admission despite efforts and therapeutic procedures; the abstract states that he died 5 days after admission due to respiratory distress.",
+        "src": {
+          "page": 1,
+          "quote": "Despite all efforts, his condition deteriorated, and he died 5 days after admission due to respiratory distress."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "5 days after admission",
+      "src": {
+        "page": 1,
+        "quote": "He died 5 days after admission due to respiratory distress."
+      }
+    },
+    "adverse_events": {
+      "value": "Progressive respiratory distress, declining oxygen saturation, and cardiac arrest.",
+      "src": {
+        "page": 6,
+        "quote": "His respiratory distress got worse, and his oxygen saturation declined continuously. Finally, despite all efforts and therapeutic procedures, the patient had a cardiac arrest on the fifth day of his admission."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient had ignored follow-up sessions after surgery and requested withdrawal of therapeutic methods; later, palliative therapy was initiated by decision of the patient and family.",
+      "src": {
+        "page": 3,
+        "quote": "The patient had ignored his follow-up sessions and had requested to withdraw therapeutic methods after the surgery."
+      }
+    }
+  }
+}

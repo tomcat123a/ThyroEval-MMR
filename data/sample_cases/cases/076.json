@@ -1,0 +1,324 @@
+{
+  "case_id": "076",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "54 years",
+    "sex": "female",
+    "licence": "Creative Commons Non Commercial CC BY-NC: This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial outpatient evaluation",
+      "phase": "pre-treatment",
+      "event": "Visited the ENT outpatient department for follow-up of thyroid ultrasound; denied respiratory and constitutional symptoms.",
+      "src": {
+        "page": "1-2",
+        "quote": "A 54-year-old female patient with a family history of thyroid cancer visited our ENT outpatient department to follow-up on her thyroid ultrasound. She denied any symptoms, such as cough, fever, weight loss, fatigue, or dyspnea."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Ultrasound identified a suspicious right thyroid nodule; fine needle aspiration was performed and cytology was suspicious for papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound of the neck revealed a solid nodule of approximately 1.28 cm × 1.05 cm × 1.41 cm with an irregular margin and marked hypoechogenicity ... in the right lobe of the thyroid. Fine needle aspiration was performed and cytology was suspicious for papillary carcinoma."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative imaging",
+      "phase": "pre-treatment",
+      "event": "Chest radiograph showed bilateral hilar masses; CT showed a right thyroid mass and enlarged cervical, mediastinal, and bilateral hilar lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "A chest radiograph depicted enlarged bilateral hilar masses. Head and neck computed tomography (CT) scan revealed a mass of about 1.4 cm in diameter on the right side of the thyroid and an enlarged neck lymph nodes over level VI and VII ... Chest CT scan showed multiple enlarged lymph nodes in the mediastinum and bilateral hilum"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": "Underwent right thyroidectomy and isthmusectomy, right level VI central neck dissection, and excisional biopsy of level VII lymph nodes for frozen sections.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, after thorough discussion with the patient, she underwent right thyroidectomy and isthmusectomy, central neck dissection (right level VI), and excisional biopsy of the neck level VII lymph nodes to prepare frozen sections."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Pathology confirmed papillary thyroid cancer without lymph node metastases and revealed noncaseating granulomas in right level VII lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "Pathology confirmed PTC without lymph node metastasis and also revealed a noncaseating granuloma in the right level VII lymph nodes"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Whole-body gallium-67 scan showed symmetrical uptake in the bilateral lacrimal and parotid glands, plus increased uptake in mediastinal, paratracheal, and hilar lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "A whole-body gallium-67 (67Ga) scan performed after surgery revealed symmetric uptake of 67Ga by the bilateral lacrimal glands and the parotid glands, consistent with the “panda sign.” In addition, the “lambda sign” was demonstrated by increased 67Ga uptake in the mediastinal, paratracheal, and hilar lymph nodes."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Prednisolone was prescribed because sarcoidosis was strongly suspected from the clinical and imaging findings.",
+      "src": {
+        "page": 2,
+        "quote": "Sarcoidosis was strongly suspected based on the clinical and imaging findings. Therefore, we prescribed oral prednisolone at a dose of 10 mg/day."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "1 and 3 months after treatment",
+      "phase": "post-treatment",
+      "event": "Chest radiographs showed a partial response in the bilateral hilar lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent chest radiographs at 1 and 3 months showed a partial response in the bilateral hilar lymph nodes."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "6-month follow-up",
+      "phase": "post-treatment",
+      "event": "Patient remained asymptomatic and had no palpable lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "At 6 month follow-up, the patient was asymptomatic and had no palpable lymph nodes."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Solid nodule measuring approximately 1.28 cm × 1.05 cm × 1.41 cm, with an irregular margin and marked hypoechogenicity; classified as TI-RADS 4C, highly suspicious for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound of the neck revealed a solid nodule of approximately 1.28 cm × 1.05 cm × 1.41 cm with an irregular margin and marked hypoechogenicity (CR TI-RADS 4C, American College of Radiology Thyroid imaging reporting and data system 4C; for the TI-RADS classification, each ultrasound feature received point(s) according to the 2017 ACR TI-RADS point allocation. 4C (6 points, means high suspicious for malignancy)) in the right lobe of the thyroid."
+      }
+    },
+    {
+      "modality": "Chest radiograph",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Bilateral hila",
+      "findings": "Bilateral hilar lymphadenopathy.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Chest radiograph showed bilateral hilar lymphadenopathy (arrows)."
+      }
+    },
+    {
+      "modality": "Head and neck computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid, cervical lymph nodes, mediastinum, and bilateral hila",
+      "findings": "Approximately 1.4 cm right thyroid mass; enlarged lymph nodes at levels VI and VII; multiple enlarged lymph nodes in the mediastinum and bilateral hila.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Head and neck computed tomography (CT) scan revealed a mass of about 1.4 cm in diameter on the right side of the thyroid and an enlarged neck lymph nodes over level VI and VII of a suspected metastatic neck lymph node. Chest CT scan showed multiple enlarged lymph nodes in the mediastinum and bilateral hilum"
+      }
+    },
+    {
+      "modality": "Enhanced neck CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right thyroid, level VII, and mediastinum",
+      "findings": "Coronal enhanced neck CT showed a right thyroid mass/lesion and enlarged level VII lymph nodes; axial enhanced neck CT showed enlarged level VII and mediastinal lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. (A) Coronal enhanced neck CT images showed a right thyroid mass/lesion (arrow) and enlarged lymph nodes at level VII (asterisk). (B) Axial enhanced neck CT images showed enlarged lymph nodes at level VII (asterisk) and the mediastinum."
+      }
+    },
+    {
+      "modality": "Whole-body gallium-67 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Lacrimal glands, parotid glands, mediastinal, paratracheal, and hilar lymph nodes",
+      "findings": "Symmetrical gallium-67 uptake in the nasopharynx, lacrimal glands, and parotid glands, described as the “panda sign”; increased uptake in paratracheal and hilar lymph nodes, described as the “lambda sign.”",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 4. (A) A 67Ga scan showed symmetrical uptake of 67Ga in the nasopharynx, lacrimal glands, and parotid glands, revealing the “panda sign” (A, arrows). (B) Increased 67Ga uptake in the paratracheal and hilar lymph nodes revealed the “lambda sign” (B, arrows). 67Ga, gallium-67."
+      }
+    },
+    {
+      "specimen": "Right thyroid nodule fine needle aspirate",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious for papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration was performed and cytology was suspicious for papillary carcinoma."
+      }
+    },
+    {
+      "specimen": "Right thyroid lesion",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid cancer confirmed; no lymph node metastasis identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Pathology confirmed PTC without lymph node metastasis"
+      }
+    },
+    {
+      "specimen": "Right level VII lymph nodes",
+      "method": "Excisional biopsy; hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Noncaseating granuloma identified in the right level VII lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "and also revealed a noncaseating granuloma in the right level VII lymph nodes"
+      }
+    },
+    {
+      "specimen": "Lymph nodes",
+      "method": "Hematoxylin and eosin stain",
+      "examination_category": "Pathology",
+      "findings": "Numerous noncaseating granulomatous lesions; granulomas mainly consisted of epithelioid cells with Langhans cells and foreign body-type giant cells.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. (A) Numerous noncaseating granulomatous lesions were detected in the lymph nodes (H&E stain, ×40). (B) High magnification of (A) showing the granuloma mainly consisted of epithelioid cells with Langhan’s cells (arrows) and foreign body-type giant cells (arrowhead); (H&E stain, ×200)."
+      }
+    },
+    {
+      "specimen": "Right level VII lymph nodes",
+      "method": "Acid-fast bacilli stain",
+      "examination_category": "Pathology",
+      "findings": "Negative for acid-fast bacilli stain.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The level VII lymph node excision was negative for acid-fast bacilli stain."
+      }
+    },
+    {
+      "test": "Total triiodothyronine (T3)",
+      "examination_category": "Laboratory Testing",
+      "value": "94.3",
+      "unit": "ng/dL",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory analyses indicated normal thyroid function without related autoantibodies [T3 = 94.3 ng/dL, normal range 72-172 ng/dL]"
+      }
+    },
+    {
+      "test": "Free thyroxine (free T4)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.83",
+      "unit": "ng/dL",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free T4 = 0.83 ng/dL, normal range 0.59-1.43 ng/dL"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.019",
+      "unit": "μIU/mL",
+      "interpretation": "Within the reported normal range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid-stimulating hormone (TSH) = 1.019 μIU/mL, normal range 0.38-5.33 μIU/mL"
+      }
+    },
+    {
+      "test": "Thyroid-related autoantibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "not detected",
+      "unit": "not reported",
+      "interpretation": "No related autoantibodies",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory analyses indicated normal thyroid function without related autoantibodies"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroidectomy and isthmusectomy, right level VI central neck dissection, and excisional biopsy of level VII lymph nodes for frozen sections",
+      "dose_or_extent": "Right thyroid, isthmus, right level VI central neck, and level VII lymph node excision",
+      "sessions": "1",
+      "rationale": "To treat the suspected papillary thyroid cancer and prepare frozen sections of the level VII lymph nodes after discussion with the patient.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, after thorough discussion with the patient, she underwent right thyroidectomy and isthmusectomy, central neck dissection (right level VI), and excisional biopsy of the neck level VII lymph nodes to prepare frozen sections."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Oral prednisolone",
+      "dose_or_extent": "10 mg/day",
+      "sessions": "not reported",
+      "rationale": "Sarcoidosis was strongly suspected based on the clinical and imaging findings.",
+      "src": {
+        "page": 2,
+        "quote": "Sarcoidosis was strongly suspected based on the clinical and imaging findings. Therefore, we prescribed oral prednisolone at a dose of 10 mg/day."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Chest radiographs at 1 and 3 months",
+        "result": "Partial response in the bilateral hilar lymph nodes.",
+        "src": {
+          "page": 2,
+          "quote": "Subsequent chest radiographs at 1 and 3 months showed a partial response in the bilateral hilar lymph nodes."
+        }
+      },
+      {
+        "assessment": "Clinical examination at 6 months",
+        "result": "Patient was asymptomatic and had no palpable lymph nodes.",
+        "src": {
+          "page": 2,
+          "quote": "At 6 month follow-up, the patient was asymptomatic and had no palpable lymph nodes."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 2,
+        "quote": "At 6 month follow-up, the patient was asymptomatic and had no palpable lymph nodes."
+      }
+    },
+    "adverse_events": {
+      "value": "not reported"
+    },
+    "adherence_tolerability": {
+      "value": "not reported"
+    }
+  }
+}

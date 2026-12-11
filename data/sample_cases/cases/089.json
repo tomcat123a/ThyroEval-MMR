@@ -1,0 +1,971 @@
+{
+  "case_id": "089",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "43 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Since age 30 years",
+      "phase": "unspecified",
+      "event": {
+        "value": "Chronic hypocalcaemia and hyperphosphataemia were observed.",
+        "src": {
+          "page": 3,
+          "quote": "The patient’s laboratory records revealed a history of chronic hypocalcaemia ... and hyperphosphatemia, which were observed since the age of 30 years."
+        }
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Presentation at age 43 years",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Presented for follow-up of a solitary thyroid nodule and was evaluated for hypercalcitoninaemia and pseudohypoparathyroidism type 1B.",
+        "src": {
+          "page": 3,
+          "quote": "A 43-year-old Caucasian man presented at our endocrinology clinic for follow-up of a solitary thyroid nodule."
+        }
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative workup",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Thyroid ultrasound demonstrated a large cystic nodule; ultrasound-guided fine-needle aspiration biopsy cytology was non-diagnostic, and calcitonin measurement in needle-aspirate washout fluid was below the laboratory cut-off.",
+        "src": {
+          "page": 4,
+          "quote": "Consequently, an ultrasound-guided fine needle aspiration biopsy cytology (FNAB-C) on the nodule was performed. ... To increase sensitivity, a calcitonin measurement in fine-needle aspirate washout fluid was performed, obtaining a concentration of 13.8 pg/mL, a value below the internal laboratory cut-off of 20 pg/mL."
+        }
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative calcium gluconate stimulation test",
+      "phase": "pre-treatment",
+      "event": {
+        "value": "The calcium gluconate stimulation test showed a positive response, with baseline calcitonin 34.1 pg/mL and post-infusion maximum calcitonin 651 pg/mL.",
+        "src": {
+          "page": 4,
+          "quote": "The test revealed a baseline calcitonin level of 34.1 pg/mL and a post-infusion maximum calcitonin level of 651 pg/mL. ... the test was considered positive."
+        }
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Surgical treatment",
+      "phase": "intra-operative",
+      "event": {
+        "value": "Total thyroidectomy was performed for the large cystic nodule extending from the right lobe to the isthmic-paraisthmic location.",
+        "src": {
+          "page": 4,
+          "quote": "Given the results of the calcium gluconate stimulation test and the presence of a large cystic nodule extending from the right lobe to the isthmic-paraisthmic location, in agreement with the patient, total thyroidectomy was carried out."
+        }
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative week 1, week 6, and month 6",
+      "phase": "post-treatment",
+      "event": {
+        "value": "Serum PTH decreased to undetectable levels; calcium levels dropped initially and medical therapy was adjusted.",
+        "src": {
+          "page": 5,
+          "quote": "Following surgery, serum PTH decreased to undetectable levels at 1 week, 6 weeks, and 6 months after surgery, and calcium levels experienced a significant drop (9.7 to 7.0 mg/dL), prompting adjustments in medical therapy until stability was achieved."
+        }
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Thyroid ultrasound",
+        "src": {
+          "page": 4,
+          "quote": "The thyroid ultrasound showed a solitary anechoic nodule of 3.8 × 2.2 cm with a solid portion with inhomogeneous echogenicity."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Thyroid",
+        "src": {
+          "page": 4,
+          "quote": "The thyroid ultrasound showed a solitary anechoic nodule of 3.8 × 2.2 cm with a solid portion with inhomogeneous echogenicity."
+        }
+      },
+      "findings": {
+        "value": "Solitary anechoic nodule measuring 3.8 × 2.2 cm, with a solid portion of inhomogeneous echogenicity; peripheral and internal vascularity on Doppler; thyroid parenchyma with an inhomogeneous signal due to bilateral hyperechoic striae.",
+        "src": {
+          "page": 4,
+          "quote": "The thyroid ultrasound showed a solitary anechoic nodule of 3.8 × 2.2 cm with a solid portion with inhomogeneous echogenicity that was already noticed in previous scans. Doppler ultrasound showed a peripheral and internal vascularity of the nodule. Thyroid parenchyma was characterized by an inhomogeneous signal due to the presence of bilateral hyperechoic striae."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The thyroid ultrasound showed a solitary anechoic nodule of 3.8 × 2.2 cm with a solid portion with inhomogeneous echogenicity."
+      }
+    },
+    {
+      "modality": {
+        "value": "Computed tomography",
+        "src": {
+          "page": 4,
+          "quote": "Figure 1. Fahr syndrome. CT scan showing bilateral calcifications of the basal ganglia, particularly present in the dorsal thalamus, globus pallidus, and putamen areas."
+        }
+      },
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Brain",
+        "src": {
+          "page": 4,
+          "quote": "CT scan showing bilateral calcifications of the basal ganglia, particularly present in the dorsal thalamus, globus pallidus, and putamen areas."
+        }
+      },
+      "findings": {
+        "value": "Bilateral calcifications of the basal ganglia, particularly in the dorsal thalamus, globus pallidus, and putamen areas.",
+        "src": {
+          "page": 4,
+          "quote": "CT scan showing bilateral calcifications of the basal ganglia, particularly present in the dorsal thalamus, globus pallidus, and putamen areas."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 1. Fahr syndrome. CT scan showing bilateral calcifications of the basal ganglia, particularly present in the dorsal thalamus, globus pallidus, and putamen areas."
+      }
+    },
+    {
+      "modality": {
+        "value": "Postoperative thyroid and neck ultrasound",
+        "src": {
+          "page": 5,
+          "quote": "Post-operative ultrasound scans showed the results of total thyroidectomy with medialization of the great vessels."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Thyroid bed and neck lymph nodes",
+        "src": {
+          "page": 5,
+          "quote": "The study of the neck lymph nodes showed only a few lymph node stations with normal appearance."
+        }
+      },
+      "findings": {
+        "value": "Findings of total thyroidectomy with medialization of the great vessels; a non-homogeneous area of 0.5 cm in the left thyroid lodge attributed to post-surgical remodeling; a few neck lymph node stations with normal appearance.",
+        "src": {
+          "page": 5,
+          "quote": "Post-operative ultrasound scans showed the results of total thyroidectomy with medialization of the great vessels. In the thyroid lodges, there was a non-homogeneous area of 0.5 cm, attributable to the results of post-surgical remodeling. The study of the neck lymph nodes showed only a few lymph node stations with normal appearance."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "Post-operative ultrasound scans showed the results of total thyroidectomy with medialization of the great vessels."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Fine-needle aspiration biopsy cytology of the thyroid nodule",
+        "src": {
+          "page": 4,
+          "quote": "An ultrasound-guided fine needle aspiration biopsy cytology (FNAB-C) on the nodule was performed."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Smears consisting of abundant small colloid mix with red blood cells and occasional macrophages; no thyrocytes were observed; non-diagnostic/cystic result, TIR1C according to the Italian Reporting System for thyroid cytology.",
+        "src": {
+          "page": 4,
+          "quote": "The cytological evaluation showed smears consisting of abundant small colloids mixed with red blood cells and occasional macrophages. Notably, no thyrocytes were observed, shaping the features of a non-diagnostic/cystic result (TIR1C) according to the Italian Reporting System for thyroid cytology."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "The cytological evaluation showed smears consisting of abundant small colloids mixed with red blood cells and occasional macrophages."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Total thyroidectomy specimen",
+        "src": {
+          "page": 4,
+          "quote": "The histopathological examination showed diffuse parafollicular/C-cell hyperplasia ... Surprisingly, the cystic nodule examination revealed a diagnosis of cystic papillary thyroid carcinoma."
+        }
+      },
+      "method": {
+        "value": "Histological examination",
+        "src": {
+          "page": 5,
+          "quote": "Histological examination of total thyroidectomy showing diffused C-cell hyperplasia and cystic papillary thyroid tumor."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "Diffuse parafollicular/C-cell hyperplasia and cystic papillary thyroid carcinoma without lymph node invasion, staged as pT2pN0, R0, with 0/15 lymph nodes involved. No histological evidence of thyroiditis was detected in the remaining thyroid parenchyma.",
+        "src": {
+          "page": 5,
+          "quote": "The cystic nodule examination revealed a diagnosis of cystic papillary thyroid carcinoma without lymph node invasion (pT2pN0, R0; 0/15 lymph nodes). ... No histological evidence of thyroiditis was detected in the rest of the thyroid parenchyma."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "The cystic nodule examination revealed a diagnosis of cystic papillary thyroid carcinoma without lymph node invasion (pT2pN0, R0; 0/15 lymph nodes)."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Total thyroidectomy specimen",
+        "src": {
+          "page": 5,
+          "quote": "Figure 2. Histological examination of total thyroidectomy showing diffused C-cell hyperplasia and cystic papillary thyroid tumor."
+        }
+      },
+      "method": {
+        "value": "Haematoxylin and eosin staining",
+        "src": {
+          "page": 5,
+          "quote": "(A) Hematoxylin and eosin section showing C-cell hyperplasia 2×; (C) hematoxylin and eosin sections showing cystic papillary carcinoma 4×."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "C-cell hyperplasia and cystic papillary carcinoma were shown on haematoxylin and eosin sections.",
+        "src": {
+          "page": 5,
+          "quote": "(A) Hematoxylin and eosin section showing C-cell hyperplasia 2×; (C) hematoxylin and eosin sections showing cystic papillary carcinoma 4×."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 2. Histological examination of total thyroidectomy showing diffused C-cell hyperplasia and cystic papillary thyroid tumor."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Excised parathyroid gland",
+        "src": {
+          "page": 5,
+          "quote": "One left parathyroid gland was surgically removed, revealing no evidence of hyperplasia."
+        }
+      },
+      "method": {
+        "value": "Histological examination",
+        "src": {
+          "page": 5,
+          "quote": "One left parathyroid gland was surgically removed, revealing no evidence of hyperplasia."
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "No evidence of parathyroid hyperplasia.",
+        "src": {
+          "page": 5,
+          "quote": "One left parathyroid gland was surgically removed, revealing no evidence of hyperplasia."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 5,
+        "quote": "One left parathyroid gland was surgically removed, revealing no evidence of hyperplasia."
+      }
+    },
+    {
+      "marker": {
+        "value": "Calcitonin",
+        "src": {
+          "page": 5,
+          "quote": "(B) immunohistochemical staining with anti-calcitonin antibody 4×"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive staining in the C-cell hyperplasia component.",
+        "src": {
+          "page": 5,
+          "quote": "Figure 2. Histological examination of total thyroidectomy showing diffused C-cell hyperplasia and cystic papillary thyroid tumor. (B) immunohistochemical staining with anti-calcitonin antibody 4×"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "(B) immunohistochemical staining with anti-calcitonin antibody 4×"
+      }
+    },
+    {
+      "marker": {
+        "value": "HMBE-1",
+        "src": {
+          "page": 5,
+          "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive in focal cells of the cystic papillary thyroid carcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "This diagnosis was based on the observation of papillary hyperplasia and aspects of incipient neoplastic transformation due to the presence of focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+      }
+    },
+    {
+      "marker": {
+        "value": "Galectin-3",
+        "src": {
+          "page": 5,
+          "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in focal cells of the cystic papillary thyroid carcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+      }
+    },
+    {
+      "marker": {
+        "value": "CD56",
+        "src": {
+          "page": 5,
+          "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative in focal cells of the cystic papillary thyroid carcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "focal cells with an immunophenotypic profile HMBE-1+, galectin-3−, and CD56−"
+      }
+    },
+    {
+      "marker": {
+        "value": "HBME-1",
+        "src": {
+          "page": 5,
+          "quote": "(D) immunohistochemical staining with anti-HMBE1 antibody 4×"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Immunohistochemical staining shown in the cystic papillary carcinoma component.",
+        "src": {
+          "page": 5,
+          "quote": "(D) immunohistochemical staining with anti-HMBE1 antibody 4×"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "(D) immunohistochemical staining with anti-HMBE1 antibody 4×"
+      }
+    },
+    {
+      "test": {
+        "value": "GN​​AS gene sequencing",
+        "src": {
+          "page": 3,
+          "quote": "The first line NGS test presented negative results."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "Negative.",
+        "src": {
+          "page": 3,
+          "quote": "The first line NGS test presented negative results."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The first line NGS test presented negative results."
+      }
+    },
+    {
+      "test": {
+        "value": "Methylation analysis of the GNAS locus and STX16 imprinting control region",
+        "src": {
+          "page": 3,
+          "quote": "However, the methylation analysis to assess epigenetic defects revealed the presence of multiple alterations in the methylation pattern of the GNAS locus and the absence of deletions in the imprinting control region located within the STX16 gene."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "Multiple alterations in the methylation pattern of the GNAS locus; no deletions in the STX16 imprinting control region.",
+        "src": {
+          "page": 3,
+          "quote": "The methylation analysis to assess epigenetic defects revealed the presence of multiple alterations in the methylation pattern of the GNAS locus and the absence of deletions in the imprinting control region located within the STX16 gene."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "The methylation analysis to assess epigenetic defects revealed the presence of multiple alterations in the methylation pattern of the GNAS locus and the absence of deletions in the imprinting control region located within the STX16 gene."
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcium",
+        "src": {
+          "page": 3,
+          "quote": "The biochemical analyses performed at our laboratory confirmed very low serum calcium (6.5 mg/dL = 1.63 mmol/L)."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "6.5",
+      "unit": "mg/dL",
+      "interpretation": {
+        "value": "Low",
+        "src": {
+          "page": 3,
+          "quote": "confirmed very low serum calcium (6.5 mg/dL = 1.63 mmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "confirmed very low serum calcium (6.5 mg/dL = 1.63 mmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum phosphorus",
+        "src": {
+          "page": 3,
+          "quote": "and high phosphorus (5.6 mg/dL = 1.81 mmol/L) levels."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "5.6",
+      "unit": "mg/dL",
+      "interpretation": {
+        "value": "High",
+        "src": {
+          "page": 3,
+          "quote": "high phosphorus (5.6 mg/dL = 1.81 mmol/L) levels"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "high phosphorus (5.6 mg/dL = 1.81 mmol/L) levels"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum PTH",
+        "src": {
+          "page": 3,
+          "quote": "Surprisingly, serum PTH levels were high (220 pg/mL, 3.8 × ULN)."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "220",
+      "unit": "pg/mL",
+      "interpretation": {
+        "value": "High, 3.8 × ULN",
+        "src": {
+          "page": 3,
+          "quote": "serum PTH levels were high (220 pg/mL, 3.8 × ULN)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum PTH levels were high (220 pg/mL, 3.8 × ULN)"
+      }
+    },
+    {
+      "test": {
+        "value": "25-hydroxyvitamin D",
+        "src": {
+          "page": 3,
+          "quote": "The patient showed suboptimal levels of vitamin D (25OHD 26 ng/mL)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "26",
+      "unit": "ng/mL",
+      "interpretation": {
+        "value": "Suboptimal",
+        "src": {
+          "page": 3,
+          "quote": "suboptimal levels of vitamin D (25OHD 26 ng/mL)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "suboptimal levels of vitamin D (25OHD 26 ng/mL)"
+      }
+    },
+    {
+      "test": {
+        "value": "24-hour urine calcium",
+        "src": {
+          "page": 3,
+          "quote": "24 h urine analysis showed low calcium excretion (10 mg/24 h)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "10",
+      "unit": "mg/24 h",
+      "interpretation": {
+        "value": "Low calcium excretion",
+        "src": {
+          "page": 3,
+          "quote": "24 h urine analysis showed low calcium excretion (10 mg/24 h)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "24 h urine analysis showed low calcium excretion (10 mg/24 h)"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcitonin",
+        "src": {
+          "page": 3,
+          "quote": "Although thyroid function tests were normal, calcitonin levels were above the normal range (40.9 ng/mL, 5.2 times the upper limit of normal)."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "40.9",
+      "unit": "ng/mL",
+      "interpretation": {
+        "value": "Above normal range, 5.2 times the upper limit of normal",
+        "src": {
+          "page": 3,
+          "quote": "calcitonin levels were above the normal range (40.9 ng/mL, 5.2 times the upper limit of normal)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "calcitonin levels were above the normal range (40.9 ng/mL, 5.2 times the upper limit of normal)"
+      }
+    },
+    {
+      "test": {
+        "value": "Calcitonin during calcium gluconate stimulation test",
+        "src": {
+          "page": 3,
+          "quote": "Table 1. Results of the calcium gluconate stimulation test."
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "34.1 at T0; 651 at T1 (1 minute); 537 at T2 (2 minutes); 503 at T3 (3 minutes); 392 at T4 (5 minutes); 248 at T5 (10 minutes); 186 at T6 (15 minutes)",
+      "unit": "pg/mL",
+      "interpretation": {
+        "value": "Positive calcium gluconate stimulation test",
+        "src": {
+          "page": 4,
+          "quote": "The test revealed a baseline calcitonin level of 34.1 pg/mL and a post-infusion maximum calcitonin level of 651 pg/mL. ... the test was considered positive."
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Table 1. Results of the calcium gluconate stimulation test."
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcium after medical therapy",
+        "src": {
+          "page": 3,
+          "quote": "Following the adjustment of calcium (8.4 mg/dL = 2.1 mmol/L) and phosphorus (4.0 mg/dL = 1.3 mmol/L) levels"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "8.4",
+      "unit": "mg/dL",
+      "interpretation": {
+        "value": "Adjusted to target level",
+        "src": {
+          "page": 3,
+          "quote": "Following the adjustment of calcium (8.4 mg/dL = 2.1 mmol/L) and phosphorus (4.0 mg/dL = 1.3 mmol/L) levels"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Following the adjustment of calcium (8.4 mg/dL = 2.1 mmol/L) and phosphorus (4.0 mg/dL = 1.3 mmol/L) levels"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcitonin after medical therapy",
+        "src": {
+          "page": 6,
+          "quote": "Calcitonin, pg/mL ... Before Surgery (after Medical Therapy) 33.1"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "33.1",
+      "unit": "pg/mL",
+      "interpretation": {
+        "value": "Above normal range",
+        "src": {
+          "page": 6,
+          "quote": "Calcitonin, pg/mL ... Normal Laboratory Range <10 ... Before Surgery (after Medical Therapy) 33.1"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Calcitonin, pg/mL ... Before Surgery (after Medical Therapy) 33.1"
+      }
+    },
+    {
+      "test": {
+        "value": "Calcitonin 6 weeks after surgery",
+        "src": {
+          "page": 6,
+          "quote": "Calcitonin, pg/mL ... 6 Weeks after Surgery 1.6"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "1.6",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Calcitonin, pg/mL ... 6 Weeks after Surgery 1.6"
+      }
+    },
+    {
+      "test": {
+        "value": "Calcitonin 6 months after surgery",
+        "src": {
+          "page": 6,
+          "quote": "Calcitonin, pg/mL ... 6 Months after Surgery <2"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "<2",
+      "unit": "pg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Calcitonin, pg/mL ... 6 Months after Surgery <2"
+      }
+    },
+    {
+      "test": {
+        "value": "PTH after surgery",
+        "src": {
+          "page": 6,
+          "quote": "PTH, pg/mL ... 6 Days after Surgery <4 ... 6 Weeks after Surgery <4 ... 6 Months after Surgery <4"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "<4",
+      "unit": "pg/mL",
+      "interpretation": {
+        "value": "Undetectable",
+        "src": {
+          "page": 5,
+          "quote": "Following surgery, serum PTH decreased to undetectable levels at 1 week, 6 weeks, and 6 months after surgery"
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 6,
+        "quote": "PTH, pg/mL ... 6 Days after Surgery <4 ... 6 Weeks after Surgery <4 ... 6 Months after Surgery <4"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcium after surgery",
+        "src": {
+          "page": 6,
+          "quote": "Calcium, mg/dL ... 6 Days after Surgery 7.0 ... 6 Weeks after Surgery 8.2 ... 6 Months after Surgery 8.5"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "7.0 at 6 days; 8.2 at 6 weeks; 8.5 at 6 months",
+      "unit": "mg/dL",
+      "interpretation": {
+        "value": "Postoperative decrease followed by improvement",
+        "src": {
+          "page": 5,
+          "quote": "calcium levels experienced a significant drop (9.7 to 7.0 mg/dL), prompting adjustments in medical therapy until stability was achieved."
+        }
+      },
+      "phase": "post-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Calcium, mg/dL ... 6 Days after Surgery 7.0 ... 6 Weeks after Surgery 8.2 ... 6 Months after Surgery 8.5"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroglobulin 6 months after surgery",
+        "src": {
+          "page": 6,
+          "quote": "Thyroglobulin, ng/mL ... 6 Months after Surgery <0.1"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "<0.1",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Thyroglobulin, ng/mL ... 6 Months after Surgery <0.1"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Total thyroidectomy",
+        "src": {
+          "page": 4,
+          "quote": "total thyroidectomy was carried out"
+        }
+      },
+      "detail": {
+        "value": "Surgical removal of the thyroid for the large cystic nodule extending from the right lobe to the isthmic-paraisthmic location.",
+        "src": {
+          "page": 4,
+          "quote": "the presence of a large cystic nodule extending from the right lobe to the isthmic-paraisthmic location ... total thyroidectomy was carried out."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy; one left parathyroid gland was also surgically removed.",
+        "src": {
+          "page": 5,
+          "quote": "One left parathyroid gland was surgically removed"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "The large cystic nodule, positive calcium gluconate stimulation test, and concern for C-cell pathology.",
+        "src": {
+          "page": 4,
+          "quote": "Given the results of the calcium gluconate stimulation test and the presence of a large cystic nodule extending from the right lobe to the isthmic-paraisthmic location, in agreement with the patient, total thyroidectomy was carried out."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Given the results of the calcium gluconate stimulation test and the presence of a large cystic nodule extending from the right lobe to the isthmic-paraisthmic location, in agreement with the patient, total thyroidectomy was carried out."
+      }
+    },
+    {
+      "type": {
+        "value": "Levothyroxine suppressive therapy",
+        "src": {
+          "page": 5,
+          "quote": "a surveillance strategy was chosen, and standard levothyroxine suppressive therapy was started."
+        }
+      },
+      "detail": {
+        "value": "Standard levothyroxine suppressive therapy was started after a multidisciplinary meeting.",
+        "src": {
+          "page": 5,
+          "quote": "After a multidisciplinary meeting, a surveillance strategy was chosen, and standard levothyroxine suppressive therapy was started."
+        }
+      },
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Surveillance strategy after surgery for the reported cystic papillary thyroid carcinoma.",
+        "src": {
+          "page": 5,
+          "quote": "After a multidisciplinary meeting, a surveillance strategy was chosen, and standard levothyroxine suppressive therapy was started."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "After a multidisciplinary meeting, a surveillance strategy was chosen, and standard levothyroxine suppressive therapy was started."
+      }
+    },
+    {
+      "type": {
+        "value": "Calcium carbonate and calcitriol supplementation",
+        "src": {
+          "page": 5,
+          "quote": "The final regimen comprised twice the pre-surgery dose, with 1000 mg/day of calcium carbonate and 1 μg/day of calcitriol."
+        }
+      },
+      "detail": {
+        "value": "Medical therapy was adjusted after postoperative calcium decline.",
+        "src": {
+          "page": 5,
+          "quote": "calcium levels experienced a significant drop (9.7 to 7.0 mg/dL), prompting adjustments in medical therapy until stability was achieved."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Calcium carbonate 1000 mg/day and calcitriol 1 μg/day; twice the pre-surgery dose.",
+        "src": {
+          "page": 5,
+          "quote": "The final regimen comprised twice the pre-surgery dose, with 1000 mg/day of calcium carbonate and 1 μg/day of calcitriol."
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Postoperative hypocalcaemia and adjustment until biochemical stability was achieved.",
+        "src": {
+          "page": 5,
+          "quote": "calcium levels experienced a significant drop (9.7 to 7.0 mg/dL), prompting adjustments in medical therapy until stability was achieved."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "The final regimen comprised twice the pre-surgery dose, with 1000 mg/day of calcium carbonate and 1 μg/day of calcitriol."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Serum PTH at 1 week, 6 weeks, and 6 months after surgery",
+          "src": {
+            "page": 5,
+            "quote": "Following surgery, serum PTH decreased to undetectable levels at 1 week, 6 weeks, and 6 months after surgery"
+          }
+        },
+        "result": {
+          "value": "Undetectable at all reported postoperative time points.",
+          "src": {
+            "page": 5,
+            "quote": "Following surgery, serum PTH decreased to undetectable levels at 1 week, 6 weeks, and 6 months after surgery"
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "Following surgery, serum PTH decreased to undetectable levels at 1 week, 6 weeks, and 6 months after surgery"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Serum calcium after surgery",
+          "src": {
+            "page": 5,
+            "quote": "calcium levels experienced a significant drop (9.7 to 7.0 mg/dL), prompting adjustments in medical therapy until stability was achieved."
+          }
+        },
+        "result": {
+          "value": "Dropped from 9.7 to 7.0 mg/dL, then was 8.2 mg/dL at 6 weeks and 8.5 mg/dL at 6 months after surgery.",
+          "src": {
+            "page": 6,
+            "quote": "Calcium, mg/dL ... Before Surgery (after Medical Therapy) 9.7 ... 6 Days after Surgery 7.0 ... 6 Weeks after Surgery 8.2 ... 6 Months after Surgery 8.5"
+          }
+        },
+        "src": {
+          "page": 6,
+          "quote": "Calcium, mg/dL ... Before Surgery (after Medical Therapy) 9.7 ... 6 Days after Surgery 7.0 ... 6 Weeks after Surgery 8.2 ... 6 Months after Surgery 8.5"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Serum calcitonin after surgery",
+          "src": {
+            "page": 6,
+            "quote": "Calcitonin, pg/mL ... 6 Weeks after Surgery 1.6 ... 6 Months after Surgery <2"
+          }
+        },
+        "result": {
+          "value": "1.6 pg/mL at 6 weeks and <2 pg/mL at 6 months.",
+          "src": {
+            "page": 6,
+            "quote": "Calcitonin, pg/mL ... 6 Weeks after Surgery 1.6 ... 6 Months after Surgery <2"
+          }
+        },
+        "src": {
+          "page": 6,
+          "quote": "Calcitonin, pg/mL ... 6 Weeks after Surgery 1.6 ... 6 Months after Surgery <2"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Postoperative neck ultrasound",
+          "src": {
+            "page": 5,
+            "quote": "The study of the neck lymph nodes showed only a few lymph node stations with normal appearance."
+          }
+        },
+        "result": {
+          "value": "A 0.5 cm non-homogeneous area in the left thyroid lodge was attributed to post-surgical remodeling; neck lymph nodes had normal appearance.",
+          "src": {
+            "page": 5,
+            "quote": "In the thyroid lodges, there was a non-homogeneous area of 0.5 cm, attributable to the results of post-surgical remodeling. The study of the neck lymph nodes showed only a few lymph node stations with normal appearance."
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "In the thyroid lodges, there was a non-homogeneous area of 0.5 cm, attributable to the results of post-surgical remodeling."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Thyroglobulin 6 months after surgery",
+          "src": {
+            "page": 6,
+            "quote": "Thyroglobulin, ng/mL ... 6 Months after Surgery <0.1"
+          }
+        },
+        "result": {
+          "value": "<0.1 ng/mL",
+          "src": {
+            "page": 6,
+            "quote": "Thyroglobulin, ng/mL ... 6 Months after Surgery <0.1"
+          }
+        },
+        "src": {
+          "page": 6,
+          "quote": "Thyroglobulin, ng/mL ... 6 Months after Surgery <0.1"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months after surgery",
+      "src": {
+        "page": 5,
+        "quote": "Following surgery, serum PTH decreased to undetectable levels at 1 week, 6 weeks, and 6 months after surgery"
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative hypocalcaemia, with serum calcium decreasing from 9.7 to 7.0 mg/dL.",
+      "src": {
+        "page": 5,
+        "quote": "calcium levels experienced a significant drop (9.7 to 7.0 mg/dL), prompting adjustments in medical therapy until stability was achieved."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

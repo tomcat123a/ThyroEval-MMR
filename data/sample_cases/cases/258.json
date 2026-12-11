@@ -1,0 +1,285 @@
+{
+  "case_id": "258",
+  "metadata": {
+    "subtype": "DLBCL,PTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": "77 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "24 months before presentation",
+      "phase": "pre-treatment",
+      "event": "The thyroid had been progressively enlarging for 24 months.",
+      "src": {
+        "page": 1,
+        "quote": "A 77-year-old female patient had had a progressively enlarging thyroid for 24 months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed diffuse bilobate thyroid enlargement with poorly defined boundaries and heterogeneous nodularity; FNAB examined the 4.3 × 2.2 cm right-lobe nodule and did not sample the concomitant 1.3 cm nodule.",
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography (USG) revealed diffuse bilobate enlargement of the thyroid with a poorly defined boundary and heterogeneous nodularity. FNAB was used to examine a 4.3 × 2.2-cm-sized nodule in the right lobe without sampling a concomitant 1.3-cm nodule formation in the same lobe."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After FNAB",
+      "phase": "pre-treatment",
+      "event": "A differential diagnosis of lymphocytic thyroiditis was made on aspiration biopsy and was confirmed by histologic examination.",
+      "src": {
+        "page": 1,
+        "quote": "A differential diagnosis of lymphocytic thyroiditis was made using a fine-needle aspiration biopsy (FNAB) and was subsequently confirmed by histologic examination."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After cytologic diagnosis",
+      "phase": "pre-treatment",
+      "event": "The surgeon performed a bilateral total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the cytologic diagnosis, the surgeon performed a bilateral total thyroidectomy."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Post-thyroidectomy histologic examination",
+      "phase": "post-treatment",
+      "event": "Histologic examination established diffuse large B-cell subtype primary non-Hodgkin lymphoma of the thyroid and identified an incidental papillary thyroid carcinoma in the right lobe.",
+      "src": {
+        "page": 2,
+        "quote": "Thus, a final diagnosis of diffuse large B-cell subtype primary NHL of the thyroid was established. Microscopic examination of the nodule on the right side revealed a 1.3 × 1-cm-sized PTC."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative treatment",
+      "phase": "post-treatment",
+      "event": "The patient received CHOP-based chemotherapy and radioiodine.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was treated with cyclophosphamide, daunorubicin, vincristine, and prednisolone (CHOP)-based chemotherapy and radioiodine."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "2-year follow-up",
+      "phase": "post-treatment",
+      "event": "There was no evidence of recurrence or metastases at the 2-year follow-up examination.",
+      "src": {
+        "page": 2,
+        "quote": "There was no evidence of recurrence or metastases at the 2-year follow-up examination."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography (USG)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Diffuse bilobate enlargement of the thyroid with a poorly defined boundary and heterogeneous nodularity; a 4.3 × 2.2 cm right-lobe nodule and an unsampled concomitant 1.3 cm nodule in the same lobe were described.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Ultrasonography (USG) revealed diffuse bilobate enlargement of the thyroid with a poorly defined boundary and heterogeneous nodularity. FNAB was used to examine a 4.3 × 2.2-cm-sized nodule in the right lobe without sampling a concomitant 1.3-cm nodule formation in the same lobe."
+      }
+    },
+    {
+      "modality": "Staging imaging",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "not reported",
+      "findings": "No other areas of involvement were identified.",
+      "from_figure": null,
+      "src": {
+        "page": 2,
+        "quote": "Imaging studies and bone marrow examination did not reveal other areas of involvement."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration biopsy of the 4.3 × 2.2 cm right-lobe thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Prominent population of monotonous non-cohesive large cells with coarse chromatin, one or more prominent eosinophilic nucleoli, and moderately abundant cytoplasm; scattered germinal cells and transformed blast cells; no granuloma, thyroid follicular, or Hürthle cells; no oncocytic changes.",
+      "src": {
+        "page": 1,
+        "quote": "FNAB material revealed a prominent population of monotonous non-cohesive large cells with a coarse chromatin pattern, one or more prominent eosinophilic nucleoli, and moderate abundant cytoplasm [Figure 1a]. There were also a number of scattered germinal cells and transformed “blast” cells. No granuloma, thyroid follicular, or Hürthle cells were observed, and no oncocytic changes were detected."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "The right thyroid lobe measured 4.5 × 3.5 × 2.0 cm and the left lobe measured 4.5 × 3.0 × 1.5 cm. Cut sections showed a firm, pinkish-white mass. A discrete 1.3 cm-sized nodule in the right thyroid lobe had not been sampled previously.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Grossly, the right thyroid lobe measured 4.5 × 3.5 × 2.0 cm and the left lobe measured 4.5 × 3.0 × 1.5 cm. Cut sections showed a firm, pinkish-white mass. A discrete 1.3-cm-sized nodule formation in the right thyroid lobe that had not been sampled by FNAB previously was observed."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Prominent lymphocytic thyroiditis with reactive secondary follicles and proliferation of large monomorphic lymphocytes in diffuse sheets; cells had prominent single or multiple nucleoli and a high mitotic count.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Sections of the thyroid demonstrated a prominent lymphocytic thyroiditis with reactive secondary follicles, and a proliferation of large monomorphic lymphocytes in diffuse sheets. The cells had prominent single or multiple nucleoli, and there was a high mitotic count."
+      }
+    },
+    {
+      "specimen": "Right-lobe 1.3 × 1 cm nodule",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Microscopic examination of the nodule on the right side revealed a 1.3 × 1-cm-sized PTC [Figure 1b]."
+      }
+    },
+    {
+      "marker": "CD45, CD20, Bcl-6, pancytokeratin, CD3, CD5, and CD30",
+      "examination_category": "Pathology",
+      "result": "Tumor cells were positive for CD45, CD20, and Bcl-6 and negative for pancytokeratin, CD3, CD5, and CD30.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical analysis revealed that the tumor cells were positive for CD45, CD20, and Bcl-6 and negative for pancytokeratin, CD3, CD5, and CD30."
+      }
+    },
+    {
+      "marker": "CD45 and CD20",
+      "examination_category": "Pathology",
+      "result": "Atypical cells were positive for CD45 and had a B-cell lineage, as they were positive for CD20.",
+      "src": {
+        "page": 2,
+        "quote": "It was confirmed that the atypical cells had a lymphoma origin, as they were positive for CD45 and that they had a B-cell lineage, as they were positive for CD20."
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "The proliferative index was high (75%).",
+      "src": {
+        "page": 2,
+        "quote": "The proliferative index (Ki-67) was high (75%)."
+      }
+    },
+    {
+      "test": "Hematologic parameters",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Hematologic parameters and thyroid function tests were normal"
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "No abnormality reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Hematologic parameters and thyroid function tests were normal"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "not detected",
+      "unit": "not reported",
+      "interpretation": "No anti-thyroid peroxidase antibodies were detected",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "but no anti-thyroid peroxidase antibodies were detected."
+      }
+    },
+    {
+      "test": "Bone marrow examination",
+      "examination_category": "Laboratory Testing",
+      "value": "No other areas of involvement identified",
+      "unit": "not reported",
+      "interpretation": "Negative for other areas of involvement",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Imaging studies and bone marrow examination did not reveal other areas of involvement."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Bilateral total thyroidectomy",
+      "dose_or_extent": "Bilateral total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Performed based on the cytologic diagnosis.",
+      "src": {
+        "page": 2,
+        "quote": "Based on the cytologic diagnosis, the surgeon performed a bilateral total thyroidectomy."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "CHOP-based chemotherapy with cyclophosphamide, daunorubicin, vincristine, and prednisolone",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment for diffuse large B-cell lymphoma; the authors state that for patients with aggressive DLBCL, the most frequent histologic subtype of PTL, treatment is based on CHOP chemotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "For patients with aggressive DLBCL, the most frequent histologic subtype of PTL, treatment is based on CHOP chemotherapy."
+      }
+    },
+    {
+      "type": "Radioiodine",
+      "detail": "Radioiodine treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was treated with cyclophosphamide, daunorubicin, vincristine, and prednisolone (CHOP)-based chemotherapy and radioiodine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Whole-body scan",
+        "result": "No other organ involvement or lymphadenopathy was identified.",
+        "src": {
+          "page": 2,
+          "quote": "A whole body scan did not reveal any other organ involvement or lymphadenopathy."
+        }
+      },
+      {
+        "assessment": "Two-year follow-up examination",
+        "result": "No evidence of recurrence or metastases.",
+        "src": {
+          "page": 2,
+          "quote": "There was no evidence of recurrence or metastases at the 2-year follow-up examination."
+        }
+      }
+    ],
+    "follow_up_duration": "2 years",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "case_id": "343",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2014",
+    "country": "not reported",
+    "age": "76 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Early 2009",
+      "phase": "pre-treatment",
+      "event": "Chest CT performed for a dyspnea workup showed multiple noncalcified bilateral lung nodules and a 1.5 cm adrenal mass.",
+      "src": {
+        "page": 2,
+        "quote": "The thyroid cancer diagnosis was made incidentally after a chest computerized tomography (CT) scan, done in early 2009 for a workup of dyspnea, showed multiple noncalcified lung nodules bilaterally and an adrenal mass of 1.5 cm."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2009",
+      "phase": "pre-treatment",
+      "event": "CT neck showed a multinodular goiter without lymphadenopathy; PET-CT showed no nodes or nodules with increased uptake.",
+      "src": {
+        "page": 2,
+        "quote": "A workup of metastatic cancer was conducted, which included a CT of the neck that showed a multinodular goiter but no lymphadenopathy. A position emission tomography-computerized tomography (PET-CT) scan was also performed, which did not reveal any nodes or nodules with increased uptake."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "May 2009",
+      "phase": "pre-treatment",
+      "event": "Thyroid scan showed diffuse thyroid uptake of 46% at 24 hours, followed by I-131 treatment.",
+      "src": {
+        "page": 2,
+        "quote": "In May 2009, a thyroid scan was done, which showed diffuse uptake in the thyroid (46% at 24 hours), and he was treated with I-131 at that time."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "March 2010",
+      "phase": "pre-treatment",
+      "event": "Repeat CT showed an increase in the number and size of lung nodules; lung biopsy showed follicular-appearing cells with a glandular structure.",
+      "src": {
+        "page": 2,
+        "quote": "In March 2010, a repeat CT of the chest showed an increase in number and size of the lung nodules. A subsequent lung biopsy showed follicular appearing cells with glandular structure."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "June 25, 2010",
+      "phase": "pre-treatment",
+      "event": "Thyroid laboratory testing showed suppressed TSH of 0.01 mIU/L and free T4 of 1.57 ng/dL.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid labs from June 25, 2010, showed suppressed TSH 0.01 mIU/L and free T4 of 1.57 ng/dL."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "June 30, 2010",
+      "phase": "pre-treatment",
+      "event": "First visit to the authors' clinic; neck examination and ultrasound identified a left thyroid lesion and suspicious lymph nodes, leading to planned FNA and total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was seen in our clinic for the first time on June 30, 2010... The assessment and plan included fine needle aspiration (FNA) biopsy of the lymph nodes and a total thyroidectomy with possible lateral neck dissection depending on the biopsy results."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "July 30, 2010",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had a total thyroidectomy on July 30, 2010, two months after his cancer diagnosis."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "August 25, 2010",
+      "phase": "post-treatment",
+      "event": "Radioiodine ablation with 160 mCi of I-131 was administered after recombinant human TSH stimulation.",
+      "src": {
+        "page": 2,
+        "quote": "Approximately a month after the surgery, on August 25, 2010, the patient underwent radioactive iodine (RAI) ablation with 160 mCi of I-131 after rhTSH stimulation."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "September 3, 2010",
+      "phase": "post-treatment",
+      "event": "Post-RAI whole-body and SPECT scans showed focal uptake in the thyroid bed, multiple foci throughout both lungs, and small lytic lesions in the right sacrum and anterior iliac bone.",
+      "src": {
+        "page": 2,
+        "quote": "Post-RAI ablation, whole body scan, and single-photon emission computerized tomography (SPECT) scan were acquired on September 3, 2010. The scans showed focal uptake in the thyroid bed region as well as multiple foci of uptake throughout both lung fields and small lytic lesions in the right sacrum and anterior iliac bone."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "September 29, 2010",
+      "phase": "post-treatment",
+      "event": "TSH remained suppressed at 0.01 mIU/mL and free T4 was slightly elevated at 1.86 ng/dL; thyroglobulin decreased from 2,063 to 965 ng/mL four months after treatment but later increased to 2,506 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid labs on September 29, 2010, showed that TSH was still suppressed at 0.01 mIU/mL and free T4 was slightly elevated at 1.86 ng/dL. Thyroglobulin decreased from 2,063 ng/mL to 965 ng/mL four months after treatment but rapidly increased to 2,506 ng/mL seven months later."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "June 2011",
+      "phase": "post-treatment",
+      "event": "FNA of a left-sided level VI lymph node tested positive for follicular carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "An FNA of the left sided level VI lymph node in June 2011 tested positive for follicular carcinoma."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Fourteen months after initial I-131 treatment",
+      "phase": "post-treatment",
+      "event": "After levothyroxine withdrawal failed to raise TSH adequately, a diagnostic whole-body scan without rhTSH stimulation was strongly positive in the lungs and pelvis.",
+      "src": {
+        "page": 2,
+        "quote": "Diagnosis: whole body scan without rhTSH stimulation was strongly positive in lungs and pelvis fourteen months after initial I-131 treatment."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "April 17, 2012",
+      "phase": "post-treatment",
+      "event": "Another radioiodine treatment with 210 mCi was administered.",
+      "src": {
+        "page": 2,
+        "quote": "He received another treatment on April 17, 2012, with 210 mCi."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "Four months after April 17, 2012",
+      "phase": "post-treatment",
+      "event": "Whole-body scan showed increased radiotracer uptake in the anterior right sixth rib; CT of the soft tissue and neck showed a large destructive lesion involving the cervical C1 vertebra.",
+      "src": {
+        "page": 2,
+        "quote": "A whole body scan 4 months later showed increased radiotracer uptake in the anterior right 6th rib and a CT of the soft tissue and neck showed a large destructive lesion to cervical C1 vertebra."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "June 2012",
+      "phase": "post-treatment",
+      "event": "CT examination of the neck showed an increase in the soft tissue mass; CT-guided cervical C1 spine FNA was consistent with metastatic follicular thyroid cancer.",
+      "src": {
+        "page": 3,
+        "quote": "A CT exam of the neck in June 2012 showed an increase in the soft tissue mass and a CT guided cervical (C1) spine FNA was consistent with metastatic follicular thyroid cancer."
+      }
+    },
+    {
+      "order": 16,
+      "time_point": "November 2011 to March 2014",
+      "phase": "post-treatment",
+      "event": "Thyroid function and thyroglobulin values were monitored during treatment.",
+      "src": {
+        "page": 3,
+        "quote": "The thyroid labs after the second dose of I-131 were TSH 10.34 mIU/mL, FT4 0.51 ng/dL, and thyroglobulin 8318 ng/mL. Table 1 lists the TSH, FT4, and thyroglobulin levels from November 2011 to March 2014."
+      }
+    },
+    {
+      "order": 17,
+      "time_point": "Unspecified after progression",
+      "phase": "post-treatment",
+      "event": "Treatment with an investigational tyrosine kinase inhibitor was begun; a greater than 30% response in metastatic lesions and a drop in thyroglobulin were reported after 13 months.",
+      "src": {
+        "page": 3,
+        "quote": "Treatment with an investigational tyrosine kinase inhibitor was begun with greater than 30% response in metastatic lesions and a drop in thyroglobulin. His lesions remained stable 13 months after initiation of therapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest",
+      "findings": "Multiple noncalcified bilateral lung nodules and a 1.5 cm adrenal mass; on repeat CT in March 2010, the number and size of lung nodules had increased.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A chest computerized tomography (CT) scan, done in early 2009... showed multiple noncalcified lung nodules bilaterally and an adrenal mass of 1.5 cm... In March 2010, a repeat CT of the chest showed an increase in number and size of the lung nodules."
+      }
+    },
+    {
+      "modality": "CT of the neck",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Multinodular goiter without lymphadenopathy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A workup of metastatic cancer was conducted, which included a CT of the neck that showed a multinodular goiter but no lymphadenopathy."
+      }
+    },
+    {
+      "modality": "Position emission tomography-computerized tomography (PET-CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Whole body",
+      "findings": "No nodes or nodules with increased uptake.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A position emission tomography-computerized tomography (PET-CT) scan was also performed, which did not reveal any nodes or nodules with increased uptake."
+      }
+    },
+    {
+      "modality": "Thyroid scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Diffuse uptake in the thyroid, 46% at 24 hours.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In May 2009, a thyroid scan was done, which showed diffuse uptake in the thyroid (46% at 24 hours)"
+      }
+    },
+    {
+      "modality": "Post-RAI whole-body scan and SPECT",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed, lungs, right sacrum, anterior iliac bone",
+      "findings": "Focal uptake in the thyroid bed, multiple foci throughout both lung fields, and small lytic lesions in the right sacrum and anterior iliac bone.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The scans showed focal uptake in the thyroid bed region as well as multiple foci of uptake throughout both lung fields and small lytic lesions in the right sacrum and anterior iliac bone."
+      }
+    },
+    {
+      "modality": "Unstimulated I-131 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Figure legend identifies the examination as an unstimulated I-131 scan performed on March 28, 2012.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 4: Unstimulated I-131 scan on March 28, 2012."
+      }
+    },
+    {
+      "modality": "Whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Lungs and pelvis",
+      "findings": "Strongly positive in the lungs and pelvis after thyroid hormone withdrawal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The whole body scan without rhTSH stimulation was strongly positive in lungs and pelvis fourteen months after initial I-131 treatment."
+      }
+    },
+    {
+      "modality": "Whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Anterior right sixth rib",
+      "findings": "Increased radiotracer uptake in the anterior right sixth rib.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A whole body scan 4 months later showed increased radiotracer uptake in the anterior right 6th rib"
+      }
+    },
+    {
+      "modality": "CT scan",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Soft tissue and neck, cervical C1 vertebra",
+      "findings": "Large destructive lesion involving cervical C1 vertebra; Figure 5 describes a left lateral C1 mass with extraosseous tumor extension.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 5: CT scan of left cervical C1 mass. Left lateral C1 mass with extraosseous tumor extension."
+      }
+    },
+    {
+      "specimen": "Lymph node FNA from the left neck",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Negative for malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "The lymph node FNA came back negative for malignancy (Figure 1)"
+      }
+    },
+    {
+      "specimen": "Left-sided level VI lymph node FNA",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Positive for follicular carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "An FNA of the left sided level VI lymph node in June 2011 tested positive for follicular carcinoma."
+      }
+    },
+    {
+      "specimen": "Cervical C1 spine FNA",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Consistent with metastatic follicular thyroid cancer.",
+      "src": {
+        "page": 3,
+        "quote": "A CT guided cervical (C1) spine FNA was consistent with metastatic follicular thyroid cancer."
+      }
+    },
+    {
+      "specimen": "Lung biopsy",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Follicular-appearing cells with glandular structure; positive staining for thyroglobulin and thyroid transcription factor 1 (TTF-1).",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A subsequent lung biopsy showed follicular appearing cells with glandular structure. The histological diagnosis was made with positive staining of tissue for thyroglobulin and thyroid transcription factor 1 (TTF-1)."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Widely invasive follicular carcinoma, 4.5 cm in greatest diameter, with lymphovascular invasion and extracapsular extension; margins negative.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: (a) Thyroid, total thyroidectomy. Widely invasive follicular carcinoma, 4.5 cm, with lymphovascular invasion and extracapsular extension. Negative margins."
+      }
+    },
+    {
+      "specimen": "Lymph node",
+      "method": "Surgical pathology",
+      "examination_category": "Pathology",
+      "findings": "Negative for malignancy.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: ... (b) Lymph node negative for malignancy."
+      }
+    },
+    {
+      "specimen": "C1 vertebra biopsy",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Positive for metastatic follicular carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 6: (a) C1 vertebrae biopsy positive for metastatic follicular carcinoma. (b) C1 vertebra biopsy positive for metastatic follicular carcinoma."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive staining in lung biopsy tissue.",
+      "src": {
+        "page": 2,
+        "quote": "The histological diagnosis was made with positive staining of tissue for thyroglobulin"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Positive staining in lung biopsy tissue.",
+      "src": {
+        "page": 2,
+        "quote": "and thyroid transcription factor 1 (TTF-1)."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.01",
+      "unit": "mIU/L",
+      "interpretation": "Suppressed",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid labs from June 25, 2010, showed suppressed TSH 0.01 mIU/L"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.57",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and free T4 of 1.57 ng/dL."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.023",
+      "unit": "μIU/mL",
+      "interpretation": "Below reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Table 1: Thyroid function tests and thyroglobulin levels from Nov. 2010 to Mar. 2014. Nov. 3, 2010: TSH 0.023"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "2.13",
+      "unit": "ng/dL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Nov. 3, 2010: ... FT4 2.13"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "2063",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Nov. 3, 2010: ... Thyroglobulin 2063"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.077",
+      "unit": "μIU/mL",
+      "interpretation": "Below reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jan. 12, 2011: TSH 0.077"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "2099",
+      "unit": "ng/dL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jan. 12, 2011: ... FT4 2099"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "965",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jan. 12, 2011: ... Thyroglobulin 965"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.015",
+      "unit": "μIU/mL",
+      "interpretation": "Below reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jul. 13, 2011: TSH 0.015"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.94",
+      "unit": "ng/dL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jul. 13, 2011: ... FT4 1.94"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "2506",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jul. 13, 2011: ... Thyroglobulin 2506"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.23",
+      "unit": "μIU/mL",
+      "interpretation": "Within reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Nov. 2, 2011: TSH 1.23"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.72",
+      "unit": "ng/dL",
+      "interpretation": "Above reported lower limit",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Nov. 2, 2011: ... FT4 0.72"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "5019",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Nov. 2, 2011: ... Thyroglobulin 5019"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.37",
+      "unit": "μIU/mL",
+      "interpretation": "Within reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Mar. 7, 2012: TSH 0.37"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.89",
+      "unit": "ng/dL",
+      "interpretation": "Within reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Mar. 7, 2012: ... FT4 0.89"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "5178",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Mar. 7, 2012: ... Thyroglobulin 5178"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "10.34",
+      "unit": "μIU/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jun. 6, 2012: TSH 10.34"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "0.51",
+      "unit": "ng/dL",
+      "interpretation": "Below reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jun. 6, 2012: ... FT4 0.51"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "8318",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Jun. 6, 2012: ... Thyroglobulin 8318"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "0.35",
+      "unit": "μIU/mL",
+      "interpretation": "Within reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Mar. 12, 2014: TSH 0.35"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.55",
+      "unit": "ng/dL",
+      "interpretation": "Within reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Mar. 12, 2014: ... FT4 1.55"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "2632",
+      "unit": "ng/mL",
+      "interpretation": "Above reported normal range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Mar. 12, 2014: ... Thyroglobulin 2632"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "I-131 radioiodine treatment",
+      "detail": "Initial I-131 treatment after diffuse thyroid uptake on thyroid scan.",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "In May 2009, a thyroid scan was done, which showed diffuse uptake in the thyroid (46% at 24 hours), and he was treated with I-131 at that time."
+      }
+    },
+    {
+      "type": "Total thyroidectomy",
+      "detail": "Total thyroidectomy with negative margins; lymph node dissection was negative for malignancy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The patient was scheduled for total thyroidectomy after the CT-guided lung biopsy established metastatic thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Since the diagnosis of metastatic thyroid cancer had been reached from the CT guided lung biopsy, the patient was scheduled for a total thyroidectomy."
+      }
+    },
+    {
+      "type": "Radioiodine ablation",
+      "detail": "RAI ablation after recombinant human TSH stimulation.",
+      "dose_or_extent": "160 mCi I-131",
+      "sessions": "1",
+      "rationale": "Ablation after total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent radioactive iodine (RAI) ablation with 160 mCi of I-131 after rhTSH stimulation."
+      }
+    },
+    {
+      "type": "Radioiodine treatment",
+      "detail": "Additional I-131 treatment with subsequent whole-body scanning.",
+      "dose_or_extent": "209 mCi I-131",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "He was treated with an additional 209 mCi with WBS findings positive in lung and pelvis."
+      }
+    },
+    {
+      "type": "Levothyroxine",
+      "detail": "Levothyroxine was restarted after TSH reached the normal range and was later discontinued again in preparation for I-131 treatment.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Preparation for repeat radioiodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "Levothyroxine was restarted after the TSH level reached the normal range 1.23 mIU/L by November, 2011. It was discontinued again in preparation for treatment with I-131"
+      }
+    },
+    {
+      "type": "Radioiodine treatment",
+      "detail": "Another radioiodine treatment was administered.",
+      "dose_or_extent": "210 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "He received another treatment on April 17, 2012, with 210 mCi."
+      }
+    },
+    {
+      "type": "Investigational tyrosine kinase inhibitor",
+      "detail": "Treatment with an investigational tyrosine kinase inhibitor was initiated.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment was begun for progressive metastatic lesions; the authors reported a greater than 30% response.",
+      "src": {
+        "page": 3,
+        "quote": "Treatment with an investigational tyrosine kinase inhibitor was begun with greater than 30% response in metastatic lesions and a drop in thyroglobulin."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-RAI whole-body and SPECT imaging",
+        "result": "Focal uptake in the thyroid bed, multiple foci throughout both lungs, and small lytic lesions in the right sacrum and anterior iliac bone.",
+        "src": {
+          "page": 2,
+          "quote": "The scans showed focal uptake in the thyroid bed region as well as multiple foci of uptake throughout both lung fields and small lytic lesions in the right sacrum and anterior iliac bone."
+        }
+      },
+      {
+        "assessment": "Thyroglobulin after initial radioiodine treatment",
+        "result": "Decreased from 2,063 ng/mL to 965 ng/mL, then increased to 2,506 ng/mL seven months later.",
+        "src": {
+          "page": 2,
+          "quote": "Thyroglobulin decreased from 2,063 ng/mL to 965 ng/mL four months after treatment but rapidly increased to 2,506 ng/mL seven months later."
+        }
+      },
+      {
+        "assessment": "Unstimulated whole-body scan",
+        "result": "Strongly positive in the lungs and pelvis.",
+        "src": {
+          "page": 2,
+          "quote": "The whole body scan without rhTSH stimulation was strongly positive in lungs and pelvis"
+        }
+      },
+      {
+        "assessment": "Thyroglobulin after the second I-131 dose",
+        "result": "8318 ng/mL.",
+        "src": {
+          "page": 3,
+          "quote": "The thyroid labs after the second dose of I-131 were TSH 10.34 mIU/mL, FT4 0.51 ng/dL, and thyroglobulin 8318 ng/mL."
+        }
+      },
+      {
+        "assessment": "Response to investigational tyrosine kinase inhibitor",
+        "result": "Greater than 30% response in metastatic lesions and a decrease in thyroglobulin; lesions remained stable 13 months after treatment initiation.",
+        "src": {
+          "page": 3,
+          "quote": "Treatment with an investigational tyrosine kinase inhibitor was begun with greater than 30% response in metastatic lesions and a drop in thyroglobulin. His lesions remained stable 13 months after initiation of therapy."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Through March 2014; lesions remained stable 13 months after initiation of tyrosine kinase inhibitor therapy",
+      "src": {
+        "page": 3,
+        "quote": "His lesions remained stable 13 months after initiation of therapy."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "It was discontinued again in preparation for treatment with I-131; however, after three months of levothyroxine, TSH did not return to levels adequate enough for a repeat radioiodine therapy."
+      }
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "case_id": "321",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2015",
+    "country": "Japan",
+    "age": "68 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 51 years",
+      "phase": "pre-treatment",
+      "event": "Diagnosed with thyroid cancer and underwent partial excision; pathological diagnosis was follicular differentiated thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "At age 51 years, she had been diagnosed with thyroid cancer and underwent partial excision, with the pathological diagnosis being a follicular DTC."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Age 62 years",
+      "phase": "pre-treatment",
+      "event": "Diagnosed with cancer in the right kidney, which was totally excised.",
+      "src": {
+        "page": 2,
+        "quote": "At age 62 years, she was diagnosed with cancer in the right kidney, which was totally excised."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Age 63 years",
+      "phase": "pre-treatment",
+      "event": "Presented with left hip joint pain; initial examination showed no abnormal physical or blood-test findings, while radiographs and CT showed partial femoral-head collapse.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was a 68-year-old Japanese female who had presented with left hip joint pain at age 63 years... X-rays (Fig. 1a) and computed tomography (CT) (Fig. 1b) showed partial femoral head collapse."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Three years after the initial consultation",
+      "phase": "pre-treatment",
+      "event": "A bone metastasis was observed in the right rib and was excised; a whole-body scan showed accumulation of radioactivity in the left femoral head, leading to diagnosis of thyroid-cancer metastasis to the femoral head.",
+      "src": {
+        "page": 2,
+        "quote": "Three years after the initial consultation, a bone metastasis was observed in her right rib and was excised. The excised tumor was diagnosed histopathologically as a metastasis of follicular thyroid cancer. Subsequently, X-rays (Fig. 3a) and MRI (Fig. 3b) showed that the lesion and the area of collapse had expanded, and a 131I whole-body scan showed accumulation of radioactivity in the left femoral head."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After diagnosis of femoral-head metastasis",
+      "phase": "intra-operative",
+      "event": "Underwent bipolar hip arthroplasty.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent bipolar hip arthroplasty (BHA) (Fig. 4a)"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "The day after BHA",
+      "phase": "post-treatment",
+      "event": "Was able to walk with full-weight-bearing.",
+      "src": {
+        "page": 2,
+        "quote": "The day after surgery, the patient was able to walk with full-weight-bearing."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "18 months after BHA",
+      "phase": "post-treatment",
+      "event": "No additional metastatic lesions were identified and the Musculoskeletal Tumor Society score was 100%.",
+      "src": {
+        "page": 2,
+        "quote": "At present, 18 months after BHA, there has been no evidence of additional metastatic lesions and her Musculoskeletal Tumor Society (MSTS) score is 100%."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left hip and femoral head",
+      "findings": "Partial left femoral-head collapse.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 a X-ray of the hip joint showing left partial femoral head collapse."
+      }
+    },
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Loaded part of the left femoral head",
+      "findings": "Lesion in the loaded part of the left femoral head.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 b CT image showed a lesion in the loaded part of the left femoral head."
+      }
+    },
+    {
+      "modality": "Coronal T1 weighted MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left femoral head",
+      "findings": "Low intensity of the left femoral-head lesion on T1-weighted MRI.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 c Coronal T1 weighted image (T1WI) on MRI, showing low intensity of the left femoral head lesion."
+      }
+    },
+    {
+      "modality": "Coronal short tau inversion recovery (STIR) MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left femoral head",
+      "findings": "Partially high intensity of the femoral-head lesion on STIR.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 d Coronal short tau inversion recovery (STIR) on MRI, showing partially high intensity of the femoral head lesion."
+      }
+    },
+    {
+      "modality": "Bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Whole body and left femoral head",
+      "findings": "No accumulation of radioactivity except for the femoral head at the earlier assessment.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Bone scans showed no accumulation of radioactivity, except for the femoral head (Fig. 2)."
+      }
+    },
+    {
+      "modality": "Bone scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left femoral head",
+      "findings": "Accumulation of radioactivity in the left femoral head; the figure legend states that the only metastatic lesion was in the femoral head.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 Bone scan showing that the only metastatic lesion was in the femoral head"
+      }
+    },
+    {
+      "modality": "X-ray",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left hip and femoral head",
+      "findings": "Three years after the initial consultation, the collapsed area had expanded.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 a X-ray of the hip joint 3 years after initial consultation, showing that the collapsed area had expanded."
+      }
+    },
+    {
+      "modality": "Coronal T1 weighted MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left femoral head",
+      "findings": "Expanded low intensity of the left femoral-head lesion.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 b Coronal T1 weighted MR image showing expanded low intensity of the left femoral head lesion."
+      }
+    },
+    {
+      "modality": "131I whole-body scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left femoral head",
+      "findings": "Accumulation of radioactivity in the left femoral head.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 c 131I whole-body scan (WBS) showing accumulation of radioactivity in the left femoral head."
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left femoral head",
+      "findings": "The focal lesion had a band-like shape, with low intensity on T1WI and high intensity on STIR.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "MRI showed that the focal lesion of the femoral head had the shape of a band, with low intensity on T1WI and high intensity on STIR."
+      }
+    },
+    {
+      "modality": "X-ray",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Left hip joint",
+      "findings": "Left hip joint after bipolar hip arthroplasty.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 4 a X-ray, showing the left hip joint after BHA."
+      }
+    },
+    {
+      "specimen": "Excised right-rib tumor",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastasis of follicular thyroid cancer.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The excised tumor was diagnosed histopathologically as a metastasis of follicular thyroid cancer."
+      }
+    },
+    {
+      "specimen": "Excised left femoral head",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Cancer cells were limited to the subchondral bone of the femoral head.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathologic examination showed that the cancer cells were limited to the subchondral bone of the femoral head (Fig. 4b)."
+      }
+    },
+    {
+      "specimen": "Vertically divided left femoral head after surgery",
+      "method": "Macroscopic photograph",
+      "examination_category": "Pathology",
+      "findings": "Differentiated thyroid cancer was observed in the subchondral region of the femoral head; there was no cartilage discontinuity.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 4 b Photograph of the vertically divided left femoral head after surgery. DTC was observed in the subchondral region of femoral head (arrowhead). There was no cartilage discontinuity"
+      }
+    },
+    {
+      "test": "Blood tests",
+      "examination_category": "Laboratory Testing",
+      "value": "no abnormal findings",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At her first visit for hip pain, physical examination of the hip and blood tests showed no abnormal findings."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Partial excision for thyroid cancer",
+      "dose_or_extent": "Partial excision",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "At age 51 years, she had been diagnosed with thyroid cancer and underwent partial excision"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Excision of right-rib bone metastasis",
+      "dose_or_extent": "Excision",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Three years after the initial consultation, a bone metastasis was observed in her right rib and was excised."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Bipolar hip arthroplasty for the left femoral-head lesion",
+      "dose_or_extent": "Bipolar hip arthroplasty",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent bipolar hip arthroplasty (BHA) (Fig. 4a)"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Immediate postoperative ambulation",
+        "result": "The day after surgery, the patient was able to walk with full-weight-bearing.",
+        "src": {
+          "page": 2,
+          "quote": "The day after surgery, the patient was able to walk with full-weight-bearing."
+        }
+      },
+      {
+        "assessment": "Metastatic lesions at 18 months after BHA",
+        "result": "No evidence of additional metastatic lesions.",
+        "src": {
+          "page": 2,
+          "quote": "At present, 18 months after BHA, there has been no evidence of additional metastatic lesions"
+        }
+      },
+      {
+        "assessment": "Musculoskeletal Tumor Society score at 18 months after BHA",
+        "result": "100%",
+        "src": {
+          "page": 2,
+          "quote": "her Musculoskeletal Tumor Society (MSTS) score is 100%."
+        }
+      }
+    ],
+    "follow_up_duration": "18 months after BHA",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

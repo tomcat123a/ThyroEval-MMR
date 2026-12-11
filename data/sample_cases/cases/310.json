@@ -1,0 +1,199 @@
+{
+  "case_id": "310",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2016",
+    "country": "not reported",
+    "age": "54 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Developed bilateral low back pain, tingling, numbness, weakness in both lower limbs, and bowel and bladder incontinence.",
+      "src": {
+        "page": 2,
+        "quote": "A 54-year-old male presented with bilateral low back pain, tingling, numbness, and weakness in both the lower limbs, and incontinence of the bowel and bladder of 2-months duration"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "1 month before presentation",
+      "phase": "pre-treatment",
+      "event": "Developed an anterior neck mass; FNAC suggested papillary thyroid carcinoma and ultrasound showed an enlarged thyroid gland with calcification, increased vascularity, and multiple enlarged necrotic cervical nodes.",
+      "src": {
+        "page": 2,
+        "quote": "In the month prior to presentation, he developed an anterior neck mass. Fine needle aspiration cytology (FNAC) suggested a PTC and the ultrasound of the neck showed an enlarged gland (the largest cyst in the left lobe, with calcification and increased vascularity), with multiple enlarged, necrotic cervical nodes, which was suggestive of cervical metastases."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "MRI demonstrated an expanded spinal cord with an intramedullary lesion at the D11-D12 level.",
+      "src": {
+        "page": 2,
+        "quote": "At the D11-12 level, magnetic resonance imaging (MRI) showed an expanded cord with an intramedullary lesion (13 × 11 × 8 mm)"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "D11-D12 laminectomy and longitudinal durotomy were performed; the intradural conus-region tumor was removed en toto.",
+      "src": {
+        "page": 2,
+        "quote": "D11, D12 laminectomy was performed revealing a tense bluish, intradural mass within the dura in the conus region... The tumor was removed en toto."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative day 3",
+      "phase": "post-treatment",
+      "event": "Could walk with minimal support and could resume daily activities within a week; bladder incontinence persisted and required a per urethral catheter during discharge.",
+      "src": {
+        "page": 2,
+        "quote": "On postoperative day 3, the patient could walk with minimal support, and could resume his daily activities within a week. However, his bladder incontinence persisted, requiring a perurethral catheter in situ during discharge."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Enlarged thyroid gland, with the largest cyst in the left lobe, calcification, increased vascularity, and multiple enlarged necrotic cervical nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The ultrasound of the neck showed an enlarged gland (the largest cyst in the left lobe, with calcification and increased vascularity), with multiple enlarged, necrotic cervical nodes"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Thoracic spinal cord, D11-D12/conus region",
+      "findings": "Expanded cord with a 13 × 11 × 8 mm intramedullary lesion. The T1 image was hypointense and the T2 study was hyperintense with intense enhancement. The lesion showed heterogeneous enhancement following intravenous gadolinium contrast.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "At the D11-12 level, magnetic resonance imaging (MRI) showed an expanded cord with an intramedullary lesion (13 × 11 × 8 mm); the T1 image was hypointense and the T2 study showed it was hyperintense with intense enhancement [Figure 2]."
+      }
+    },
+    {
+      "specimen": "Fine needle aspirate from the thyroid/neck mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suggested papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration cytology (FNAC) suggested a PTC"
+      }
+    },
+    {
+      "specimen": "Intramedullary spinal cord tumor",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Neoplastic tissue composed of sheets of cells with ovoid nuclei and without a cytoplasmic border; some cells had a ground glass appearance and nuclear grooves. Numerous unevenly distributed psammoma bodies were present between the cells.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "H and E (hematoxylin and eosin) staining showed neoplastic tissue composed of sheets of cells with ovoid nuclei and without a cytoplasmic border; some had a ground glass appearance and nuclear grooves. In addition, there were many unevenly distributed psammoma bodies between the cells."
+      }
+    },
+    {
+      "marker": "Cytokeratin (CK)",
+      "examination_category": "Pathology",
+      "result": "Strongly positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemically, tumour cells were strongly positive for cytokeratin (CK)"
+      }
+    },
+    {
+      "marker": "CK7",
+      "examination_category": "Pathology",
+      "result": "Strongly positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemically, tumour cells were strongly positive for cytokeratin (CK), CK7"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1",
+      "examination_category": "Pathology",
+      "result": "Strongly positive",
+      "src": {
+        "page": 3,
+        "quote": "Immunohistochemically, tumour cells were strongly positive for cytokeratin (CK), CK7, thyroid transcription factor 1"
+      }
+    },
+    {
+      "marker": "Novel Aspartic Proteinase of the Pepsin Family type A (NAPSIN-A)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "negative for Novel Aspartic Proteinase of the Pepsin Family type A (NAPSIN-A)"
+      }
+    },
+    {
+      "marker": "CK20",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and CK20"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "D11-D12 laminectomy, followed by longitudinal durotomy and removal of the intradural conus-region tumor en toto.",
+      "dose_or_extent": "Tumor removed en toto",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "D11, D12 laminectomy was performed revealing a tense bluish, intradural mass within the dura in the conus region... The tumor was removed en toto."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurological mobility",
+        "result": "On postoperative day 3, the patient could walk with minimal support and could resume daily activities within a week.",
+        "src": {
+          "page": 2,
+          "quote": "On postoperative day 3, the patient could walk with minimal support, and could resume his daily activities within a week."
+        }
+      },
+      {
+        "assessment": "Bladder function",
+        "result": "Bladder incontinence persisted and required a perurethral catheter during discharge.",
+        "src": {
+          "page": 2,
+          "quote": "However, his bladder incontinence persisted, requiring a perurethral catheter in situ during discharge."
+        }
+      },
+      {
+        "assessment": "Neurological status at discharge",
+        "result": "Neurologically intact except for residual bladder incontinence.",
+        "src": {
+          "page": 1,
+          "quote": "Upon discharge, the patient was neurologically intact except for residual bladder incontinence."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "case_id": "046",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 35,
+    "sex": "female",
+    "licence": "CC BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "More than 3 years before presentation",
+      "phase": "pre-treatment",
+      "event": "Onset of a slowly growing right submandibular neck mass.",
+      "src": {
+        "page": 2,
+        "quote": "3+ years before presentation: Onset of a slowly growing right submandibular neck mass."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Presentation to ENT clinic",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration showed a well-defined lesion initially suspected to be a branchial cyst.",
+      "src": {
+        "page": 2,
+        "quote": "Presentation to ENT Clinic: The FNA showed a well-defined lesion, initially suspected to be a branchial cyst."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "January 2024",
+      "phase": "pre-treatment",
+      "event": "The cyst was aspirated and surgical excision was planned.",
+      "src": {
+        "page": 2,
+        "quote": "In January 2024: Cyst aspirated; surgical excision planned."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "February 2024",
+      "phase": "intra-operative",
+      "event": "Surgical excision of the right branchial cyst was performed.",
+      "src": {
+        "page": 2,
+        "quote": "In February 2024: Surgical excision of the right branchial cyst."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Post-surgery in February 2024",
+      "phase": "post-treatment",
+      "event": "Histopathology revealed metastatic papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Post-surgery in February 2024: Histopathology revealed metastatic papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "February 2024",
+      "phase": "pre-treatment",
+      "event": "Thyroid ultrasound showed a 3 mm hypoechoic nodule in the right thyroid lobe, classified as TI-RADS IV.",
+      "src": {
+        "page": 2,
+        "quote": "In February 2024: Thyroid ultrasound showed a 3 mm hypoechoic nodule in the right thyroid lobe (TI-RADS IV)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "February 2024",
+      "phase": "pre-treatment",
+      "event": "Thyroid function tests were normal.",
+      "src": {
+        "page": 2,
+        "quote": "In February 2024: Thyroid function tests were normal."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "March 2024",
+      "phase": "pre-treatment",
+      "event": "The patient was planned for total thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "In March 2024: The patient was planned for total thyroidectomy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Magnetic Resonance Imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right side of the neck, group IIA",
+      "findings": "An enlarged cystic lymph node was seen on the right side of the neck at group IIA.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figs. 1 and 2. respectively: An axial and a sagittal T2 weighted image (T2WI) show an enlarged cystic lymph node on the right side of the neck at group IIA."
+      }
+    },
+    {
+      "modality": "Post contrast neck CT scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Right side of the neck, group IIA",
+      "findings": "An enlarged cystic lymph node with an enhanced soft tissue component and calcific focus was seen at group IIA.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3. Axial post contrast neck CT scan shows group IIA enlarged cystic lymph node with enhanced soft tissue component and calcific focus."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "A 3 mm hypoechoic solid nodule in the right thyroid lobe was classified as TI-RADS IV, suggestive of a suspicious malignancy. No other thyroid lesions or signs of capsular breach were observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Subsequent thyroid ultrasound revealed a 3 mm hypoechoic solid nodule in the right thyroid lobe, classified as a TI-RADS IV lesion, suggestive of a suspicious malignancy. No other thyroid lesions or signs of capsular breach were observed."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the neck cystic lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Initially suggested a branchial cyst.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration (FNA) initially suggested a branchial cyst."
+      }
+    },
+    {
+      "specimen": "Excised right branchial cyst/cystic neck lesion",
+      "method": "Gross and microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Histopathology revealed metastatic papillary thyroid carcinoma. Gross examination showed a 3.4 × 2 × 2 cm lesion containing brownish fluid with areas of papillary projections. Microscopic examination confirmed metastatic carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "However, following surgical excision of the cyst, histopathology revealed metastatic papillary thyroid carcinoma. Gross examination of the cyst showed a 3.4 × 2 × 2 cm lesion containing brownish fluid with areas of papillary projections. Microscopic examination (Seen in Figs. 4–6 below) confirmed metastatic carcinoma."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgical excision",
+      "detail": "Excision of the suspected right branchial cyst, which revealed metastatic papillary thyroid carcinoma.",
+      "dose_or_extent": "Excision of a 3.4 × 2 × 2 cm cystic lesion",
+      "sessions": "1",
+      "rationale": "Diagnostic excision and management of the suspected branchial cyst.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent surgical excision of the suspected branchial cyst, which revealed metastatic papillary thyroid carcinoma."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy was planned to remove the primary thyroid lesion and prevent further metastatic spread.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "To remove the primary thyroid lesion and prevent further metastatic spread.",
+      "src": {
+        "page": 2,
+        "quote": "Based on these findings, a total thyroidectomy was planned to remove the primary thyroid lesion and prevent further metastatic spread."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Radioactive iodine ablation was planned.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To target any residual thyroid tissue and potential microscopic disease.",
+      "src": {
+        "page": 2,
+        "quote": "The patient is also planned for radioactive iodine ablation to target any residual thyroid tissue and potential microscopic disease"
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Thyroxine therapy with TSH suppression was planned.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To reduce the risk of recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "as well as TSH suppression therapy with thyroxine in order to reduce the risk of recurrence."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative management plan",
+        "result": "Monitoring for complications, including hypocalcaemia or recurrent laryngeal nerve injury, and follow-up imaging to assess for residual disease or recurrence were planned.",
+        "src": {
+          "page": 2,
+          "quote": "Post-operative management will include monitoring for complications, such as hypocalcaemia or recurrent laryngeal nerve injury, and follow-up imaging to assess for any residual disease or recurrence."
+        }
+      },
+      {
+        "assessment": "Patient treatment status and understanding",
+        "result": "The patient was informed about the prognosis and the importance of follow-up care and remained committed to her treatment plan.",
+        "src": {
+          "page": 5,
+          "quote": "She has been informed about the prognosis and the importance of follow-up care, and she remains committed to her treatment plan."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "The patient remained committed to her treatment plan."
+  }
+}

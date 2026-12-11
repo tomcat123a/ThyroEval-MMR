@@ -1,0 +1,393 @@
+{
+  "case_id": "339",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": "29 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "37 weeks of pregnancy",
+      "phase": "pre-treatment",
+      "event": "A large predominantly left-sided thyroid mass was detected during antenatal assessment.",
+      "src": {
+        "page": 2,
+        "quote": "A 29-year-old female at 37 weeks of an uneventful pregnancy attended antenatal clinic. During her assessment a large predominantly left sided thyroid mass was noted."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Term + 2 days",
+      "phase": "pre-treatment",
+      "event": "Emergency Caesarean section was performed for fetal distress without intra-operative complication; the child was healthy.",
+      "src": {
+        "page": 2,
+        "quote": "An emergency Caesarean section was performed at term + 2 days for fetal distress without intra-operative complication. The child was healthy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Six days postpartum",
+      "phase": "pre-treatment",
+      "event": "The patient developed a tender lower abdominal wound and was diagnosed with wound site infection.",
+      "src": {
+        "page": 2,
+        "quote": "Six days post partum she developed a tender erythematous lower abdominal wound, was diagnosed with a wound site infection."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During treatment for wound infection",
+      "phase": "pre-treatment",
+      "event": "Thyroid and neck ultrasound showed a 35 × 40 mm solid nodule within the left thyroid lobe, hypervascular with a surrounding fluid-density collection.",
+      "src": {
+        "page": 2,
+        "quote": "During this time she underwent an ultrasound examination of the thyroid and neck, which revealed a 35 x 40 mm solid nodule within the left thyroid lobe. The latter was noted to be hyper-vascular with a surrounding fluid density collection."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Following day",
+      "phase": "pre-treatment",
+      "event": "She returned to the emergency department with rapid-onset thyroid tenderness, oedema and erythema and became haemodynamically unstable.",
+      "src": {
+        "page": 2,
+        "quote": "She returned to the emergency department the following day with rapid onset tenderness, oedema and erythema over the thyroid. She became haemodynamically unstable"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Acute presentation",
+      "phase": "pre-treatment",
+      "event": "She was treated with intravenous piperacillin-tazobactam three times daily and gentamicin as advised by microbiology.",
+      "src": {
+        "page": 2,
+        "quote": "She was treated with parenterally with 4.5 mg piperacillin/tazobactam three times daily and gentamicin as per trust microbiology advice."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After repeat ultrasound",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration and microbiological assessment were performed; no growth was found, while cytology was suspicious of malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration was performed and microbiological assessment again revealed no growth. Cytology however, was suspicious of malignancy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After lack of response to treatment",
+      "phase": "pre-treatment",
+      "event": "A computed tomography scan of the neck was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Due to a lack of response a computed tomographic scan was performed of her neck"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Acute thyroid abscess episode",
+      "phase": "intra-operative",
+      "event": "The thyroid abscess was incised and drained, and a formal biopsy of the intra-thyroidal lesion was taken.",
+      "src": {
+        "page": 2,
+        "quote": "During her acute admission the thyroid abscess was incised and drained and a formal biopsy taken of the intra-thyroidal lesion."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After drainage",
+      "phase": "post-treatment",
+      "event": "Systemic improvement was rapid and the patient completed a further 48 hours of parenteral co-amoxiclav before discharge.",
+      "src": {
+        "page": 2,
+        "quote": "Systemic improvement was rapid and she completed a further 48 hours of parenteral co-amoxiclav prior to discharge."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Post-drainage reassessment",
+      "phase": "post-treatment",
+      "event": "Histology revealed papillary thyroid carcinoma and repeat CT for staging was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Histology revealed a papillary thyroid carcinoma (PTC) and a repeat CT for staging was performed"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "After resolution of enlarged lymph nodes",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy with bilateral level VI clearance was performed.",
+      "src": {
+        "page": 2,
+        "quote": "She subsequently underwent a total thyroidectomy and bilateral level VI clearance."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Post-operative period",
+      "phase": "post-treatment",
+      "event": "Histology showed a 40 mm infiltrative unencapsulated classical papillary thyroid carcinoma with extrathyroidal invasion; one of five lymph nodes contained metastatic PTC.",
+      "src": {
+        "page": 2,
+        "quote": "Histology revealed a 40 mm infiltrative unencapsulated classical PTC with extrathyroidal invasion. One of 5 lymph nodes contained metastatic PTC."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "Post-operative period",
+      "phase": "post-treatment",
+      "event": "Post-operative radioactive iodine ablation was administered.",
+      "src": {
+        "page": 2,
+        "quote": "Post operatively she received radioactive iodine ablation"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound examination of the thyroid and neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and neck",
+      "findings": "35 × 40 mm solid nodule within the left thyroid lobe, hypervascular with a surrounding fluid-density collection.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "revealed a 35 x 40 mm solid nodule within the left thyroid lobe. The left lobe was noted to be hyper-vascular with a surrounding fluid density collection."
+      }
+    },
+    {
+      "modality": "Computed tomography scan of the neck with contrast",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck and left thyroid lobe",
+      "findings": "Large enhancing soft tissue mass arising from the left lobe of the thyroid with an area of fluid inferolaterally displacing the surrounding structures; total lesion size including the fluid collection was 60 × 43 × 70 mm, with ipsilateral lymphadenopathy in levels II, III and IV.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1 CT with contrast axial slice through neck. CT image demonstrating a large fluid collection arising from left thyroid mass, suggestive of an abscess. Noted compression and deviation of adjacent organs."
+      }
+    },
+    {
+      "modality": "Computed tomography scan of the neck with contrast",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck and left thyroid lobe",
+      "findings": "Resolving abscess and concurrent left thyroid soft-tissue mass, confirmed as papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 CT with contrast axial slice through neck. A more superior CT neck slice demonstrating a resolving abscess and concurrent left thyroid soft tissue mass, now confirmed as a papillary thyroid carcinoma."
+      }
+    },
+    {
+      "modality": "Repeat computed tomography scan for staging",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Left-sided thyroid mass measuring 29 × 26 mm in maximal axial dimensions and 48 mm in maximal coronal dimension; the previously enlarged lymph nodes had resolved; the mass extended into the sterno-thyroid and sterno-hyoid muscles and appeared inseparable but not invading; the left common carotid artery and internal jugular vein were displaced and compressed without encasement.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The left common carotid artery and internal jugular vein were displaced and compressed, but there was no evidence of encasement. The mass extended into the sterno-thyroid and sterno-hyoid muscles and appeared inseparable but not invading. Maximal axial dimensions were 29 × 26 mm, with a maximal coronal dimension of 48 mm. The previously enlarged nodes had resolved."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious of malignancy; repeat cytology confirmed likely malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "Cytology however, was suspicious of malignancy. The cytology was repeated and confirmed the likely malignancy."
+      }
+    },
+    {
+      "specimen": "Formal biopsy of intra-thyroidal lesion",
+      "method": "Biopsy",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histology revealed a papillary thyroid carcinoma (PTC)"
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "40 mm infiltrative unencapsulated classical papillary thyroid carcinoma with extrathyroidal invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histology revealed a 40 mm infiltrative unencapsulated classical PTC with extrathyroidal invasion."
+      }
+    },
+    {
+      "specimen": "Cervical lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "One of five lymph nodes contained metastatic papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "One of 5 lymph nodes contained metastatic PTC."
+      }
+    },
+    {
+      "test": "White cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "14.9 × 10^9/l",
+      "unit": "10^9/l",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "She became haemodynamically unstable with a white cell count of 14.9×10^9/l"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": "301 mg/L",
+      "unit": "mg/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and a C-reactive protein of 301 mg/L"
+      }
+    },
+    {
+      "test": "Microbiological assessment of thyroid aspirate",
+      "examination_category": "Laboratory Testing",
+      "value": "No growth",
+      "unit": "not reported",
+      "interpretation": "No growth",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "microbiological assessment again revealed no growth."
+      }
+    },
+    {
+      "test": "Intra-operative thyroid pus sample culture",
+      "examination_category": "Laboratory Testing",
+      "value": "No growth",
+      "unit": "not reported",
+      "interpretation": "No growth, possibly because antibiotics had been administered prior to aspiration",
+      "phase": "intra-operative",
+      "src": {
+        "page": 4,
+        "quote": "Intra-operative thyroid pus samples did not grow positive cultures as prolonged course of antibiotics had been administered prior to aspiration."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Antibiotic therapy",
+      "detail": "Parenteral piperacillin-tazobactam and gentamicin",
+      "dose_or_extent": "Piperacillin/tazobactam 4.5 mg three times daily; gentamicin dose not reported",
+      "sessions": "not reported",
+      "rationale": "As per trust microbiology advice",
+      "src": {
+        "page": 2,
+        "quote": "She was treated with parenterally with 4.5 mg piperacillin/tazobactam three times daily and gentamicin as per trust microbiology advice."
+      }
+    },
+    {
+      "type": "Surgical drainage",
+      "detail": "Incision and drainage of thyroid abscess with formal biopsy of the intra-thyroidal lesion",
+      "dose_or_extent": "not reported",
+      "sessions": "1 procedure",
+      "rationale": "Acute thyroid abscess requiring drainage and tissue diagnosis",
+      "src": {
+        "page": 2,
+        "quote": "During her acute admission the thyroid abscess was incised and drained and a formal biopsy taken of the intra-thyroidal lesion."
+      }
+    },
+    {
+      "type": "Antibiotic therapy",
+      "detail": "Parenteral co-amoxiclav after abscess drainage",
+      "dose_or_extent": "not reported",
+      "sessions": "48 hours",
+      "rationale": "Completion of treatment before discharge",
+      "src": {
+        "page": 2,
+        "quote": "she completed a further 48 hours of parenteral co-amoxiclav prior to discharge."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral level VI clearance",
+      "dose_or_extent": "Total thyroidectomy and bilateral level VI clearance",
+      "sessions": "1 procedure",
+      "rationale": "Treatment of confirmed papillary thyroid carcinoma",
+      "src": {
+        "page": 2,
+        "quote": "She subsequently underwent a total thyroidectomy and bilateral level VI clearance."
+      }
+    },
+    {
+      "type": "Radioactive iodine ablation",
+      "detail": "Post-operative radioactive iodine ablation",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Post-operative adjuvant treatment",
+      "src": {
+        "page": 2,
+        "quote": "Post operatively she received radioactive iodine ablation"
+      }
+    },
+    {
+      "type": "Calcium supplementation",
+      "detail": "Supplementation for post-operative hypocalcaemia",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of post-operative hypocalcaemia",
+      "src": {
+        "page": 2,
+        "quote": "Post-operatively she developed hypocalcaemia and received supplementation"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical response after abscess drainage",
+        "result": "Systemic improvement was rapid",
+        "src": {
+          "page": 2,
+          "quote": "Systemic improvement was rapid"
+        }
+      },
+      {
+        "assessment": "Post-operative hypocalcaemia",
+        "result": "Supplementation was required and was reduced over the following 2 months",
+        "src": {
+          "page": 2,
+          "quote": "Post-operatively she developed hypocalcaemia and received supplementation, which was reduced over the following 2 months."
+        }
+      },
+      {
+        "assessment": "Long-term outcome after radioactive iodine ablation",
+        "result": "The patient made a full recovery",
+        "src": {
+          "page": 2,
+          "quote": "Post operatively she received radioactive iodine ablation and has made a full recovery."
+        }
+      }
+    ],
+    "follow_up_duration": "2 months for reduction of calcium supplementation; longer duration not reported",
+    "adverse_events": "Post-operative hypocalcaemia",
+    "adherence_tolerability": "not reported"
+  }
+}

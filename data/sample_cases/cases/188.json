@@ -1,0 +1,928 @@
+{
+  "case_id": "188",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2020",
+    "country": "mainland China",
+    "age": 22,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "Approximately 9 years before admission",
+        "src": {
+          "page": 1,
+          "quote": "uncontrollable extremity and facial numbness, spasm and twitch lasting for nine years"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Extremity and facial numbness, spasm and twitching began.",
+        "src": {
+          "page": 1,
+          "quote": "uncontrollable extremity and facial numbness, spasm and twitch lasting for nine years"
+        }
+      },
+      "src": {
+        "page": 1,
+        "quote": "uncontrollable extremity and facial numbness, spasm and twitch lasting for nine years"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Up to nine years before admission",
+        "src": {
+          "page": 4,
+          "quote": "received antiepileptic treatment for up to nine years"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "The patient was empirically diagnosed with epilepsy and treated with oral sodium valproate 1,000 mg once daily without improvement.",
+        "src": {
+          "page": 2,
+          "quote": "he was empirically diagnosed with epilepsy and treated with oral sodium valproate (1,000 mg qd) without improvement"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "he was empirically diagnosed with epilepsy and treated with oral sodium valproate (1,000 mg qd) without improvement"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "6 months before admission",
+        "src": {
+          "page": 2,
+          "quote": "he decided to stop taking the medicine 6 months prior"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "The patient stopped taking sodium valproate.",
+        "src": {
+          "page": 2,
+          "quote": "he decided to stop taking the medicine 6 months prior"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "he decided to stop taking the medicine 6 months prior"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "February 2019",
+        "src": {
+          "page": 2,
+          "quote": "In February 2019, a 22-year-old man presented to our emergency department"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "The patient presented to the emergency department with an acute episode of extremity and facial numbness, spasm and twitching lasting half an hour.",
+        "src": {
+          "page": 2,
+          "quote": "In February 2019, a 22-year-old man presented to our emergency department with uncontrollable extremity and facial numbness, spasm and twitching lasting for half an hour."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "In February 2019, a 22-year-old man presented to our emergency department with uncontrollable extremity and facial numbness, spasm and twitching lasting for half an hour."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "On admission",
+        "src": {
+          "page": 2,
+          "quote": "the laboratory examination upon admission revealed the following"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Laboratory testing showed low PTH and serum calcium with elevated inorganic phosphorus; idiopathic hypoparathyroidism was suspected.",
+        "src": {
+          "page": 2,
+          "quote": "the laboratory examination upon admission revealed the following: PTH 1.34 pmol/L... serum calcium, 1.56 mmol/L... inorganic phosphorus (IPOS) 1.84 mmol/L... After considering IHP"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the laboratory examination upon admission revealed the following: PTH 1.34 pmol/L... serum calcium 1.55 mmol/L... inorganic phosphorus (IPOS) 1.84 mmol/L... After considering IHP"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": {
+        "value": "Preoperative evaluation",
+        "src": {
+          "page": 2,
+          "quote": "cervical ultrasonography was performed and showed negative results for the parathyroid glands, but a solid hypoechoic mass measuring 13×8×9 mm"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Ultrasound detected a suspicious right thyroid nodule; fine-needle aspiration cytology suggested papillary thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "a solid hypoechoic mass measuring 13×8×9 mm with irregular margins, macrocalcifications, a taller than wide shape and suspicious extracapsular extension was accidentally found in the upper pole of the right thyroid gland... PTС was suspected according to the cytology results."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "a solid hypoechoic mass measuring 13×8×9 mm with irregular margins, macrocalcifications, a taller than wide shape and suspicious extracapsular extension was accidentally found in the upper pole of the right thyroid gland... PTС was suspected according to the cytology results."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": {
+        "value": "Preoperative period",
+        "src": {
+          "page": 2,
+          "quote": "a therapeutic measure of oral Caltrate D 600 mg bid and oral calcitriol 0.25 μg qd was administered until the preoperative time"
+        }
+      },
+      "phase": "pre-treatment",
+      "event": {
+        "value": "Oral Caltrate D 600 mg twice daily and calcitriol 0.25 μg once daily were administered to control symptomatic hypocalcemia.",
+        "src": {
+          "page": 2,
+          "quote": "a therapeutic measure of oral Caltrate D 600 mg bid and oral calcitriol 0.25 μg qd was administered until the preoperative time to control symptomatic hypocalcemia."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "a therapeutic measure of oral Caltrate D 600 mg bid and oral calcitriol 0.25 μg qd was administered until the preoperative time to control symptomatic hypocalcemia."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": {
+        "value": "During surgery",
+        "src": {
+          "page": 3,
+          "quote": "During the operation, first, right hemithyroidectomy and isthmusectomy were performed."
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Right hemithyroidectomy and isthmusectomy were performed initially; intraoperative findings led to total thyroidectomy with bilateral central lymph node dissection.",
+        "src": {
+          "page": 3,
+          "quote": "During the operation, first, right hemithyroidectomy and isthmusectomy were performed... Considering the possibility of LN metastasis in the contralateral central area, the patient could have needed RAI ablation after the operation; thus, total thyroidectomy plus bilateral CND were finally performed."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "During the operation, first, right hemithyroidectomy and isthmusectomy were performed... Considering the possibility of LN metastasis in the contralateral central area, the patient could have needed RAI ablation after the operation; thus, total thyroidectomy plus bilateral CND were finally performed."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": {
+        "value": "Postoperative pathology",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative paraffin section examination showed a hard, grayish-white nodule measuring 13 mm in diameter"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Postoperative pathology confirmed papillary thyroid carcinoma with central and pretracheal lymph node metastases.",
+        "src": {
+          "page": 3,
+          "quote": "the histological findings showed that the tumor cells were arranged in branched papillary structures... a high metastatic ratio was found in the central LNs (5/5 in the right central LNs, 6/8 in the pretracheal LNs and 2/3 in the left central LNs)"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "the histological findings showed that the tumor cells were arranged in branched papillary structures... a high metastatic ratio was found in the central LNs (5/5 in the right central LNs, 6/8 in the pretracheal LNs and 2/3 in the left central LNs)"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": {
+        "value": "Postoperative period",
+        "src": {
+          "page": 3,
+          "quote": "A protocol of oral levothyroxine 100 μg qd was applied for long-term TSH inhibition. The postoperative calcium supplementation strategy consisted of calcium gluconate 20 mg IV bid and oral calcitriol 0.25 μg bid until discharge."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Levothyroxine was started for long-term TSH inhibition, with intravenous calcium gluconate and oral calcitriol until discharge.",
+        "src": {
+          "page": 3,
+          "quote": "A protocol of oral levothyroxine 100 μg qd was applied for long-term TSH inhibition. The postoperative calcium supplementation strategy consisted of calcium gluconate 20 mg IV bid and oral calcitriol 0.25 μg bid until discharge."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "A protocol of oral levothyroxine 100 μg qd was applied for long-term TSH inhibition. The postoperative calcium supplementation strategy consisted of calcium gluconate 20 mg IV bid and oral calcitriol 0.25 μg bid until discharge."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": {
+        "value": "Three months after operation",
+        "src": {
+          "page": 4,
+          "quote": "Three months after the operation"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "TSH was greater than 100 mU/L and stimulated human thyroglobulin was 21.23 μg/L; whole-body diagnostic imaging with 5 mCi of 131I showed no abnormal uptake except in the thyroid bed, and radioactive iodine therapy was considered.",
+        "src": {
+          "page": 4,
+          "quote": "Three months after the operation, due to the high metastatic ratio of LNs, the thyroid function tests indicated stimulated TSH > 100 mU/L and stimulated human thyroglobulin (hTg) 21.23 μg/L, and 131I whole-body diagnostic imaging with a dose of 5 mCi revealed no abnormal uptake anywhere in the body, except for the thyroid bed; thus, RAI therapy was considered."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Three months after the operation, due to the high metastatic ratio of LNs, the thyroid function tests indicated stimulated TSH > 100 mU/L and stimulated human thyroglobulin (hTg) 21.23 μg/L, and 131I whole-body diagnostic imaging with a dose of 5 mCi revealed no abnormal uptake anywhere in the body, except for the thyroid bed; thus, RAI therapy was considered."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": {
+        "value": "120 days after operation",
+        "src": {
+          "page": 5,
+          "quote": "The patient received RAI therapy 120 days after the operation."
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Radioactive iodine therapy was administered at a dose of 150 mCi.",
+        "src": {
+          "page": 4,
+          "quote": "Subsequently, the patient received 150 mCi RAI therapy"
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "Subsequently, the patient received 150 mCi RAI therapy"
+      }
+    },
+    {
+      "order": 13,
+      "time_point": {
+        "value": "Long-term follow-up",
+        "src": {
+          "page": 4,
+          "quote": "During the follow-up period, the serum calcium and PTH values were continuously monitored"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Serum calcium and PTH were continuously monitored; calcium remained within the normal range with oral calcium and vitamin D supplementation.",
+        "src": {
+          "page": 4,
+          "quote": "During the follow-up period, the serum calcium and PTH values were continuously monitored... the calcium level remained normal because of the routine oral calcium and vitamin D supplementation."
+        }
+      },
+      "src": {
+        "page": 4,
+        "quote": "During the follow-up period, the serum calcium and PTH values were continuously monitored... the calcium level remained normal because of the routine oral calcium and vitamin D supplementation."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Cervical ultrasonography",
+        "src": {
+          "page": 2,
+          "quote": "cervical ultrasonography was performed"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Upper pole of the right thyroid gland and parathyroid glands",
+        "src": {
+          "page": 2,
+          "quote": "negative results for the parathyroid glands, but a solid hypoechoic mass... was accidentally found in the upper pole of the right thyroid gland"
+        }
+      },
+      "findings": {
+        "value": "Solid hypoechoic nodule measuring 13×8×9 mm with irregular margins, macrocalcifications, a taller-than-wide shape and suspected extracapsular extension; parathyroid glands were not detected.",
+        "src": {
+          "page": 2,
+          "quote": "showed negative results for the parathyroid glands, but a solid hypoechoic mass measuring 13×8×9 mm with irregular margins, macrocalcifications, a taller than wide shape and suspicious extracapsular extension was accidentally found in the upper pole of the right thyroid gland."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "showed negative results for the parathyroid glands, but a solid hypoechoic mass measuring 13×8×9 mm with irregular margins, macrocalcifications, a taller than wide shape and suspicious extracapsular extension was accidentally found in the upper pole of the right thyroid gland."
+      }
+    },
+    {
+      "modality": {
+        "value": "Ultrasound",
+        "src": {
+          "page": 3,
+          "quote": "Ultrasound showed a solid hypoechoic and irregularly shaped nodule 13 × 8 × 9 mm in size with microcalcifications, a taller-than-wide shape and suspicious extracapsular extension"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": {
+        "value": "Upper pole of the right thyroid gland",
+        "src": {
+          "page": 3,
+          "quote": "located in the upper pole of the right thyroid gland"
+        }
+      },
+      "findings": {
+        "value": "Solid hypoechoic, irregularly shaped nodule measuring 13×8×9 mm with microcalcifications, a taller-than-wide shape and suspicious extracapsular extension; Doppler blood flow signals and elastography were shown.",
+        "src": {
+          "page": 3,
+          "quote": "Ultrasound showed a solid hypoechoic and irregularly shaped nodule 13 × 8 × 9 mm in size with microcalcifications, a taller-than-wide shape and suspicious extracapsular extension located in the upper pole of the right thyroid gland. (A) Transverse view; (B) longitudinal view; (C) Doppler blood flow signals; (D) elastography."
+        }
+      },
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 1 | Ultrasound showed a solid hypoechoic and irregularly shaped nodule 13 × 8 × 9 mm in size with microcalcifications, a taller-than-wide shape and suspicious extracapsular extension located in the upper pole of the right thyroid gland."
+      }
+    },
+    {
+      "modality": {
+        "value": "131I whole-body diagnostic imaging",
+        "src": {
+          "page": 4,
+          "quote": "131I whole-body diagnostic imaging with a dose of 5 mCi"
+        }
+      },
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": {
+        "value": "Whole body and thyroid bed",
+        "src": {
+          "page": 4,
+          "quote": "revealed no abnormal uptake anywhere in the body, except for the thyroid bed"
+        }
+      },
+      "findings": {
+        "value": "No abnormal uptake anywhere in the body except for the thyroid bed.",
+        "src": {
+          "page": 4,
+          "quote": "131I whole-body diagnostic imaging with a dose of 5 mCi revealed no abnormal uptake anywhere in the body, except for the thyroid bed"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "131I whole-body diagnostic imaging with a dose of 5 mCi revealed no abnormal uptake anywhere in the body, except for the thyroid bed"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Fine-needle aspiration specimen from the right thyroid nodule",
+        "src": {
+          "page": 2,
+          "quote": "Fine-needle aspiration (FNA) was performed on this nodule"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": {
+        "value": "Cytology results led to suspicion of papillary thyroid carcinoma.",
+        "src": {
+          "page": 2,
+          "quote": "PTC was suspected according to the cytology results."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "PTC was suspected according to the cytology results."
+      }
+    },
+    {
+      "specimen": {
+        "value": "Postoperative thyroid and central lymph node specimens",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative paraffin section examination showed a hard, grayish-white nodule measuring 13 mm in diameter with an extracapsular extension in the right thyroid gland"
+        }
+      },
+      "method": {
+        "value": "Postoperative paraffin section examination",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative paraffin section examination showed"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "A 13-mm hard, grayish-white right thyroid nodule with extracapsular extension. Tumor cells were arranged in branched papillary structures, with ground-glass nuclei, pseudoinclusion bodies and nuclear grooves. Granular calcification was scattered between tumor cells. Metastases were present in 5/5 right central lymph nodes, 6/8 pretracheal lymph nodes and 2/3 left central lymph nodes, with metastatic lymph node diameters ranging from 2 to 12 mm.",
+        "src": {
+          "page": 3,
+          "quote": "The postoperative paraffin section examination showed a hard, grayish-white nodule measuring 13 mm in diameter with an extracapsular extension in the right thyroid gland, and the histological findings showed that the tumor cells were arranged in branched papillary structures, and the nucleus was ground glass-like with pseudoinclusion bodies and nuclear grooves; granular calcification was scattered between the tumor cells. Furthermore, a high metastatic ratio was found in the central LNs (5/5 in the right central LNs, 6/8 in the pretracheal LNs and 2/3 in the left central LNs), which ranged in diameter from 2–12 mm."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The postoperative paraffin section examination showed a hard, grayish-white nodule measuring 13 mm in diameter with an extracapsular extension in the right thyroid gland, and the histological findings showed that the tumor cells were arranged in branched papillary structures"
+      }
+    },
+    {
+      "test": {
+        "value": "Parathyroid hormone (PTH)",
+        "src": {
+          "page": 2,
+          "quote": "PTH 1.34 pmol/L (reference range, 1.60–6.90 pmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 1.34,
+      "unit": "pmol/L",
+      "interpretation": {
+        "value": "Low",
+        "src": {
+          "page": 2,
+          "quote": "PTH 1.34 pmol/L (reference range, 1.60–6.90 pmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PTH 1.34 pmol/L (reference range, 1.60–6.90 pmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcium",
+        "src": {
+          "page": 2,
+          "quote": "serum calcium 1.55 mmol/L (reference range, 2.10–2.70 mmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 1.55,
+      "unit": "mmol/L",
+      "interpretation": {
+        "value": "Low",
+        "src": {
+          "page": 2,
+          "quote": "serum calcium 1.55 mmol/L (reference range, 2.10–2.70 mmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum calcium 1.55 mmol/L (reference range, 2.10–2.70 mmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Inorganic phosphorus (IPOS)",
+        "src": {
+          "page": 2,
+          "quote": "inorganic phosphorus (IPOS) 1.84 mmol/L (reference range, 0.81–1.45 mmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 1.84,
+      "unit": "mmol/L",
+      "interpretation": {
+        "value": "Elevated",
+        "src": {
+          "page": 2,
+          "quote": "inorganic phosphorus (IPOS) 1.84 mmol/L (reference range, 0.81–1.45 mmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "inorganic phosphorus (IPOS) 1.84 mmol/L (reference range, 0.81–1.45 mmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Magnesium",
+        "src": {
+          "page": 2,
+          "quote": "magnesium 0.84 mmol/L (reference range, 0.67–1.04 mmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 0.84,
+      "unit": "mmol/L",
+      "interpretation": {
+        "value": "Within reference range",
+        "src": {
+          "page": 2,
+          "quote": "magnesium 0.84 mmol/L (reference range, 0.67–1.04 mmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "magnesium 0.84 mmol/L (reference range, 0.67–1.04 mmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "25-hydroxyvitamin D3",
+        "src": {
+          "page": 2,
+          "quote": "25-hydroxyvitamin D3 63.11 nmol/L (reference range, 47.70–144.00 pmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 63.11,
+      "unit": "nmol/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "25-hydroxyvitamin D3 63.11 nmol/L (reference range, 47.70–144.00 pmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Parathyroid hormone (PTH) after calcium and calcitriol supplementation",
+        "src": {
+          "page": 2,
+          "quote": "the PTH value was still at an abnormally low level (1.26 pmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 1.26,
+      "unit": "pmol/L",
+      "interpretation": {
+        "value": "Abnormally low",
+        "src": {
+          "page": 2,
+          "quote": "the PTH value was still at an abnormally low level (1.26 pmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the PTH value was still at an abnormally low level (1.26 pmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Serum calcium after calcium and calcitriol supplementation",
+        "src": {
+          "page": 2,
+          "quote": "the serum calcium value returned to within the normal range (2.24 mmol/L)"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 2.24,
+      "unit": "mmol/L",
+      "interpretation": {
+        "value": "Within normal range",
+        "src": {
+          "page": 2,
+          "quote": "the serum calcium value returned to within the normal range (2.24 mmol/L)"
+        }
+      },
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the serum calcium value returned to within the normal range (2.24 mmol/L)"
+      }
+    },
+    {
+      "test": {
+        "value": "Stimulated thyroid-stimulating hormone (TSH)",
+        "src": {
+          "page": 4,
+          "quote": "stimulated TSH > 100 mU/L"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": ">100",
+      "unit": "mU/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "the thyroid function tests indicated stimulated TSH > 100 mU/L"
+      }
+    },
+    {
+      "test": {
+        "value": "Stimulated human thyroglobulin (hTg)",
+        "src": {
+          "page": 4,
+          "quote": "stimulated human thyroglobulin (hTg) 21.23 μg/L"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": 21.23,
+      "unit": "μg/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "stimulated human thyroglobulin (hTg) 21.23 μg/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Intravenous calcium replacement",
+        "src": {
+          "page": 2,
+          "quote": "his symptoms were alleviated by urgent intravenous calcium gluconate (20 mg IV)"
+        }
+      },
+      "detail": {
+        "value": "Urgent intravenous calcium gluconate",
+        "src": {
+          "page": 2,
+          "quote": "urgent intravenous calcium gluconate (20 mg IV)"
+        }
+      },
+      "dose_or_extent": {
+        "value": "20 mg IV",
+        "src": {
+          "page": 2,
+          "quote": "urgent intravenous calcium gluconate (20 mg IV)"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "To alleviate symptoms of hypocalcemia",
+        "src": {
+          "page": 2,
+          "quote": "his symptoms were alleviated by urgent intravenous calcium gluconate (20 mg IV)"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "his symptoms were alleviated by urgent intravenous calcium gluconate (20 mg IV)"
+      }
+    },
+    {
+      "type": {
+        "value": "Oral calcium and vitamin D supplementation",
+        "src": {
+          "page": 2,
+          "quote": "oral Caltrate D 600 mg bid and oral calcitriol 0.25 μg qd was administered"
+        }
+      },
+      "detail": {
+        "value": "Caltrate D and calcitriol",
+        "src": {
+          "page": 2,
+          "quote": "oral Caltrate D 600 mg bid and oral calcitriol 0.25 μg qd"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Caltrate D 600 mg twice daily and calcitriol 0.25 μg once daily preoperatively; postoperative calcitriol 0.25 μg twice daily",
+        "src": {
+          "page": 3,
+          "quote": "oral calcitriol 0.25 μg bid until discharge"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "To control symptomatic hypocalcemia",
+        "src": {
+          "page": 2,
+          "quote": "administered until the preoperative time to control symptomatic hypocalcemia"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "a therapeutic measure of oral Caltrate D 600 mg bid and oral calcitriol 0.25 μg qd was administered until the preoperative time to control symptomatic hypocalcemia."
+      }
+    },
+    {
+      "type": {
+        "value": "Surgery",
+        "src": {
+          "page": 3,
+          "quote": "total thyroidectomy plus bilateral CND were finally performed"
+        }
+      },
+      "detail": {
+        "value": "Right hemithyroidectomy and isthmusectomy initially, followed by total thyroidectomy with bilateral central lymph node dissection",
+        "src": {
+          "page": 3,
+          "quote": "During the operation, first, right hemithyroidectomy and isthmusectomy were performed... thus, total thyroidectomy plus bilateral CND were finally performed."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Total thyroidectomy plus bilateral central lymph node dissection",
+        "src": {
+          "page": 3,
+          "quote": "total thyroidectomy plus bilateral CND were finally performed"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Considering the possibility of lymph node metastasis in the contralateral central area and the potential need for radioactive iodine ablation",
+        "src": {
+          "page": 3,
+          "quote": "Considering the possibility of LN metastasis in the contralateral central area, the patient could have needed RAI ablation after the operation; thus, total thyroidectomy plus bilateral CND were finally performed."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Considering the possibility of LN metastasis in the contralateral central area, the patient could have needed RAI ablation after the operation; thus, total thyroidectomy plus bilateral CND were finally performed."
+      }
+    },
+    {
+      "type": {
+        "value": "Thyroid hormone suppression therapy",
+        "src": {
+          "page": 3,
+          "quote": "A protocol of oral levothyroxine 100 μg qd was applied for long-term TSH inhibition."
+        }
+      },
+      "detail": {
+        "value": "Oral levothyroxine",
+        "src": {
+          "page": 3,
+          "quote": "A protocol of oral levothyroxine 100 μg qd was applied for long-term TSH inhibition."
+        }
+      },
+      "dose_or_extent": {
+        "value": "100 μg once daily",
+        "src": {
+          "page": 3,
+          "quote": "oral levothyroxine 100 μg qd"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": {
+        "value": "Long-term TSH inhibition",
+        "src": {
+          "page": 3,
+          "quote": "was applied for long-term TSH inhibition"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "A protocol of oral levothyroxine 100 μg qd was applied for long-term TSH inhibition."
+      }
+    },
+    {
+      "type": {
+        "value": "Radioactive iodine ablation therapy",
+        "src": {
+          "page": 4,
+          "quote": "the patient received 150 mCi RAI therapy"
+        }
+      },
+      "detail": {
+        "value": "Radioactive iodine therapy",
+        "src": {
+          "page": 4,
+          "quote": "RAI therapy was considered. Subsequently, the patient received 150 mCi RAI therapy"
+        }
+      },
+      "dose_or_extent": {
+        "value": "150 mCi",
+        "src": {
+          "page": 4,
+          "quote": "the patient received 150 mCi RAI therapy"
+        }
+      },
+      "sessions": {
+        "value": "One reported treatment",
+        "src": {
+          "page": 4,
+          "quote": "the patient received 150 mCi RAI therapy"
+        }
+      },
+      "rationale": {
+        "value": "High metastatic ratio of lymph nodes and pathological stage pT1bN1aM0",
+        "src": {
+          "page": 5,
+          "quote": "in our case, in total, 13 metastatic LNs were found in the central area, and the metastatic LNs were larger than 10 mm in diameter; thus, RAI therapy was considered an option."
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "in our case, in total, 13 metastatic LNs were found in the central area, and the metastatic LNs were larger than 10 mm in diameter; thus, RAI therapy was considered an option."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Postoperative calcium and PTH",
+          "src": {
+            "page": 4,
+            "quote": "During the follow-up period, the serum calcium and PTH values were continuously monitored"
+          }
+        },
+        "result": {
+          "value": "PTH remained lower than the preoperative value, while calcium remained within the normal range with routine oral calcium and vitamin D supplementation.",
+          "src": {
+            "page": 4,
+            "quote": "the postoperative PTH value was lower than the preoperative value, while the calcium level remained normal because of the routine oral calcium and vitamin D supplementation."
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "the postoperative PTH value was lower than the preoperative value, while the calcium level remained normal because of the routine oral calcium and vitamin D supplementation."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Symptoms and surgery-related complications",
+          "src": {
+            "page": 4,
+            "quote": "significant symptoms of calcium deficiency were no longer mentioned by the patient, and no other surgery-related complications were found."
+          }
+        },
+        "result": {
+          "value": "No significant symptoms of calcium deficiency were reported, and no other surgery-related complications were found.",
+          "src": {
+            "page": 4,
+            "quote": "significant symptoms of calcium deficiency were no longer mentioned by the patient, and no other surgery-related complications were found."
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "significant symptoms of calcium deficiency were no longer mentioned by the patient, and no other surgery-related complications were found."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Post-radioactive iodine thyroglobulin",
+          "src": {
+            "page": 4,
+            "quote": "the hTg value remained outside of the desired range recommended by the 2015th ATA guidelines"
+          }
+        },
+        "result": {
+          "value": "The hTg value remained outside the desired range after radioactive iodine treatment.",
+          "src": {
+            "page": 4,
+            "quote": "despite the long-term follow-up, the hTg value remained outside of the desired range recommended by the 2015th ATA guidelines"
+          }
+        },
+        "src": {
+          "page": 4,
+          "quote": "despite the long-term follow-up, the hTg value remained outside of the desired range recommended by the 2015th ATA guidelines"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Post-radioactive iodine parathyroid function",
+          "src": {
+            "page": 5,
+            "quote": "there was no significant change in the iPTH value at 3 months after RAI therapy"
+          }
+        },
+        "result": {
+          "value": "No significant change in intact PTH was observed 3 months after radioactive iodine therapy.",
+          "src": {
+            "page": 5,
+            "quote": "there was no significant change in the iPTH value at 3 months after RAI therapy"
+          }
+        },
+        "src": {
+          "page": 5,
+          "quote": "there was no significant change in the iPTH value at 3 months after RAI therapy"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Long-term follow-up; exact duration not reported",
+      "src": {
+        "page": 4,
+        "quote": "despite the long-term follow-up"
+      }
+    },
+    "adverse_events": {
+      "value": "No other surgery-related complications were found; no significant symptoms of calcium deficiency were reported.",
+      "src": {
+        "page": 4,
+        "quote": "significant symptoms of calcium deficiency were no longer mentioned by the patient, and no other surgery-related complications were found."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "The patient was discharged 4 days after radioactive iodine treatment; long-term oral calcium and vitamin D supplementation continued.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was discharged 4 days after the treatment... long-term follow-up... routine oral calcium and vitamin D supplementation."
+      }
+    }
+  }
+}

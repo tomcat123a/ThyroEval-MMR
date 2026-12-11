@@ -1,0 +1,351 @@
+{
+  "case_id": "063",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 56,
+    "sex": "female",
+    "licence": "This work is licensed under a Creative Commons Attribution 4.0 International License."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "One year before hospital admission",
+      "phase": "pre-treatment",
+      "event": "Thyroidectomy was performed for a thyroid space-occupying lesion.",
+      "src": {
+        "page": 2,
+        "quote": "Previous history, one year ago, \"thyroidectomy\" was performed due to \"thyroid Space occupying lesion\""
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology identified minimal classic-type papillary carcinoma in the left lobe, fibrous capsule invasion, metastasis in 2 of 10 central neck lymph nodes, and granulomatous inflammation in some lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathology showed: minimal papillary carcinoma in left lobe, which belongs to the Classic type and the fibrous capsule was invaded 2/10 lymph nodes in the neck central region were metastasized, and some lymph nodes presented granulomatous inflammation."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Before iodine-131 ablation",
+      "phase": "pre-treatment",
+      "event": "18F-FDG PET/CT showed multiple high-density nodules in both lungs and FDG uptake in the sternum, right scapula, right acetabulum, and bilateral pubic bone, considered metastatic foci at that time.",
+      "src": {
+        "page": 2,
+        "quote": "Before iodine 131 ablation,18F-FDG PET/CT was performed and multiple high-density nodules in both lungs showed widespread FDG-up-taken and considered as metastatic focuses. intense fludeoxyglucose (18F) (FDG) up-taken in sternum, right scapula, right acetabulum and bilateral pubic bone, considered as metastases"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "event": "Pelvic bone biopsy was performed because pulmonary nodule biopsy was considered difficult and risky; pathology showed granulomatous inflammation of the pubis.",
+      "src": {
+        "page": 3,
+        "quote": "Due to the small sizes of bilateral pulmonary nodules, the difficulty and risk of the puncture biopsy were high, Pelvic bone biopsy was performed after fully communication with the family members, and the pathological report showed granulomatous inflammation of the humiliation bone."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After radioiodine therapy",
+      "phase": "post-treatment",
+      "event": "A post-therapy iodine-131 whole-body scan showed no abnormal iodine uptake in the bilateral pulmonary nodules or bones; serum thyroid tests had been obtained before radioiodine therapy.",
+      "src": {
+        "page": 3,
+        "quote": "Serum thyroglobulin (Tg) of the patient before radioiodine therapy (RAI) was 0.04ug/L ... Furthermore, 131I Rx-WBS (Post-therapy WBS Rx-WBS) (figure 4).showed no iodine uptake in both bilateral lung nodules and bone"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After consultation with respiratory experts",
+      "phase": "pre-treatment",
+      "event": "Anticryptococcal treatment with itraconazole was suggested.",
+      "src": {
+        "page": 3,
+        "quote": "After consultation with respiratory experts, anti-cryptococcus treatment was suggested."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Three months after itraconazole treatment",
+      "phase": "post-treatment",
+      "event": "Clinical symptoms disappeared and pulmonary nodules were smaller on repeat chest CT.",
+      "src": {
+        "page": 3,
+        "quote": "3 months after treatment with itraconazole at 200mg/d, clinical symptoms of the patient disappeared, and pulmonary nodules were smaller than before in chest CT reexamination."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Chest CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Both lungs, mediastinum and upper pulmonary hilum",
+      "findings": "Scattered small nodules in both lungs; minimal inflammation in both lungs; scattered lymph nodes in the mediastinum and upper pulmonary hilum.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest CT revealed scattered small nodules in both lungs, suggestive of metastasis. There was minimal inflammation in both lungs, and scattered lymph nodes were observed in the mediastinum and upper pulmonary hilum."
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Both lungs, sternum, right scapula, right acetabulum and bilateral pubic bones",
+      "findings": "Multiple high-density nodules in both lungs with widespread FDG uptake; intense FDG uptake in the sternum, right scapula, right acetabulum and bilateral pubic bone.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Before iodine 131 ablation,18F-FDG PET/CT was performed and multiple high-density nodules in both lungs showed widespread FDG-up-taken ... intense fludeoxyglucose (18F) (FDG) up-taken in sternum, right scapula, right acetabulum and bilateral pubic bone"
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Right scapula",
+      "findings": "Significantly lower FDG uptake in the right scapula compared with before anticryptococcal therapy.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figures A and C showed intense fludeoxyglucose (18F) (FDG) up-taken in right scapula before anti-cryptococcal therapy. Figures B and D show that significantly lower FDG up-taken in the right scapular compared with previously."
+      }
+    },
+    {
+      "modality": "18F-FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Left pubis",
+      "findings": "No FDG uptake in the left pubis.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Figure A and C showed intense fludeoxyglucose (18F) (FDG) up-taken before anti-cryptococcal therapy. Figure B and D showed no up-taken in the left pubis"
+      }
+    },
+    {
+      "modality": "131I whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Bilateral pulmonary nodules and bones",
+      "findings": "No abnormal iodine uptake in bilateral pulmonary nodules or bones on the post-therapy scan.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "131I Rx-WBS (Post-therapy WBS Rx-WBS) (figure 4).showed no iodine uptake in both bilateral lung nodules and bone"
+      }
+    },
+    {
+      "modality": "131I whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid area and other parts of the body",
+      "findings": "Minimal residual thyroid imaging in the thyroid area and no abnormal iodological uptake foci in other parts of the body.",
+      "from_figure": true,
+      "src": {
+        "page": 8,
+        "quote": "The figure shows the imaging after iodine-131 treatment, with minimal residual thyroid imaging in the thyroid area, and no abnormal iodological up-taken foci in other parts of the body."
+      }
+    },
+    {
+      "modality": "Chest CT reexamination",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Both lungs",
+      "findings": "Pulmonary nodules were smaller than before.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "3 months after treatment with itraconazole at 200mg/d, clinical symptoms of the patient disappeared, and pulmonary nodules were smaller than before in chest CT reexamination."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe and central neck lymph nodes",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Minimal papillary carcinoma in the left lobe, classic type; fibrous capsule invaded; 2 of 10 central neck lymph nodes were metastatic; some lymph nodes showed granulomatous inflammation.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathology showed: minimal papillary carcinoma in left lobe, which belongs to the Classic type and the fibrous capsule was invaded 2/10 lymph nodes in the neck central region were metastasized, and some lymph nodes presented granulomatous inflammation."
+      }
+    },
+    {
+      "specimen": "Pubis",
+      "method": "Pelvic bone biopsy",
+      "examination_category": "Pathology",
+      "findings": "Granulomatous inflammation of the pubis. Immunohistochemical staining for AE1/AE3(CK) was negative. Special stains were negative for acid-fast organisms, PAS, and luan Silver.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "Biopsy of the pubis result: granulomatous inflammation of the pubis. Immunohistochemical results: AE1/AE3(CK)(-). Special staining results: acid-fast (-), PAS (-) and luan Silver (-)."
+      }
+    },
+    {
+      "marker": "AE1/AE3(CK)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 7,
+        "quote": "Imunohistochemical results: AE1/AE3(CK)(-)."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.04",
+      "unit": "ug/L",
+      "interpretation": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Serum thyroglobulin (Tg) of the patient before radioiodine therapy (RAI) was 0.04ug/L (3.5-77ug/L)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibodies (TgAb)",
+      "examination_category": "Laboratory Testing",
+      "value": "24.39",
+      "unit": "IU/mL",
+      "interpretation": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "anti-thyroglobulin autoantibodies (TgAb) was 24.39IU/ mL (0-115IU/mL)"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "3.23",
+      "unit": "pmol/L",
+      "interpretation": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "serum free triiodothyronine(FT3) was 3.23pmol/L (3.28-6.47 pmol /L)"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.89",
+      "unit": "pmol/L",
+      "interpretation": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "free thyroxine (FT4) was 1.89pmol/L (7.9-18.4)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "greater than 50",
+      "unit": "IU/mL",
+      "interpretation": "Before radioiodine therapy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "thyroid-stimulating hormone (TSH)was greater than 50IU/ mL (0.56-5.91IU /ml)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Thyroidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Performed for a thyroid space-occupying lesion.",
+      "src": {
+        "page": 2,
+        "quote": "one year ago, \"thyroidectomy\" was performed due to \"thyroid Space occupying lesion\""
+      }
+    },
+    {
+      "type": "Hormone replacement",
+      "detail": "Oral levothyroxine sodium",
+      "dose_or_extent": "not reported",
+      "sessions": "regular oral administration after surgery",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Levothyroxine sodium tablets was taken orally regularly after surgery."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Iodine-131 ablation/treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 8,
+        "quote": "The figure shows the imaging after iodine-131 treatment"
+      }
+    },
+    {
+      "type": "Antifungal therapy",
+      "detail": "Itraconazole",
+      "dose_or_extent": "200 mg/day",
+      "sessions": "3 months reported",
+      "rationale": "Suggested after consultation with respiratory experts for suspected cryptococcal infection.",
+      "src": {
+        "page": 3,
+        "quote": "After consultation with respiratory experts, anti-cryptococcus treatment was suggested. 3 months after treatment with itraconazole at 200mg/d"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical symptoms",
+        "result": "Symptoms disappeared after 3 months of itraconazole treatment.",
+        "src": {
+          "page": 3,
+          "quote": "3 months after treatment with itraconazole at 200mg/d, clinical symptoms of the patient disappeared"
+        }
+      },
+      {
+        "assessment": "Chest CT",
+        "result": "Pulmonary nodules were smaller than before on repeat chest CT.",
+        "src": {
+          "page": 3,
+          "quote": "pulmonary nodules were smaller than before in chest CT reexamination."
+        }
+      },
+      {
+        "assessment": "18F-FDG PET/CT",
+        "result": "FDG uptake in the right scapula was significantly lower after anticryptococcal therapy.",
+        "src": {
+          "page": 5,
+          "quote": "Figures B and D show that significantly lower FDG up-taken in the right scapular compared with previously."
+        }
+      },
+      {
+        "assessment": "131I whole-body imaging after treatment",
+        "result": "Minimal residual thyroid imaging in the thyroid area and no abnormal iodological uptake foci elsewhere.",
+        "src": {
+          "page": 8,
+          "quote": "The figure shows the imaging after iodine-131 treatment, with minimal residual thyroid imaging in the thyroid area, and no abnormal iodological up-taken foci in other parts of the body."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months after itraconazole treatment",
+      "src": {
+        "page": 3,
+        "quote": "3 months after treatment with itraconazole at 200mg/d"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

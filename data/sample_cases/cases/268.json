@@ -1,0 +1,323 @@
+{
+  "case_id": "268",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": "48 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Referred to hospital with an initial diagnosis of thyroid cancer and a rapidly growing neck lump.",
+      "src": {
+        "page": 1,
+        "quote": "A 48-year-old woman was referred to our hospital with an initial diagnosis “thyroid cancer.” Due to rapidly growing neck lump"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Fine-needle biopsy raised suspicion of thyroid cancer; because of fever, weight loss, night sweats, and dyspnea, synchronous lymphoproliferative disease was suspected and whole-body CT was performed.",
+      "src": {
+        "page": 1,
+        "quote": "The prehospital fine needle biopsy raised suspicion of thyroid cancer due to high thyroglobulin level. After admission, due to a history of fever up to 39°C, marked weight loss, night sweats, and dyspnea, a synchronous lymphoproliferative disease was suspected. So, we performed a whole body computed tomography (CT)"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After admission",
+      "phase": "pre-treatment",
+      "event": "Biopsy of left cervical lymph nodes at level V was performed.",
+      "src": {
+        "page": 2,
+        "quote": "We started with a biopsy of left cervical lymph nodes at level V"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After multidisciplinary discussion",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy with central compartment dissection (level VI) was performed.",
+      "src": {
+        "page": 2,
+        "quote": "After multidisciplinary discussion we performed a total thyroidectomy with dissection of the central compartment (level VI)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Subsequent scintigraphy with iodine-131 and single-photon emission computerized tomography/computed tomography revealed lateral cervical lymph-node metastases.",
+      "src": {
+        "page": 2,
+        "quote": "The subsequent scintigraphy with I131 and single-photon emission computerized scan (SPECT)/computed tomography (CT) revealed multiple lateral metastases in the cervical lymph nodes"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After incomplete response",
+      "phase": "post-treatment",
+      "event": "Four cycles of Mabthera plus Bendamustin were added because enlarged lymph nodes persisted in the supraclavicular area, mediastinum, and retroperitoneum.",
+      "src": {
+        "page": 2,
+        "quote": "Because of incomplete response with persistence of enlarged lymph nodes in supraclavicular area, mediastinum, and retroperitoneum on the fluorodeoxyglucose-positron emission tomography (FDG-PET) scan, she proceeded with 4 cycles Mabthera plus Bendamustin."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Follow-up after systemic treatment",
+      "phase": "post-treatment",
+      "event": "Follow-up PET scan revealed complete remission of NHL; bilateral enlarged cervical lymph nodes remained and had previously been iodine positive.",
+      "src": {
+        "page": 2,
+        "quote": "The follow-up PET scan revealed complete remission of NHL according to Lugano response criteria (Fig. 4) and bilaterally enlarged cervical lymph nodes, previously known to be metastatic/iodine positive on 131I-SPECT/CT"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Planned subsequent management",
+      "phase": "post-treatment",
+      "event": "The patient was scheduled for bilateral radical neck lymph-node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was scheduled for bilateral radical neck LND."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound examination",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and cervical lymph nodes",
+      "findings": "Thyroid nodule measuring 12 mm in diameter and conglomerates of multiple enlarged cervical lymph nodes bilaterally.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "she underwent ultrasound examination revealing thyroid nodule with diameter 12 mm and conglomerates of multiple enlarged cervical lymph nodes bilaterally"
+      }
+    },
+    {
+      "modality": "SPECT/CT with iodine-131",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Multiple unilateral metastases in cervical lymph nodes within levels III, IV, and V, with limited contralateral metastases in levels IV and V; no distant spread in the lung and bones.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The subsequent scintigraphy with I131 and single-photon emission computerized scan (SPECT)/computed tomography (CT) revealed multiple unilateral metastases in the cervical lymph nodes within the levels III, IV, and V, and limited contralateral metastases in levels IV and V without a distant spread in lung and bones."
+      }
+    },
+    {
+      "modality": "FDG-PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Neck, mediastinum, abdomen, and cervical lymph nodes",
+      "findings": "Nodal involvement above and below the diaphragm, with positive cervical lymph nodes restricted to the left side.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. Index FDG-PET/CT scan positive for nodal involvement above and below diaphragm, positive cervical lymph nodes restricted to left side."
+      }
+    },
+    {
+      "modality": "FDG-PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "After 8 cycles of CHOP and 131I therapy with 129 mCi, the scan was consistent with complete remission of NHL according to Lugano response criteria.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 4. Follow-up FDG-PET/CT scan after 8 cycles CHOP and 131I therapy with 129 mCi consistent with complete remission of the NHL (according to Lugano response criteria)."
+      }
+    },
+    {
+      "modality": "FDG-PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Enlarged cervical lymph nodes were PET negative after treatment and were known to be iodine positive on post-treatment SPECT/CT, consistent with differentiated thyroid cancer lymph-node metastases.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 5. Follow-up FDG-PET/CT scan—enlarged, but PET negative lymph nodes in the right cervical region (known to be iodine positive on post-treatment SPECT CT) consistent with DTC lymph node metastases."
+      }
+    },
+    {
+      "specimen": "Thyroid",
+      "method": "Microscopic examination, hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Multifocal papillary thyroid cancer; the largest nodule measured 15 mm, multiple other foci measured 2 to 3 mm, and the thyroid capsule was intact.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The microscopic examination of thyroid gland revealed multifocal papillary thyroid cancer with diameter of the largest nodule 15mm, multiple ones with size 2 to 3mm and intact thyroid capsule."
+      }
+    },
+    {
+      "specimen": "Left cervical lymph nodes at level V",
+      "method": "Biopsy and microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Concomitant metastasis from papillary thyroid cancer and non-Hodgkin lymphoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "We started with a biopsy of left cervical lymph nodes at level V which proved concomitant metastasis from PTC and NHL."
+      }
+    },
+    {
+      "specimen": "Paratracheal lymph nodes",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Enlarged by metastases from the cancer cells plus aggressive follicular B-cell non-Hodgkin lymphoma with transition to large B-cell lymphoma, grade 3b.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The paratracheal lymph nodes were enlarged by metastases from the cancer cells plus aggressive follicular B-cell non-Hodgkin lymphoma with transition to large B-cells lymphoma, grade 3b"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "300",
+      "unit": "mg/L",
+      "interpretation": "High thyroglobulin level",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum levels of thyroglobuline and β2-microglobulin were 300 and 6.4 mg/L, respectively."
+      }
+    },
+    {
+      "test": "β2-microglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "6.4",
+      "unit": "mg/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum levels of thyroglobuline and β2-microglobulin were 300 and 6.4 mg/L, respectively."
+      }
+    },
+    {
+      "test": "Bone marrow examination",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal bone marrow",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Trepanobiopsy showed normal bone marrow."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with dissection of the central compartment (level VI).",
+      "dose_or_extent": "Total thyroidectomy; central compartment dissection, level VI",
+      "sessions": "1",
+      "rationale": "After multidisciplinary discussion.",
+      "src": {
+        "page": 2,
+        "quote": "After multidisciplinary discussion we performed a total thyroidectomy with dissection of the central compartment (level VI)."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "CHOP chemotherapy.",
+      "dose_or_extent": "Overall dose not reported",
+      "sessions": "8 cycles",
+      "rationale": "Because of the advanced stage of non-Hodgkin lymphoma, chemotherapy was started before treatment of the thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Despite the classic approach “solid cancer first,” due to the advanced stage of lymphoma we first started the chemotherapy of NHL. She received 8 cycles of CHOP"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 therapy.",
+      "dose_or_extent": "129 mCi",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "She received 8 cycles of CHOP and 131I therapy with 129 mCi."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Mabthera plus Bendamustin.",
+      "dose_or_extent": "not reported",
+      "sessions": "4 cycles",
+      "rationale": "Incomplete response with persistence of enlarged lymph nodes in the supraclavicular area, mediastinum, and retroperitoneum on FDG-PET.",
+      "src": {
+        "page": 2,
+        "quote": "Because of incomplete response with persistence of enlarged lymph nodes in supraclavicular area, mediastinum, and retroperitoneum on the fluorodeoxyglucose-positron emission tomography (FDG-PET) scan, she proceeded with 4 cycles Mabthera plus Bendamustin."
+      }
+    },
+    {
+      "type": "Maintenance therapy",
+      "detail": "Mabthera maintenance therapy.",
+      "dose_or_extent": "not reported",
+      "sessions": "4 cycles per year for 2 years",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A 2-year maintenance therapy with Mabthera was set (4 cycles per year)"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Bilateral radical neck lymph-node dissection was scheduled.",
+      "dose_or_extent": "Bilateral radical neck lymph-node dissection",
+      "sessions": "not reported",
+      "rationale": "Residual bilateral enlarged cervical lymph nodes remained after treatment and were previously known to be metastatic/iodine positive.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was scheduled for bilateral radical neck LND."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Follow-up FDG-PET/CT",
+        "result": "Complete remission of non-Hodgkin lymphoma according to Lugano response criteria.",
+        "src": {
+          "page": 2,
+          "quote": "The follow-up PET scan revealed complete remission of NHL according to Lugano response criteria"
+        }
+      },
+      {
+        "assessment": "Cervical lymph-node status after treatment",
+        "result": "Residual bilateral enlarged cervical lymph nodes, previously known to be metastatic/iodine positive on iodine-131 SPECT/CT.",
+        "src": {
+          "page": 2,
+          "quote": "and bilaterally enlarged cervical lymph nodes, previously known to be metastatic/iodine positive on 131I-SPECT/CT"
+        }
+      },
+      {
+        "assessment": "Follow-up FDG-PET/CT",
+        "result": "Enlarged right cervical lymph nodes were PET negative and described as consistent with differentiated thyroid cancer lymph-node metastases because they were iodine positive on post-treatment SPECT/CT.",
+        "src": {
+          "page": 3,
+          "quote": "enlarged, but PET negative lymph nodes in the right cervical region (known to be iodine positive on post-treatment SPECT CT) consistent with DTC lymph node metastases."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

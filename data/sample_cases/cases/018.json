@@ -1,0 +1,252 @@
+{
+  "case_id": "018",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "43 years",
+    "sex": "woman",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Five years prior to the report",
+      "phase": "pre-treatment",
+      "event": "Presented to the gynecology service with lower abdominal pain and dyspareunia; pelvic ultrasound identified a 3 cm complex cystic lesion in the left ovary.",
+      "src": {
+        "page": 2,
+        "quote": "A 43-year-old woman with a history of hypothyroidism, well-controlled on levothyroxine therapy (thyroid-stimulating hormone (TSH) within normal range), presented five years prior to the gynecology service with complaints of lower abdominal pain and dyspareunia. Pelvic ultrasound revealed a 3 cm complex cystic lesion in the left ovary."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Five years before presentation to the gynecology service",
+      "phase": "pre-treatment",
+      "event": "Underwent diagnostic laparoscopy with left adnexectomy; the immediate postoperative course was uneventful and she was discharged within 24 hours.",
+      "src": {
+        "page": 2,
+        "quote": "She underwent diagnostic laparoscopy with left adnexectomy. The immediate postoperative course was uneventful, and the patient was discharged within 24 hours."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After left adnexectomy",
+      "phase": "post-treatment",
+      "event": "Histopathology diagnosed struma ovarii with a focus of classic papillary thyroid carcinoma; she was referred to clinical oncology for surveillance.",
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination of the surgical specimen revealed a mature cystic teratoma composed predominantly of thyroid tissue. Embedded within the teratoma was a focus of malignant epithelial proliferation consistent with papillary thyroid carcinoma, classic variant... The patient was subsequently referred to the clinical oncology service for surveillance."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "During follow-up after the ovarian surgery; one year later",
+      "phase": "pre-treatment",
+      "event": "Experienced an anembryonic pregnancy requiring cervical preparation; one year later, conceived again and underwent cesarean section at 38.6 weeks due to cephalopelvic disproportion, with an uneventful postpartum recovery.",
+      "src": {
+        "page": 2,
+        "quote": "During follow-up, she experienced an anembryonic pregnancy that required cervical preparation. One year later, she conceived again and underwent cesarean section at 38.6 weeks due to cephalopelvic disproportion, with an uneventful postpartum recovery."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Approximately one year after delivery",
+      "phase": "pre-treatment",
+      "event": "Routine thyroid ultrasound identified three nodules in the left lobe; the most concerning nodule was classified as TI-RADS 5 and fine-needle aspiration yielded Bethesda category VI cytology.",
+      "src": {
+        "page": 2,
+        "quote": "Approximately one year after delivery, a routine thyroid ultrasound revealed three nodules in the left lobe... The lesion was classified as TIRADS 5... Fine-needle aspiration cytology of this nodule was consistent with Bethesda category VI."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After thyroid nodule workup",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy without complications.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent total thyroidectomy without complications."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Adjuvant radioactive iodine therapy was not administered.",
+      "src": {
+        "page": 3,
+        "quote": "Based on the low-risk profile and in accordance with current guidelines, adjuvant radioactive iodine (RAI) therapy was not administered."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Three years after total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Remained under surveillance with periodic ultrasound, TSH, and serum thyroglobulin assessments, without evidence of recurrence.",
+      "src": {
+        "page": 3,
+        "quote": "The patient has been under our surveillance for the past three years, with periodic ultrasound, TSH, and serum thyroglobulin assessments, all of which have shown no evidence of recurrence to date."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Pelvic/transvaginal ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left adnexal mass/left ovary",
+      "findings": "Complex cystic lesion approximately 3 cm in diameter with heterogeneous internal echoes, thin septations, and irregular walls; the sonographic features were suggestive of a complex cyst and prompted further evaluation by laparoscopy and left adnexectomy.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Transvaginal ultrasound of the left adnexal mass... Longitudinal views showing a complex cyst in the left ovary, approximately 3 cm in diameter. The mass exhibits heterogeneous internal echoes, thin septations, and irregular walls. The sonographic features were suggestive of a complex cyst and prompted further evaluation by laparoscopy and left adnexectomy."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Three nodules in the left lobe; the most concerning lesion measured approximately 0.5 cm, was hypoechoic and heterogeneous, with irregular margins, and was classified as TI-RADS 5.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: Thyroid ultrasound showing suspicious nodule in the left lobe... Transverse views of the left thyroid lobe demonstrating a hypoechoic, solid nodule with irregular margins and taller-than-wide orientation. The lesion measures approximately 0.5 cm and was classified as TIRADS 5 due to its ultrasonographic features."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of the suspicious left thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda category VI cytology, consistent with papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Fine-needle aspiration yielded Bethesda category VI cytology, confirming papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Left ovarian/adnexal surgical specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Mature cystic teratoma composed predominantly of thyroid tissue, containing a focus of malignant epithelial proliferation consistent with papillary thyroid carcinoma, classic variant. No capsular, lymphovascular, or perineural invasion was observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination of the surgical specimen revealed a mature cystic teratoma composed predominantly of thyroid tissue. Embedded within the teratoma was a focus of malignant epithelial proliferation consistent with papillary thyroid carcinoma, classic variant. No capsular, lymphovascular, or perineural invasion was observed."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Final histopathology",
+      "examination_category": "Pathology",
+      "findings": "Unifocal papillary thyroid carcinoma measuring 4 mm, confined to the left lobe, without capsular or lymphovascular invasion; one incidental lymph node retrieved with the specimen was negative for malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Final histopathology confirmed a unifocal papillary thyroid carcinoma measuring 4 mm, confined to the left lobe, without capsular or lymphovascular invasion. One incidental lymph node retrieved with the specimen was negative for malignancy."
+      }
+    },
+    {
+      "specimen": "Thyroid gland histological section",
+      "method": "H&E staining, original magnification ×100",
+      "examination_category": "Pathology",
+      "findings": "Papillary structures with fibrovascular cores; some nuclei exhibit crowding and overlapping features suggestive of papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 3: Histological section of the thyroid gland (H&E, original magnification ×100)... The image demonstrates papillary structures with fibrovascular cores. Some nuclei exhibit features suggestive of papillary thyroid carcinoma, including nuclear crowding and overlapping (highlighted in the red circle)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal range",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "hypothyroidism, well-controlled on levothyroxine therapy (thyroid-stimulating hormone (TSH) within normal range)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Diagnostic laparoscopy with left adnexectomy for the left ovarian cystic lesion.",
+      "dose_or_extent": "Left adnexectomy",
+      "sessions": "1",
+      "rationale": "The lesion was a complex cyst and prompted further evaluation by laparoscopy and left adnexectomy.",
+      "src": {
+        "page": 2,
+        "quote": "The sonographic features were suggestive of a complex cyst and prompted further evaluation by laparoscopy and left adnexectomy."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The decision to proceed with thyroidectomy was based on the combination of cytologic suspicion, imaging findings, and oncologic history.",
+      "src": {
+        "page": 5,
+        "quote": "In this case, the decision to proceed with thyroidectomy was not based solely on tumor size, but on the combination of cytologic suspicion, imaging findings, and oncologic history."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Not administered after total thyroidectomy.",
+      "dose_or_extent": "not reported",
+      "sessions": "0",
+      "rationale": "Low-risk profile and accordance with current guidelines.",
+      "src": {
+        "page": 3,
+        "quote": "Based on the low-risk profile and in accordance with current guidelines, adjuvant radioactive iodine (RAI) therapy was not administered."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative course after left adnexectomy",
+        "result": "Uneventful; discharged within 24 hours.",
+        "src": {
+          "page": 2,
+          "quote": "The immediate postoperative course was uneventful, and the patient was discharged within 24 hours."
+        }
+      },
+      {
+        "assessment": "Postoperative course after total thyroidectomy",
+        "result": "No complications reported.",
+        "src": {
+          "page": 3,
+          "quote": "The patient underwent total thyroidectomy without complications."
+        }
+      },
+      {
+        "assessment": "Surveillance with periodic ultrasound, TSH, and serum thyroglobulin",
+        "result": "No evidence of recurrence to date.",
+        "src": {
+          "page": 3,
+          "quote": "The patient has been under our surveillance for the past three years, with periodic ultrasound, TSH, and serum thyroglobulin assessments, all of which have shown no evidence of recurrence to date."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Three years",
+      "src": {
+        "page": 3,
+        "quote": "The patient has been under our surveillance for the past three years"
+      }
+    },
+    "adverse_events": {
+      "value": "No complications after total thyroidectomy; immediate postoperative course after left adnexectomy was uneventful.",
+      "src": {
+        "page": 2,
+        "quote": "The immediate postoperative course was uneventful"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

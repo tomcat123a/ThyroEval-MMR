@@ -1,0 +1,905 @@
+{
+  "case_id": "163",
+  "metadata": {
+    "subtype": "ATC,FTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "91 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Two years before hospitalization",
+      "phase": "pre-treatment",
+      "event": "CT incidentally revealed a 55 mm tumor in the right thyroid lobe, mediastinal lymphadenopathy, and multiple pulmonary nodules; fine-needle aspiration cytology demonstrated nuclear grooves and small follicular structures but no intranuclear cytoplasmic inclusion.",
+      "src": {
+        "page": 1,
+        "quote": "Two years prior to this hospitalization, at the age of 89, computed tomography (CT) scans incidentally revealed a 55 mm tumour in the right lobe of the thyroid gland, mediastinal lymphadenopathy, and multiple pulmonary nodules. Fine-needle aspiration cytology demonstrated nuclear grooves in the tumour, which formed small follicular structures, but intranuclear cytoplasmic inclusion was not observed."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After initial thyroid tumor diagnosis",
+      "phase": "pre-treatment",
+      "event": "She was managed without aggressive treatment because she did not wish to receive aggressive medical management for histologically unidentified thyroid cancer with multiple metastases.",
+      "src": {
+        "page": 2,
+        "quote": "Due to her age, she did not wish to receive aggressive management to treat the histologically unidentified thyroid cancer with multiple metastases."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Six months after thyroid tumor diagnosis",
+      "phase": "pre-treatment",
+      "event": "She experienced a pathological left hip fracture due to bone metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Six months after the thyroid tumour was diagnosed, she experienced a pathological left hip fracture due to bone metastasis."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Two weeks before hospitalization",
+      "phase": "pre-treatment",
+      "event": "Her thyrotoxicosis became overt, with free triiodothyronine 9.2 pg/mL, free thyroxine 2.4 ng/dL, and FT3/FT4 ratio 3.8, without overt symptoms. Potassium iodide 50 mg was prescribed.",
+      "src": {
+        "page": 2,
+        "quote": "Two weeks before admission, however, she demonstrated overt thyrotoxicosis (free triiodothyronine (FT3) 9.2 pg/mL, FT4 2.4 ng/dL, FT3/FT4 ratio 3.8) without overt symptoms. She was prescribed potassium iodide (KI) (50 mg)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Two weeks before hospitalization",
+      "phase": "pre-treatment",
+      "event": "Her condition worsened, and she developed loss of appetite requiring hospitalization.",
+      "src": {
+        "page": 2,
+        "quote": "Her general status worsened to include loss of appetite. She was hospitalized to improve her general status and to treat thyrotoxicosis."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "At hospitalization",
+      "phase": "pre-treatment",
+      "event": "She presented with fever, severe tachycardia, impaired consciousness, heart failure, and extreme thyrotoxicosis. Thyroid crisis was identified clinically.",
+      "src": {
+        "page": 1,
+        "quote": "On admission, she exhibited extreme thyrotoxicosis, and the presence of fever, severe tachycardia, impaired consciousness, and heart failure revealed the presence of thyroid crisis."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "At hospitalization",
+      "phase": "post-treatment",
+      "event": "Potassium iodide was discontinued because thyrotoxicosis worsened despite treatment.",
+      "src": {
+        "page": 2,
+        "quote": "Despite treatment with KI, her thyrotoxicosis worsened. Considering possible augmentation of her thyrotoxicosis by the administered iodide, the KI was discontinued."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "During hospitalization",
+      "phase": "post-treatment",
+      "event": "Intravenous hydrocortisone and oral thiamazole were initiated; oral thiamazole was not possible because of severe illness, and the maximum dose of landiolol failed to manage tachycardia.",
+      "src": {
+        "page": 3,
+        "quote": "Treatment with intravenous hydrocortisone and oral thiamazole was initiated; however, due to her severe illness, the oral administration of thiamazole was not possible. The maximum dose of landiolol also failed to manage her tachycardia."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Fifth day of hospitalization",
+      "phase": "post-treatment",
+      "event": "She died after progressive deterioration.",
+      "src": {
+        "page": 3,
+        "quote": "Her condition deteriorated progressively, and she died on the fifth day of hospitalization."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After death",
+      "phase": "post-treatment",
+      "event": "An autopsy was performed after discussion with her family.",
+      "src": {
+        "page": 3,
+        "quote": "After a discussion with her family, an autopsy was performed."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, mediastinum, lungs, and left hip",
+      "findings": "The thyroid was markedly swollen with calcification and tracheal deviation. The hilar and mediastinal lymph nodes were swollen. Multiple nodules were identified in both lungs. A pathological left hip fracture was identified.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 2 Computed tomography scan. A: The thyroid was markedly swollen with calcification. Tracheal deviation was identified. B: The hilar and mediastinal lymph nodes were swollen. C: Multiple nodules were identified in both lungs. D: A pathological left hip fracture was identified"
+      }
+    },
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Two years before hospitalization, a large tumor was revealed in the right lobe with calcification and slight blood flow. At hospitalization, diffuse enlargement of the right lobe with increased blood flow was revealed.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 3 Thyroid ultrasonography. A Two years before hospitalization. A large tumour was revealed in the right lobe with calcification and slight blood flow. B At the time of hospitalization. Diffuse enlargement of the right lobe with increased blood flow was revealed"
+      }
+    },
+    {
+      "specimen": "Thyroid tumor fine-needle aspiration",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Nuclear grooves were demonstrated in the tumor, which formed small follicular structures; intranuclear cytoplasmic inclusion was not observed. Cytology could not specify the type of thyroid cancer.",
+      "src": {
+        "page": 1,
+        "quote": "Fine-needle aspiration cytology demonstrated nuclear grooves in the tumour, which formed small follicular structures, but intranuclear cytoplasmic inclusion was not observed."
+      }
+    },
+    {
+      "specimen": "Autopsy thyroid",
+      "method": "Histological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The thyroid weighed 110 g and measured 7.6 × 6.4 × 3.0 cm. It was slightly hard and weakly adherent to the trachea. The tumor invaded the sternothyroid muscle, lymph nodes, and veins over the thyroid capsule. The cut surface showed a white solid mass with central haemorrhagic necrosis. Nodules with thyroid follicles of various sizes invaded surrounding tissues and were mixed with atypical spindle tumor cells proliferating solidly without follicles.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The thyroid was slightly hard and was weakly adhered to the trachea. The tumour invaded the sternothyroid muscle, lymph nodes, and veins over the thyroid capsule. The cut surface showed a white solid mass with central haemorrhagic necrosis. The histological images revealed mainly formed nodules with thyroid follicles of various sizes invading the surrounding tissues, but they were mixed with atypical spindle tumour cells proliferating solidly without follicles."
+      }
+    },
+    {
+      "specimen": "Autopsy thyroid",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Nodules with thyroid follicles of various sizes invaded surrounding tissues; atypical spindle tumor cells proliferated solidly without follicles.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "A Nodules with thyroid follicles of various sizes invading the surrounding tissues were mainly observed. B Atypical spindle tumour cells proliferating solidly without follicles were also observed"
+      }
+    },
+    {
+      "specimen": "Autopsy lung and hilar and superior mediastinal lymph nodes",
+      "method": "Histological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Well-defined white lesions in both lungs were histologically metastases of follicular thyroid carcinoma. Metastases were also observed in the hilar and superior mediastinal lymph nodes. No anaplastic cancer tissue was found in the metastatic lesions, which showed findings of follicular thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "There were well-defined white lesions in both lungs, which were histologically metastases of FTC. In addition, metastases were also observed in the hilar and superior mediastinal lymph nodes. No anaplastic cancer tissue was found in the metastatic lesions, which showed findings of FTC."
+      }
+    },
+    {
+      "specimen": "Left lung",
+      "method": "Histological examination with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Follicles of various sizes were observed and were considered to be metastases of follicular thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Follicles of various sizes were observed and were considered to be metastases of FTC"
+      }
+    },
+    {
+      "specimen": "Ascending colon",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Moderately differentiated tubular adenocarcinoma invading the subserosal tissue.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The ascending colon cancer that had been found before her death was moderately differentiated tubular adenocarcinoma invading the subserosal tissue."
+      }
+    },
+    {
+      "marker": "Cytokeratin AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "After immunostaining, the spindle tumour cells were positive for cytokeratin AE1/AE3"
+      }
+    },
+    {
+      "marker": "CAM5.2",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "After immunostaining, the spindle tumour cells were positive for cytokeratin AE1/AE3, CAM5.2"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 3,
+        "quote": "and paired box gene 8 (PAX8)"
+      }
+    },
+    {
+      "marker": "Epithelial membrane antigen",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and negative for epithelial membrane antigen (EMA)"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and negative for epithelial membrane antigen (EMA), Tg, carcinoembryonic antigen (CEA), thyroid transcription factor-1 (TTF-1), and p53."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "thyroid transcription factor-1 (TTF-1)"
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and negative for epithelial membrane antigen (EMA), Tg, carcinoembryonic antigen (CEA), thyroid transcription factor-1 (TTF-1), and p53."
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "and p53. Based on these findings"
+      }
+    },
+    {
+      "marker": "Cytokeratin AE1/AE3",
+      "examination_category": "Pathology",
+      "result": "Positive in spindle tumor cells",
+      "src": {
+        "page": 5,
+        "quote": "the spindle tumour cells were positive for cytokeratin AE1/AE3 (D)"
+      }
+    },
+    {
+      "marker": "CAM5.2",
+      "examination_category": "Pathology",
+      "result": "Positive in spindle tumor cells",
+      "src": {
+        "page": 5,
+        "quote": "CAM5.2 (E)"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive in spindle tumor cells",
+      "src": {
+        "page": 5,
+        "quote": "and PAX8 (F)"
+      }
+    },
+    {
+      "test": "Venous blood gas pH",
+      "examination_category": "Laboratory Testing",
+      "value": "7.28",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Venous blood gas analyses: pH 7.28"
+      }
+    },
+    {
+      "test": "Venous blood gas pCO2",
+      "examination_category": "Laboratory Testing",
+      "value": "34",
+      "unit": "mmHg",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "pCO2, mmHg 34"
+      }
+    },
+    {
+      "test": "Venous blood gas HCO3−",
+      "examination_category": "Laboratory Testing",
+      "value": "15",
+      "unit": "mEq/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "HCO3−, mEq/L 15"
+      }
+    },
+    {
+      "test": "Lactic acid",
+      "examination_category": "Laboratory Testing",
+      "value": "22",
+      "unit": "mg/dL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "lactic acid, mg/dL 22"
+      }
+    },
+    {
+      "test": "Urinalysis pH",
+      "examination_category": "Laboratory Testing",
+      "value": "6.0",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Urinalysis pH 6.0"
+      }
+    },
+    {
+      "test": "Urinalysis blood",
+      "examination_category": "Laboratory Testing",
+      "value": "±",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "blood ±"
+      }
+    },
+    {
+      "test": "Urinalysis protein",
+      "examination_category": "Laboratory Testing",
+      "value": "2+",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "protein 2+"
+      }
+    },
+    {
+      "test": "Urinalysis ketone",
+      "examination_category": "Laboratory Testing",
+      "value": "2+",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "ketone 2+"
+      }
+    },
+    {
+      "test": "Urinary I/Cr",
+      "examination_category": "Laboratory Testing",
+      "value": "27,120",
+      "unit": "μg/gCr",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "I/Cr, μg/gCr 27,120"
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "12,730",
+      "unit": "/μL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "WBC/μL 12,730"
+      }
+    },
+    {
+      "test": "Neutrophils",
+      "examination_category": "Laboratory Testing",
+      "value": "87",
+      "unit": "%",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Neutro., % 87"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "9.9",
+      "unit": "g/dL",
+      "interpretation": "Below the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Hb, g/dL 9.9"
+      }
+    },
+    {
+      "test": "Platelet count",
+      "examination_category": "Laboratory Testing",
+      "value": "12.0 × 10^4",
+      "unit": "/μL",
+      "interpretation": "Below the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Plt/μL 12.0 × 10^4"
+      }
+    },
+    {
+      "test": "Albumin",
+      "examination_category": "Laboratory Testing",
+      "value": "3.4",
+      "unit": "g/dL",
+      "interpretation": "Below the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Alb, g/dL 3.4"
+      }
+    },
+    {
+      "test": "Total bilirubin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.7",
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "T-Bil, mg/dL 0.7"
+      }
+    },
+    {
+      "test": "AST",
+      "examination_category": "Laboratory Testing",
+      "value": "26",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "AST, IU/L 26"
+      }
+    },
+    {
+      "test": "ALT",
+      "examination_category": "Laboratory Testing",
+      "value": "28",
+      "unit": "IU/L",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "ALT, IU/L 28"
+      }
+    },
+    {
+      "test": "LDH",
+      "examination_category": "Laboratory Testing",
+      "value": "193",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "LDH, IU/L 193"
+      }
+    },
+    {
+      "test": "ALP",
+      "examination_category": "Laboratory Testing",
+      "value": "152",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "ALP, IU/L 152"
+      }
+    },
+    {
+      "test": "Creatine kinase",
+      "examination_category": "Laboratory Testing",
+      "value": "93",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CK, IU/L 93"
+      }
+    },
+    {
+      "test": "CK-MB",
+      "examination_category": "Laboratory Testing",
+      "value": "10.6",
+      "unit": "ng/mL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CK-MB, ng/mL 10.6"
+      }
+    },
+    {
+      "test": "Troponin I",
+      "examination_category": "Laboratory Testing",
+      "value": "1.09",
+      "unit": "ng/mL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TNI, ng/mL 1.09"
+      }
+    },
+    {
+      "test": "Total cholesterol",
+      "examination_category": "Laboratory Testing",
+      "value": "95",
+      "unit": "mg/dL",
+      "interpretation": "Below the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "T-chol, mg/dL 95"
+      }
+    },
+    {
+      "test": "HbA1c",
+      "examination_category": "Laboratory Testing",
+      "value": "5.3",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "HbA1c, % 5.3"
+      }
+    },
+    {
+      "test": "Blood urea nitrogen",
+      "examination_category": "Laboratory Testing",
+      "value": "28",
+      "unit": "mg/dL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "BUN, mg/dL 28"
+      }
+    },
+    {
+      "test": "Creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": "0.54",
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Cr, mg/dL 0.54"
+      }
+    },
+    {
+      "test": "Sodium",
+      "examination_category": "Laboratory Testing",
+      "value": "142",
+      "unit": "mEq/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Na, mEq/L 142"
+      }
+    },
+    {
+      "test": "Potassium",
+      "examination_category": "Laboratory Testing",
+      "value": "4.1",
+      "unit": "mEq/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "K, mEq/L 4.1"
+      }
+    },
+    {
+      "test": "Chloride",
+      "examination_category": "Laboratory Testing",
+      "value": "110",
+      "unit": "mEq/L",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Cl, mEq/L 110"
+      }
+    },
+    {
+      "test": "Corrected calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "8.9",
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "cCa, mg/dL 8.9"
+      }
+    },
+    {
+      "test": "C-reactive protein",
+      "examination_category": "Laboratory Testing",
+      "value": "2.4",
+      "unit": "mg/dL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "CRP, mg/dL 2.4"
+      }
+    },
+    {
+      "test": "Procalcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.06",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "PCT, ng/mL 0.06"
+      }
+    },
+    {
+      "test": "B-type natriuretic peptide",
+      "examination_category": "Laboratory Testing",
+      "value": "2796",
+      "unit": "pg/mL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "BNP, pg/mL 2796"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": ">25",
+      "unit": "pg/mL",
+      "interpretation": "Above the assay sensitivity limit",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "FT3, pg/mL > 25"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": ">8.0",
+      "unit": "ng/dL",
+      "interpretation": "Above the assay sensitivity limit",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "FT4, ng/dL > 8.0"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.003",
+      "unit": "μU/mL",
+      "interpretation": "Below the assay sensitivity limit",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TSH, μU/mL < 0.003"
+      }
+    },
+    {
+      "test": "TSH receptor antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.9",
+      "unit": "IU/L",
+      "interpretation": "Negative according to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TRAb, IU/L < 0.9"
+      }
+    },
+    {
+      "test": "TSH-stimulating antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "114",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TSAb, % 114"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<5.0",
+      "unit": "IU/mL",
+      "interpretation": "Negative according to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Tg-Ab, IU/mL <5.0"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<3.0",
+      "unit": "IU/mL",
+      "interpretation": "Negative according to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TPO-Ab, IU/mL <3.0"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "6510",
+      "unit": "ng/mL",
+      "interpretation": "Elevated relative to the listed reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Tg, ng/mL 6510"
+      }
+    },
+    {
+      "test": "Human chorionic gonadotropin",
+      "examination_category": "Laboratory Testing",
+      "value": "<1.0",
+      "unit": "mIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "HCG, mIU/mL <1.0"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Potassium iodide",
+      "detail": "Oral potassium iodide was prescribed before hospitalization and discontinued after admission.",
+      "dose_or_extent": "50 mg",
+      "sessions": "not reported",
+      "rationale": "It had been prescribed for thyrotoxicosis; it was discontinued because thyrotoxicosis worsened and possible augmentation by administered iodide was considered.",
+      "src": {
+        "page": 2,
+        "quote": "She was prescribed potassium iodide (KI) (50 mg)... Considering possible augmentation of her thyrotoxicosis by the administered iodide, the KI was discontinued."
+      }
+    },
+    {
+      "type": "Glucocorticoid",
+      "detail": "Intravenous hydrocortisone",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of thyroid crisis",
+      "src": {
+        "page": 3,
+        "quote": "Treatment with intravenous hydrocortisone and oral thiamazole was initiated"
+      }
+    },
+    {
+      "type": "Antithyroid drug",
+      "detail": "Thiamazole was initiated, but oral administration was not possible because of severe illness.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of thyrotoxicosis",
+      "src": {
+        "page": 3,
+        "quote": "Treatment with intravenous hydrocortisone and oral thiamazole was initiated; however, due to her severe illness, the oral administration of thiamazole was not possible."
+      }
+    },
+    {
+      "type": "Beta-blocker",
+      "detail": "Landiolol was administered up to the maximum dose.",
+      "dose_or_extent": "Maximum dose; exact dose not reported",
+      "sessions": "not reported",
+      "rationale": "Management of severe tachycardia",
+      "src": {
+        "page": 3,
+        "quote": "The maximum dose of landiolol also failed to manage her tachycardia."
+      }
+    },
+    {
+      "type": "Conservative management",
+      "detail": "Multidisciplinary conservative treatment was provided.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient was elderly, declined aggressive treatment, and had histologically unidentified thyroid cancer with multiple metastases.",
+      "src": {
+        "page": 1,
+        "quote": "Multidisciplinary conservative treatment was initiated; however, she died on the fifth day after admission."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical course during hospitalization",
+        "result": "Thyrotoxicosis worsened despite potassium iodide; the clinical condition deteriorated progressively, and she died on the fifth day of hospitalization.",
+        "src": {
+          "page": 3,
+          "quote": "Despite treatment with KI, her thyrotoxicosis worsened... Her condition deteriorated progressively, and she died on the fifth day of hospitalization."
+        }
+      },
+      {
+        "assessment": "Autopsy diagnosis",
+        "result": "Autopsy revealed primary anaplastic thyroid carcinoma arising from follicular thyroid carcinoma, with multiple metastatic foci composed of follicular thyroid carcinoma.",
+        "src": {
+          "page": 4,
+          "quote": "The autopsy revealed the presence of primary ATC arising from FTC and multiple FTC metastases."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "5 days after hospitalization",
+      "src": {
+        "page": 1,
+        "quote": "she died on the fifth day after admission"
+      }
+    },
+    "adverse_events": {
+      "value": "Fever, severe tachycardia, impaired consciousness, heart failure, and progressive clinical deterioration",
+      "src": {
+        "page": 1,
+        "quote": "the presence of fever, severe tachycardia, impaired consciousness, and heart failure revealed the presence of thyroid crisis."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Oral thiamazole could not be administered because of severe illness; the maximum dose of landiolol failed to control tachycardia.",
+      "src": {
+        "page": 3,
+        "quote": "due to her severe illness, the oral administration of thiamazole was not possible. The maximum dose of landiolol also failed to manage her tachycardia."
+      }
+    }
+  }
+}

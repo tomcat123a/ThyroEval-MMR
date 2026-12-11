@@ -1,0 +1,518 @@
+{
+  "case_id": "296",
+  "metadata": {
+    "subtype": "ATC",
+    "year": "2017",
+    "country": "not reported",
+    "age": "55 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with dysphagia; right level IV lymph node metastasis and an inferior-pole thyroid lesion extending toward the mediastinum were observed.",
+      "src": {
+        "page": 2,
+        "quote": "A 55-year-old man presented with the chief complaint of dysphagia. A suspected right level IV lymph node metastasis and a neoplastic lesion located in the inferior pole of the thyroid to the mediastinum were observed."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Fine-needle biopsy of the caudal thyroid tumor and right level IV lymph node was performed, with cell blocks prepared for immunostaining.",
+      "src": {
+        "page": 2,
+        "quote": "We performed fine needle biopsy on the caudal thyroid tumor and right level IV lymph node, created cell blocks at the time of cytodiagnosis, and performed thyroglobulin, thyroid transcription factor-1 (TTF-1) and Hector Battifora mesothelial epitope-1 (HBME-1) immunostaining."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "A generalized examination with contrast-enhanced CT, FDG-PET, and endoscopy did not identify a clear primary lesion in the head and neck region; mediastinal tumor, right level IV cervical lymph node metastasis, pulmonary metastases, and bone metastases were observed.",
+      "src": {
+        "page": 2,
+        "quote": "A generalized examination consisting of contrast-enhanced computed tomography (CT), FDG-positron emission tomography (PET), and endoscopy did not reveal a clear primary site in the head and neck region, and in addition to the mediastinal tumor, a right level IV cervical lymph node metastasis, pulmonary metastases, and bone metastases were observed."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "One month after initial presentation",
+      "phase": "pre-treatment",
+      "event": "Chemotherapy with cetuximab, cisplatin, and fluorouracil was initiated; the result was stable disease.",
+      "src": {
+        "page": 2,
+        "quote": "Chemotherapy consisting of cetuximab, cisplatin, and fluorouracil was initiated 1 month following the initial presentation. The result was stable disease."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After an additional course of chemotherapy",
+      "phase": "pre-treatment",
+      "event": "Additional cetuximab, cisplatin, and fluorouracil chemotherapy resulted in progressive disease, with worsening cervical and facial edema and tracheal stenosis.",
+      "src": {
+        "page": 2,
+        "quote": "We administered an additional course of chemotherapy consisting of cetuximab, cisplatin, and fluorouracil, but the result was progressive disease, and edema of his cervical and facial regions and tracheal stenosis worsened."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "During worsening airway obstruction",
+      "phase": "pre-treatment",
+      "event": "Tracheotomy was performed and a long intubation tube was placed just above the tracheal bifurcation; a mediastinal tumor biopsy was also performed.",
+      "src": {
+        "page": 3,
+        "quote": "Because the airway was becoming blocked, we performed a tracheotomy and placed a long intubation tube just above the tracheal bifurcation. A mediastinal tumor biopsy was also simultaneously performed."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After tracheotomy and biopsy",
+      "phase": "pre-treatment",
+      "event": "Palliative irradiation of 16 Gy/2 fractions was administered without efficacy; biopsy results revealed papillary thyroid carcinoma and partially anaplastic transformation.",
+      "src": {
+        "page": 3,
+        "quote": "After performing airway management, we administered palliative irradiation (16 Gy/2 Fr) but no efficacy was noted. Biopsy results revealed papillary thyroid carcinoma and partially anaplastic transformation."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Before lenvatinib initiation",
+      "phase": "pre-treatment",
+      "event": "The anaplastic thyroid carcinoma was reported as stage IVC, and lenvatinib was initiated after patient and family consent, heart evaluation, and brain-metastasis screening.",
+      "src": {
+        "page": 3,
+        "quote": "The anaplastic thyroid carcinoma was stage IVC... we initiated the administration of lenvatinib (full dose, 24 mg) after having obtained consent from the patient and his family members and having performed a heart evaluation and screening for brain metastases."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Day 3 after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Blood pressure increased to 168/96 mm Hg and improved after nifedipine was administered for several days.",
+      "src": {
+        "page": 3,
+        "quote": "The patient’s blood pressure increased to 168/96 mm Hg 3 days after initiation of lenvatinib, but it improved after he had been receiving nifedipine for several days."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Day 4 after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Facial edema began to improve, followed by improvement of upper-limb edema.",
+      "src": {
+        "page": 3,
+        "quote": "On the fourth day after lenvatinib administration, his facial edema began to be ameliorated, followed by amelioration of the edema of his upper limbs."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Day 5 after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Thyroid function began to decrease.",
+      "src": {
+        "page": 3,
+        "quote": "Five days after initiating lenvatinib, his thyroid function began to decrease"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Day 10 after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "The tumor infiltrating the trachea began to shrink, creating space between the intubation tube and the tracheal wall.",
+      "src": {
+        "page": 3,
+        "quote": "The tumor that had infiltrated the trachea shrank starting on day 10 of administration, and a space between the intubation tube and tracheal wall was observed."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Day 14 after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "The tracheal tumor disappeared, the tube was changed to a short cannula, and the intubation cavity no longer needed to be maintained.",
+      "src": {
+        "page": 3,
+        "quote": "On day 14 of administration, the tumor in the trachea disappeared, and because there was no need to maintain a cavity with the intubation tube, the tube was changed to a short cannula."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "Day 19 after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "The patient began to make utterances using a speech valve and was discharged 4 weeks after lenvatinib initiation.",
+      "src": {
+        "page": 3,
+        "quote": "On day 19, the patient began to make utterances using a speech valve, and he was discharged 4 weeks following the initiation of lenvatinib."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "Two weeks after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Tracheal stenosis was relieved.",
+      "src": {
+        "page": 4,
+        "quote": "Because a reduction was observed and tracheal stenosis was relieved 2 weeks after lenvatinib administration, the patient could be discharged."
+      }
+    },
+    {
+      "order": 16,
+      "time_point": "Six weeks after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Lenvatinib dose was decreased to 14 mg because the tumor surrounding the trachea was not filled after discharge.",
+      "src": {
+        "page": 4,
+        "quote": "Because the tumor surrounding the trachea were not filled after discharge, the dose of the drug was decreased to 14 mg at 6 weeks after initiation."
+      }
+    },
+    {
+      "order": 17,
+      "time_point": "Seven weeks and three days after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Lenvatinib was discontinued because a large mediastinal dead space remained, mediastinitis due to saliva influx was a concern, and further brain metastases were revealed.",
+      "src": {
+        "page": 4,
+        "quote": "A large dead space remained in the mediastinum, and because mediastinitis due to the influx of saliva from the trachea hole was also a concern, and further brain metastases were revealed, administration of lenvatinib was discontinued 7 weeks and 3 days after initiation."
+      }
+    },
+    {
+      "order": 18,
+      "time_point": "Three months after lenvatinib initiation",
+      "phase": "post-treatment",
+      "event": "Brain and liver metastases advanced, and the patient died.",
+      "src": {
+        "page": 4,
+        "quote": "The brain and liver metastases advanced, and the patient died 3 months after initiation of lenvatinib."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, mediastinum, chest, liver, and other metastatic sites",
+      "findings": "Mediastinal tumor infiltration of the large vessels of the chest, including the left common carotid artery, brachiocephalic artery, and brachiocephalic vein; thrombosis of the bilateral internal jugular veins; right level IV cervical lymph node metastasis; pulmonary metastases; and bone metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "CT revealed mediastinal tumor infiltration of the large vessels of the chest (left common carotid artery, brachiocephalic artery, and brachiocephalic vein) and thrombosis of the bilateral internal jugular veins."
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Trachea and mediastinum",
+      "findings": "Severe tracheal stenosis as a result of tumor invasion.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "Fig. 2. CT shows severe tracheal stenosis as a result of tumor invasion."
+      }
+    },
+    {
+      "modality": "FDG-positron emission tomography (PET)/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Mediastinum and cervical lymph node",
+      "findings": "Increased FDG uptake in the mediastinum and the cervical metastatic lymph node.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "The PET/CT image shows an increase in FDG uptake in the mediastinum (black arrow) and the cervical metastatic lymph node (white arrow)."
+      }
+    },
+    {
+      "modality": "Endoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Head and neck region",
+      "findings": "No clear primary site was revealed in the head and neck region.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A generalized examination consisting of contrast-enhanced computed tomography (CT), FDG-positron emission tomography (PET), and endoscopy did not reveal a clear primary site in the head and neck region"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Mediastinum, lungs, and pleura",
+      "findings": "Rapid prominent reduction of the mediastinal tumor, reduction of the pulmonary lesion, and a decrease in pleural effusion; necrosis of the mediastinal tumor developed and a necrotic cavity formed without granulomas or scarring.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "CT showed a rapid prominent reduction of the mediastinal tumor, reduction of the pulmonary lesion, and a decrease in pleural effusion. Necrosis of the mediastinal tumor developed, and a necrotic cavity formed without development of granulomas or scarring"
+      }
+    },
+    {
+      "modality": "CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Mediastinum",
+      "findings": "Rapid prominent reduction of the mediastinal tumor led to a dead space in the mediastinum; the air within the mediastinal tumor represented the dead space caused by tumor necrosis after lenvatinib administration.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "A rapid, prominent reduction of the mediastinal tumor led to the dead space in the mediastinum. The air within the mediastinal tumor represents the dead space caused by tumor necrosis after lenvatinib administration (arrow)."
+      }
+    },
+    {
+      "modality": "Abdominal CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Liver",
+      "findings": "Progression of liver metastases.",
+      "from_figure": true,
+      "src": {
+        "page": 7,
+        "quote": "Abdominal CT shows progression of the liver metastases."
+      }
+    },
+    {
+      "specimen": "Caudal thyroid tumor and right level IV lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "The cytodiagnosis results suggested poorly differentiated squamous cell carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "However, the results of immunostaining were negative, and based on the results of the cytodiagnosis, poorly differentiated squamous cell carcinoma was suspected."
+      }
+    },
+    {
+      "specimen": "Mediastinal tumor biopsy",
+      "method": "Biopsy with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma and partially anaplastic transformation were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Biopsy results revealed papillary thyroid carcinoma and partially anaplastic transformation."
+      }
+    },
+    {
+      "specimen": "Mediastinal tumor",
+      "method": "Histopathological examination, hematoxylin and eosin staining, ×60",
+      "examination_category": "Pathology",
+      "findings": "Histopathological finding of anaplastic carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "The histopathological finding shows anaplastic carcinoma. Hematoxylin and eosin staining. ×60."
+      }
+    },
+    {
+      "specimen": "Suspected liver metastasis",
+      "method": "Tissue biopsy",
+      "examination_category": "Pathology",
+      "findings": "Histological findings were similar to those of the primary focus.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "However, histological findings similar to those of the primary focus were noted."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunostaining were negative"
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor-1 (TTF-1)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunostaining were negative"
+      }
+    },
+    {
+      "marker": "Hector Battifora mesothelial epitope-1 (HBME-1)",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "The results of immunostaining were negative"
+      }
+    },
+    {
+      "test": "Blood pressure",
+      "examination_category": "Laboratory Testing",
+      "value": "168/96",
+      "unit": "mm Hg",
+      "interpretation": "Increased after lenvatinib initiation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The patient’s blood pressure increased to 168/96 mm Hg 3 days after initiation of lenvatinib"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Chemotherapy",
+      "detail": "Cetuximab, cisplatin, and fluorouracil",
+      "dose_or_extent": "not reported",
+      "sessions": "Initial course and an additional course",
+      "rationale": "Treatment was initiated after the diagnosis of occult primary squamous cell carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Based on this, we diagnosed occult primary squamous cell carcinoma and initiated treatment. Chemotherapy consisting of cetuximab, cisplatin, and fluorouracil was initiated 1 month following the initial presentation."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Palliative irradiation",
+      "dose_or_extent": "16 Gy/2 fractions",
+      "sessions": "2 fractions",
+      "rationale": "Palliative treatment after airway management; no efficacy was noted.",
+      "src": {
+        "page": 3,
+        "quote": "After performing airway management, we administered palliative irradiation (16 Gy/2 Fr) but no efficacy was noted."
+      }
+    },
+    {
+      "type": "Surgery/procedure",
+      "detail": "Tracheotomy with placement of a long intubation tube just above the tracheal bifurcation",
+      "dose_or_extent": "not reported",
+      "sessions": "1",
+      "rationale": "The airway was becoming blocked.",
+      "src": {
+        "page": 3,
+        "quote": "Because the airway was becoming blocked, we performed a tracheotomy and placed a long intubation tube just above the tracheal bifurcation."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "24 mg initially; decreased to 14 mg at 6 weeks",
+      "sessions": "Administered until discontinuation at 7 weeks and 3 days",
+      "rationale": "There were no conventional treatments believed to be effective for anaplastic carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Because there are no conventional treatments that are believed to be effective for anaplastic carcinoma, we initiated the administration of lenvatinib (full dose, 24 mg)"
+      }
+    },
+    {
+      "type": "Supportive medication",
+      "detail": "Nifedipine",
+      "dose_or_extent": "not reported",
+      "sessions": "Several days",
+      "rationale": "Treatment of increased blood pressure after lenvatinib initiation.",
+      "src": {
+        "page": 3,
+        "quote": "His blood pressure increased to 168/96 mm Hg 3 days after initiation of lenvatinib, but it improved after he had been receiving nifedipine for several days."
+      }
+    },
+    {
+      "type": "Hormone replacement",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "100 μg",
+      "sessions": "not reported",
+      "rationale": "Thyroid function decreased after lenvatinib initiation.",
+      "src": {
+        "page": 3,
+        "quote": "For this reason, we finally decided to administer levothyroxine (100 μg)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Facial and upper-limb edema",
+        "result": "Facial edema began to improve on day 4, followed by improvement of upper-limb edema.",
+        "src": {
+          "page": 3,
+          "quote": "On the fourth day after lenvatinib administration, his facial edema began to be ameliorated, followed by amelioration of the edema of his upper limbs."
+        }
+      },
+      {
+        "assessment": "Tracheal tumor and stenosis",
+        "result": "The tracheal-infiltrating tumor began to shrink on day 10, disappeared on day 14, and tracheal stenosis was relieved 2 weeks after lenvatinib initiation.",
+        "src": {
+          "page": 3,
+          "quote": "The tumor that had infiltrated the trachea shrank starting on day 10 of administration... On day 14 of administration, the tumor in the trachea disappeared"
+        }
+      },
+      {
+        "assessment": "Mediastinal and pulmonary disease",
+        "result": "CT showed rapid prominent reduction of the mediastinal tumor, reduction of the pulmonary lesion, and decreased pleural effusion.",
+        "src": {
+          "page": 3,
+          "quote": "CT showed a rapid prominent reduction of the mediastinal tumor, reduction of the pulmonary lesion, and a decrease in pleural effusion."
+        }
+      },
+      {
+        "assessment": "Mediastinal tumor necrosis",
+        "result": "Necrosis produced a large dead space without granuloma or scarring.",
+        "src": {
+          "page": 3,
+          "quote": "Necrosis of the mediastinal tumor developed, and a necrotic cavity formed without development of granulomas or scarring"
+        }
+      },
+      {
+        "assessment": "Liver and bone metastases",
+        "result": "The drug was completely ineffective for the liver and bone metastatic lesions; liver metastases progressed.",
+        "src": {
+          "page": 3,
+          "quote": "In contrast, an increase in the size and number of bone and liver metastases was noted."
+        }
+      },
+      {
+        "assessment": "Brain and liver metastases",
+        "result": "Brain and liver metastases advanced after lenvatinib discontinuation.",
+        "src": {
+          "page": 4,
+          "quote": "The brain and liver metastases advanced"
+        }
+      },
+      {
+        "assessment": "Discharge and communication",
+        "result": "The patient began to make utterances using a speech valve on day 19 and was discharged 4 weeks after lenvatinib initiation.",
+        "src": {
+          "page": 3,
+          "quote": "On day 19, the patient began to make utterances using a speech valve, and he was discharged 4 weeks following the initiation of lenvatinib."
+        }
+      },
+      {
+        "assessment": "Survival",
+        "result": "The patient died 3 months after lenvatinib initiation.",
+        "src": {
+          "page": 4,
+          "quote": "The patient died 3 months after initiation of lenvatinib."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 months after lenvatinib initiation",
+      "src": {
+        "page": 4,
+        "quote": "The patient died 3 months after initiation of lenvatinib."
+      }
+    },
+    "adverse_events": {
+      "value": "Blood pressure increased to 168/96 mm Hg 3 days after lenvatinib initiation; thyroid function decreased 5 days after initiation; mediastinal necrosis created a large dead space and raised concern for mediastinitis due to saliva influx.",
+      "src": {
+        "page": 3,
+        "quote": "The patient’s blood pressure increased to 168/96 mm Hg 3 days after initiation of lenvatinib... Five days after initiating lenvatinib, his thyroid function began to decrease... A large dead space developed in the mediastinum"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "No other side effects were noted; lenvatinib was later discontinued because of the mediastinal dead space, concern for mediastinitis, and further brain metastases.",
+      "src": {
+        "page": 3,
+        "quote": "No other side effects were noted."
+      }
+    }
+  }
+}

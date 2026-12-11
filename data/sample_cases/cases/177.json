@@ -1,0 +1,624 @@
+{
+  "case_id": "177",
+  "metadata": {
+    "subtype": "HCTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "47 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution NonCommercial (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "January 2001",
+      "phase": "pre-treatment",
+      "event": "Presented with a left-sided neck swelling that had progressively enlarged over six months.",
+      "src": {
+        "page": 5,
+        "quote": "A 47-year-old female patient presented to our clinic in January 2001 with a swelling on the left side of her neck. The patient noticed that the swelling gradually increased over the preceding six months"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "January 2001",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy; the procedure was uneventful.",
+      "src": {
+        "page": 6,
+        "quote": "She underwent total thyroidectomy in January 2001, and the procedure was uneventful."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Post-thyroidectomy, 2001",
+      "phase": "post-treatment",
+      "event": "Received 147 mCi radioiodine after diagnostic iodine-123 whole-body scanning.",
+      "src": {
+        "page": 6,
+        "quote": "She was administered a dose of 147 millicuries (mCi) radioiodine (RAI)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2002",
+      "phase": "post-treatment",
+      "event": "Developed neck recurrence; underwent bilateral neck dissection followed by 60 Gy external beam radiotherapy to the neck.",
+      "src": {
+        "page": 6,
+        "quote": "In 2002, she had a recurrence in the neck, which was treated with bilateral neck dissection... This was followed by 60 Grays (Gy) of external beam radiotherapy to the neck delivered in two phases."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2003-2006",
+      "phase": "post-treatment",
+      "event": "FDG-PET in 2003 showed no evidence of metastatic disease; CT in 2004 identified a solitary right lung nodule and hepatic and bilateral renal cysts; received another 200 mCi RAI in 2006, with negative post-therapy scanning.",
+      "src": {
+        "page": 6,
+        "quote": "In addition, 18F-fluorodeoxyglucose (FDG) positron emission tomography (PET) scan in 2003 showed no evidence of metastatic disease. In 2004, she underwent computed tomography (CT) scan of the chest, abdomen, and pelvis... We administered another dose of 200 mCi RAI as empirical therapy in 2006... Her post-therapy scan did not show any radiotracer uptake."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2011",
+      "phase": "post-treatment",
+      "event": "FDG-PET showed an FDG-avid right renal mass measuring 4 cm and multiple micronodules in both lungs; iodine-123 whole-body scanning showed no iodine-avid metastases.",
+      "src": {
+        "page": 7,
+        "quote": "In 2011, FDG PET scan showed FDG-avid right renal mass measuring 4 cm in size and multiple micronodules in both the lung parenchyma. Iodine 123 WBS did not show any iodine-avid metastases"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "2015",
+      "phase": "post-treatment",
+      "event": "Because of increasing pulmonary nodules, sorafenib was suggested; the patient initially declined and was lost to follow-up.",
+      "src": {
+        "page": 7,
+        "quote": "Given this progression, in 2015, we suggested sorafenib. She reported that she felt healthy and elected not to pursue this option and was lost to follow-up."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "End of 2017",
+      "phase": "post-treatment",
+      "event": "Returned to the clinic; CT showed significant progression of pulmonary metastases and enlargement of the renal mass to 6 cm with evidence of invasion into the right renal vein.",
+      "src": {
+        "page": 7,
+        "quote": "She revisited the clinic toward the end of 2017 when CT of the trunk showed significant progression of the pulmonary metastasis with some nodules > 2.5 cm in size. The renal mass also progressed in size, reaching 6 cm with evidence of invasion to the right renal vein."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "March 2018",
+      "phase": "post-treatment",
+      "event": "Started sorafenib 400 mg twice daily; dose was briefly reduced to 200 mg twice daily because of a mouth ulcer, then increased after resolution.",
+      "src": {
+        "page": 7,
+        "quote": "She was prescribed sorafenib 400 mg twice a day in March 2018 and she tolerated it well with a transient mouth ulcer. The dose was briefly reduced to 200 mg twice a day until the ulcer subsided."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "August 2019",
+      "phase": "post-treatment",
+      "event": "Sorafenib was discontinued because of disease progression and lenvatinib 24 mg daily was initiated.",
+      "src": {
+        "page": 7,
+        "quote": "In August 2019, we discontinued sorafenib because of disease progression and initiated lenvatinib 24 mg daily"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "10 weeks after starting lenvatinib",
+      "phase": "post-treatment",
+      "event": "Developed asymptomatic cytopenia with declines in red blood cells and platelets; lenvatinib dose was reduced to 14 mg.",
+      "src": {
+        "page": 7,
+        "quote": "The patient experienced asymptomatic cytopenia with a decline in red blood cells and platelets 10 wk after initiating lenvatinib... We managed the condition as an AE of lenvatinib and reduced the dose to 14 mg"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "March 2020",
+      "phase": "post-treatment",
+      "event": "Lenvatinib was discontinued for two weeks because of increasing proteinuria and renal impairment, then restarted at 10 mg daily.",
+      "src": {
+        "page": 7,
+        "quote": "Further monitoring showed increasing proteinuria and a new impairment in renal function; hence, treatment was discontinued for two weeks and restarted with a 10 mg daily dose in March 2020."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "May 2020",
+      "phase": "post-treatment",
+      "event": "Presented with a three-day history of diarrhea and acute kidney injury; received fluid replacement and symptomatic care during hospitalization.",
+      "src": {
+        "page": 7,
+        "quote": "In May 2020, she presented with a 3-d history of diarrhea and acute kidney injury. She was administered with fluid replacement and symptomatic care during hospitalization."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "After May 2020",
+      "phase": "post-treatment",
+      "event": "Lenvatinib was discontinued because of nephrotic-range proteinuria and eGFR below 30 mL/min/1.73 m²; renal and hematologic parameters subsequently improved, while lung metastases showed slight interval enlargement.",
+      "src": {
+        "page": 7,
+        "quote": "At this stage, we discontinued lenvatinib. Five months later, we noted a trend toward improvement with proteinuria reducing to 2.4 g per 24 h... The patient continues to show improvement in the hematological and renal parameters, although the lung metastasis has shown a slight increase in size."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound scan of the neck",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe",
+      "findings": "Large solid hypoechoic lesion with ill-defined margins measuring a maximum of 2.8 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "An ultrasound scan of the neck revealed a large solid hypoechoic lesion with ill-defined margins measuring a maximum of 2.8 cm in the left lobe of her thyroid gland."
+      }
+    },
+    {
+      "modality": "Diagnostic iodine-123 whole-body scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid bed and body",
+      "findings": "Tracer uptake of 1% in the thyroid bed; no uptake outside the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "The scan showed a tracer uptake of 1% in the thyroid bed. There was no uptake outside the neck."
+      }
+    },
+    {
+      "modality": "Iodine-123 whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Pulmonary and renal regions",
+      "findings": "No tracer uptake in pulmonary or renal metastases.",
+      "from_figure": true,
+      "src": {
+        "page": 8,
+        "quote": "Figure 2 Diagnostic iodine-123 whole-body scan showing no tracer uptake in the pulmonary and renal metastases."
+      }
+    },
+    {
+      "modality": "FDG PET",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Right kidney and lungs",
+      "findings": "FDG-avid right renal mass measuring 4 cm and multiple micronodules in both lung parenchyma.",
+      "from_figure": false,
+      "src": {
+        "page": 7,
+        "quote": "In 2011, FDG PET scan showed FDG-avid right renal mass measuring 4 cm in size and multiple micronodules in both the lung parenchyma."
+      }
+    },
+    {
+      "modality": "CT of the chest, abdomen, and pelvis",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right lung, liver, and kidneys",
+      "findings": "Solitary 7 mm nodule in the middle lobe of the right lung; hepatic and bilateral renal cysts with radiological appearance consistent with polycystic kidney disease.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "CT revealed a solitary nodule 7 mm in size in the middle lobe of the right lung, which remained stable on follow-up monitoring. Moreover, CT showed hepatic and bilateral renal cysts with radiological appearance consistent with polycystic kidney disease (PCKD)."
+      }
+    },
+    {
+      "modality": "CT of the trunk",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Lungs and right kidney",
+      "findings": "Significant progression of pulmonary metastases, with some nodules larger than 2.5 cm; right renal mass enlarged to 6 cm with evidence of invasion into the right renal vein.",
+      "from_figure": false,
+      "src": {
+        "page": 7,
+        "quote": "CT of the trunk showed significant progression of the pulmonary metastasis with some nodules > 2.5 cm in size. The renal mass also progressed in size, reaching 6 cm with evidence of invasion to the right renal vein."
+      }
+    },
+    {
+      "modality": "FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Lungs and right kidney",
+      "findings": "Pulmonary metastases and new development of right renal metastases.",
+      "from_figure": true,
+      "src": {
+        "page": 8,
+        "quote": "Figure 1 Positron emission tomography/computed tomography scan shows pulmonary metastases and new development of right renal metastases."
+      }
+    },
+    {
+      "modality": "FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Lungs",
+      "findings": "Progression of pulmonary metastases one year after treatment with sorafenib.",
+      "from_figure": true,
+      "src": {
+        "page": 9,
+        "quote": "Figure 4 Positron emission tomography/computed tomography scan shows pulmonary metastases progression one year after treatment with sorafenib."
+      }
+    },
+    {
+      "modality": "FDG PET/CT",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Lungs and kidneys",
+      "findings": "Regression of pulmonary and renal metastases with lenvatinib.",
+      "from_figure": true,
+      "src": {
+        "page": 9,
+        "quote": "Figure 5 Positron emission tomography/computed tomography scan shows regression of pulmonary and renal metastases with lenvatinib."
+      }
+    },
+    {
+      "specimen": "Thyroid lesion",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Follicular cells, many demonstrating a Hurthle cell change, raising suspicion of Hurthle cell neoplasm.",
+      "src": {
+        "page": 6,
+        "quote": "Fine needle aspiration cytology showed follicular cells (many of which demonstrated a Hurthle cell change), raising the suspicion of Hurthle cell neoplasm."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Hurthle cell thyroid cancer with maximum tumor size of 2.5 cm; one focus of capsular invasion and two foci of small vessel invasion; extension into perithyroidal soft tissue; one 0.5 cm focus of micropapillary thyroid cancer in the left lobe without invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "Histopathology showed Hurthle cell thyroid cancer (HCTC) with maximum tumor size of 2.5 cm. There was one focus of capsular and two foci of small vessel invasion, and the tumor extended to the perithyroidal soft tissue. One focus of micropapillary thyroid cancer, measuring 0.5 cm, was present in the left lobe without any invasion."
+      }
+    },
+    {
+      "specimen": "Pretracheal tissue deposit and dissected neck lymph nodes",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Fourteen dissected lymph nodes were free of metastases; the pretracheal tissue deposit showed Hurthle cell thyroid cancer with prominent vascular invasion.",
+      "from_figure": false,
+      "src": {
+        "page": 6,
+        "quote": "Fourteen dissected lymph nodes were free of metastases. However, the pretracheal tissue deposit showed HCTC with prominent vascular invasion."
+      }
+    },
+    {
+      "specimen": "Right renal mass biopsy",
+      "method": "Biopsy review",
+      "examination_category": "Pathology",
+      "findings": "The initial biopsy was considered a renal oncocytoma, but review with immunohistochemistry confirmed metastasis from Hurthle cell thyroid cancer to the kidney.",
+      "from_figure": false,
+      "src": {
+        "page": 7,
+        "quote": "The CT-guided biopsy from the renal mass revealed a renal oncocytoma... This etiology was inconsistent with a benign tumor; therefore, we reviewed the original biopsy from the renal mass. Immunohistochemistry was positive for thyroid transcription factor 1, paired box 8, and TG, which confirmed metastases from HCTC to the kidney."
+      }
+    },
+    {
+      "marker": "Thyroid transcription factor 1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 7,
+        "quote": "Immunohistochemistry was positive for thyroid transcription factor 1, paired box 8, and TG"
+      }
+    },
+    {
+      "marker": "Paired box 8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 7,
+        "quote": "Immunohistochemistry was positive for thyroid transcription factor 1, paired box 8, and TG"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 7,
+        "quote": "Immunohistochemistry was positive for thyroid transcription factor 1, paired box 8, and TG"
+      }
+    },
+    {
+      "test": "Stimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "723",
+      "unit": "mcg/L",
+      "interpretation": "Elevated",
+      "phase": "post-thyroidectomy, pre-radioiodine therapy",
+      "src": {
+        "page": 6,
+        "quote": "The stimulated thyroglobulin (TG) level upon thyroxine withdrawal was 723 mcg/L (reference 0-55 mcg/L)"
+      }
+    },
+    {
+      "test": "Thyrotropin",
+      "examination_category": "Laboratory Testing",
+      "value": "59",
+      "unit": "mU/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "with thyrotropin stimulating hormone level of 59 mU/L (reference 0.35-5.5 mU/L)"
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "<2",
+      "unit": "pmol/L",
+      "interpretation": "Below reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "and free thyroid hormone (FT4) level of < 2 pmol/L (reference 11-23 pmol/L)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "Absent",
+      "unit": "not reported",
+      "interpretation": "Not detected",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 6,
+        "quote": "Anti-TG antibodies were absent."
+      }
+    },
+    {
+      "test": "Proteinuria",
+      "examination_category": "Laboratory Testing",
+      "value": "6",
+      "unit": "g per 24 h",
+      "interpretation": "Nephrotic range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 7,
+        "quote": "Her proteinuria progressed to the nephrotic range, reaching 6 g per 24 h"
+      }
+    },
+    {
+      "test": "Estimated glomerular filtration rate",
+      "examination_category": "Laboratory Testing",
+      "value": "<30",
+      "unit": "mL/min per 1.73 m²",
+      "interpretation": "Reduced",
+      "phase": "post-treatment",
+      "src": {
+        "page": 7,
+        "quote": "a decline in estimated glomerular filtration rate (eGFR) to < 30 mL/min per 1.73 m²"
+      }
+    },
+    {
+      "test": "Plasma albumin",
+      "examination_category": "Laboratory Testing",
+      "value": "32",
+      "unit": "g/dL",
+      "interpretation": "Normal",
+      "phase": "post-treatment",
+      "src": {
+        "page": 7,
+        "quote": "plasma albumin rising to normal levels of 32 g/dL (reference 28-46 g/L)"
+      }
+    },
+    {
+      "test": "Serum creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": "258",
+      "unit": "µmol/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 7,
+        "quote": "serum creatinine decreasing from 258 µmol/L to 160 µmol/L (reference 64-115 µmol/L)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 6,
+        "quote": "She underwent total thyroidectomy in January 2001"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Radioiodine ablation after diagnostic iodine-123 whole-body scan",
+      "dose_or_extent": "147 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 6,
+        "quote": "She was administered a dose of 147 millicuries (mCi) radioiodine (RAI)."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Bilateral neck dissection for neck recurrence",
+      "dose_or_extent": "14 lymph nodes dissected",
+      "sessions": "1",
+      "rationale": "Treatment of neck recurrence",
+      "src": {
+        "page": 6,
+        "quote": "In 2002, she had a recurrence in the neck, which was treated with bilateral neck dissection. Fourteen dissected lymph nodes were free of metastases."
+      }
+    },
+    {
+      "type": "External beam radiotherapy",
+      "detail": "Radiotherapy to the neck",
+      "dose_or_extent": "60 Gy delivered in two phases",
+      "sessions": "2 phases",
+      "rationale": "not reported",
+      "src": {
+        "page": 6,
+        "quote": "This was followed by 60 Grays (Gy) of external beam radiotherapy to the neck delivered in two phases."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Empirical radioiodine therapy",
+      "dose_or_extent": "200 mCi",
+      "sessions": "1",
+      "rationale": "Persistently elevated thyroglobulin despite negative diagnostic iodine-123 whole-body scan",
+      "src": {
+        "page": 6,
+        "quote": "We administered another dose of 200 mCi RAI as empirical therapy in 2006 because of persistently elevated TG, although diagnostic iodine 123 WBS was negative."
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Sorafenib",
+      "dose_or_extent": "400 mg twice daily; briefly reduced to 200 mg twice daily for mouth ulcer",
+      "sessions": "March 2018 to August 2019",
+      "rationale": "Progression of pulmonary metastases",
+      "src": {
+        "page": 7,
+        "quote": "She was prescribed sorafenib 400 mg twice a day in March 2018... The dose was briefly reduced to 200 mg twice a day until the ulcer subsided... In August 2019, we discontinued sorafenib because of disease progression"
+      }
+    },
+    {
+      "type": "Systemic therapy",
+      "detail": "Lenvatinib",
+      "dose_or_extent": "24 mg daily initially; reduced to 14 mg for cytopenia; later discontinued and restarted at 10 mg daily; subsequently discontinued",
+      "sessions": "August 2019 to 2020",
+      "rationale": "Disease progression on sorafenib; dose reduction for adverse events",
+      "src": {
+        "page": 7,
+        "quote": "In August 2019, we discontinued sorafenib because of disease progression and initiated lenvatinib 24 mg daily... reduced the dose to 14 mg... treatment was discontinued for two weeks and restarted with a 10 mg daily dose in March 2020... we discontinued lenvatinib."
+      }
+    },
+    {
+      "type": "Supportive care",
+      "detail": "Fluid replacement and symptomatic care during hospitalization for diarrhea and acute kidney injury",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Management of acute kidney injury and diarrhea",
+      "src": {
+        "page": 7,
+        "quote": "She was administered with fluid replacement and symptomatic care during hospitalization."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Pulmonary and renal metastatic disease during lenvatinib treatment",
+          "src": {
+            "page": 9,
+            "quote": "Figure 5 Positron emission tomography/computed tomography scan shows regression of pulmonary and renal metastases with lenvatinib."
+          }
+        },
+        "result": {
+          "value": "Regression of pulmonary and renal metastases with lenvatinib.",
+          "src": {
+            "page": 9,
+            "quote": "Figure 5 Positron emission tomography/computed tomography scan shows regression of pulmonary and renal metastases with lenvatinib."
+          }
+        },
+        "src": {
+          "page": 9,
+          "quote": "Figure 5 Positron emission tomography/computed tomography scan shows regression of pulmonary and renal metastases with lenvatinib."
+        }
+      },
+      {
+        "assessment": {
+          "value": "Proteinuria and renal function after lenvatinib discontinuation",
+          "src": {
+            "page": 7,
+            "quote": "Five months later, we noted a trend toward improvement with proteinuria reducing to 2.4 g per 24 h"
+          }
+        },
+        "result": {
+          "value": "Proteinuria decreased to 2.4 g per 24 h; plasma albumin rose to 32 g/dL; serum creatinine decreased from 258 to 160 µmol/L.",
+          "src": {
+            "page": 7,
+            "quote": "proteinuria reducing to 2.4 g per 24 h, plasma albumin rising to normal levels of 32 g/dL... and serum creatinine decreasing from 258 µmol/L to 160 µmol/L"
+          }
+        },
+        "src": {
+          "page": 7,
+          "quote": "proteinuria reducing to 2.4 g per 24 h, plasma albumin rising to normal levels of 32 g/dL... and serum creatinine decreasing from 258 µmol/L to 160 µmol/L"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Hematologic parameters after lenvatinib dose reduction",
+          "src": {
+            "page": 7,
+            "quote": "We managed the condition as an AE of lenvatinib and reduced the dose to 14 mg, which led to an improvement in indices"
+          }
+        },
+        "result": {
+          "value": "Hematologic indices improved after reducing lenvatinib to 14 mg.",
+          "src": {
+            "page": 7,
+            "quote": "reduced the dose to 14 mg, which led to an improvement in indices"
+          }
+        },
+        "src": {
+          "page": 7,
+          "quote": "reduced the dose to 14 mg, which led to an improvement in indices"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Pulmonary metastasis after lenvatinib discontinuation",
+          "src": {
+            "page": 7,
+            "quote": "The patient continues to show improvement in the hematological and renal parameters, although the lung metastasis has shown a slight increase in size."
+          }
+        },
+        "result": {
+          "value": "Slight increase in size of the lung metastasis.",
+          "src": {
+            "page": 7,
+            "quote": "although the lung metastasis has shown a slight increase in size"
+          }
+        },
+        "src": {
+          "page": 7,
+          "quote": "although the lung metastasis has shown a slight increase in size"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Through five months after lenvatinib discontinuation",
+      "src": {
+        "page": 7,
+        "quote": "Five months later, we noted a trend toward improvement"
+      }
+    },
+    "adverse_events": {
+      "value": "Transient mouth ulcer with sorafenib; asymptomatic cytopenia with anemia and thrombocytopenia, nephrotic-range proteinuria, renal impairment, cardiomyopathy with mild-to-moderate left ventricular systolic and diastolic dysfunction and ejection fraction reduction to 40%-45%, diarrhea, and acute kidney injury associated with lenvatinib.",
+      "src": {
+        "page": 11,
+        "quote": "However, she developed mild to moderate left ventricular systolic and diastolic dysfunction and ejection fraction reduction to 40%-45% during lenvatinib treatment."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Sorafenib was tolerated well apart from a transient mouth ulcer. Lenvatinib was associated with multiple adverse events requiring dose reduction, interruption, and discontinuation.",
+      "src": {
+        "page": 7,
+        "quote": "She was prescribed sorafenib 400 mg twice a day in March 2018 and she tolerated it well with a transient mouth ulcer... The patient experienced asymptomatic cytopenia... treatment was discontinued for two weeks and restarted with a 10 mg daily dose... we discontinued lenvatinib."
+      }
+    }
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "case_id": "168",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "43 years",
+    "sex": "Male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At age 42",
+      "phase": "pre-treatment",
+      "event": "Hypertension was identified.",
+      "src": {
+        "page": 2,
+        "quote": "He had shown hypertension at 42 years old"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before thyroid surgery",
+      "phase": "pre-treatment",
+      "event": "A thyroid nodule was detected on screening carotid ultrasonography and evaluated with ultrasonography, CT, and fine-needle aspiration biopsy.",
+      "src": {
+        "page": 2,
+        "quote": "A 43-year-old man presented with a thyroid nodule detected on screening carotid ultrasonography. ... Fine needle aspiration biopsy revealed findings suggestive of papillary thyroid carcinoma. Computed tomography showed a nodule in the left lobe of the thyroid gland and no distant metastatic findings in the lung."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial operation",
+      "phase": "intra-operative",
+      "event": "Left lobectomy and central compartment lymph node dissection were performed for suspected papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent left lobectomy and central compartment lymph node dissection under the diagnosis of papillary thyroid carcinoma (cT1bN0M0)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Intraoperatively",
+      "phase": "intra-operative",
+      "event": "No abnormal hemostasis was observed, intraoperative blood loss was less than 1 mL, and the operation lasted 54 minutes.",
+      "src": {
+        "page": 2,
+        "quote": "Intra-operatively, there was no finding of abnormal hemostasis and intraoperative blood loss was less than 1 ml. Operative time was 54 min."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative day 1, approximately 27 hours after surgery",
+      "phase": "post-treatment",
+      "event": "Neck swelling developed and emergency reoperation was performed to evacuate a hematoma.",
+      "src": {
+        "page": 2,
+        "quote": "However, the patient’s neck appeared swollen at 27 h postoperatively. Emergency reoperation was performed to evacuate hematoma."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Two days after reoperation",
+      "phase": "post-treatment",
+      "event": "Fresh red blood was observed dripping from the drain insertion site after removal of the drainage tube; pressure was applied with gauze for two days and carbazochrome and tranexamic acid were prescribed for three days.",
+      "src": {
+        "page": 2,
+        "quote": "Two days after the reoperation, on removal of the drainage tube, fresh red blood was seen dripping from the drain insertion site. We therefore applied pressure around the drain insertion site with gauze for 2 days, and prescribed carbazochrome and tranexamic acid for 3 days."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative day 6",
+      "phase": "post-treatment",
+      "event": "The patient was discharged after neck swelling had resolved.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was discharged from hospital on postoperative day (POD) 6 after confirming that neck swelling had resolved."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative day 11, five days after discharge",
+      "phase": "post-treatment",
+      "event": "Neck swelling recurred; because the swelling was mild, the hematoma was managed conservatively, and the patient went home despite a recommendation for continued hospitalization and observation.",
+      "src": {
+        "page": 2,
+        "quote": "On the fifth day after discharge (POD 11), neck swelling was observed again. Since the swelling was mild, the hematoma was conservatively absorbed. We had recommended continued hospitalization and observation, but the patient strongly desired to be discharged and went home."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Five days after discharge",
+      "phase": "post-treatment",
+      "event": "Bleeding recurred, with approximately 5 mL of blood, but no subjective respiratory symptoms; continued wound compression and outpatient follow-up were provided.",
+      "src": {
+        "page": 4,
+        "quote": "Since the pace of bleeding was slow, we had discharged the patient on the premise that we would contact him if any bleeding tendency was identified, but the bleeding recurred 5 days after discharge. The amount of bleeding at this time was about 5 mL, and since no subjective symptoms such as breathing discomfort were present and the bleeding rate was very slow, we judged the possibility of airway symptoms as low. Pressure was applied to the wound with gauze and outpatient follow-up was continued"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After recurrent postoperative bleeding",
+      "phase": "post-treatment",
+      "event": "Further testing showed reduced factor VIII antibody activity, normal von Willebrand factor, and a downward convex cross-mixing pattern; congenital hemophilia A was diagnosed.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent testing revealed factor VIII antibody activity had decreased to 33.9%, von Willebrand factor (vWF) was within the reference range (Table 1), and cross-mixing test showed a downward convex pattern (Fig. 1). The patient was also found to have shown difficulty in achieving hemostasis during a previous tooth extraction. He had factor VIII deficiency, normal level of vWF and bleeding episode. Eventually, congenital hemophilia A was diagnosed."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left lobe of the thyroid gland",
+      "findings": "11 × 11 × 14-mm hypoechoic nodule with irregular margins; no obvious extrathyroidal extension or lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonographic findings showed an 11 × 11 × 14-mm, hypoechoic nodule with irregular margins on the left lobe of the thyroid gland. No obvious extrathyroidal extension or lymph node metastasis was identified."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid and lungs",
+      "findings": "Nodule in the left lobe of the thyroid gland; no distant metastatic findings in the lung.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Computed tomography showed a nodule in the left lobe of the thyroid gland and no distant metastatic findings in the lung."
+      }
+    },
+    {
+      "modality": "APTT cross mixing test",
+      "examination_category": "Laboratory Testing",
+      "phase": "post-treatment",
+      "site": "Coagulation system",
+      "findings": "The figure legend states that the mixing test detected inhibition of coagulation factor. The plotted result showed a downward convex curve.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1 Results of mixing test. Mixing test detected inhibitor of coagulation factor. A convex upward curve indicates the presence of inhibitors, including coagulation factor-neutralizing antibodies, while a convex downward curve indicates the presence of a factor deficiency"
+      }
+    },
+    {
+      "specimen": "Thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Findings suggestive of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Fine needle aspiration biopsy revealed findings suggestive of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe and central compartment lymph nodes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, reported as pT2N1aM0.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathological diagnosis was papillary thyroid carcinoma (pT2N1aM0)."
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "15.1",
+      "unit": "g/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood tests showed: hemoglobin, 15.1 g/dL"
+      }
+    },
+    {
+      "test": "Platelets",
+      "examination_category": "Laboratory Testing",
+      "value": "27.5",
+      "unit": "×10^4/µL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "platelets, 27.5 × 10^4/µL"
+      }
+    },
+    {
+      "test": "Prothrombin time (PT)",
+      "examination_category": "Laboratory Testing",
+      "value": "11.0",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "prothrombin time (PT), 11.0%"
+      }
+    },
+    {
+      "test": "Activated partial thromboplastin time (aPTT)",
+      "examination_category": "Laboratory Testing",
+      "value": "32.0",
+      "unit": "s",
+      "interpretation": "Coagulability was normal.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and activated partial thromboplastin time (aPTT), 32.0 s. Coagulability was normal."
+      }
+    },
+    {
+      "test": "White blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "6700.0",
+      "unit": "/µL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nWBC 6700.0 /µL"
+      }
+    },
+    {
+      "test": "Red blood cell count",
+      "examination_category": "Laboratory Testing",
+      "value": "477.0",
+      "unit": "×10^4/µL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nRBC 477.0 × 10^4/µL"
+      }
+    },
+    {
+      "test": "Hemoglobin",
+      "examination_category": "Laboratory Testing",
+      "value": "14.9",
+      "unit": "g/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nHGB 14.9 g/dL"
+      }
+    },
+    {
+      "test": "Platelets",
+      "examination_category": "Laboratory Testing",
+      "value": "34.4",
+      "unit": "×10^4/µL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nPLT 34.4 × 10^4/µL"
+      }
+    },
+    {
+      "test": "Prothrombin time (PT)",
+      "examination_category": "Laboratory Testing",
+      "value": "11.2",
+      "unit": "s",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nPT 11.2 s"
+      }
+    },
+    {
+      "test": "Prothrombin time activity",
+      "examination_category": "Laboratory Testing",
+      "value": "1.1",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nPT 1.1 %"
+      }
+    },
+    {
+      "test": "PT-INR",
+      "examination_category": "Laboratory Testing",
+      "value": "1.0",
+      "unit": "",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nPT-INR 1.0"
+      }
+    },
+    {
+      "test": "Activated partial thromboplastin time (aPTT)",
+      "examination_category": "Laboratory Testing",
+      "value": "32.1",
+      "unit": "s",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\naPTT 32.1 s"
+      }
+    },
+    {
+      "test": "Fibrinogen",
+      "examination_category": "Laboratory Testing",
+      "value": "336.0",
+      "unit": "mg/dL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nFIB 336.0 mg/dL"
+      }
+    },
+    {
+      "test": "Antithrombin III",
+      "examination_category": "Laboratory Testing",
+      "value": "1.2",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nAntithrombin III 1.2 %"
+      }
+    },
+    {
+      "test": "Thrombin-antithrombin complex",
+      "examination_category": "Laboratory Testing",
+      "value": "1.9",
+      "unit": "µg/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nTAT 1.9 µg/L"
+      }
+    },
+    {
+      "test": "PIC",
+      "examination_category": "Laboratory Testing",
+      "value": "0.5",
+      "unit": "µg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nPIC 0.5 µg/mL"
+      }
+    },
+    {
+      "test": "Fibrin/fibrinogen degradation products",
+      "examination_category": "Laboratory Testing",
+      "value": "3.4",
+      "unit": "µg/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nFDP 3.4 µg/mL"
+      }
+    },
+    {
+      "test": "Plasminogen",
+      "examination_category": "Laboratory Testing",
+      "value": "109.0",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nPlasminogen 109.0 %"
+      }
+    },
+    {
+      "test": "Antiplasmin",
+      "examination_category": "Laboratory Testing",
+      "value": "115.0",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nAntiplasmin 115.0 %"
+      }
+    },
+    {
+      "test": "Factor VIII activity",
+      "examination_category": "Laboratory Testing",
+      "value": "33.9",
+      "unit": "%",
+      "interpretation": "Decreased.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient factor VIII antibody activity decreased to 33.9%"
+      }
+    },
+    {
+      "test": "Factor IX activity",
+      "examination_category": "Laboratory Testing",
+      "value": "99.2",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nFactor IX activity 99.2 %"
+      }
+    },
+    {
+      "test": "Factor XIII inhibitor",
+      "examination_category": "Laboratory Testing",
+      "value": "88.0",
+      "unit": "%",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Table 1 The main blood test of coagulation system\nFactor XIII inhibitor 88.0 %"
+      }
+    },
+    {
+      "test": "von Willebrand factor",
+      "examination_category": "Laboratory Testing",
+      "value": "69.0",
+      "unit": "%",
+      "interpretation": "Within the reference range.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "von Willebrand factor (vWF) was within the reference range (Table 1)"
+      }
+    },
+    {
+      "test": "Factor VIII activity",
+      "examination_category": "Laboratory Testing",
+      "value": "34%",
+      "unit": "%",
+      "interpretation": "Factor VIII deficiency was reported.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "In this case, factor VIII activity level of the patient was 34% and a normal level of vWF antigen, so hemophilia A was diagnosed."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left lobectomy and central compartment lymph node dissection",
+      "dose_or_extent": "Left thyroid lobe and central compartment lymph nodes",
+      "sessions": "1",
+      "rationale": "Treatment for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent left lobectomy and central compartment lymph node dissection under the diagnosis of papillary thyroid carcinoma"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Emergency reoperation to evacuate postoperative hematoma",
+      "dose_or_extent": "Hematoma evacuation",
+      "sessions": "1",
+      "rationale": "Postoperative neck swelling and hematoma.",
+      "src": {
+        "page": 2,
+        "quote": "Emergency reoperation was performed to evacuate hematoma."
+      }
+    },
+    {
+      "type": "Local hemostatic treatment",
+      "detail": "Pressure applied around the drain insertion site with gauze",
+      "dose_or_extent": "2 days",
+      "sessions": "not reported",
+      "rationale": "Fresh red blood was dripping from the drain insertion site.",
+      "src": {
+        "page": 2,
+        "quote": "We therefore applied pressure around the drain insertion site with gauze for 2 days"
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "Carbazochrome and tranexamic acid",
+      "dose_or_extent": "Prescribed for 3 days",
+      "sessions": "not reported",
+      "rationale": "Postoperative bleeding from the drain insertion site.",
+      "src": {
+        "page": 2,
+        "quote": "and prescribed carbazochrome and tranexamic acid for 3 days."
+      }
+    },
+    {
+      "type": "Conservative management",
+      "detail": "Observation and conservative absorption of recurrent hematoma",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The recurrent swelling was mild.",
+      "src": {
+        "page": 2,
+        "quote": "Since the swelling was mild, the hematoma was conservatively absorbed."
+      }
+    },
+    {
+      "type": "Local hemostatic treatment",
+      "detail": "Wound compression with gauze and outpatient follow-up",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Recurrent bleeding was slow and there were no subjective respiratory symptoms.",
+      "src": {
+        "page": 4,
+        "quote": "Pressure was applied to the wound with gauze and outpatient follow-up was continued"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative neck swelling",
+        "result": "Initial swelling resolved before discharge on postoperative day 6; recurrent mild swelling occurred on postoperative day 11 and the hematoma was conservatively absorbed.",
+        "src": {
+          "page": 2,
+          "quote": "The patient was discharged from hospital on postoperative day (POD) 6 after confirming that neck swelling had resolved. ... On the fifth day after discharge (POD 11), neck swelling was observed again. Since the swelling was mild, the hematoma was conservatively absorbed."
+        }
+      },
+      {
+        "assessment": "Recurrent bleeding",
+        "result": "Bleeding recurred five days after discharge, with approximately 5 mL of blood; no further neck bleeding occurred thereafter.",
+        "src": {
+          "page": 4,
+          "quote": "The amount of bleeding at this time was about 5 mL ... Since then, the patient has not experienced any further neck bleeding."
+        }
+      },
+      {
+        "assessment": "Wound healing",
+        "result": "The wound absorbed spontaneously.",
+        "src": {
+          "page": 4,
+          "quote": "with the wound absorbed spontaneously."
+        }
+      },
+      {
+        "assessment": "Airway symptoms",
+        "result": "No subjective symptoms such as breathing discomfort were present during the later bleeding episode.",
+        "src": {
+          "page": 4,
+          "quote": "since no subjective symptoms such as breathing discomfort were present"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "Repeated postoperative hemorrhage, postoperative neck swelling, hematoma, and recurrent bleeding from the drain insertion site.",
+    "adherence_tolerability": "not reported"
+  }
+}

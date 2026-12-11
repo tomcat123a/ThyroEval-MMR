@@ -1,0 +1,289 @@
+{
+  "case_id": "171",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": "71 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 License (CC BY-NC 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "15 years before August 2020",
+      "phase": "unspecified",
+      "event": "Underwent left thyroid lobectomy with left neck dissection at a different institution; postoperative hematoma and respiratory distress required tracheostomy, which was later removed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had undergone a left thyroid lobectomy with left neck dissection 15 years prior at a different institution. Following surgery, he developed hematoma and respiratory distress for which he underwent a tracheostomy tube insertion. The tracheostomy was removed soon afterward."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "March 2019",
+      "phase": "pre-treatment",
+      "event": "Presented with a progressively enlarging thyroid mass that had been present for 3 years; examination showed a 5 × 6 cm nontender, irregular mass involving levels II and III and the posterior triangle.",
+      "src": {
+        "page": 2,
+        "quote": "In March 2019, he presented to our clinic with a 3-year history of another thyroid mass. The mass grew progressively to become very large. Clinical examination revealed a 5 × 6 cm nontender and irregular thyroid mass involving levels II and III and the posterior triangle."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After March 2019",
+      "phase": "post-treatment",
+      "event": "Underwent completion thyroidectomy with right neck dissection; histopathology revealed classic papillary thyroid carcinoma and he received radioactive iodine.",
+      "src": {
+        "page": 2,
+        "quote": "We performed a completion thyroidectomy with right neck dissection. Histopathological examination revealed classic PTC. The patient received radioactive iodine following surgery."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "August 2020",
+      "phase": "post-treatment",
+      "event": "Presented with right jaw-angle swelling present for 4 months.",
+      "src": {
+        "page": 1,
+        "quote": "A 71-year-old man presented to the otolaryngology clinic in August 2020 with swelling at the angle of the right side of his jaw that had been present for 4 months."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "August 2020",
+      "phase": "post-treatment",
+      "event": "Computed tomography was performed for the intraparotid mass and thyroglobulin levels were measured periodically after completion thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan was performed on the intraparotid mass, and thyroglobulin levels were determined. The patient’s thyroglobulin levels were checked periodically after the completion thyroidectomy and were decreasing over time."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After August 2020",
+      "phase": "post-treatment",
+      "event": "Underwent right superficial parotidectomy; pathology demonstrated metastatic papillary thyroid carcinoma in intraparotid lymph nodes and one lymph node in adipose tissue.",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a right superficial parotidectomy. The histopathological report indicated 7 intraparotid LNs and 2 LNs in adipose tissue. All of the intraparotid LNs and 1 of the 2 LNs in adipose tissue were positive for metastatic PTC."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After right superficial parotidectomy",
+      "phase": "post-treatment",
+      "event": "Was preparing to undergo radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "The patient is preparing to undergo radioactive iodine therapy."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Right parotid gland",
+      "findings": "Asymmetrical appearance of the neck with mild swelling of the right parotid gland and a small contrast-enhanced intraglandular lesion measuring approximately 1.0 cm at the inferior and posterior margin of the gland.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Contrast-enhanced computed tomography image of the neck shows an asymmetrical appearance of the parotid gland with mild swelling of the right parotid associated with a small contrast-enhanced intraglandular lesion measuring around 1.0 cm located at the inferior and posterior margin of the gland."
+      }
+    },
+    {
+      "specimen": "Completion thyroidectomy specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Classic papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination revealed classic PTC."
+      }
+    },
+    {
+      "specimen": "Right superficial parotidectomy specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Seven intraparotid lymph nodes and two lymph nodes in adipose tissue were identified; all intraparotid lymph nodes and one of the two lymph nodes in adipose tissue were positive for metastatic papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The histopathological report indicated 7 intraparotid LNs and 2 LNs in adipose tissue. All of the intraparotid LNs and 1 of the 2 LNs in adipose tissue were positive for metastatic PTC."
+      }
+    },
+    {
+      "specimen": "Intraparotid lymph node and parotid lymph node tissue",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "A lymph node with metastatic papillary thyroid carcinoma adjacent to uninvolved salivary gland tissue; papillary architecture; tumor with necrotic material and pigmentation in a different intraparotid lymph node; characteristic papillary thyroid carcinoma features including papillary architecture, cellular crowding, nuclear clearing, and grooves. The intranuclear pseudoinclusion was difficult to appreciate.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 3. (A) A lymph node with metastatic papillary thyroid carcinoma (right) adjacent to uninvolved salivary gland tissue (left). (B) Papillary architecture in the same lymph node from image (A). (C) Tumor with necrotic material and pigmentation in a different intraparotid lymph node. (D) Characteristic features of papillary thyroid carcinoma, such as papillary architecture, cellular crowding, nuclear clearing, and grooves. The intranuclear pseudo inclusion is difficult to appreciate."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "12.1",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Graphic presentation of patient’s thyroglobulin levels across time (ng/mL). The value on 8/20/2019 was 12.1 ng/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "17.8",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Graphic presentation of patient’s thyroglobulin levels across time (ng/mL). The value on 9/15/2019 was 17.8 ng/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "6.9",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Graphic presentation of patient’s thyroglobulin levels across time (ng/mL). The value on 12/1/2019 was 6.9 ng/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "8",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Graphic presentation of patient’s thyroglobulin levels across time (ng/mL). The value on 3/16/2020 was 8 ng/mL."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "5.2",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. Graphic presentation of patient’s thyroglobulin levels across time (ng/mL). The value on 7/28/2020 was 5.2 ng/mL."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Thyroid surgery",
+      "detail": "Left thyroid lobectomy with left neck dissection",
+      "dose_or_extent": "Left thyroid lobe and left neck dissection; performed 15 years before presentation",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient had undergone a left thyroid lobectomy with left neck dissection 15 years prior at a different institution."
+      }
+    },
+    {
+      "type": "Airway intervention",
+      "detail": "Tracheostomy for postoperative hematoma and respiratory distress",
+      "dose_or_extent": "Tracheostomy tube insertion; subsequently removed",
+      "sessions": "1",
+      "rationale": "Postoperative hematoma and respiratory distress",
+      "src": {
+        "page": 2,
+        "quote": "Following surgery, he developed hematoma and respiratory distress for which he underwent a tracheostomy tube insertion. The tracheostomy was removed soon afterward."
+      }
+    },
+    {
+      "type": "Thyroid surgery",
+      "detail": "Completion thyroidectomy with right neck dissection",
+      "dose_or_extent": "Completion thyroidectomy and right neck dissection",
+      "sessions": "1",
+      "rationale": "Treatment of the progressively enlarging thyroid mass",
+      "src": {
+        "page": 2,
+        "quote": "We performed a completion thyroidectomy with right neck dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Radioactive iodine administered after completion thyroidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient received radioactive iodine following surgery."
+      }
+    },
+    {
+      "type": "Parotid surgery",
+      "detail": "Right superficial parotidectomy",
+      "dose_or_extent": "Right superficial parotidectomy",
+      "sessions": "1",
+      "rationale": "Treatment of the intraparotid mass",
+      "src": {
+        "page": 2,
+        "quote": "The patient underwent a right superficial parotidectomy."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Preparing for radioactive iodine therapy after parotidectomy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient is preparing to undergo radioactive iodine therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Histopathology after right superficial parotidectomy",
+        "result": "Metastatic papillary thyroid carcinoma was found in all 7 intraparotid lymph nodes and in 1 of 2 lymph nodes in adipose tissue.",
+        "src": {
+          "page": 2,
+          "quote": "All of the intraparotid LNs and 1 of the 2 LNs in adipose tissue were positive for metastatic PTC."
+        }
+      },
+      {
+        "assessment": "Serial thyroglobulin measurements",
+        "result": "Thyroglobulin levels were described as decreasing over time, despite the parotid recurrence.",
+        "src": {
+          "page": 2,
+          "quote": "The patient’s thyroglobulin levels were checked periodically after the completion thyroidectomy and were decreasing over time."
+        }
+      },
+      {
+        "assessment": "Post-parotidectomy treatment plan",
+        "result": "The patient was preparing to undergo radioactive iodine therapy.",
+        "src": {
+          "page": 2,
+          "quote": "The patient is preparing to undergo radioactive iodine therapy."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "case_id": "026",
+  "metadata": {
+    "subtype": "ATC,PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": 66,
+    "sex": "female",
+    "licence": "Creative Commons Attribution (CC BY) license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Three years before admission",
+      "phase": "pre-treatment",
+      "event": "The patient became aware of the neck lesion.",
+      "src": {
+        "page": 2,
+        "quote": "She had been aware of the neck lesion for three years"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Two months before admission",
+      "phase": "pre-treatment",
+      "event": "The neck lesion showed progressive growth.",
+      "src": {
+        "page": 2,
+        "quote": "over the past two months, it had shown progressive growth"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "At admission",
+      "phase": "pre-treatment",
+      "event": "The patient was admitted for diagnosis and treatment of the left neck tumor.",
+      "src": {
+        "page": 2,
+        "quote": "A 66-year-old female patient was admitted to our hospital for the diagnosis and treatment of a tumor on the left side of her neck."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative",
+      "phase": "pre-treatment",
+      "event": "Contrast-enhanced multislice computed tomography of the head, neck, chest, abdomen, and pelvis was performed.",
+      "src": {
+        "page": 2,
+        "quote": "A multi-slice computed tomography (MSCT) scan with contrast of the head, neck, chest, abdomen, and pelvis was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with radical lymphadenectomy from the left neck side was indicated; significant bleeding required only reduction of the lesion and total thyroidectomy.",
+      "src": {
+        "page": 3,
+        "quote": "Total thyroidectomy with radical lymphadenectomy from the left neck side was indicated. During surgery, significant bleeding from the neck tumor required only a reduction of the lesion and total thyroidectomy."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative",
+      "phase": "post-treatment",
+      "event": "The patient was discharged in good general condition with an indication for local radiotherapy.",
+      "src": {
+        "page": 5,
+        "quote": "Following the surgery, the patient was discharged from the clinic in good general condition with an indication of local radiotherapy."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "One month after surgery",
+      "phase": "post-treatment",
+      "event": "Tumor bulging and necrosis were observed in the area of the surgical incision, indicating progression of the disease; only substitution therapy was received.",
+      "src": {
+        "page": 5,
+        "quote": "However, at the first check-up after one month, tumor bulging and necrosis in the area of the surgical incision were observed, indicating a progression of the disease. The patient received only substitution and symptomatic therapy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Two months after surgery",
+      "phase": "post-treatment",
+      "event": "The patient died due to airway obstruction.",
+      "src": {
+        "page": 5,
+        "quote": "Two months after surgery, the patient died due to airway obstruction."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Multislice computed tomography (MSCT) with contrast",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Head, neck, chest, abdomen, and pelvis",
+      "findings": "A large tumor with hypodense areas of necrosis; the tumor occupied levels III, IV, and Va/Vb, infiltrated the skin, and compressed the thyroid. The thyroid showed heterogeneity and foci of microcalcification in the left lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Sagittal MSCT of the neck shows a large tumor with hypodense areas of necrosis (A). The tumor occupied levels III, IV, and Va/Vb, infiltrated the skin, and compressed the thyroid. Thyroid tissue discloses heterodensity and foci of microcalcification (arrow) in the left lobe (B)."
+      }
+    },
+    {
+      "specimen": "Neck tumor cytological specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Rich cellularity with groups of follicular cells in different architectural arrangements; papillary formation, pseudopapillary fragments, sheets, single-layered groups of cells, and occasional microfollicles; enlarged hypochromatic nuclei with grooves and pseudoinclusions; groups of cells with moderately abundant basophilic cytoplasm, eccentrically placed nuclei, and conspicuous nucleoli; extensive cellular detritus and mixed inflammatory infiltrate with numerous macrophages and neutrophils.",
+      "src": {
+        "page": 3,
+        "quote": "Microscopically examined cytological specimens from the neck tumor disclosed rich cellularity, with many groups of follicular cells in different architectural arrangements. The presence of papillary formation, pseudopapillary fragments, sheets, single-layered groups of cells, and the occasional microfollicle was detected. Tumor cell nuclei were enlarged and hypochromatic with grooves and pseudoinclusions. There were also groups of cells with moderately abundant basophilic cytoplasm, eccentrically placed nuclei, and conspicuous nucleoli. The specimen contained extensive cellular detritus and mixed inflammatory infiltrate with numerous macrophages and neutrophils."
+      }
+    },
+    {
+      "specimen": "Thyroid gland",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Two stellate sclerotic areas in the left thyroid lobe measuring 3 mm and 4 mm with microcalcifications and psammoma bodies; separate papillary thyroid carcinoma foci with follicular morphology; Hashimoto’s thyroiditis with accentuated gland lobulation and a pseudo-nodular appearance.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Microscopically, two stellate sclerotic areas were present in the left thyroid lobe, measuring 3 mm and 4 mm with microcalcifications and psammoma bodies. A few psammoma bodies were also noticed in the vicinity of the scars. Two separated submillimeter foci of PTC with follicular morphology were also detected. The rest of the thyroid disclosed histologic features of classic Hashimoto’s thyroiditis with accentuated gland lobulation and a pseudo-nodular appearance."
+      }
+    },
+    {
+      "specimen": "Neck tumor tissue",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Two distinct morphological components: a PTC component including conventional subtypes and PTC with loss of cellular polarity and cohesiveness with hobnail features; and an anaplastic component composed of polygonal pleomorphic cells with basophilic cytoplasm and irregularly distributed spindle cells with high mitotic activity. The necrosis was massive.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Microscopic examination of the neck tumor tissue revealed two distinct morphological components. The first component included parts of the conventional subtypes of PTC and parts of PTC with loss of cellular polarity and cohesiveness with hobnail cell features. The second component displayed an anaplastic feature comprising polygonal pleomorphic cells with basophilic cytoplasm and irregularly distributed spindle cells with high mitotic activity. The necrosis was massive."
+      }
+    },
+    {
+      "specimen": "Neck tumor and thyroid tissue",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "The neck metastasis contained PTC in continuity with epithelial and spindle-cell anaplastic areas; large anaplastic epithelial cells had indistinct borders, basophilic cytoplasm, prominent nuclei, and prominent nucleoli; mitoses were evident; a hobnail subtype of PTC showed loss of cellular polarity and cohesiveness.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Figure 4. (D) Neck metastasis containing PTC (black arrow) in continuity with epithelioid and spindle cell anaplastic areas (white arrow) (H&E, ×5). (E) Large anaplastic epithelioid cells have indistinct borders, basophilic cytoplasm, and pleomorphic nuclei with prominent nucleoli. Mitoses are evident (arrows) (H&E, ×20). (F) Hobnail subtype of PTC with loss of cellular polarity and cohesiveness (H&E, ×20). * Hematoxylin and eosin stain."
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Diffuse positivity in part of the tumor with PTC morphology; loss of immunohistochemical positivity in tumor cells of anaplastic areas.",
+      "src": {
+        "page": 4,
+        "quote": "After applying immunohistochemical analyses, diffuse positivity was obtained for thyroglobulin, TTF1, PAX8, and p53 in part of the tumor with PTC morphology. The anaplastic component of the tumor displayed a loss of expression for thyroglobulin"
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Diffuse positivity in part of the tumor with PTC morphology; loss of immunohistochemical positivity in tumor cells of anaplastic areas.",
+      "src": {
+        "page": 4,
+        "quote": "diffuse positivity was obtained for thyroglobulin, TTF1, PAX8, and p53 in part of the tumor with PTC morphology. The anaplastic component of the tumor displayed a loss of expression for thyroglobulin and TTF1"
+      }
+    },
+    {
+      "marker": "PAX8",
+      "examination_category": "Pathology",
+      "result": "Positive in both the anaplastic and PTC areas.",
+      "src": {
+        "page": 6,
+        "quote": "The tumor cells display nuclear positivity for PAX8 in both the anaplastic and PTC areas."
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "Over 80% positivity in anaplastic cells and approximately 50% in PTC cells.",
+      "src": {
+        "page": 6,
+        "quote": "Ki67 positivity is observed in over 80% of anaplastic cells and approximately 50% of PTC cells"
+      }
+    },
+    {
+      "marker": "p53",
+      "examination_category": "Pathology",
+      "result": "Aberrant positivity in the anaplastic component; weak to strong expression in anaplastic cells; positivity observed in both components of the metastasis.",
+      "src": {
+        "page": 6,
+        "quote": "Almost all PTC cells showed moderate to intensive positivity for p53. Weak to strong expression for p53 was detected in anaplastic cells."
+      }
+    },
+    {
+      "test": "BRAF V600E mutation analysis using the RealLin BRAF Detect-V600E Kit and QuantStudio 5 real-time PCR",
+      "examination_category": "Other",
+      "result": "A BRAF V600E mutation was detected in both the metastasis and primary carcinoma samples.",
+      "src": {
+        "page": 4,
+        "quote": "Additionally, tissue samples from both the metastasis and primary carcinoma were examined for the BRAF V600E mutation using the RealLine BRAF Detect-V600E Kit ... A BRAF V600E mutation was detected in both samples."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and attempted radical lymphadenectomy from the left neck side; because of significant bleeding from the neck tumor, the lesion was reduced and total thyroidectomy was performed.",
+      "dose_or_extent": "Total thyroidectomy; reduction of the neck lesion; radical lymphadenectomy was indicated",
+      "sessions": "1",
+      "rationale": "Treatment of the large left neck tumor and planned removal of the thyroid and involved lymphatic tissue.",
+      "src": {
+        "page": 3,
+        "quote": "Total thyroidectomy with radical lymphadenectomy from the left neck side was indicated. During surgery, significant bleeding from the neck tumor required only a reduction of the lesion and total thyroidectomy."
+      }
+    },
+    {
+      "type": "Hormone replacement therapy",
+      "detail": "Substitution and symptomatic therapy were received after surgery.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 5,
+        "quote": "The patient received only substitution and symptomatic therapy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative clinical condition",
+        "result": "Discharged in good general condition.",
+        "src": {
+          "page": 5,
+          "quote": "Following the surgery, the patient was discharged from the clinic in good general condition"
+        }
+      },
+      {
+        "assessment": "One-month postoperative check-up",
+        "result": "Tumor bulging and necrosis were observed at the surgical incision, indicating disease progression.",
+        "src": {
+          "page": 5,
+          "quote": "at the first check-up after one month, tumor bulging and necrosis in the area of the surgical incision were observed, indicating a progression of the disease."
+        }
+      },
+      {
+        "assessment": "Survival outcome",
+        "result": "The patient died two months after surgery due to airway obstruction.",
+        "src": {
+          "page": 5,
+          "quote": "Two months after surgery, the patient died due to airway obstruction."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Two months after surgery",
+      "src": {
+        "page": 5,
+        "quote": "Two months after surgery, the patient died due to airway obstruction."
+      }
+    },
+    "adverse_events": {
+      "value": "Significant intraoperative bleeding from the neck tumor; postoperative tumor bulging and necrosis at the surgical incision; death due to airway obstruction.",
+      "src": {
+        "page": 3,
+        "quote": "During surgery, significant bleeding from the neck tumor required only a reduction of the lesion and total thyroidectomy."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "case_id": "011",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2025",
+    "country": "not reported",
+    "age": "59 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution (CC BY) license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Approximately 35 years before initial presentation",
+      "phase": "unspecified",
+      "event": "Nodular goiter was established.",
+      "src": {
+        "page": 2,
+        "quote": "She had a medical history of nodular goiter that was established approximately 35 years ago."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Presented with tachycardia, heat intolerance, excessive sweating, and diffuse nodular goiter; thyroid hormone levels were elevated with an unusually normal TSH.",
+      "src": {
+        "page": 2,
+        "quote": "A 59-year-old Caucasian woman presented with classic symptoms of hyperthyroidism (tachycardia, heat intolerance, and excessive sweating)... Thyroid ultrasound showed diffuse nodular goiter. Laboratory tests showed unusually normal TSH levels in comparison to elevated thyroid hormone levels."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Treatment with thiamazole 5 mg three times daily was unsuccessful.",
+      "src": {
+        "page": 2,
+        "quote": "An initial attempt of treatment with thyrostatic medications (thiamazole 5 mg TID) was unsuccessful."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "One month later",
+      "phase": "pre-treatment",
+      "event": "Thyroid scintigraphy showed bilateral thyroid nodules with increased Tc-99 uptake, more pronounced in the inferior right lobe; pituitary MRI identified a 17 × 20 × 18 mm macroadenoma.",
+      "src": {
+        "page": 2,
+        "quote": "A month later, the patient returned for follow-up examinations. Thyroid scintigraphy identified nodes of increased Tc99 uptake in both thyroid lobes, with more pronounced uptake in the inferior part of the right lobe... A pituitary gland MRI confirmed the presence of a 17 × 20 × 18 mm macroadenoma"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After macroadenoma diagnosis",
+      "phase": "pre-treatment",
+      "event": "The patient refused surgery; bromocriptine treatment was attempted and proved ineffective.",
+      "src": {
+        "page": 2,
+        "quote": "The patient refused surgery, so treatment with dopamine agonists (bromocriptine... ) was attempted but proved ineffective."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Eight years later",
+      "phase": "pre-treatment",
+      "event": "Follow-up thyroid ultrasound classified the diffuse nodular goiter as EU-TIRADS 5; fine needle aspiration biopsy showed a Bethesda VI lesion.",
+      "src": {
+        "page": 3,
+        "quote": "Eight years later, during a follow-up visit, thyroid ultrasound revealed a diffuse nodular goiter classified as EU-TIRADS 5... the cytological analysis showed a Bethesda VI classification lesion"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Eight years after initial presentation",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy with left central lymphadenectomy was performed.",
+      "src": {
+        "page": 3,
+        "quote": "Total thyroidectomy with left central lymphadenectomy was performed"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Histology confirmed papillary thyroid carcinoma staged as pT2 pN1a, with metastases in two of six lymph nodes measuring 0.2 cm and 0.5 cm.",
+      "src": {
+        "page": 3,
+        "quote": "The histological analysis revealed papillary carcinoma staged as pT2 pN1a. Metastases were found in two of six lymph nodes measuring 0.2 cm and 0.5 cm."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Levothyroxine replacement therapy was started at 100 micrograms/day and increased to a maximum tolerated dose of 225 micrograms/day because TSH remained elevated.",
+      "src": {
+        "page": 4,
+        "quote": "Replacement levothyroxine therapy was started at a dose of 100 µg/day after surgery. However, TSH levels remained increased in spite of gradual increase in dose to 225 µg/day."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient underwent two cycles of I-131 therapy; previously visible areas of increased activity were no longer visible on scintigraphy afterward.",
+      "src": {
+        "page": 4,
+        "quote": "Due to persistently elevated TSH levels and the risk of tumor recurrence, the patient underwent two cycles of I-131 therapy, after which the nodes of increased activity noted on the scintigraphy beforehand were no longer visible."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "After thyroidectomy and I-131 therapy",
+      "phase": "post-treatment",
+      "event": "Control pituitary MRI showed that the macroadenoma remained 17 × 20 × 18 mm; the target TSH range of 0.1–0.5 mIU/L was not achieved.",
+      "src": {
+        "page": 4,
+        "quote": "Control pituitary MRI examinations showed that the size of the macroadenoma remained the same, measuring 17 × 20 × 18 mm. Despite the maximal tolerable dosage, the target TSH range of 0.1–0.5 mIU/L was not achieved."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "One year after the decision for pituitary surgery",
+      "phase": "post-treatment",
+      "event": "The patient agreed to transsphenoidal macroadenomectomy; surgery was successful without complications.",
+      "src": {
+        "page": 4,
+        "quote": "After one year, the patient agreed to transsphenoidal macroadenomectomy surgery. The surgery was successful, without any complications."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Post-macroadenomectomy",
+      "phase": "post-treatment",
+      "event": "Histopathology showed a pituitary acidophilic stem cell PitNET/adenoma with Pit-1 and partial growth hormone and TSH expression; postoperative MRI showed residual adenoma tissue measuring 11 × 16 × 11 mm.",
+      "src": {
+        "page": 4,
+        "quote": "The histopathological examination of the excised tissues showed the pituitary acidophilic stem cell PitNET/adenoma with Pit-1 and partial growth hormone (GH) and TSH expression... Postoperative MRI showed a deformed sella turcica region with a remaining heterogeneous mass measuring 11 × 16 × 11 mm"
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "Post-macroadenomectomy follow-up",
+      "phase": "post-treatment",
+      "event": "Levothyroxine was reduced to 200 micrograms/day, resulting in a stable TSH level within 0.4–0.8 mIU/L; the patient reported no adenoma-related symptoms.",
+      "src": {
+        "page": 4,
+        "quote": "After surgery, the levothyroxine dose was reduced to 200 µg/day, resulting in a stable TSH level within the recommended range of 0.4–0.8 mIU/L despite the remaining adenoma. Because postoperative medical treatment with levothyroxine was successful, the patient did not report any adenoma-related symptoms"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Diffuse nodular goiter.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasound showed diffuse nodular goiter."
+      }
+    },
+    {
+      "modality": "Tc-99 SPECT thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "The thyroid was in its typical anatomical position. Functional distribution was asymmetrical, with the left lobe smaller than the right; radiotracer uptake was present bilaterally, more intense in the lower two-thirds of the right lobe and extending toward the isthmus.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "On the Tc99 SPECT scan, the thyroid gland is in its typical anatomical position. The functional distribution is asymmetrical, with the left lobe smaller than the right lobe. Radiotracer uptake is observed on both sides, with more intense uptake in the lower two-thirds of the right lobe extending toward the isthmus."
+      }
+    },
+    {
+      "modality": "Pituitary MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Pituitary gland",
+      "findings": "A 17 × 20 × 18 mm sellar mass with moderate contrast enhancement and without a mass-compression effect on the surrounding structures, consistent with a macroadenoma; a cystic mass with well-defined borders was noted in the right maxillary sinus.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "MRI contrast enhanced T1-weighted axial scan showing a mass measuring 17 × 20 × 18 mm in the sella turcica region that is moderately enhanced by contrast material without a mass-compression effect on the surrounding structures, consistent with a macroadenoma. A cystic mass with well-defined borders in the right maxillary sinus was also noted."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid lobe near the isthmus",
+      "findings": "Hypoechoic nodule measuring 17 mm in diameter; a second smaller nodule with partially calcified wall and strong acoustic shadowing was also seen.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "The hypoechoic node in the left thyroid lobe, close to the isthmus, measures 17 mm in diameter. A second smaller nodule with a partially calcified wall and strong acoustic shadowing mimicking laris is also seen in the picture."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Diffuse nodular goiter classified as EU-TIRADS 5.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "thyroid ultrasound revealed a diffuse nodular goiter classified as EU-TIRADS 5"
+      }
+    },
+    {
+      "modality": "Postoperative I-131 thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Postsurgical thyroid bed",
+      "findings": "Increased uptake in the postsurgical thyroid bed; after two cycles of I-131 therapy, previously noted areas of increased activity were no longer visible.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Postoperative thyroid scintigraphy I-131 showed increased uptake in postsurgical thyroid bed. Due to persistently elevated TSH levels and the risk of tumor recurrence, the patient underwent two cycles of I-131 therapy, after which the nodes of increased activity noted on the scintigraphy beforehand were no longer visible."
+      }
+    },
+    {
+      "modality": "Control pituitary MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Pituitary gland",
+      "findings": "Macroadenoma remained 17 × 20 × 18 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Control pituitary MRI examinations showed that the size of the macroadenoma remained the same, measuring 17 × 20 × 18 mm."
+      }
+    },
+    {
+      "modality": "Postoperative pituitary MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Sella turcica",
+      "findings": "Deformed sella turcica region with a remaining heterogeneous mass measuring 11 × 16 × 11 mm, moderately enhanced by contrast media, consistent with residual adenoma tissue.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Postoperative MRI showed a deformed sella turcica region with a remaining heterogeneous mass measuring 11 × 16 × 11 mm moderately enhanced by contrast media, consistent with residual adenoma tissue."
+      }
+    },
+    {
+      "specimen": "Thyroid fine needle aspiration biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Bethesda VI classification lesion, strongly indicating papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "A fine needle aspiration biopsy was performed, and the cytological analysis showed a Bethesda VI classification lesion, which strongly indicated the presence of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy and left central lymphadenectomy specimens",
+      "method": "Histological analysis",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma staged as pT2 pN1a; metastases were found in two of six lymph nodes measuring 0.2 cm and 0.5 cm. The tumor was fully resected, with remaining non-cancerous thyroid nodular hyperplasia around it.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The histological analysis revealed papillary carcinoma staged as pT2 pN1a. Metastases were found in two of six lymph nodes measuring 0.2 cm and 0.5 cm. Histopathological evaluation confirmed that the tumor was resected in full, with remaining non-cancerous thyroid nodular hyperplasia around."
+      }
+    },
+    {
+      "specimen": "Excised pituitary tissue",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Pituitary acidophilic stem cell PitNET/adenoma.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The histopathological examination of the excised tissues showed the pituitary acidophilic stem cell PitNET/adenoma"
+      }
+    },
+    {
+      "marker": "Pit-1",
+      "examination_category": "Pathology",
+      "result": "Expressed in the pituitary acidophilic stem cell PitNET/adenoma.",
+      "src": {
+        "page": 4,
+        "quote": "the pituitary acidophilic stem cell PitNET/adenoma with Pit-1 and partial growth hormone (GH) and TSH expression"
+      }
+    },
+    {
+      "marker": "Growth hormone (GH)",
+      "examination_category": "Pathology",
+      "result": "Partial expression.",
+      "src": {
+        "page": 4,
+        "quote": "partial growth hormone (GH) and TSH expression"
+      }
+    },
+    {
+      "marker": "TSH",
+      "examination_category": "Pathology",
+      "result": "Partial expression.",
+      "src": {
+        "page": 4,
+        "quote": "partial growth hormone (GH) and TSH expression"
+      }
+    },
+    {
+      "marker": "Somatostatin receptor 2 (SSTR2)",
+      "examination_category": "Pathology",
+      "result": "Expression noted as three-thirds.",
+      "src": {
+        "page": 4,
+        "quote": "somatostatin receptor 2 (SSTR2) expression was noted as three-thirds"
+      }
+    },
+    {
+      "marker": "Somatostatin receptor 5 (SSTR5)",
+      "examination_category": "Pathology",
+      "result": "Expression in approximately one-third of the tumor.",
+      "src": {
+        "page": 4,
+        "quote": "somatostatin receptor 5 (SSTR5) expression was noted as one-third."
+      }
+    },
+    {
+      "test": "THRB and THRA genetic testing",
+      "examination_category": "Other",
+      "result": "No THRB and/or THRA genetic variants associated with resistance to thyroid hormone were found.",
+      "src": {
+        "page": 4,
+        "quote": "Genetic testing was performed, and no THRB and/or THRA genetic variants associated with RTH were found."
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "3.1",
+      "unit": "mU/L",
+      "interpretation": "Unusually normal despite elevated thyroid hormone levels",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "thyroid stimulating hormone (TSH): 3.1 mU/L"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "24.8",
+      "unit": "pmol/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free thyroxine (FT4): 24.8 pmol/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "7.0",
+      "unit": "pmol/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine (FT3): 7.0 pmol/L"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibodies (ATPO)",
+      "examination_category": "Laboratory Testing",
+      "value": "0.6",
+      "unit": "kU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroid peroxidase antibodies (ATPO): 0.6 kU/L"
+      }
+    },
+    {
+      "test": "Thyroid stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "2.1",
+      "unit": "mU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Thyroid stimulating hormone (TSH) 2.1 mU/L 0.4–4.0 mU/L"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "24.7",
+      "unit": "pmol/L",
+      "interpretation": "Above stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Free thyroxine (FT4) 24.7 pmol/L 9.0–19.0 pmol/L"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (LT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "7.8",
+      "unit": "pmol/L",
+      "interpretation": "Above stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Free triiodothyronine (LT3) 7.8 pmol/L 2.9–4.9 pmol/L"
+      }
+    },
+    {
+      "test": "Prolactin (PRL)",
+      "examination_category": "Laboratory Testing",
+      "value": "285.6",
+      "unit": "mIU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Prolactin (PRL) 285.6 mIU/L 108.7–557.1 mIU/L"
+      }
+    },
+    {
+      "test": "Cortisol (COR)",
+      "examination_category": "Laboratory Testing",
+      "value": "404.0",
+      "unit": "nmol/L",
+      "interpretation": "Within stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Cortisol (COR) 404.0 nmol/L 101.0–536.0 nmol/L"
+      }
+    },
+    {
+      "test": "IGF-1 (growth factor)",
+      "examination_category": "Laboratory Testing",
+      "value": "219.8",
+      "unit": "µg/L",
+      "interpretation": "Within stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "IGF-1 (growth factor) 219.8 µg/L 43.0–220.0 µg/L"
+      }
+    },
+    {
+      "test": "Sex hormone binding globulin (SHBG)",
+      "examination_category": "Laboratory Testing",
+      "value": "103.0",
+      "unit": "nmol/L",
+      "interpretation": "Above stated reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Sex hormone binding globulin (SHBG) 103.0 nmol/L 50.0–80.0 nmol/L"
+      }
+    },
+    {
+      "test": "Insulin-like growth factor 1 (IGF-1)",
+      "examination_category": "Laboratory Testing",
+      "value": "121.0",
+      "unit": "µg/L",
+      "interpretation": "Within stated age-specific reference range",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Insulin-like growth factor 1 (IGF-1) 121.0 µg/L 65–69 years: 40.2–225.0"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "9.3",
+      "unit": "mU/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 9.3 ↑ August 2019 Post THR Surgery"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "8.2",
+      "unit": "mU/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 8.2 ↑ September 2019"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "5.0",
+      "unit": "mU/L",
+      "interpretation": "Elevated",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 5.0 ↑ February 2020 Post I-131 Therapy"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "3.7",
+      "unit": "mU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 3.7 September 2020"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "2.8",
+      "unit": "mU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 2.8 April 2021"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "2.0",
+      "unit": "mU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 2.0 October 2021"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "2.4",
+      "unit": "mU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 2.4 May 2022"
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "1.3",
+      "unit": "mU/L",
+      "interpretation": "Within stated reference range",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH 1.3 May 2022"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.2",
+      "unit": "µg/L",
+      "interpretation": "Below assay reporting threshold",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Thyroglobulin <0.2 February 2020; <0.2 September 2020; <0.2 April 2021; <0.2 October 2021; 0.2 May 2022; <0.2 May 2022"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Antithyroid medication",
+      "detail": "Thiamazole",
+      "dose_or_extent": "5 mg three times daily",
+      "sessions": "not reported",
+      "rationale": "Initial treatment for hyperthyroidism",
+      "src": {
+        "page": 2,
+        "quote": "An initial attempt of treatment with thyrostatic medications (thiamazole 5 mg TID) was unsuccessful."
+      }
+    },
+    {
+      "type": "Dopamine agonist",
+      "detail": "Bromocriptine",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Chosen after the patient refused surgery; it was the only state-funded medication for TSHoma treatment at the time.",
+      "src": {
+        "page": 2,
+        "quote": "The patient refused surgery, so treatment with dopamine agonists (bromocriptine) (the only state-funded medication for TSHoma treatment at the time) was attempted but proved ineffective."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with left central lymphadenectomy",
+      "dose_or_extent": "Total thyroidectomy and left central lymphadenectomy",
+      "sessions": "1",
+      "rationale": "Treatment of papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "Total thyroidectomy with left central lymphadenectomy was performed."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "I-131 therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "Two cycles",
+      "rationale": "Persistently elevated TSH levels and risk of tumor recurrence.",
+      "src": {
+        "page": 4,
+        "quote": "Due to persistently elevated TSH levels and the risk of tumor recurrence, the patient underwent two cycles of I-131 therapy"
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement and TSH suppression",
+      "detail": "Levothyroxine",
+      "dose_or_extent": "Started at 100 µg/day, increased to 225 µg/day maximum tolerated dose, later reduced to 200 µg/day after macroadenomectomy",
+      "sessions": "Continuous treatment",
+      "rationale": "Post-thyroidectomy replacement and TSH suppression for thyroid carcinoma management.",
+      "src": {
+        "page": 4,
+        "quote": "Replacement levothyroxine therapy was started at a dose of 100 µg/day after surgery... maximum tolerated dose of levothyroxine 225 µg/day... After surgery, the levothyroxine dose was reduced to 200 µg/day"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Transsphenoidal macroadenomectomy",
+      "dose_or_extent": "Resection of pituitary macroadenoma; residual mass remained measuring 11 × 16 × 11 mm",
+      "sessions": "1",
+      "rationale": "The patient consented after being informed of the increased risk of thyroid malignancy relapse associated with uncontrolled TSH levels; postoperative levothyroxine treatment had not achieved the target TSH range.",
+      "src": {
+        "page": 4,
+        "quote": "Despite the maximal tolerable dosage, the target TSH range of 0.1–0.5 mIU/L was not achieved. Surgical treatment was recommended, but the patient refused the intervention... After one year, the patient agreed to transsphenoidal macroadenomectomy surgery."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Pituitary macroadenoma size before macroadenomectomy",
+        "result": "Remained 17 × 20 × 18 mm on control MRI.",
+        "src": {
+          "page": 4,
+          "quote": "Control pituitary MRI examinations showed that the size of the macroadenoma remained the same, measuring 17 × 20 × 18 mm."
+        }
+      },
+      {
+        "assessment": "Pituitary surgery",
+        "result": "Successful without complications.",
+        "src": {
+          "page": 4,
+          "quote": "The surgery was successful, without any complications."
+        }
+      },
+      {
+        "assessment": "Postoperative residual pituitary lesion",
+        "result": "Residual heterogeneous mass measuring 11 × 16 × 11 mm, consistent with residual adenoma tissue.",
+        "src": {
+          "page": 4,
+          "quote": "Postoperative MRI showed a deformed sella turcica region with a remaining heterogeneous mass measuring 11 × 16 × 11 mm moderately enhanced by contrast media, consistent with residual adenoma tissue."
+        }
+      },
+      {
+        "assessment": "TSH after macroadenomectomy",
+        "result": "Stable within 0.4–0.8 mIU/L after levothyroxine reduction to 200 µg/day.",
+        "src": {
+          "page": 4,
+          "quote": "After surgery, the levothyroxine dose was reduced to 200 µg/day, resulting in a stable TSH level within the recommended range of 0.4–0.8 mIU/L"
+        }
+      },
+      {
+        "assessment": "Adenoma-related symptoms",
+        "result": "The patient did not report any adenoma-related symptoms.",
+        "src": {
+          "page": 4,
+          "quote": "the patient did not report any adenoma-related symptoms"
+        }
+      },
+      {
+        "assessment": "Thyroid malignancy status after macroadenomectomy",
+        "result": "No clinical, biochemical, or structural evidence of thyroid malignancy remained.",
+        "src": {
+          "page": 7,
+          "quote": "Once the patient underwent macroadenomectomy and additionally no clinical, biochemical, or structural evidence of thyroid malignancy remained"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "At least through May 2022; exact duration after final intervention not reported",
+      "src": {
+        "page": 4,
+        "quote": "Table 3. TSH changes dynamically after the thyroidectomy and after the I-131 therapy... May 2022"
+      }
+    },
+    "adverse_events": {
+      "value": "Non-tolerance of levothyroxine 250 µg/day with tachycardia and hand tremor; no complications from macroadenomectomy were reported.",
+      "src": {
+        "page": 4,
+        "quote": "a higher dose of 250 µg/day was attempted; however, the patient showed signs of non-tolerance (tachycardia, hand tremor)... The surgery was successful, without any complications."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Maximum tolerated levothyroxine dose was 225 µg/day; postoperative levothyroxine treatment was successful.",
+      "src": {
+        "page": 4,
+        "quote": "therefore, she was treated with the maximum tolerated dose of levothyroxine 225 µg/day... Because postoperative medical treatment with levothyroxine was successful"
+      }
+    }
+  }
+}

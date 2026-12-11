@@ -1,0 +1,237 @@
+{
+  "case_id": "129",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": "75 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "Presented to the endocrinologist's office for follow-up and was asymptomatic.",
+      "src": {
+        "page": 2,
+        "quote": "A 75-year-old female with a past medical history of hypertension and prediabetes presented to the endocrinologist's office for follow-up... At the moment of the assessment, she was asymptomatic."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial physical examination",
+      "phase": "pre-treatment",
+      "event": "An approximately 8-mm right neck mass was identified; it was nonpainful and mobile, with no lymph node enlargement.",
+      "src": {
+        "page": 2,
+        "quote": "During the physical examination, an approximately 8-mm mass on the right side of the neck was noted. The mass was nonpainful and mobile, with a negative transillumination test and negative lymph node enlargement."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic assessment",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing and neck ultrasound were performed, followed by ultrasound-guided fine-needle aspiration of the larger nodule.",
+      "src": {
+        "page": 2,
+        "quote": "The patient had a normal complete blood count, with thyroid-stimulating hormone (TSH) at 2.913 u/mL and free T4 at 1.2 ng/dL. A neck ultrasound revealed an 11 x 7 x 10 mm nodule... Under ultrasound guidance, fine needle aspiration was performed for the bigger nodule."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Treatment procedure",
+      "phase": "intra-operative",
+      "event": "Ultrasound-guided aspiration of cyst fluid and ethanol injection were performed.",
+      "src": {
+        "page": 2,
+        "quote": "After skin sterilization, lidocaine at 2% was injected at the puncture site. Under ultrasound guidance, a 20 G needle was inserted into the center of the cystic area... Subsequently, 3.5 mm3 of 99% ethanol was instilled in the previous cystic space"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Immediately after treatment",
+      "phase": "post-treatment",
+      "event": "Ultrasound showed reduction of the cyst to 8 x 6 mm; the patient experienced mild pain and a transient drunken sensation, was observed for one hour, and was discharged without complications.",
+      "src": {
+        "page": 4,
+        "quote": "Once the procedure was finished, a new ultrasound was performed, showing a reduction in the size of the cyst (8 x 6 mm in diameter)... The patient complained about mild pain on the procedure site and a transient drunken sense. She was discharged after observation for one hour without complications"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Five-month follow-up",
+      "phase": "post-treatment",
+      "event": "The patient was asymptomatic; examination was unremarkable, and ultrasound showed a 4 x 6 mm cystic thyroid mass with reported shrinkage.",
+      "src": {
+        "page": 4,
+        "quote": "At the five-month follow-up consultation, the patient was asymptomatic, and physical examination was unremarkable. Neck ultrasound revealed a 4 x 6 mm cystic thyroid mass, compatible with shrinkage of 43.3% for length and 34.6% for the height of the initial nodule size"
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and adjacent thyroid region",
+      "findings": "An 11 x 7 x 10 mm nodule in the right thyroid lobe with central microcalcifications and regular borders. A second 2 x 2 mm nodule was located near the first, with regular borders and no calcifications. No lymph node enlargement or metastasis was seen.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A neck ultrasound revealed an 11 x 7 x 10 mm nodule on the thyroid’s right lobe with central microcalcifications and regular borders... Additionally, a second nodule measuring 2 x 2 mm located near the first one with regular borders and no calcifications was found. No signs of lymph node enlargement or metastasis were seen."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid nodule",
+      "findings": "Thyroid nodule with cystic features and microcalcifications.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1: Neck ultrasound showing the thyroid nodule with cystic features and microcalcifications"
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "intra-operative",
+      "site": "Cystic space of thyroid nodule",
+      "findings": "Post-aspiration ultrasound showed reduction of the cyst to 10 x 7 mm in diameter before ethanol instillation.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The ultrasound showed a size reduction in the cyst (10 x 7 mm in diameter) (Figure 2)."
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Treated thyroid nodule",
+      "findings": "Reduction in volume of the cystic space after ethanol injection.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 3: Reduction in volume of cystic space after ethanol injection"
+      }
+    },
+    {
+      "modality": "Neck ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Treated thyroid nodule",
+      "findings": "A 4 x 6 mm (0.49 x 0.64 cm) cystic thyroid mass, compatible with shrinkage of the previously treated thyroid nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 4: Neck ultrasound showing a 4 x 6 mm (0.49 x 0.64 cm) cystic mass, compatible with shrinkage of the previously treated thyroid nodule"
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration specimen from the larger thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Normocellular extension composed of isolated polymorphonuclear leukocytes, scattered follicular cells, and others arranged in groups with changes compatible with an encapsulated follicular variant of papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Cytology results evidenced a normocellular extension composed of isolated polymorphonuclear leukocytes, scattered follicular cells, and others arranged in groups with changes compatible with an encapsulated follicular variant of papillary thyroid cancer."
+      }
+    },
+    {
+      "test": "Complete blood count",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient had a normal complete blood count"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone (TSH)",
+      "examination_category": "Laboratory Testing",
+      "value": "2.913",
+      "unit": "U/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with thyroid-stimulating hormone (TSH) at 2.913 U/mL"
+      }
+    },
+    {
+      "test": "Free T4",
+      "examination_category": "Laboratory Testing",
+      "value": "1.2",
+      "unit": "ng/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and free T4 at 1.2 ng/dL"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Ethanol ablation",
+      "detail": "After skin sterilization, 2% lidocaine was injected at the puncture site. Under ultrasound guidance, a 20 G needle was inserted into the center of the cystic area; approximately 0.5 mm3 of fluid was aspirated, followed by instillation of ethanol into the cystic space. The needle was removed and the puncture site was compressed for five minutes. Ibuprofen was prescribed at discharge to treat the post-procedure pain.",
+      "dose_or_extent": "3.5 mm3 of 99% ethanol; approximately 0.5 mm3 of cyst fluid aspirated",
+      "sessions": "1",
+      "rationale": "The patient refused a surgical procedure and the tumor had low-risk characteristics, including an encapsulated follicular variant of papillary thyroid cancer with no local or distant metastases.",
+      "src": {
+        "page": 6,
+        "quote": "subject to a surgical procedure and the low-risk characteristics of the tumor, in this particular case, i.e., encapsulated follicular variant of papillary thyroid cancer with no local or distant metastases, clinical N0, no tumor invasion of loco-regional and vascular tissues, no aggressive cytotype, and intra-thyroidal well-differentiated follicular thyroid cancer (Table 1), a less invasive procedure such as EA was performed."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Immediate post-procedure ultrasound",
+        "result": "Cyst size reduced to 8 x 6 mm.",
+        "src": {
+          "page": 4,
+          "quote": "a new ultrasound was performed, showing a reduction in the size of the cyst (8 x 6 mm in diameter)"
+        }
+      },
+      {
+        "assessment": "Five-month clinical follow-up",
+        "result": "Patient was asymptomatic and physical examination was unremarkable.",
+        "src": {
+          "page": 4,
+          "quote": "At the five-month follow-up consultation, the patient was asymptomatic, and physical examination was unremarkable."
+        }
+      },
+      {
+        "assessment": "Five-month neck ultrasound",
+        "result": "A 4 x 6 mm cystic thyroid mass was observed, with shrinkage of 43.3% in length and 34.6% in height compared with the initial nodule size.",
+        "src": {
+          "page": 4,
+          "quote": "Neck ultrasound revealed a 4 x 6 mm cystic thyroid mass, compatible with shrinkage of 43.3% for length and 34.6% for the height of the initial nodule size"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "5 months",
+      "src": {
+        "page": 4,
+        "quote": "At the five-month follow-up consultation"
+      }
+    },
+    "adverse_events": {
+      "value": "Mild pain at the procedure site and a transient drunken sensation; no complications were reported.",
+      "src": {
+        "page": 4,
+        "quote": "The patient complained about mild pain on the procedure site and a transient drunken sense. She was discharged after observation for one hour without complications"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

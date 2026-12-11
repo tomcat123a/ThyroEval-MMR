@@ -1,0 +1,530 @@
+{
+  "case_id": "137",
+  "metadata": {
+    "subtype": "PDTC,PTC",
+    "year": 2022,
+    "country": "not reported",
+    "age": 35,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "February 2014",
+      "phase": "pre-treatment",
+      "event": "Thyroid sonography showed a 3.0 × 2.0 cm tumor in the left thyroid region; the primary diagnosis was left thyroid adenoma.",
+      "src": {
+        "page": 2,
+        "quote": "In February 2014, thyroid sonography showed a tumor in the left thyroid region of a 35-year-old woman. The size was about 3.0 × 2.0 cm ... and the primary diagnosis was left thyroid adenoma."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2014",
+      "phase": "intra-operative",
+      "event": "Intraoperative frozen section showed PTC, followed by open total thyroidectomy and bilateral central neck dissection.",
+      "src": {
+        "page": 2,
+        "quote": "However, an intraoperative frozen section examination revealed that she had PTC. The patient then underwent open surgery with a total thyroidectomy and bilateral central neck dissection."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2014, postoperative",
+      "phase": "post-treatment",
+      "event": "Postoperative pathology showed left papillary carcinoma without neck lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "a postoperative pathological examination subsequently showed that she had left papillary carcinoma ... without any form of neck lymph node metastasis."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "January 2016",
+      "phase": "pre-treatment",
+      "event": "PET/CT showed multiple enlarged lymph nodes in bilateral sternocleidomastoid, submandibular, and supraclavicular areas, with intense FDG uptake in multiple upper-chest nodules.",
+      "src": {
+        "page": 2,
+        "quote": "In January 2016, PET/CT scanning indicated that the bilateral sternocleidomastoid, submandibular, and supraclavicular areas harbored multiple enlarged lymph nodes. Intense FDG uptake was also observed in multiple nodules located in the upper chest."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2016",
+      "phase": "post-treatment",
+      "event": "Four right chest-wall nodules were removed by local-tumor excision; postoperative pathology showed that all nodules contained PTC tissues.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, to remove those nodules in the right chest wall, the woman underwent local-tumor excision ... A postoperative pathological examination showed that all nodules contained PTC tissues"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Two months after the second operation",
+      "phase": "post-treatment",
+      "event": "A 131I whole-body scan showed intense FDG uptake in the neck; the patient returned with PTC complaints following surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Two months after the second operation, a 131I whole-body scan showed intense FDG uptake in the neck. The patient then returned to our hospital in July 2016 with PTC complaints following surgery."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "July 2016",
+      "phase": "pre-treatment",
+      "event": "Contrast-enhanced ultrasonography, MRI, and CT assessed right breast/chest-wall and neck lesions; right-breast core needle aspiration biopsy confirmed metastatic thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced ultrasonography suggested that subcutaneous nodules around the right areola of the breast were metastatic tumors ... A magnetic resonance imaging (MRI) examination revealed a metastatic tumor in the neck and the upper inner quadrant of the right breast ... Preoperative core needle aspiration biopsy for the right breast nodule confirmed metastatic thyroid carcinoma."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "2016",
+      "phase": "intra-operative",
+      "event": "A third operation consisting of bilateral modified radical neck dissection and partial mastectomy was performed with intraoperative frozen section.",
+      "src": {
+        "page": 2,
+        "quote": "A third operation was, thus, performed on the patient. Modified radical neck dissection on the bilateral neck and partial mastectomy plus intraoperative frozen section were performed under general anesthesia."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "2016, postoperative",
+      "phase": "post-treatment",
+      "event": "The right breast nodule was diagnosed as PDTC with breast metastasis; lymph node, right chest-wall, and left-neck subcutaneous tissue specimens revealed metastatic PTC.",
+      "src": {
+        "page": 2,
+        "quote": "The final diagnosis of the right breast nodule was PDTC with breast metastasis by postoperative pathological examination ... Left lateral cervical and left supraclavicular fossa lymph node excisions also revealed metastatic PTC ... and excisions of the nodule of the right chest wall and subcutaneous tissue of the left neck revealed metastatic PTC."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "December 2020",
+      "phase": "post-treatment",
+      "event": "Final reports indicated favorable general condition after the last operation; the patient was receiving TSH suppression treatment with levothyroxine.",
+      "src": {
+        "page": 2,
+        "quote": "According to the final reports ... issued in December 2020, the general conditions of the patient were favorable following that last operation. At the time, she was receiving TSH suppression treatment with levothyroxine."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid sonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left thyroid region",
+      "findings": "Tumor measuring approximately 3.0 × 2.0 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "In February 2014, thyroid sonography showed a tumor in the left thyroid region ... The size was about 3.0 × 2.0 cm"
+      }
+    },
+    {
+      "modality": "PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Bilateral sternocleidomastoid, submandibular, supraclavicular regions and upper chest",
+      "findings": "Multiple enlarged lymph nodes and multiple upper-chest nodules with intense FDG uptake.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "PET/CT scanning indicated that the bilateral sternocleidomastoid, submandibular, and supraclavicular areas harbored multiple enlarged lymph nodes. Intense FDG uptake was also observed in multiple nodules located in the upper chest."
+      }
+    },
+    {
+      "modality": "Sonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right chest wall",
+      "findings": "Four separate nodules in the right chest wall, measuring 2.5 × 2.5 cm, 2.0 × 1.6 cm, 3.0 × 1.8 cm, and 2.5 × 2.0 cm; all were along previously operated tunnels.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Sonography revealed four separate nodules in the right chest wall of sizes 2.5 × 2.5 cm, 2.0 × 1.6 cm, 3.0 × 1.8 cm, and 2.5 × 2.0 cm, all located along the previously operated tunnels (Figures 1C1–3)."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right areola and breast",
+      "findings": "Subcutaneous nodules around the right areola suggested to be metastatic tumors.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrast-enhanced ultrasonography suggested that subcutaneous nodules around the right areola of the breast were metastatic tumors"
+      }
+    },
+    {
+      "modality": "Magnetic resonance imaging (MRI)",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Neck and upper inner quadrant of right breast",
+      "findings": "Metastatic tumor in the neck and upper inner quadrant of the right breast.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A magnetic resonance imaging (MRI) examination revealed a metastatic tumor in the neck and the upper inner quadrant of the right breast"
+      }
+    },
+    {
+      "modality": "Enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "No metastatic nodules in the lungs were identified.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Enhanced computed tomography did not indicate metastatic nodules on the lungs."
+      }
+    },
+    {
+      "modality": "131I whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Intense FDG uptake in the neck.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Two months after the second operation, a 131I whole-body scan showed intense FDG uptake in the neck."
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck and breast",
+      "findings": "No abnormality was found at five years post-operation.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Ultrasound assessment of thyroid and cervical lymph nodes after patient receiving ETC. Ultrasound of the thyroid (E1, 2) and breast (E3, 4) at five years post-operation. (F1, 2) Metastatic lymph nodes."
+      }
+    },
+    {
+      "specimen": "Right breast nodule core needle aspiration biopsy",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Confirmed metastatic thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Preoperative core needle aspiration biopsy for the right breast nodule confirmed metastatic thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Left thyroid lesion",
+      "method": "Intraoperative frozen section",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "an intraoperative frozen section examination revealed that she had PTC."
+      }
+    },
+    {
+      "specimen": "Left thyroid and neck specimens",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Left papillary carcinoma without neck lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a postoperative pathological examination subsequently showed that she had left papillary carcinoma ... without any form of neck lymph node metastasis."
+      }
+    },
+    {
+      "specimen": "Right chest-wall nodules",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "All nodules contained PTC tissues.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Postoperative pathologic examination of nodules in the chest wall showed that all nodules contained PTC tissues (A–C)."
+      }
+    },
+    {
+      "specimen": "Right breast lesion",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Poorly differentiated thyroid carcinoma with breast metastasis; tumor size 2.5 × 1.5 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathological diagnosis of the latter was poorly differentiated carcinoma (a tumor size of 2.5 cm × 1.5 cm)."
+      }
+    },
+    {
+      "specimen": "Cervical and supraclavicular lymph nodes, right chest wall, and left-neck subcutaneous tissue",
+      "method": "Postoperative pathological examination",
+      "examination_category": "Pathology",
+      "findings": "Metastatic PTC.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Lymph node excision revealed metastatic PTC. Nodule of right chest wall and subcutaneous tissue of left neck excision revealed metastatic PTC."
+      }
+    },
+    {
+      "marker": "TTF-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "TG",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "PCK",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "HBME-1",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "Pax8",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive TTF-1, TG, galectin-3, CK19, PCK, HBME-1, Pax8 expressions"
+      }
+    },
+    {
+      "marker": "ER",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "TPO",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "BRAF",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "Syn",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "CgA",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "P63",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed ... negative ER, TPO, BRAF, calcitonin, Syn, CgA, and P63 expressions."
+      }
+    },
+    {
+      "marker": "CK-19",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 4,
+        "quote": "L) CK-19. (M) GATA-3. (N) TTF-1. (O) Pax8."
+      }
+    },
+    {
+      "marker": "GATA-3",
+      "examination_category": "Pathology",
+      "result": "Not stated in the source",
+      "src": {
+        "page": 4,
+        "quote": "L) CK-19. (M) GATA-3. (N) TTF-1. (O) Pax8."
+      }
+    },
+    {
+      "marker": "Ki67",
+      "examination_category": "Pathology",
+      "result": "Reported in the histopathologic examination; specific result not stated in text",
+      "src": {
+        "page": 4,
+        "quote": "J) TG. (K) Ki67. (L) CK-19."
+      }
+    },
+    {
+      "marker": "Vimentin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical phenotyping showed positive expression of TTF-1, TG, galectin-3, and vimentin."
+      }
+    },
+    {
+      "test": "NRAS, BRAF, and PIK3CA gene testing by quantitative real-time PCR",
+      "examination_category": "Other",
+      "result": "No mutations detected",
+      "src": {
+        "page": 2,
+        "quote": "No mutations were detected in the NRAS, BRAF, and PIK3CA genes by quantitative real-time PCR"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Endoscopic thyroidectomy via the total areola approach, followed by conversion to open total thyroidectomy and bilateral central neck dissection.",
+      "dose_or_extent": "Total thyroidectomy and bilateral central neck dissection",
+      "sessions": 1,
+      "rationale": "The intraoperative frozen section revealed PTC.",
+      "src": {
+        "page": 2,
+        "quote": "the patient had her left thyroid nodule excised endoscopically, via total areola, at her local hospital. However, an intraoperative frozen section examination revealed that she had PTC. The patient then underwent open surgery with a total thyroidectomy and bilateral central neck dissection."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Local tumor excision of right chest-wall nodules.",
+      "dose_or_extent": "Four right chest-wall nodules",
+      "sessions": 1,
+      "rationale": "To remove the right chest-wall nodules.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, to remove those nodules in the right chest wall, the woman underwent local-tumor excision."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Bilateral modified radical neck dissection and partial mastectomy with intraoperative frozen section.",
+      "dose_or_extent": "Bilateral neck dissection and partial mastectomy",
+      "sessions": 1,
+      "rationale": "The patient had metastatic lesions in the neck and breast/chest-wall region.",
+      "src": {
+        "page": 2,
+        "quote": "A third operation was, thus, performed on the patient. Modified radical neck dissection on the bilateral neck and partial mastectomy plus intraoperative frozen section were performed under general anesthesia."
+      }
+    },
+    {
+      "type": "Medication",
+      "detail": "TSH suppression treatment with levothyroxine.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "At the time, she was receiving TSH suppression treatment with levothyroxine."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Recovery after second operation",
+        "result": "The patient recovered well.",
+        "src": {
+          "page": 2,
+          "quote": "The patient recovered well after the second operation and received postoperative adjunctive treatment."
+        }
+      },
+      {
+        "assessment": "Ultrasound of thyroid and cervical lymph nodes",
+        "result": "No abnormality was found at five years post-operation.",
+        "src": {
+          "page": 3,
+          "quote": "Ultrasound of thyroid (E1, 2) and breast (E3, 4) at five years post-operation. (F1, 2) metastatic lymph nodes. (F3, 4) No abnormality was found at five years post-operation. (G) A predominantly cystic mass with solid portions. No abnormality was found on MRI (H) and 131I-whole-body scan (I) at five years post-operation."
+        }
+      },
+      {
+        "assessment": "General condition after the last operation",
+        "result": "Favorable according to the final reports issued in December 2020.",
+        "src": {
+          "page": 2,
+          "quote": "According to the final reports ... issued in December 2020, the general conditions of the patient were favorable following that last operation."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Five years post-operation",
+      "src": {
+        "page": 3,
+        "quote": "Ultrasound of the thyroid (E1, 2) and breast (E3, 4) at five years post-operation."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

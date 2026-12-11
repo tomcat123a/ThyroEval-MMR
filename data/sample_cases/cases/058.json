@@ -1,0 +1,429 @@
+{
+  "case_id": "058",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 62,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License CC-BY 4.0"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Emergency presentation",
+      "phase": "pre-treatment",
+      "event": "Presented to the emergency room with weakness, decreased oral intake, constipation, headache, and nocturnal difficulty sleeping due to bone pain.",
+      "src": {
+        "page": 2,
+        "quote": "A 62-year-old female with a past medical history of anxiety presented to the emergency room with complaints of weakness, decreased oral intake, constipation, and headache. She also expressed difficulty sleeping at night due to experiencing bone pain."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing demonstrated hypokalemia, severe hypercalcemia, elevated intact parathyroid hormone, increased blood urea nitrogen and creatinine, and low thyroid-stimulating hormone.",
+      "src": {
+        "page": 2,
+        "quote": "Initial laboratory results were significant for hypokalemia (3.3 mmol/L), severe hypercalcemia (19.1 mg/dL), elevated parathyroid hormone (PTH) (661.5 pg/mL), increased blood urea nitrogen and creatinine (25 mg/dL and 1.40 mg/dL), and a low thyroid stimulating hormone (TSH) (0.322 μU/mL)"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative management and imaging",
+      "phase": "pre-treatment",
+      "event": "Started on intravenous normal saline and zoledronic acid; ultrasound identified a large hypoechoic cystic mass posterior to the left inferior thyroid pole, and sestamibi imaging was inconclusive.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was immediately started on intravenous normal saline and zoledronic acid for treatment of severe hypercalcemia due to suspected PHPT. Preoperative imaging studies included US that demonstrated a large hypoechoic cystic mass measuring 2.4 x 2.0 x 4.4 cm, located posterior to the left inferior pole of the thyroid"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Surgical neck exploration found a large cystic mass adherent to the thyroid lobe; en bloc resection of the mass with left hemithyroidectomy was performed.",
+      "src": {
+        "page": 4,
+        "quote": "During surgery, a large cystic mass measuring 1.5 x 1.0 x 3.2 cm was found in the posterior aspect of the inferior pole of the left thyroid lobe. ... it became evident during dissection that the mass was extensively adhered to the thyroid lobe. To ensure complete removal of the cyst and address any possible carcinoma, a left hemithyroidectomy was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Intraoperative pathology assessment",
+      "phase": "intra-operative",
+      "event": "Intraoperative PTH increased to 1,534 pg/mL and fell to 162 pg/mL after excision; the left thyroid lobe specimen, including the suspected parathyroid cyst, was sent to pathology.",
+      "src": {
+        "page": 4,
+        "quote": "During intraoperative manipulation of the cystic parathyroid lesion, PTH levels rose to 1,534 pg/mL and fell to 162 pg/mL post-excision. The left thyroid lobe specimen, including the suspected PC, was sent to pathology."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative course",
+      "phase": "post-treatment",
+      "event": "Developed postoperative hypocalcemia with a calcium level of 7.9 mg/dL and mild tingling in the fingertips; treated with calcitriol, cholecalciferol, and calcium carbonate, and discharged on postoperative day two with an improved calcium level of 8.1 mg/dL.",
+      "src": {
+        "page": 5,
+        "quote": "On postoperative day one, the patient had a low calcium level of 7.9 mg/dL and complained of a mild tingling feeling in her fingertips. Otherwise, she exhibited no other signs of hypocalcemia. The patient was started on calcitriol, cholecalciferol, and calcium carbonate and then discharged on postoperative day two with an improved calcium level of 8.1 mg/dL."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Left inferior thyroid pole",
+      "findings": "Large hypoechoic cystic mass measuring 2.4 x 2.0 x 4.4 cm, located posterior to the left inferior thyroid pole.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "FIGURE 2: Transverse thyroid US showing a 2.4 x 2.0 x 4.4 cm hypoechoic cystic mass located posterior to the left inferior thyroid pole as indicated by the red arrow"
+      }
+    },
+    {
+      "modality": "Nuclear sestamibi scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left side of the thyroid",
+      "findings": "Initial images indicated increased uptake on the left side of the thyroid compared to the right; delayed images were inconclusive, with washout of activity.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A nuclear sestamibi scan was also completed, with initial images indicating increased uptake on the left side of the thyroid compared to the right. However, on delayed imaging, all activities were washed out and results were inconclusive"
+      }
+    },
+    {
+      "specimen": "Left thyroid lobe specimen including the cystic parathyroid mass",
+      "method": "Histopathology with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Hypercellular parathyroid cyst consistent with a parathyroid cyst, and a small 0.1 cm micropapillary thyroid carcinoma of classic type.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The final pathology resulted in a hypercellular parathyroid gland consistent with a PC ... and a small 0.1 cm MPTC of the classic type"
+      }
+    },
+    {
+      "specimen": "Parathyroid cyst",
+      "method": "Histopathology with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Parathyroid cyst with adjacent thyroid tissue; cystic parathyroid tissue with chief cell hyperplasia; predominantly chief cells.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 4: Pathology of the left thyroid lobe specimen including the cystic parathyroid mass ... PC comprised predominantly of chief cells"
+      }
+    },
+    {
+      "specimen": "Micropapillary thyroid carcinoma",
+      "method": "Histopathology with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Classic-type micropapillary thyroid carcinoma measuring 0.1 cm, with nuclear enlargement, elongation, and chromatin clearing.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "FIGURE 5: MPTC within the thyroid tissue, classic type (400x, H&E), with features including nuclear enlargement, elongation, and chromatin clearing"
+      }
+    },
+    {
+      "test": "Serum sodium",
+      "examination_category": "Laboratory Testing",
+      "value": 138,
+      "unit": "mEq/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum Na, mEq/L: 138"
+      }
+    },
+    {
+      "test": "Serum potassium",
+      "examination_category": "Laboratory Testing",
+      "value": 3.3,
+      "unit": "mEq/L",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum K, mEq/L: 3.3"
+      }
+    },
+    {
+      "test": "Serum chloride",
+      "examination_category": "Laboratory Testing",
+      "value": 100,
+      "unit": "mEq/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum Cl, mEq/L: 100"
+      }
+    },
+    {
+      "test": "Serum bicarbonate",
+      "examination_category": "Laboratory Testing",
+      "value": 30,
+      "unit": "mEq/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum bicarbonate, mEq/L: 30"
+      }
+    },
+    {
+      "test": "Blood urea nitrogen",
+      "examination_category": "Laboratory Testing",
+      "value": 25,
+      "unit": "mg/dL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; BUN, mg/dL: 25"
+      }
+    },
+    {
+      "test": "Serum creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": 1.4,
+      "unit": "mg/dL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum Cr, mg/dL: 1.4"
+      }
+    },
+    {
+      "test": "Estimated glomerular filtration rate",
+      "examination_category": "Laboratory Testing",
+      "value": 43,
+      "unit": "mL/min/1.73 m²",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; eGFR, mL/min/1.73 m²: 43"
+      }
+    },
+    {
+      "test": "Serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 19.1,
+      "unit": "mg/dL",
+      "interpretation": "Severe hypercalcemia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Initial laboratory results were significant for ... severe hypercalcemia (19.1 mg/dL)"
+      }
+    },
+    {
+      "test": "Adjusted serum calcium",
+      "examination_category": "Laboratory Testing",
+      "value": 18.4,
+      "unit": "mg/dL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Adjusted serum Ca, mg/dL: 18.4"
+      }
+    },
+    {
+      "test": "Total serum protein",
+      "examination_category": "Laboratory Testing",
+      "value": 9.1,
+      "unit": "g/dL",
+      "interpretation": "High",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Total serum protein, g/dL: 9.1"
+      }
+    },
+    {
+      "test": "Serum albumin",
+      "examination_category": "Laboratory Testing",
+      "value": 4.9,
+      "unit": "g/dL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum albumin, g/dL: 4.9"
+      }
+    },
+    {
+      "test": "Serum AST",
+      "examination_category": "Laboratory Testing",
+      "value": 32,
+      "unit": "U/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum AST, U/L: 32"
+      }
+    },
+    {
+      "test": "Serum ALT",
+      "examination_category": "Laboratory Testing",
+      "value": 27,
+      "unit": "U/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Serum ALT, U/L: 27"
+      }
+    },
+    {
+      "test": "Alkaline phosphatase",
+      "examination_category": "Laboratory Testing",
+      "value": 70,
+      "unit": "U/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TABLE 1: Initial laboratory results; Alkaline phosphatase, U/L: 70"
+      }
+    },
+    {
+      "test": "Intact parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 661.5,
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Initial laboratory results were significant for ... elevated parathyroid hormone (PTH) (661.5 pg/mL)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 0.322,
+      "unit": "μIU/mL",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Initial laboratory results were significant for ... a low thyroid stimulating hormone (TSH) (0.322 μU/mL)"
+      }
+    },
+    {
+      "test": "Intraoperative parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 1534,
+      "unit": "pg/mL",
+      "interpretation": "Rose during manipulation of the cystic parathyroid lesion",
+      "phase": "intra-operative",
+      "src": {
+        "page": 4,
+        "quote": "During intraoperative manipulation of the cystic parathyroid lesion, PTH levels rose to 1,534 pg/mL"
+      }
+    },
+    {
+      "test": "Post-excision parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": 162,
+      "unit": "pg/mL",
+      "interpretation": "Fell after excision",
+      "phase": "intra-operative",
+      "src": {
+        "page": 4,
+        "quote": "PTH levels rose to 1,534 pg/mL and fell to 162 pg/mL post-excision"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Intravenous fluid therapy",
+      "detail": "Intravenous normal saline",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of severe hypercalcemia due to suspected primary hyperparathyroidism.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was immediately started on intravenous normal saline ... for treatment of severe hypercalcemia due to suspected PHPT."
+      }
+    },
+    {
+      "type": "Bisphosphonate therapy",
+      "detail": "Zoledronic acid",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of severe hypercalcemia due to suspected primary hyperparathyroidism.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was immediately started on intravenous normal saline and zoledronic acid for treatment of severe hypercalcemia due to suspected PHPT."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "En bloc resection of the parathyroid cystic mass with left hemithyroidectomy.",
+      "dose_or_extent": "Left hemithyroidectomy and complete removal of the cyst",
+      "sessions": "1",
+      "rationale": "The mass was extensively adherent to the thyroid lobe; surgery was performed to ensure complete removal and address possible carcinoma.",
+      "src": {
+        "page": 4,
+        "quote": "To ensure complete removal of the cyst and address any possible carcinoma, a left hemithyroidectomy was performed."
+      }
+    },
+    {
+      "type": "Calcium and vitamin supplementation",
+      "detail": "Calcitriol, cholecalciferol, and calcium carbonate",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of postoperative hypocalcemia and fingertip tingling.",
+      "src": {
+        "page": 5,
+        "quote": "The patient was started on calcitriol, cholecalciferol, and calcium carbonate"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative serum calcium",
+        "result": "Calcium was 7.9 mg/dL on postoperative day one and improved to 8.1 mg/dL by discharge on postoperative day two.",
+        "src": {
+          "page": 5,
+          "quote": "On postoperative day one, the patient had a low calcium level of 7.9 mg/dL ... and then discharged on postoperative day two with an improved calcium level of 8.1 mg/dL."
+        }
+      },
+      {
+        "assessment": "Clinical recovery in the following months",
+        "result": "Recovered without complications or recurrent symptoms.",
+        "src": {
+          "page": 5,
+          "quote": "In the following months, the patient recovered well without complications or recurrent symptoms."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Following months; exact duration not reported",
+      "src": {
+        "page": 5,
+        "quote": "In the following months, the patient recovered well without complications or recurrent symptoms."
+      }
+    },
+    "adverse_events": {
+      "value": "Postoperative hypocalcemia with mild fingertip tingling.",
+      "src": {
+        "page": 5,
+        "quote": "On postoperative day one, the patient had a low calcium level of 7.9 mg/dL and complained of a mild tingling feeling in her fingertips."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

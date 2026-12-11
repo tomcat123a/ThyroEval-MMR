@@ -1,0 +1,561 @@
+{
+  "case_id": "329",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": "57 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial presentation",
+      "phase": "pre-treatment",
+      "event": "The 57-year-old man was referred for a second opinion with suspicion of multiple myeloma and presented with bone pain, a left shoulder mass, and a thyroid nodule.",
+      "src": {
+        "page": 2,
+        "quote": "A 57-year-old male was referred to the Institute of Oncology Cluj-Napoca for a second opinion, with suspicion of a multiple myeloma. The patient presented with diffuse post-traumatic pain in the left thorax and the left tibial diaphysis."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Radiologic, laboratory, scintigraphic and MRI investigations identified multiple bone lesions, cervical lesions, a shoulder lesion and a cerebral lesion; thyroid cancer with bone and cutaneous metastases was tentatively diagnosed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient, at this point, was tentatively diagnosed to have thyroid cancer with bone and cutaneous metastases."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After thyroid surgery",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy and right selective lymphadenectomy were performed; pathology confirmed papillary thyroid carcinoma with lymph node metastases.",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy and right selective lymphadenectomy were performed. This confirmed the diagnosis of a papillary thyroid carcinoma with lymph node metastasis (T3N1bMx stage IVA)."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Radioiodine therapy was administered at a dose of 96 mCi, followed by a post-therapy whole-body scan.",
+      "src": {
+        "page": 2,
+        "quote": "Radioiodine therapy was indicated and given at a total dose of 96 mCi (3.55 GBq)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After radioiodine therapy",
+      "phase": "post-treatment",
+      "event": "The lack of radioiodine uptake in the bone lesions and shoulder mass prompted biopsy and resection of the shoulder mass.",
+      "src": {
+        "page": 1,
+        "quote": "The lack of radioiodine uptake, both in the bone lesions and shoulder mass, suggested the possibility of less differentiated, non-avid radioiodine lesions, or the absence of any relation between pathologies. Considering the low level of the specific tumor marker, thyroglobulin, a bone biopsy and resection of the shoulder mass were indicated."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Two years after surgery and irradiation",
+      "phase": "post-treatment",
+      "event": "Clinical tests and thyroid ultrasound were negative; thyroglobulin and anti-thyroglobulin antibody results were low/negative, and the whole-body scan was negative.",
+      "src": {
+        "page": 4,
+        "quote": "At 2 years after surgery and irradiation, patient status revealed that: clinical tests and thyroid ultrasound were negative, antithyroglobulin (anti-TG) was <10 UI/mL, TSH was 21.91 μUI/mL, TG was 0.82 ng/mL ... and I-131 WBS was negative."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Three years after the initial diagnosis of Mazabraud’s syndrome",
+      "phase": "post-treatment",
+      "event": "Bone scintigraphy showed the known bone lesions and a new lesion in the left ankle articulation; no clinical signs of relapse were noted in the left deltoid area.",
+      "src": {
+        "page": 4,
+        "quote": "During the follow-up at 3 years after the initial diagnosis of Mazabraud’s syndrome a bone scintigraphy was performed and confirmed the bone tumor lesions already known, as well as a new lesion in the left ankle articulation, further corroborating the diagnosis of Mazabraud’s syndrome. No clinical signs of relapse were noted in the left deltoid area."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Conventional radiological examination",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thorax and left tibia",
+      "findings": "Areas of osteolysis in the right IVth costal arch; osteolysis with ballooning in the left IVth, Vth and VIIIth costal arches; erosion of the cortical area of the bone.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Conventional radiological examination highlighted areas of osteolysis in the right IVth costal arch, and areas of osteolysis with ballooning in the left IVth, Vth and VIIIth costal arches, as well as erosion of the cortical area of the bone."
+      }
+    },
+    {
+      "modality": "Tibial radiograph",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Left tibia",
+      "findings": "Bone dysplasia in the middle and distal parts of the tibia.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. 1 Tibial radiograph showing bone dysplasia in the middle and distal parts of the tibia"
+      }
+    },
+    {
+      "modality": "Bone scintigraphy using Tc-99m MDP",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thorax, pelvis and left tibia",
+      "findings": "Pathologic uptake of tracer in the thorax, pelvic area and left tibia.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 Whole body bone scintigraphy using Tc-99m MDP, showing pathologic uptake of tracer in thorax, pelvic area and left tibia"
+      }
+    },
+    {
+      "modality": "Whole-body MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Costal arches, left tibia, left pubic branch, neck and right supraclavicular region",
+      "findings": "Multiple bone lesions at the costal arches, left tibia and left pubic branch; an incidental tumor in the clivus extending to the right sphenoid sinus; multiple suspicious lymph nodes in the neck and right supraclavicular area; an inhomogeneous lesion in the right thyroid lobe.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Whole-body MRI showed multiple bone lesions localized at the level of the costal arches, left tibia, and left pubic branch, and an incidental tumor localized in the clivus that extended to the right sphenoid sinus. In addition, there were multiple suspicious lymph nodes in the neck and in the right supraclavicular area and an inhomogeneous lesion in the right thyroid lobe."
+      }
+    },
+    {
+      "modality": "Brain MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Clivus and sphenoid sinus",
+      "findings": "Tumor in the clivus with involvement of the sphenoid sinus.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 Brain MRI showing a tumor in the clivus and involvement of sphenoid sinus"
+      }
+    },
+    {
+      "modality": "MRI of the cervical region",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe and cervical lymph nodes",
+      "findings": "Nodular structure in the right thyroid lobe and right cervical lymph nodes highly suspicious for malignancy.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 4 MRI of the cervical region showing the right thyroid lobe with a nodular structure and right cervical lymph nodes highly suspicious for malignancy"
+      }
+    },
+    {
+      "modality": "Post-therapy whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed, mediastinum, left lateral cervical lymph node and bone lesions",
+      "findings": "Pathologic radioiodine uptake in the right thyroid bed, mediastinum and a left lateral cervical lymph node; no radioiodine uptake in the bone.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 6 shows a whole body scan (WBS) at 48 h after the radioiodine cure and shows pathologic radioiodine uptake in the right thyroid bed, within the mediastinum area and in a left lateral cervical lymph node, but there was no uptake in the bone."
+      }
+    },
+    {
+      "modality": "Whole-body iodine-131 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Pathologic uptake in the thyroid bed and left cervical lymph nodes on a whole-body scan 48 hours after radioiodine I-131 therapy.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Fig. 6 Whole body scan (WBS) at 48 h after radioiodine therapy showing pathologic uptake in the thyroid bed and left cervical lymph nodes"
+      }
+    },
+    {
+      "modality": "Whole-body iodine-131 scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Negative whole-body scan 24 hours after iodine-131 therapy, confirming that the patient was cured of thyroid cancer.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Fig. 8 Negative whole body scan (WBS) 24 h after radioiodine I-131 showing no pathologic uptake, thus confirming that the patient was cured of his/her thyroid cancer"
+      }
+    },
+    {
+      "modality": "Whole-body bone scintigraphy with Tc-99m MDP",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thorax and left tibia",
+      "findings": "Pathologic uptake of tracer in the thorax and left tibia at 3 years after the initial diagnosis, suggesting evolution of the disease in the left leg.",
+      "from_figure": true,
+      "src": {
+        "page": 6,
+        "quote": "Fig. 9 Whole body bone scintigraphy with Tc-99m MDP at 3 years after the initial diagnosis, showing pathologic uptake of the tracer in thorax and left tibia, suggesting evolution of the disease in the left leg"
+      }
+    },
+    {
+      "specimen": "Right cervical lymph node",
+      "method": "Pre-thyroidectomy lymph node biopsy",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid cancer lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Biopsy of one of the right cervical lymph nodes was performed and histology revealed a papillary thyroid cancer lymph node metastasis."
+      }
+    },
+    {
+      "specimen": "Thyroid gland and right cervical lymph node",
+      "method": "Histologic examination after total thyroidectomy and right selective lymphadenectomy",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with lymph node metastasis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy and right selective lymphadenectomy were performed. This confirmed the diagnosis of a papillary thyroid carcinoma with lymph node metastasis"
+      }
+    },
+    {
+      "specimen": "Thyroid gland",
+      "method": "H&E staining, 100× magnification",
+      "examination_category": "Pathology",
+      "findings": "Tumor cells with specific nuclear changes and papillary structures; a small psammomatous body is visible.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 5 Histopathology of the thyroid gland showing a papillary thyroid carcinoma (H&E staining, 100× magnification). Tumor cells have specific nuclear changes and form follicular and papillary structures. A small psammomatous body is visible"
+      }
+    },
+    {
+      "specimen": "Left deltoid/shoulder tumor mass",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "Macroscopic white-translucent specimen measuring 3.5/3/2 cm with gelatinous consistency and no necrotic areas. Microscopy showed tumor proliferation consisting of fusocellular and star cells without nuclear atypia or mitosis in a myxoid stroma.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "A biopsy of the shoulder tumor lesion was taken from the left deltoid area and the histology exam revealed a macroscopic white-translucent specimen of 3.5/3/2 cm, and of gelatinous consistency, without any areas of necrosis. Microscopic exam revealed tumor proliferation consisting of fusocellular and star cells, without any nuclear atypia and mitosis in a myxoid stroma."
+      }
+    },
+    {
+      "specimen": "Left deltoid tumor and bone lesions",
+      "method": "Histologic examination",
+      "examination_category": "Pathology",
+      "findings": "The shoulder lesion had histologic aspects specific for an intramuscular myxoma; the bone lesions had aspects of fibrous dysplasia.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "The association between the histology of the tumor and the bone lesions, with aspects of fibrous dysplasia, led to the diagnosis of Mazabraud’s syndrome. Biopsy of the tibia confirmed the diagnosis."
+      }
+    },
+    {
+      "specimen": "Intramuscular myxoma from deltoid tumor",
+      "method": "H&E staining, 25× magnification",
+      "examination_category": "Pathology",
+      "findings": "Paucicellular tumor with myofibroblasts and fibroblasts embedded in a myxoid stroma; mitotic activity was inconspicuous; skeletal muscle fibers were visible.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Fig. 7 Histopathology of an intramuscular myxoma from a deltoid tumor (H&E staining, 25x magnification). Paucicellular tumor with myofibroblasts and fibroblasts embedded in a myxoid stroma. Mitotic activity is inconspicuous. Skeletal muscle fibers can be seen on the right"
+      }
+    },
+    {
+      "marker": "TTF-1 and thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemistry (IHC) of TTF-1 and thyroglobulin (TG) were positive."
+      }
+    },
+    {
+      "marker": "S100, actin and desmin",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 3,
+        "quote": "IHC was negative for S100, actin and desmin"
+      }
+    },
+    {
+      "test": "CA 19-9",
+      "examination_category": "Laboratory Testing",
+      "value": "25.2",
+      "unit": "U/mL",
+      "interpretation": "Within physiological normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CA 19-9 = 25.2 U/mL (N.V. <27)"
+      }
+    },
+    {
+      "test": "CEA",
+      "examination_category": "Laboratory Testing",
+      "value": "2.2",
+      "unit": "ng/mL",
+      "interpretation": "Within physiological normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA = 2.2 ng/mL (N.V. smokers <3.4; non-smokers <2.4)"
+      }
+    },
+    {
+      "test": "PSA",
+      "examination_category": "Laboratory Testing",
+      "value": "1.31",
+      "unit": "ng/mL",
+      "interpretation": "Within physiological normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "PSA = 1.31 ng/mL (N.V. <60 years old <3.1)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "21.91",
+      "unit": "μUI/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TSH was 21.91 μUI/mL"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.82",
+      "unit": "ng/mL",
+      "interpretation": "Above the stated reference range for athyreotic patients (<0.04 ng/mL); the patient was considered cured under TSH stimulation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "TG was 0.82 ng/mL (N.V. athyroid patients <0.04)"
+      }
+    },
+    {
+      "test": "Antithyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "<10",
+      "unit": "UI/mL",
+      "interpretation": "Negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "antithyroglobulin (anti-TG) was <10 UI/mL (N.V. ≤115)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood samples were collected to determine thyroid stimulating hormone (TSH) and free-thyroxine-FT4 levels, which were found to be within normal limits."
+      }
+    },
+    {
+      "test": "Free thyroxine",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Blood samples were collected to determine thyroid stimulating hormone (TSH) and free-thyroxine-FT4 levels, which were found to be within normal limits."
+      }
+    },
+    {
+      "test": "Thyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Negative; chronic lymphocytic thyroiditis was excluded",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The thyroid peroxidase (TPO) test was also negative, thereby excluding a chronic lymphocytic thyroiditis."
+      }
+    },
+    {
+      "test": "Calcium",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Calcium and parathyroid hormone (PTH) levels were also within normal limits"
+      }
+    },
+    {
+      "test": "Parathyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits; parathyroid pathology was excluded",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Calcium and parathyroid hormone (PTH) levels were also within normal limits, which excluded a parathyroid pathology"
+      }
+    },
+    {
+      "test": "Calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal; medullary thyroid cancer was excluded",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "a normal calcitonin level excluded a medullary thyroid carcinoma"
+      }
+    },
+    {
+      "test": "Protein immunofixation electrophoresis",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "Multiple myeloma excluded",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Immunofixation electrophoresis of proteins was negative and therefore excluded a diagnosis of multiple myeloma."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "28",
+      "unit": "ng/mL",
+      "interpretation": "Measured under stimulated TSH; above the reference value for cured thyroid cancer patients, with anti-thyroglobulin antibodies negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "TG = 28 ng/mL (N.V. <0.04 ng/mL in cured thyroid cancer patients, and negative for anti-TG antibodies) determined under stimulated TSH"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and right selective lymphadenectomy",
+      "dose_or_extent": "Total thyroidectomy; right selective lymphadenectomy",
+      "sessions": "1 operation",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "A total thyroidectomy and right selective lymphadenectomy were performed."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Iodine-131 therapy",
+      "dose_or_extent": "96 mCi (3.55 GBq)",
+      "sessions": "not reported",
+      "rationale": "Radioiodine therapy was indicated after confirmation of papillary thyroid carcinoma with lymph node metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "Radioiodine therapy was indicated and given at a total dose of 96 mCi (3.55 GBq)."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Biopsy of the tibial lesion and resection of the left shoulder/deltoid mass",
+      "dose_or_extent": "Shoulder specimen 3.5/3/2 cm",
+      "sessions": "not reported",
+      "rationale": "The lack of radioiodine uptake in the bone lesions and shoulder mass, together with low thyroglobulin, prompted tissue evaluation.",
+      "src": {
+        "page": 1,
+        "quote": "Considering the low level of the specific tumor marker, thyroglobulin, a bone biopsy and resection of the shoulder mass were indicated."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Clinical tests and thyroid ultrasound at 2 years",
+        "result": "Negative",
+        "src": {
+          "page": 4,
+          "quote": "At 2 years after surgery and irradiation, patient status revealed that: clinical tests and thyroid ultrasound were negative"
+        }
+      },
+      {
+        "assessment": "Thyroglobulin and anti-thyroglobulin antibodies at 2 years",
+        "result": "Thyroglobulin 0.82 ng/mL and anti-thyroglobulin antibody <10 UI/mL",
+        "src": {
+          "page": 4,
+          "quote": "antithyroglobulin (anti-TG) was <10 UI/mL ... TG was 0.82 ng/mL"
+        }
+      },
+      {
+        "assessment": "Iodine-131 whole-body scan at 2 years",
+        "result": "Negative",
+        "src": {
+          "page": 4,
+          "quote": "I-131 WBS was negative"
+        }
+      },
+      {
+        "assessment": "Bone scintigraphy at 3 years",
+        "result": "Known bone lesions persisted and a new lesion was identified in the left ankle articulation; findings corroborated Mazabraud’s syndrome.",
+        "src": {
+          "page": 4,
+          "quote": "a bone scintigraphy was performed and confirmed the bone tumor lesions already known, as well as a new lesion in the left ankle articulation, further corroborating the diagnosis of Mazabraud’s syndrome."
+        }
+      },
+      {
+        "assessment": "Left deltoid region at 3 years",
+        "result": "No clinical signs of relapse",
+        "src": {
+          "page": 4,
+          "quote": "No clinical signs of relapse were noted in the left deltoid area."
+        }
+      },
+      {
+        "assessment": "Cerebral lesion follow-up",
+        "result": "Strict monitoring by a neurosurgery specialist; no biopsy performed.",
+        "src": {
+          "page": 4,
+          "quote": "The cerebral lesion described in the MRI was not biopsied, being refused by patient, and was therefore strictly monitored by the neurosurgery specialist."
+        }
+      },
+      {
+        "assessment": "Thyroid cancer status",
+        "result": "The article states that the negative whole-body scan confirmed the patient was cured of thyroid cancer.",
+        "src": {
+          "page": 6,
+          "quote": "showing no pathologic uptake, thus confirming that the patient was cured of his/her thyroid cancer"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 years after the initial diagnosis of Mazabraud’s syndrome",
+      "src": {
+        "page": 4,
+        "quote": "During the follow-up at 3 years after the initial diagnosis of Mazabraud’s syndrome"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

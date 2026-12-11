@@ -1,0 +1,432 @@
+{
+  "case_id": "107",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2023",
+    "country": "not reported",
+    "age": 38,
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At admission",
+      "phase": "pre-treatment",
+      "event": "Admitted to the nephrology department with facial and lower extremity edema and 4.5 kg weight gain over 3 days.",
+      "src": {
+        "page": 1,
+        "quote": "A 38-year-old woman was admitted to our nephrology department with facial and lower extremities edema and a weight gain of 4.5 kg for 3 days."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Laboratory testing showed nephrotic-range protein loss, hypoalbuminemia, and hyperlipidemia; thyroid ultrasound identified a right-lobe nodule suspected to be malignant.",
+      "src": {
+        "page": 1,
+        "quote": "Laboratory tests ... showed hypoalbuminemia ... with hyperlipidemia ... Thyroid ultrasound showed a hypoechoic 16 × 13 mm nodule in the right lobe, suspicious of malignancy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "During diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Renal biopsy and ultrasound-guided fine-needle aspiration of the thyroid nodule were performed.",
+      "src": {
+        "page": 2,
+        "quote": "We performed a renal biopsy and an ultrasound-guided fine-needle aspiration (FNA) biopsy for the thyroid nodule."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Before planned thyroidectomy",
+      "phase": "pre-treatment",
+      "event": "Corticosteroids and other immunosuppressive therapies were deferred; perindopril, an angiotensin receptor blocker, was used before surgery to decrease proteinuria.",
+      "src": {
+        "page": 2,
+        "quote": "Considering the presence of a malignant thyroid nodule, corticosteroids and other immunosuppressive therapies were deferred. Before the planned thyroidectomy, perindopril, an angiotensin receptor blocker (ARB), was used to decrease proteinuria."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Total thyroidectomy was performed; postoperative pathology confirmed papillary thyroid carcinoma with six level VI metastatic lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "After a total thyroidectomy with a recurrent laryngeal nerve exploration, postoperative pathology confirmed the diagnosis of PTC with 6 level VI metastatic lymph nodes."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient discontinued perindopril after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "However, the patient discontinued perindopril after surgery."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Six months postoperatively",
+      "phase": "post-treatment",
+      "event": "Complete remission of minimal change disease was achieved, with proteinuria below 0.3 g/d, UPCR below 300 mg/g, and serum albumin above 3.5 g/dl as reported.",
+      "src": {
+        "page": 2,
+        "quote": "At 6 months postoperatively, the patient achieved complete remission of MCD [proteinuria <0.3 g/d or UPCR <300 mg/g, serum albumin >3.5 g/dl] according to the 2021 KDIGO guideline."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Follow-up up to 30 months",
+      "phase": "post-treatment",
+      "event": "No relapse occurred during follow-up of up to 30 months.",
+      "src": {
+        "page": 2,
+        "quote": "and no relapse occurred during a follow-up period of up to 30 months"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "December 2018 to September 2021",
+      "phase": "pre-treatment and post-treatment",
+      "event": "Figure 4 documents serial UPCR and serum albumin measurements at 12/2018, 1/2019, 2/2019, 4/2019, 7/2019, 10/2019, and 9/2021. Surgery occurred in 1/2019; UPCR declined to the baseline axis by 7/2019, while serum albumin increased and remained normalized through 9/2021.",
+      "src": {
+        "page": 4,
+        "quote": "Clinical course of the patient. UPCR (blue line) and serum albumin (black line) changes before and after total thyroidectomy. Both UPCR and serum albumin normalized 6 months after the surgery (There was no spot urine or 24-h urine sample test performed in January 2019)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Hypoechoic 16 × 13 mm nodule with irregular shape and ill-defined margin; abundant blood flow; enlarged lymph node measuring 22 × 5 mm in the right neck.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonography revealed a 16 × 13 mm hypoechoic nodule in the right lobe with irregular shape and ill-defined margin. Color Doppler flow imaging showed abundant blood flow to the lesion, highly suggestive of thyroid malignancy. An enlarged lymph node (22 × 5 mm) was also noted in the right neck."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasonography with color Doppler",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid nodule",
+      "findings": "Irregular, ill-defined solid nodule with hypoechogenicity and microcalcifications; increased vascular flow.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasonographic features of the thyroid nodule. (A) Irregular and ill-defined solid nodule with hypoechogenicity and microcalcifications (asterisks). (B) Increased vascular flow around the nodule on color Doppler sonography."
+      }
+    },
+    {
+      "specimen": "Thyroid nodule fine-needle aspiration specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suggested thyroid papillary carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The specimen obtained by FNA suggested thyroid papillary carcinoma."
+      }
+    },
+    {
+      "specimen": "Renal biopsy",
+      "method": "Light microscopy, immunofluorescence, and electron microscopy",
+      "examination_category": "Pathology",
+      "findings": "Light microscopy showed no evident alterations in the glomeruli, tubulointerstitium, or vessels. Immunofluorescence showed weak IgM deposits in the mesangium and focal staining for reabsorbed albumin in tubules. Electron microscopy showed diffuse foot process effacement with cytoplasmic vacuoles and microvillus transformation.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Renal biopsy specimens on light microscopy showed no evident alterations in the glomeruli, tubulointerstitium or vessels. Immunofluorescence microscopy was negative for immune complexes but revealed weak deposits of IgM in the mesangium and focal staining for reabsorbed albumin particles in the tubules. Electron microscopy exhibited extensive podocyte injury, as evidenced by diffuse foot processes effacement, cytoplasmic vacuoles, and microvillous transformation."
+      }
+    },
+    {
+      "specimen": "Renal biopsy",
+      "method": "Light microscopy, immunofluorescence, and electron microscopy",
+      "examination_category": "Pathology",
+      "findings": "No apparent glomerular, tubulointerstitial, or vascular alterations; weak IgM deposits and focal albumin staining; extensive podocyte foot process effacement with no basement membrane or matrix abnormalities.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Pathological features of renal biopsy. (A–D) Light microscopy showed no apparent glomerular, tubulointerstitial or vascular alterations. (E, F) Immunofluorescence revealed weak deposits of IgM in the mesangium and focal staining for reabsorbed albumin particles in the tubules. (G, H) Electron microscopy exhibited extensive foot process effacement, with no segmental sclerosis or electron-dense deposits, normal mesangial cellularity and matrix, and normal glomerular basement membrane thickness."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Postoperative histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma with six level VI metastatic lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Postoperative pathology confirmed the diagnosis of PTC with 6 level VI metastatic lymph nodes."
+      }
+    },
+    {
+      "specimen": "Total thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillae lined by cuboidal to columnar cells with predominant nuclear changes, nuclear grooves, and psammoma bodies.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Microscopic appearance of papillary thyroid carcinoma. (A) Pathologic features reveal papillae lined by cuboidal to columnar cells with predominant nuclear changes. A magnification on the right shows ground glass cells with thick nuclear membranes, giving rise to what has been described as Orphan Annie Eye nuclei. Nuclear grooves are also noticeable (HE, ×10). (B) The presence of psammoma bodies shown by red arrows (HE, ×40)."
+      }
+    },
+    {
+      "marker": "BRAF",
+      "examination_category": "Pathology",
+      "result": "Positive in the thyroid tumor",
+      "src": {
+        "page": 4,
+        "quote": "(C, D) Immunohistochemistry staining for BRAF was positive."
+      }
+    },
+    {
+      "marker": "BRAF",
+      "examination_category": "Pathology",
+      "result": "Negative in renal tissue",
+      "src": {
+        "page": 5,
+        "quote": "We performed immunohistochemistry staining (Roche Diagnostics) for BRAF in kidney tissues, which was immuno-negative (Figures 2I, J)."
+      }
+    },
+    {
+      "test": "BRAF mutation analysis by quantitative fluorescent PCR",
+      "examination_category": "Other",
+      "result": "BRAF V600E mutation detected",
+      "src": {
+        "page": 2,
+        "quote": "The surgical team ordered a BRAF mutation analysis using a quantitative fluorescent PCR with a human BRAF V600E mutation detection kit ... which detected the BRAF V600E mutation."
+      }
+    },
+    {
+      "test": "Serum albumin",
+      "examination_category": "Laboratory Testing",
+      "value": 19.9,
+      "unit": "g/L",
+      "interpretation": "Hypoalbuminemia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "hypoalbuminemia (serum albumin 19.9 g/L)"
+      }
+    },
+    {
+      "test": "Total cholesterol",
+      "examination_category": "Laboratory Testing",
+      "value": 8.52,
+      "unit": "mmol/L",
+      "interpretation": "Hyperlipidemia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "with hyperlipidemia (total cholesterol 8.52 mmol/L"
+      }
+    },
+    {
+      "test": "Low-density lipoprotein",
+      "examination_category": "Laboratory Testing",
+      "value": 6.45,
+      "unit": "mmol/L",
+      "interpretation": "Hyperlipidemia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 1,
+        "quote": "low-density lipoprotein 6.45 mmol/L"
+      }
+    },
+    {
+      "test": "Urinary protein-to-creatinine ratio",
+      "examination_category": "Laboratory Testing",
+      "value": 16.26,
+      "unit": "g/g",
+      "interpretation": "Nephrotic-range proteinuria",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with a urinary protein-creatinine ratio (UPCR) of 16.26 g/g"
+      }
+    },
+    {
+      "test": "Urinary protein excretion",
+      "examination_category": "Laboratory Testing",
+      "value": 8.6,
+      "unit": "g/d",
+      "interpretation": "Nephrotic-range proteinuria",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and a protein excretion rate of 8.6 g/d."
+      }
+    },
+    {
+      "test": "Serum total thyroxine (T4)",
+      "examination_category": "Laboratory Testing",
+      "value": 35.4,
+      "unit": "ng/ml",
+      "interpretation": "Slightly decreased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum total thyroxine (T4) levels were slightly decreased (35.4 ng/ml)"
+      }
+    },
+    {
+      "test": "Triiodothyronine (T3), free T4, free T3, and thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "Within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normal thyroid-stimulating hormone and thyroid hormone levels except for slightly decreased total T4",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "while triiodothyronine (T3), free T4, free T3, and thyroid-stimulating hormone levels were within the normal range."
+      }
+    },
+    {
+      "test": "HBsAg, HBeAb, and HBcAb",
+      "examination_category": "Laboratory Testing",
+      "value": "Positive",
+      "unit": "not reported",
+      "interpretation": "Hepatitis B serological markers positive",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "HBsAg, HBeAb and HBcAb were positive"
+      }
+    },
+    {
+      "test": "HBV viral load",
+      "examination_category": "Laboratory Testing",
+      "value": "<500",
+      "unit": "IU/ml",
+      "interpretation": "Low HBV viral load",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "but HBV viral load was low (HBV DNA <500 IU/ml)."
+      }
+    },
+    {
+      "test": "HCV, HIV, and autoimmune antibody tests",
+      "examination_category": "Laboratory Testing",
+      "value": "Negative",
+      "unit": "not reported",
+      "interpretation": "No reported evidence of HCV, HIV, or autoimmune antibodies",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Test results for HCV, HIV, and autoimmune antibodies were negative."
+      }
+    },
+    {
+      "test": "Urinary protein-to-creatinine ratio",
+      "examination_category": "Laboratory Testing",
+      "value": "<300",
+      "unit": "mg/g",
+      "interpretation": "Complete remission threshold reported by the authors",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the patient achieved complete remission of MCD [proteinuria <0.3 g/d or UPCR <300 mg/g, serum albumin >35 g/dl]"
+      }
+    },
+    {
+      "test": "Serum albumin",
+      "examination_category": "Laboratory Testing",
+      "value": ">3.5",
+      "unit": "g/dl",
+      "interpretation": "Complete remission threshold reported by the authors",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum albumin >3.5 g/dl"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Renoprotective medication",
+      "detail": "Perindopril was administered before planned thyroidectomy to reduce proteinuria; the patient discontinued it after surgery.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "To decrease proteinuria",
+      "src": {
+        "page": 2,
+        "quote": "Before the planned thyroidectomy, perindopril, an angiotensin receptor blocker (ARB), was used to decrease proteinuria. However, the patient discontinued perindopril after surgery."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with recurrent laryngeal nerve exploration",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "Treatment of the malignant thyroid nodule",
+      "src": {
+        "page": 2,
+        "quote": "After a total thyroidectomy with a recurrent laryngeal nerve exploration, postoperative pathology confirmed the diagnosis of PTC"
+      }
+    },
+    {
+      "type": "Immunosuppressive therapy",
+      "detail": "Corticosteroids and other immunosuppressive therapies were deferred.",
+      "dose_or_extent": "not applicable",
+      "sessions": "not applicable",
+      "rationale": "The presence of a malignant thyroid nodule",
+      "src": {
+        "page": 2,
+        "quote": "Considering the presence of a malignant thyroid nodule, corticosteroids and other immunosuppressive therapies were deferred."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Minimal change disease",
+        "result": "Complete remission at 6 months postoperatively, with proteinuria below 0.3 g/d or UPCR below 300 mg/g and serum albumin above 3.5 g/dl as reported.",
+        "src": {
+          "page": 2,
+          "quote": "At 6 months postoperatively, the patient achieved complete remission of MCD [proteinuria <0.3 g/d or UPCR <300 mg/g, serum albumin >3.5 g/dl]"
+        }
+      },
+      {
+        "assessment": "Relapse monitoring",
+        "result": "No relapse during follow-up of up to 30 months.",
+        "src": {
+          "page": 2,
+          "quote": "and no relapse occurred during a follow-up period of up to 30 months"
+        }
+      },
+      {
+        "assessment": "Clinical recovery",
+        "result": "The patient was satisfied with the treatment process and clinical recovery.",
+        "src": {
+          "page": 2,
+          "quote": "The patient was satisfied with her treatment process and the clinical recovery."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "Up to 30 months",
+      "src": {
+        "page": 2,
+        "quote": "during a follow-up period of up to 30 months"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "The patient discontinued perindopril after surgery; she was satisfied with the treatment process and clinical recovery.",
+      "src": {
+        "page": 2,
+        "quote": "However, the patient discontinued perindopril after surgery. The patient was satisfied with her treatment process and the clinical recovery."
+      }
+    }
+  }
+}

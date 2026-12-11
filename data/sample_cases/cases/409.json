@@ -1,0 +1,113 @@
+{
+  "case_id": "409",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2008",
+    "country": "not reported",
+    "age": 64,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Presentation",
+      "phase": "pre-treatment",
+      "event": "The patient presented with a 17 mm single solid nodule of the right thyroid lobe and underwent ultrasound-guided fine needle biopsy.",
+      "src": {
+        "page": 2,
+        "quote": "A 64 year old man presenting with a 17 mm single solid nodule of the right thyroid lobe underwent fine needle biopsy under ultrasound guidance."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial cytological assessment",
+      "phase": "pre-treatment",
+      "event": "Two smears were prepared for standard cytological assessment, stained and evaluated on-site; highly cellular smears prompted a further pass for molecular analysis.",
+      "src": {
+        "page": 2,
+        "quote": "Two smears prepared for standard cytological assessment were Diff-Quick® stained and evaluated on-site. The immediate microscopic observation of highly cellular smears prompted the performance of an additional pass; the obtained material was suspended in 300 μl of RNAlater® for molecular analysis of the BRAF mutational status."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Preoperative molecular analysis",
+      "phase": "pre-treatment",
+      "event": "BRAF molecular analysis was performed on the cytological sample, and a triplet deletion of the coding sequence TGA 1799–1801 was detected; the preoperative diagnosis was refined and total thyroidectomy was recommended.",
+      "src": {
+        "page": 3,
+        "quote": "A triplet deletion of the coding sequence of the codon 1799 to 1801 (TGA 1799–1801 deletion) was detected ... On the basis of the cytological findings and of the molecular results, and in consideration of the reported strong association between the TGA 1799–1801 deletion and the solid variant of PTC, the pre-operative diagnosis was refined and a total thyroidectomy was recommended."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Resected specimen examination",
+      "phase": "post-treatment",
+      "event": "The resected specimen showed a 19 mm, well-d​​elimited, non-encapsulated lesion composed nearly exclusively of solid sheets of tumour cells; histological examination diagnosed the solid variant of papillary thyroid carcinoma.",
+      "src": {
+        "page": 4,
+        "quote": "Macroscopic examination of the resected specimen showed in the right lobe a 19 mm, well-delimited, non-encapsulated lesion, nearly exclusively composed by solid sheets of tumour cells with typical nuclear features of papillary carcinoma. Nuclear pleomorphism and tumour cell necrosis were not observed; the histological diagnosis of solid variant of papillary thyroid carcinoma was made."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "specimen": "Fine needle cytology sample from the right thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Clean background with little thick colloid; elevated cellularity composed of neoplastic epithelial follicular cells predominantly arranged in syncytial-type tissue fragments. Peripheral cells often showed nuclear overlapping and crowding. Cells were organized in monolayered sheets with variability in cellular shape and size, anisocytosis, anisonucleosis, enlarged nuclei with fine chromatin, occasional nuclear grooves and micronucleoli. Intranuclear inclusions were not observed.",
+      "src": {
+        "page": 2,
+        "quote": "The smears showed, in a clean background with only a little amount of thick colloid, an elevated cellularity composed by neoplastic epithelial follicular cells prevalently arranged in syncytial-type tissue fragments ... The cells present at the periphery of these groups often showed overlapping and crowding ... The cells in these groups showed a certain degree of variability in cellular shape and size with anisocytosis and anisonucleosis ... The nuclear changes included grooves and micronucleoli, whereas intranuclear inclusions were not fully diagnostic but only suspicious for PTC."
+      }
+    },
+    {
+      "specimen": "Resected thyroid specimen",
+      "method": "Macroscopic examination and histology with hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "A 19 mm, well-delimited, non-encapsulated lesion in the right lobe, nearly exclusively composed of solid sheets of tumour cells with typical nuclear features of papillary carcinoma. Nuclear pleomorphism and tumour cell necrosis were not observed. The solid architecture was traversed by delicate fibrous septa delimiting islands and sheets of neoplastic cells.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Macroscopic examination of the resected specimen showed in the right lobe a 19 mm, well-delimited, non-encapsulated lesion, nearly exclusively composed by solid sheets of tumour cells with typical nuclear features of papillary carcinoma. Nuclear pleomorphism and tumour cell necrosis were not observed; the histological diagnosis of solid variant of papillary thyroid carcinoma was made. Matched histological sample of papillary carcinoma solid variant. Note the solid architecture of this carcinoma traversed by delicate fibrous septa that delimitates islands and sheets of neoplastic cells (H&E staining 10×)."
+      }
+    },
+    {
+      "test": "BRAF mutational status analysis by PCR and direct sequencing",
+      "examination_category": "Other",
+      "result": "A triplet deletion of the BRAF coding sequence at TGA 1799–1801 was detected in the cytological sample and also in the matched histological specimen.",
+      "src": {
+        "page": 3,
+        "quote": "A triplet deletion of the coding sequence of the codon 1799 to 1801 (TGA 1799–1801 deletion) was detected ... the BRAF triplet deletion TGA 1799–1801 was detected also on the matched histological specimen (Fig. 4C)."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy was recommended; a resected thyroid specimen was subsequently examined.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "The preoperative diagnosis was refined on the basis of cytological and molecular findings associated with the solid variant of papillary thyroid carcinoma.",
+      "src": {
+        "page": 3,
+        "quote": "the pre-operative diagnosis was refined and a total thyroidectomy was recommended"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Histopathological examination of the resected specimen",
+        "result": "Confirmed solid variant of papillary thyroid carcinoma in a 19 mm right-lobe lesion; the matched histological specimen also showed the TGA 1799–1801 BRAF deletion.",
+        "src": {
+          "page": 4,
+          "quote": "the histological diagnosis of solid variant of papillary thyroid carcinoma was made ... the BRAF triplet deletion TGA 1799–1801 was detected also on the matched histological specimen"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

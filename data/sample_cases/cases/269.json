@@ -1,0 +1,608 @@
+{
+  "case_id": "269",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2018",
+    "country": "not reported",
+    "age": 69,
+    "sex": "male",
+    "licence": "Creative Commons Attribution-Non Commercial (CC BY-NC) 3.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "August 15, 2006",
+      "phase": "pre-treatment",
+      "event": "Serum carcino-embryonic antigen was elevated to 10.4 ng/mL during health examination.",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s serum carcino-embryonic antigen (CEA) was elevated from the normal range to 10.4 ng/mL (normal value range is 0–7 ng/mL) during health examination on August 15, 2006."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "February 27, 2009",
+      "phase": "pre-treatment",
+      "event": "Serum CEA increased to 267 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "the serum CEA level further increased and reached 267 ng/mL on February 27, 2009."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "August 14, 2009",
+      "phase": "pre-treatment",
+      "event": "A thyroid nodule was found; the patient underwent left thyroid lobectomy and right subtotal thyroidectomy.",
+      "src": {
+        "page": 2,
+        "quote": "On August 14, 2009, a thyroid nodule was found and the patient underwent left thyroid lobectomy and right sub-total thyroidectomy."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "September 1, 2010",
+      "phase": "pre-treatment",
+      "event": "Serum calcitonin was 131 pg/mL and pathology confirmed medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "On September 1, 2010, the patient’s serum calcitonin level was 131 pg/mL... and pathology confirmed a diagnosis of MTC."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "December 6, 2010",
+      "phase": "pre-treatment",
+      "event": "Bone scan showed no abnormality.",
+      "src": {
+        "page": 2,
+        "quote": "No abnormality was found during bone scan on December 6, 2010."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "January 26, 2011",
+      "phase": "pre-treatment",
+      "event": "Chest and abdominal CT scans revealed focal liver lesions suggestive of malignancy.",
+      "src": {
+        "page": 2,
+        "quote": "Chest and abdominal CT scans on January 26, 2011 revealed focal liver lesions (possible malignancy)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "March 16, 2011",
+      "phase": "pre-treatment",
+      "event": "Robot-assisted partial right liver lobe resection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "Robot-assisted partial right liver lobe resection was performed on March 16, 2011."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "August 2012",
+      "phase": "pre-treatment",
+      "event": "Sorafenib 400–600 mg once daily was administered as target therapy.",
+      "src": {
+        "page": 2,
+        "quote": "The target therapy sorafenib (400–600 mg qd) was given in August 2012."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "December 7, 2015",
+      "phase": "pre-treatment",
+      "event": "PET/CT showed multiple lung nodules, increased glucose metabolism after thyroid and liver operations, multiple low-density liver foci, increased glucose metabolism in the left supraclavicular region, right hilar region, mediastinum, hepatic hilar region, and right twelfth rib.",
+      "src": {
+        "page": 2,
+        "quote": "On December 7, 2015, PET/CT examinations revealed multiple lung nodules and increased glucose metabolism after thyroid operation and liver metastasis operation, multiple low-density foci in the liver and increased glucose metabolism in the left supraclavicular region, right hilar, mediastinum, and hepatic hilar region. The right side twelfth rib local glucose metabolism increased."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "May 16, 2016",
+      "phase": "pre-treatment",
+      "event": "The patient was hospitalized with extensive metastatic MTC; serum calcitonin was 67,420.00 pg/mL and CEA was 10,580.00 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "A 69-year-old man was hospitalized on May 16, 2016 because of MTC with extensive metastasis... the concentration of serum calcitonin was 67,420.00 pg/mL and CEA was 10,580.00 ng/mL."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "May 16, 2016",
+      "phase": "pre-treatment",
+      "event": "Apatinib was started at 500 mg once daily; after 3 days the dose was increased to 750 mg once daily.",
+      "src": {
+        "page": 2,
+        "quote": "After providing written informed consent, the patient received the treatment of apatinib, 500 mg qd, and 3 days later, the dose was increased to 750 mg qd."
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "Week 4 of apatinib treatment",
+      "phase": "post-treatment",
+      "event": "Apatinib was reduced to 500 mg once daily because of a grade 2 hand–foot skin reaction; levothyroxine 150 μg once daily was administered simultaneously.",
+      "src": {
+        "page": 2,
+        "quote": "Dose reduction of apatinib to 500 mg qd occurred at week 4 because of hand–foot skin reaction (grade 2). Levothyroxine 150 μg qd was administered simultaneously."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "Week 8 of apatinib treatment",
+      "phase": "post-treatment",
+      "event": "Stable disease was observed on CT re-examination.",
+      "src": {
+        "page": 2,
+        "quote": "Stable disease was observed during CT re-examination at week 8."
+      }
+    },
+    {
+      "order": 14,
+      "time_point": "Week 14 of apatinib treatment",
+      "phase": "post-treatment",
+      "event": "Diarrhea and anorexia occurred and later worsened, resulting in a 1-week interruption of apatinib treatment.",
+      "src": {
+        "page": 3,
+        "quote": "Diarrhea and anorexia occurred after 14 weeks of medication and then aggravated too, which resulted in a 1-week period off treatment of apatinib."
+      }
+    },
+    {
+      "order": 15,
+      "time_point": "Week 16 of apatinib treatment",
+      "phase": "post-treatment",
+      "event": "Partial response was observed; serum calcitonin and CEA decreased to 4,476.50 pg/mL and 1,865.00 ng/mL, respectively.",
+      "src": {
+        "page": 3,
+        "quote": "Partial response (PR) was observed at week 16... the concentrations of serum calcitonin and CEA continued to decline (4,476.50 pg/mL and 1,865.00 ng/mL, respectively)."
+      }
+    },
+    {
+      "order": 16,
+      "time_point": "Week 25 of apatinib treatment",
+      "phase": "post-treatment",
+      "event": "Partial response was confirmed by CT scans.",
+      "src": {
+        "page": 3,
+        "quote": "PR was confirmed by CT scans after 25 weeks of treatment."
+      }
+    },
+    {
+      "order": 17,
+      "time_point": "Week 27 of apatinib treatment",
+      "phase": "post-treatment",
+      "event": "Apatinib administration was suspended for 2 weeks because of intolerable skin pain.",
+      "src": {
+        "page": 3,
+        "quote": "After 27 weeks of medication, apatinib administration was suspended for 2 weeks because of skin pain that the patient could not tolerate."
+      }
+    },
+    {
+      "order": 18,
+      "time_point": "By the end of February 2017",
+      "phase": "post-treatment",
+      "event": "Apatinib was continued at 250 mg/day and treatment duration reached 40 weeks.",
+      "src": {
+        "page": 3,
+        "quote": "By the end of February 2017, the administration of apatinib was continued with 250 mg/day and the duration of treatment reached 40 weeks."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "CT scans",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and abdomen",
+      "findings": "Focal liver lesions, described as possible malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest and abdominal CT scans on January 26, 2011 revealed focal liver lesions (possible malignancy)."
+      }
+    },
+    {
+      "modality": "CT scans",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and abdomen",
+      "findings": "Mediastinum and right hilar lymph node enlargement; possible double-pulmonary metastasis; multiple small cysts in the liver; double renal cyst; double kidney stones; low-density shadow of the posterior segment of the right lobe of the liver.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "CT scans in July 2012 revealed mediastinum and right hilar lymph node enlargement, possible double-pulmonary metastasis, multiple small cysts in the liver, double renal cyst, double kidney stones, and low-density shadow of the posterior segment of the right lobe of the liver."
+      }
+    },
+    {
+      "modality": "PET/CT",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Whole-body regions described in the examination",
+      "findings": "Multiple lung nodules; increased glucose metabolism after thyroid operation and liver metastasis operation; multiple low-density liver foci; increased glucose metabolism in the left supraclavicular region, right hilar region, mediastinum, hepatic hilar region, and right twelfth rib. Results were suggestive of double lung, liver, bone, adrenal gland, and lymph node metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The results were suggestive of double lung, liver, bone, adrenal gland, and lymph node metastases."
+      }
+    },
+    {
+      "modality": "CT scans",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and abdomen",
+      "findings": "Both lungs with multiple metastases, mediastinal lymph node metastasis, multiple liver metastases, and hilar lymph nodes.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 Advanced medullary thyroid carcinoma before treatment with apatinib. Notes: (A) Both lungs with multiple metastases. (B) Mediastinal lymph node metastasis. (C) Multiple liver metastases. (D) Hilar lymph nodes."
+      }
+    },
+    {
+      "modality": "CT scans",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Chest and abdomen",
+      "findings": "Both lungs with multiple metastases, mediastinal lymph node metastasis, multiple liver metastases, and hilar lymph nodes after 8 weeks of apatinib treatment.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 Advanced medullary thyroid carcinoma after 8 weeks of treatment with apatinib. Notes: (A) Both lungs with multiple metastases. (B) Mediastinal lymph node metastasis. (C) Multiple liver metastases. (D) Hilar lymph nodes."
+      }
+    },
+    {
+      "modality": "CT scans",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Chest and abdomen",
+      "findings": "Both lungs with multiple metastases, mediastinal lymph node metastasis, multiple liver metastases, and hilar lymph nodes after 16 weeks of apatinib treatment.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3 Advanced medullary thyroid carcinoma after 16 weeks of treatment with apatinib. Notes: (A) Both lungs with multiple metastases. (B) Mediastinal lymph node metastasis. (C) Multiple liver metastases. (D) Hilar lymph nodes."
+      }
+    },
+    {
+      "specimen": "Thyroid surgical specimen",
+      "method": "Postoperative pathology",
+      "examination_category": "Pathology",
+      "findings": "Bilateral multinodular goiter was suggested.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathology suggested bilateral multinodular goiter"
+      }
+    },
+    {
+      "specimen": "Liver resection specimen",
+      "method": "Postoperative pathology",
+      "examination_category": "Pathology",
+      "findings": "Liver metastasis of medullary thyroid carcinoma was revealed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The postoperative pathology revealed liver metastasis of MTC."
+      }
+    },
+    {
+      "specimen": "Not reported",
+      "method": "Pathology",
+      "examination_category": "Pathology",
+      "findings": "Pathology confirmed a diagnosis of medullary thyroid carcinoma.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "pathology confirmed a diagnosis of MTC."
+      }
+    },
+    {
+      "test": "Serum carcino-embryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 10.4,
+      "unit": "ng/mL",
+      "interpretation": "Elevated; normal value range 0–7 ng/mL.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s serum carcino-embryonic antigen (CEA) was elevated from the normal range to 10.4 ng/mL (normal value range is 0–7 ng/mL) during health examination on August 15, 2006."
+      }
+    },
+    {
+      "test": "Serum carcino-embryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 267,
+      "unit": "ng/mL",
+      "interpretation": "Increased.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the serum CEA level further increased and reached 267 ng/mL on February 27, 2009."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 131,
+      "unit": "pg/mL",
+      "interpretation": "Elevated; normal value range 1–5.17 pg/mL.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the patient’s serum calcitonin level was 131 pg/mL (normal value is 1–5.17 pg/mL)"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.45–1.24",
+      "unit": "ng/mL",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s serum thyroglobulin was 0.45–1.24 ng/mL"
+      }
+    },
+    {
+      "test": "Serum carcino-embryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": ">1000",
+      "unit": "ng/mL",
+      "interpretation": "Higher than 1,000 ng/mL since March 26, 2014; reached 8,757 ng/mL on April 6, 2016.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum CEA level was higher than 1,000 ng/mL since March 26, 2014, and even reached 8,757 ng/mL on April 6, 2016."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 67420,
+      "unit": "pg/mL",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the concentration of serum calcitonin was 67,420.00 pg/mL"
+      }
+    },
+    {
+      "test": "Serum carcino-embryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 10580,
+      "unit": "ng/mL",
+      "interpretation": "Not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "CEA was 10,580.00 ng/mL."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 16670,
+      "unit": "pg/mL",
+      "interpretation": "Decreased dramatically after treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The concentrations of serum calcitonin and CEA decreased dramatically (16,670.00 pg/mL and 2,713.00 ng/mL, respectively)."
+      }
+    },
+    {
+      "test": "Serum carcino-embryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 2713,
+      "unit": "ng/mL",
+      "interpretation": "Decreased dramatically after treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "The concentrations of serum calcitonin and CEA decreased dramatically (16,670.00 pg/mL and 2,713.00 ng/mL, respectively)."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 4476.5,
+      "unit": "pg/mL",
+      "interpretation": "Continued to decline.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the concentrations of serum calcitonin and CEA continued to decline (4,476.50 pg/mL and 1,865.00 ng/mL, respectively)."
+      }
+    },
+    {
+      "test": "Serum carcino-embryonic antigen",
+      "examination_category": "Laboratory Testing",
+      "value": 1865,
+      "unit": "ng/mL",
+      "interpretation": "Continued to decline.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the concentrations of serum calcitonin and CEA continued to decline (4,476.50 pg/mL and 1,865.00 ng/mL, respectively)."
+      }
+    },
+    {
+      "test": "Urinary protein",
+      "examination_category": "Laboratory Testing",
+      "value": "+",
+      "unit": "not reported",
+      "interpretation": "Controlled and tolerable.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Urinary protein (+) ... were controlled and tolerable."
+      }
+    },
+    {
+      "test": "Occult blood in feces",
+      "examination_category": "Laboratory Testing",
+      "value": "+",
+      "unit": "not reported",
+      "interpretation": "Controlled and tolerable.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "occult blood of feces (+) were controlled and tolerable."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy and right subtotal thyroidectomy.",
+      "dose_or_extent": "Left thyroid lobectomy and right subtotal thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "A thyroid nodule was found.",
+      "src": {
+        "page": 2,
+        "quote": "On August 14, 2009, a thyroid nodule was found and the patient underwent left thyroid lobectomy and right sub-total thyroidectomy."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Levothyroxine.",
+      "dose_or_extent": "150 μg once daily",
+      "sessions": "not reported",
+      "rationale": "Not reported",
+      "src": {
+        "page": 2,
+        "quote": "levothyroxine (Euthyrox, Merck KGaA, Darmstadt, Germany) 150 μg qd was administered."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Robot-assisted partial right liver lobe resection.",
+      "dose_or_extent": "Partial right liver lobe resection",
+      "sessions": "not reported",
+      "rationale": "Not reported",
+      "src": {
+        "page": 2,
+        "quote": "Robot-assisted partial right liver lobe resection was performed on March 16, 2011."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Sorafenib.",
+      "dose_or_extent": "400–600 mg once daily",
+      "sessions": "1.5 years",
+      "rationale": "Treatment of metastases.",
+      "src": {
+        "page": 2,
+        "quote": "The target therapy sorafenib (400–600 mg qd) was given in August 2012. Sorafenib therapy failed to relieve the metastases in 1.5 years."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "Apatinib, initially 500 mg once daily, increased to 750 mg once daily after 3 days, reduced to 500 mg once daily at week 4, interrupted for 1 week after 14 weeks and for 2 weeks after 27 weeks, then continued at 250 mg/day.",
+      "dose_or_extent": "500 mg/day initially; 750 mg/day after 3 days; 500 mg/day at week 4; 250 mg/day maintenance",
+      "sessions": "40 weeks",
+      "rationale": "Treatment of MTC with extensive metastasis.",
+      "src": {
+        "page": 2,
+        "quote": "the patient received the treatment of apatinib, 500 mg qd, and 3 days later, the dose was increased to 750 mg qd."
+      }
+    },
+    {
+      "type": "Supportive treatment",
+      "detail": "Symptomatic and supportive treatment for diarrhea.",
+      "dose_or_extent": "Not reported",
+      "sessions": "Not reported",
+      "rationale": "Treatment of diarrhea associated with apatinib.",
+      "src": {
+        "page": 3,
+        "quote": "Apatinib 500 mg/day was administered again after symptomatic and supportive treatment of diarrhea."
+      }
+    },
+    {
+      "type": "Antihypertensive therapy",
+      "detail": "Telmisartan during apatinib maintenance therapy.",
+      "dose_or_extent": "40 mg twice daily",
+      "sessions": "Not reported",
+      "rationale": "Treatment of hypertension.",
+      "src": {
+        "page": 3,
+        "quote": "During the maintenance therapy of apatinib (250 mg qd), telmisartan (40 mg bid) was administered for the treatment of hypertension."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "CT at week 8",
+        "result": "Stable disease.",
+        "src": {
+          "page": 2,
+          "quote": "Stable disease was observed during CT re-examination at week 8."
+        }
+      },
+      {
+        "assessment": "Tumor response at week 16",
+        "result": "Partial response; serum calcitonin and CEA declined to 4,476.50 pg/mL and 1,865.00 ng/mL, respectively.",
+        "src": {
+          "page": 3,
+          "quote": "Partial response (PR) was observed at week 16... 4,476.50 pg/mL and 1,865.00 ng/mL, respectively."
+        }
+      },
+      {
+        "assessment": "CT at week 25",
+        "result": "Partial response confirmed.",
+        "src": {
+          "page": 3,
+          "quote": "PR was confirmed by CT scans after 25 weeks of treatment."
+        }
+      },
+      {
+        "assessment": "Treatment duration",
+        "result": "Apatinib treatment reached 40 weeks; estimated progression-free survival was more than 9 months.",
+        "src": {
+          "page": 4,
+          "quote": "the administration of apatinib was continued, and the estimated PFS was more than 9 months."
+        }
+      },
+      {
+        "assessment": "Eastern Cooperative Oncology Group performance status",
+        "result": "1.",
+        "src": {
+          "page": 3,
+          "quote": "Eastern Cooperative Oncology Group performance status of the patient was 1."
+        }
+      },
+      {
+        "assessment": "Serum calcitonin and CEA during treatment",
+        "result": "Significant decreases from baseline to week 16.",
+        "src": {
+          "page": 4,
+          "quote": "From baseline to week 16, the patient displayed significant decreases in calcitonin and CEA."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "40 weeks of apatinib treatment; estimated progression-free survival more than 9 months",
+      "src": {
+        "page": 3,
+        "quote": "By the end of February 2017, the administration of apatinib was continued with 250 mg/day and the duration of treatment reached 40 weeks."
+      }
+    },
+    "adverse_events": {
+      "value": "Hand–foot skin reaction, including grade 2 reaction; skin pain; diarrhea; anorexia; urinary protein positivity; occult blood in feces; hypertension. No serious adverse effects were observed.",
+      "src": {
+        "page": 3,
+        "quote": "The patient experienced some toxicities, but no serious adverse effects were observed. Hand–foot skin reaction occurred after 1 week of medication and aggravated to grade 2 after 3 weeks. Diarrhea and anorexia occurred after 14 weeks of medication... Urinary protein (+) and occult blood of feces (+) were controlled and tolerable."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Treatment was interrupted because of diarrhea and anorexia and later because of intolerable skin pain; treatment was resumed after supportive treatment and dose adjustment.",
+      "src": {
+        "page": 3,
+        "quote": "Apatinib 500 mg/day was administered again after symptomatic and supportive treatment of diarrhea... apatinib administration was suspended for 2 weeks because of skin pain that the patient could not tolerate."
+      }
+    }
+  }
+}

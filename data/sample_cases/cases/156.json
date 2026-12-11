@@ -1,0 +1,352 @@
+{
+  "case_id": "156",
+  "metadata": {
+    "subtype": "FTC,PTC",
+    "year": "2021",
+    "country": "Taiwan",
+    "age": "27 years at initial diagnosis; 29 years at recurrence",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CCBY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 27",
+      "phase": "pre-treatment",
+      "event": "Initial diagnosis of thyroid follicular carcinoma after presentation with a right palpable mass.",
+      "src": {
+        "page": 1,
+        "quote": "A 27-year-old woman with initial thyroid follicular carcinoma... The initial presentation was a right palpable mass around 10 cm in diameter"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "After initial diagnosis",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed.",
+      "src": {
+        "page": 1,
+        "quote": "After total thyroidectomy"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient received 100 mCi iodine-131 treatment; serum thyroglobulin decreased to <=2 ng/mL and no neck lymph node enlargement was noted during two years of follow-up.",
+      "src": {
+        "page": 2,
+        "quote": "and 100 mCi-131 treatments, her serum thyroglobulin was reduced to <=2 ng/ml and no neck lymph node enlargement was noted during the two-year follow-up."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Two years later, age 29",
+      "phase": "pre-treatment",
+      "event": "Two right neck lymph node enlargements were identified; serum thyroglobulin increased to 5.5 ng/mL and ultrasound-guided fine-needle aspiration needle washout for thyroglobulin was greater than 500 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Two years later, at the age of 29, she presented with two right neck lymph node enlargements... Serum thyroglobulin had increased to 5.5 ng/ml, and ultrasound-guided FNA washout for thyroglobulin showed >500 ng/ml."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "8 weeks' gestation",
+      "phase": "pre-treatment",
+      "event": "The scheduled operation was postponed because of an unplanned pregnancy.",
+      "src": {
+        "page": 2,
+        "quote": "A scheduled operation was postponed due to an unplanned pregnancy at 8th gestational age."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Within 2.5 months of pregnancy",
+      "phase": "pre-treatment",
+      "event": "During pregnancy, the number and size of the lymph nodes increased to a maximal diameter of 6 cm, and serum thyroglobulin increased to 123 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "Regular follow up with ultrasound showed an increased number and size of the lymph nodes with a maximal diameter up to 6 cm, and serum thyroglobulin increased to 123 ng/ml within 2.5 months."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "18 weeks' gestation",
+      "phase": "intra-operative",
+      "event": "Right neck lymph node dissection was performed for the first recurrence.",
+      "src": {
+        "page": 2,
+        "quote": "At the gestational age of 18 weeks, a right neck lymph node dissection was performed"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "39th gestational week",
+      "phase": "pre-treatment",
+      "event": "Ultrasound showed another lymph node enlargement over the right thyroid bed, and serum thyroglobulin was 55 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "However, lymph node enlargement over the right thyroid bed was noted by ultrasound, and serum thyroglobulin was 55 ng/ml at the 39th gestation week."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "One month after uncomplicated full-term delivery",
+      "phase": "intra-operative",
+      "event": "Another right neck lymph node dissection was performed.",
+      "src": {
+        "page": 2,
+        "quote": "One month after an uncomplicated full-term delivery, she underwent another right neck lymph node dissection"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "After the second recurrence treatment",
+      "phase": "post-treatment",
+      "event": "The patient received 150 mCi iodine-131 treatment; serum thyroglobulin was 10 ng/mL.",
+      "src": {
+        "page": 2,
+        "quote": "After 150 mCi-131 treatment, serum thyroglobulin was 10 ng/ml."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right neck and thyroid bed",
+      "findings": "Initial right palpable mass measured approximately 10 cm; later ultrasound showed two right neck lymph node enlargements, followed during pregnancy by increased number and size up to 6 cm, and subsequently another enlargement over the right thyroid bed.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The initial presentation was a right palpable mass around 10 cm in diameter as measured by ultrasound."
+      }
+    },
+    {
+      "specimen": "Initial thyroidectomy specimen",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Follicular carcinoma with follicular cells in solid nests and mostly micro-follicular patterns.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. The initial thyroidectomy was diagnosed of follicular carcinoma, with follicular cells in solid nests and mostly micro-follicular patterns."
+      }
+    },
+    {
+      "specimen": "First recurrent right cervical metastatic lymph node",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, follicular variant; diffuse follicular pattern with few papilla formations.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 2. The recurrent metastatic cervical lymph node was diagnosed of papillary thyroid carcinoma, follicular variant (PTC-FV). Pathologic section showed oval nuclei with finely dispersed chromatin, arranged in diffuse follicular pattern."
+      }
+    },
+    {
+      "specimen": "First recurrent right cervical metastatic lymph node",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, follicular variant, with few papillae.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. The recurrent metastatic cervical lymph node was diagnosed of papillary thyroid carcinoma, follicular variant (PTC-FV). Pathologic section showed few papillae formation."
+      }
+    },
+    {
+      "specimen": "Second recurrent right neck lymph node",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "Lymph node architecture totally replaced by tumor cells arranged in mixed macro- and micro-follicular patterns without obvious papillary structure.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 4. The second recurrent lymph node showed that architecture was totally replaced by tumor cells arranged in mixed macro- and micro-follicular patterns without obvious papillary structure."
+      }
+    },
+    {
+      "test": "Next-generation DNA sequencing of 275 cancer-related genes",
+      "examination_category": "Other",
+      "result": "No common thyroid cancer mutations were detected. Four point mutations were identified: DICER1 p.L1642fs, DICER1 p.E1813G, BCL6 p.R575C, and PMS1 p.P889S.",
+      "src": {
+        "page": 2,
+        "quote": "The first recurrent lymph node tissue was sent for next-generation DNA sequencing (NextSeq500, Illumina), revealing four point mutations: DICER1: p.L1642fs, DICER1: p.E1813G, BCL6: p.R575C, and PMS1:p.P889S."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "<=2",
+      "unit": "ng/mL",
+      "interpretation": "Decreased after initial treatment",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and 100 mCi-131 treatments, her serum thyroglobulin was reduced to <=2 ng/ml"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "5.5",
+      "unit": "ng/mL",
+      "interpretation": "Increased at recurrence",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum thyroglobulin had increased to 5.5 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin in ultrasound-guided FNA washout",
+      "examination_category": "Laboratory Testing",
+      "value": ">500",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "ultrasound-guided FNA washout for thyroglobulin showed >500 ng/ml"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "123",
+      "unit": "ng/mL",
+      "interpretation": "Increased during pregnancy",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum thyroglobulin increased to 123 ng/ml within 2.5 months"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "20 to 40",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum thyroglobulin was 20 to 40 ng/ml post-operatively"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "55",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "serum thyroglobulin was 55 ng/ml at the 39th gestation week"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "10",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 1,
+        "quote": "the serum thyroglobulin level was 10 ng/ml"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy for initial thyroid carcinoma.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "initial thyroid follicular carcinoma was managed with total thyroidectomy"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 treatment after total thyroidectomy.",
+      "dose_or_extent": "100 mCi iodine-131",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "After total thyroidectomy and 100 mCi-131 treatments"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right neck lymph node dissection for the first recurrence during pregnancy.",
+      "dose_or_extent": "Right neck lymph node dissection",
+      "sessions": "1",
+      "rationale": "The tumor size and number of lymph nodes increased rapidly during the first trimester.",
+      "src": {
+        "page": 2,
+        "quote": "due to the rapidly growing tumor size and number as well as increased serum thyroglobulin during the first trimester, we operated in her second trimester"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Another right neck lymph node dissection for the second recurrence.",
+      "dose_or_extent": "Right neck lymph node dissection",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "One month after an uncomplicated full-term delivery, she underwent another right neck lymph node dissection"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 treatment after the second neck lymph node dissection.",
+      "dose_or_extent": "150 mCi iodine-131",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "After 150 mCi-131 treatment"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Two-year follow-up after initial treatment",
+        "result": "No neck lymph node enlargement was noted.",
+        "src": {
+          "page": 2,
+          "quote": "no neck lymph node enlargement was noted during the two-year follow-up"
+        }
+      },
+      {
+        "assessment": "Two-year follow-up after complete treatment",
+        "result": "Serum thyroglobulin was 10 ng/mL, and no recurrence was observed.",
+        "src": {
+          "page": 1,
+          "quote": "After complete treatment with surgery and radioiodine therapy, the serum thyroglobulin level was 10 ng/ml. During two-year regular follow-ups with serum thyroglobulin and ultrasound, no more recurrence was noted."
+        }
+      },
+      {
+        "assessment": "Delivery",
+        "result": "Uncomplicated full-term delivery.",
+        "src": {
+          "page": 2,
+          "quote": "an uncomplicated full-term delivery"
+        }
+      }
+    ],
+    "follow_up_duration": "Two years after complete treatment",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

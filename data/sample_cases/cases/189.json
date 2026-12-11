@@ -1,0 +1,395 @@
+{
+  "case_id": "189",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": "51 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Previously",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy without lymph node dissection and remnant ablation with 3.8 GBq (103.5 mCi) 131I for a 7.4 cm well-differentiated minimally invasive follicular carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Previously, he underwent total thyroidectomy with no lymph node dissection and remnant ablation with 3.8 GBq (103.5 mCi) of 131I for a 7.4 cm well-differentiated minimally invasive follicular carcinoma with no other aggressive features."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "9 months after 131I therapy",
+      "phase": "post-treatment",
+      "event": "Suppressed thyroglobulin was 0.8 ng/mL with unavailable TSH and negative thyroglobulin antibodies.",
+      "src": {
+        "page": 2,
+        "quote": "At 9 months after 131I therapy, his suppressed Tg was 0.8 ng/ml (TSH not available; TgAb negative)."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "14 months after 131I therapy",
+      "phase": "post-treatment",
+      "event": "Multiple bilateral pulmonary, liver, renal, and brain metastases were identified; thyroglobulin was 31 ng/mL while receiving thyroxine.",
+      "src": {
+        "page": 2,
+        "quote": "Fourteen months later, he was found to have multiple bilateral pulmonary and liver, renal, and brain metastases with a Tg of 31 ng/ml while on thyroxine."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "14 to 19 months after treatment",
+      "phase": "post-treatment",
+      "event": "Suppressed thyroglobulin increased from 29 ng/mL to 160 ng/mL; stimulated thyroglobulin was 327 ng/mL at 19 months.",
+      "src": {
+        "page": 2,
+        "quote": "at 14 and 19 months after the treatment, the suppressed Tg had risen from 29 ng/ml (TSH 0.64 mIU/L) to 160 ng/ml (TSH 1.01 mIU/L), and the stimulated Tg was 327 ng/ml (TSH 81 mIU/L) at 19 months."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Before the 30 mCi exploratory scan",
+      "phase": "pre-treatment",
+      "event": "Whole-body dosimetry was performed; the maximum tolerated activity was calculated as 27.2 GBq (735 mCi), and 12.2 GBq (330 mCi) was selected as the dosimetrically guided prescribed activity.",
+      "src": {
+        "page": 3,
+        "quote": "A whole-body dosimetry was performed, and the calculated MTA was 27.2 GBq (735 mCi), of which the medical team agreed on a total DGPA of 12.2 GBq (330 mCi)."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Approximately 22 hours after administration of 28.6 mCi 131I",
+      "phase": "pre-treatment",
+      "event": "A 30 mCi exploratory scan demonstrated 131I uptake in the left lung, left humeral head, T10, and right proximal thigh muscle.",
+      "src": {
+        "page": 3,
+        "quote": "Approximately 22 h later, the exploratory scan was performed and demonstrated 131I uptake in the left lung, left humeral head, T10, and right proximal thigh muscle."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Within several hours after the exploratory scan",
+      "phase": "post-treatment",
+      "event": "The remaining 11.0 GBq (298 mCi) of the dosimetrically guided prescribed activity was administered.",
+      "src": {
+        "page": 3,
+        "quote": "The remainder of the DGPA (i.e., 11.0 GBq [298 mCi]) of 131I was administered within several hours after the scan."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "6 days (138.5 hours) after administration of the dosimetrically guided prescribed activity",
+      "phase": "post-treatment",
+      "event": "Post-therapy dosimetry and SPECT/CT confirmed the lesions seen on the exploratory scan and demonstrated an additional lesion in the left kidney.",
+      "src": {
+        "page": 3,
+        "quote": "On the post-DGPA TxScan and SPECT/CT performed at 6 days (138.5 h), the lesions seen on the ~22 h exploratory scan were confirmed, and an additional lesion was observed in the left kidney."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Negative diagnostic 131I scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Whole body",
+      "findings": "No evidence of radioiodine-avid metastatic disease.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1: Negative diagnostic 131I scan. The thyrogen-stimulated 74 MBq (2 mCi) 131I diagnostic radioiodine scans imaged at 48 h demonstrated no evidence of radioiodine-avid metastatic disease."
+      }
+    },
+    {
+      "modality": "30 mCi 131I exploratory scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Whole body",
+      "findings": "Abnormal 131I uptake in the lung, left humeral head, T10, and right proximal thigh muscle.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2: Positive 30 mCi exploratory scan ... A positive “30 mCi exploratory scan” performed at ~22 h after administration of 28.6 mCi of 131I demonstrated abnormal 131I uptake in the lung, bone, and muscle."
+      }
+    },
+    {
+      "modality": "Post-dosimetrically guided prescribed activity 131I scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "The previously observed lesions were confirmed, and an additional lesion was observed in the left kidney.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "It was performed 6 days (138.5 h) after the administration of the dosimetrically guided prescribed activity and demonstrated the previous uptake and a new uptake in the left kidney."
+      }
+    },
+    {
+      "modality": "18F-fluorodeoxyglucose positron emission tomography/computed tomography (PET/CT)",
+      "examination_category": "PET",
+      "phase": "pre-treatment",
+      "site": "Left side of T10 and left suprascapular muscle",
+      "findings": "New lesions in the left side of T10 and left suprascapular muscle.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "An 18F-fluorodeoxyglucose positron emission tomography/computed tomography (PET/CT) scan showed new lesions in the left side of T10 and left suprascapular muscle."
+      }
+    },
+    {
+      "modality": "Single-photon emission computed tomography/computed tomography (SPECT/CT)",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Whole body",
+      "findings": "Abnormal focal uptake at T10-T11 vertebrae, discrete abnormal focal uptake co-registered to the right kidney, and small but discrete focal uptake co-registered to the left kidney; the left kidney focus was reported as a renal cyst.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Additional single-photon emission computed tomography/computed tomography scan for anatomic localization only showed discrete abnormal focal uptake at T10-T11 vertebrae, discrete abnormal focal uptake co-registered to the right kidney, and small but discrete focal uptake co-registered to the left kidney, which was a left renal cyst."
+      }
+    },
+    {
+      "specimen": "Thyroid",
+      "method": "Histopathology",
+      "examination_category": "Pathology",
+      "findings": "7.4 cm well-differentiated minimally invasive follicular carcinoma with no other aggressive features.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a 7.4 cm well-differentiated minimally invasive follicular carcinoma with no other aggressive features."
+      }
+    },
+    {
+      "test": "Suppressed thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "0.8",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "At 9 months after 131I therapy, his suppressed Tg was 0.8 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "31",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "with a Tg of 31 ng/ml while on thyroxine"
+      }
+    },
+    {
+      "test": "Suppressed thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "29",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the suppressed Tg had risen from 29 ng/ml (TSH 0.64 mIU/L) to 160 ng/ml"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "0.64",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "29 ng/ml (TSH 0.64 mIU/L)"
+      }
+    },
+    {
+      "test": "Suppressed thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "160",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "to 160 ng/ml (TSH 1.01 mIU/L)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "1.01",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "160 ng/ml (TSH 1.01 mIU/L)"
+      }
+    },
+    {
+      "test": "Stimulated thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "327",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the stimulated Tg was 327 ng/ml (TSH 81 mIU/L) at 19 months"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "81",
+      "unit": "mIU/L",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "327 ng/ml (TSH 81 mIU/L) at 19 months"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "80.74",
+      "unit": "mIU/L",
+      "interpretation": "Adequate for thyroid-stimulating hormone stimulation",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Thyroid-stimulating hormone stimulation was adequate at thyroid-stimulating hormone 80.74 mIU/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies",
+      "examination_category": "Laboratory Testing",
+      "value": "negative",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "TSH not available; TgAb negative"
+      }
+    },
+    {
+      "test": "Urinary iodine-to-creatinine ratio",
+      "examination_category": "Laboratory Testing",
+      "value": "38.7",
+      "unit": "µg/g",
+      "interpretation": "Low-iodine diet decreased the urinary iodine-to-creatinine ratio",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "low-iodine diet decreased urinary iodine-to-creatinine ratio to 38.7 µg/g"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy without lymph node dissection",
+      "dose_or_extent": "Total thyroidectomy; lymph node dissection not performed",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "he underwent total thyroidectomy with no lymph node dissection"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Remnant ablation with 131I",
+      "dose_or_extent": "3.8 GBq (103.5 mCi)",
+      "sessions": "1",
+      "rationale": "Remnant ablation after thyroidectomy",
+      "src": {
+        "page": 2,
+        "quote": "remnant ablation with 3.8 GBq (103.5 mCi) of 131I"
+      }
+    },
+    {
+      "type": "Stereotactic radiosurgery",
+      "detail": "Gamma Knife treatment of brain metastases",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of brain metastases",
+      "src": {
+        "page": 2,
+        "quote": "The brain metastases were treated with GammaKnife®"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "131I treatment for other metastases",
+      "dose_or_extent": "12.1 GBq (326 mCi)",
+      "sessions": "not reported",
+      "rationale": "Treatment of other metastases",
+      "src": {
+        "page": 2,
+        "quote": "the other metastases were treated with 12.1 GBq (326 mCi) of 131I"
+      }
+    },
+    {
+      "type": "Diagnostic radioiodine administration",
+      "detail": "Thyrogen-stimulated 131I diagnostic scan",
+      "dose_or_extent": "74 MBq (2 mCi)",
+      "sessions": "1",
+      "rationale": "Diagnostic evaluation of radioiodine-avid disease",
+      "src": {
+        "page": 3,
+        "quote": "The thyrogen-stimulated 74 MBq (2 mCi) 131I diagnostic radioiodine scans"
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "30 mCi 131I exploratory scan followed by the remaining dosimetrically guided prescribed activity",
+      "dose_or_extent": "28.6 mCi administered for the exploratory scan; 11.0 GBq (298 mCi) administered afterward; total planned DGPA 12.2 GBq (330 mCi)",
+      "sessions": "2 administrations",
+      "rationale": "To differentiate radioiodine-avid from non-avid disease and help determine whether the patient might benefit from 131I treatment while avoiding an unwarranted blind treatment.",
+      "src": {
+        "page": 3,
+        "quote": "In anticipation of a “blind” 131I treatment, the medical team and the patient opted for a 30 mCi exploratory scan ... After the intramuscular injection of 0.9 mg of rhTSH on 2 consecutive days, the patient was given 28.6 mCi of 131I ... The remainder of the DGPA (i.e., 11.0 GBq [298 mCi]) of 131I was administered within several hours after the scan."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Post-therapy scan and SPECT/CT",
+        "result": "Lesions identified on the approximately 22-hour exploratory scan were confirmed, and an additional left kidney focus was observed; the left kidney finding was described as a renal cyst.",
+        "src": {
+          "page": 3,
+          "quote": "the lesions seen on the ~22 h exploratory scan were confirmed, and an additional lesion was observed in the left kidney ... the left kidney ... was a left renal cyst"
+        }
+      },
+      {
+        "assessment": "Thyroglobulin during follow-up",
+        "result": "Suppressed thyroglobulin was stable between 5.2 and 6.0 ng/mL for 12 months before subsequently rising.",
+        "src": {
+          "page": 2,
+          "quote": "For 12 months, the suppressed Tg was stable between 5.2 and 6.0 ng/ml. However, at 14 and 19 months after the treatment, the suppressed Tg had risen"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "19 months after treatment",
+      "src": {
+        "page": 2,
+        "quote": "the stimulated Tg was 327 ng/ml (TSH 81 mIU/L) at 19 months"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

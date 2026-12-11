@@ -1,0 +1,486 @@
+{
+  "case_id": "205",
+  "metadata": {
+    "subtype": "MTC",
+    "year": "2020",
+    "country": "not reported",
+    "age": 66,
+    "sex": "female",
+    "licence": "CC BY-NC-ND"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "June 1, 2018",
+      "phase": "pre-treatment",
+      "event": "Initial consultation for advanced left-sided neck disease.",
+      "src": {
+        "page": 3,
+        "quote": "June 1, 2018 Initial consultation"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before August 15, 2018",
+      "phase": "pre-treatment",
+      "event": "The patient was determined to be inoperable by a multidisciplinary team because of potentially invasive disease on CT imaging and was referred for neoadjuvant tyrosine kinase inhibitor therapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was determined to be inoperable by a multidisciplinary team of physicians due to the potentially invasive nature of her disease on CT imaging. She was referred to medical oncology for consideration of neoadjuvant TKI therapy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "August 15, 2018",
+      "phase": "pre-treatment",
+      "event": "Lenvatinib therapy was initiated at 10 mg twice daily.",
+      "src": {
+        "page": 3,
+        "quote": "Lenvatinib 10 mg twice daily was initiated."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "August 27, 2018",
+      "phase": "pre-treatment",
+      "event": "Subjective decrease in tumor size was noted by the patient and physician.",
+      "src": {
+        "page": 3,
+        "quote": "August 27, 2018 Subjective decrease in tumor size by patient and physician"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "September 28, 2018",
+      "phase": "pre-treatment",
+      "event": "At week 6 of lenvatinib, serum calcitonin and CEA concentrations decreased to 5,332 pg/mL and 55 ng/mL, respectively.",
+      "src": {
+        "page": 3,
+        "quote": "At week 6, serum calcitonin and CEA concentrations fell to 5,332 pg/mL (84% reduction) and 55 ng/mL (75% reduction), respectively."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "November 15, 2018",
+      "phase": "pre-treatment",
+      "event": "At week 14, neck ultrasonography showed a 73% reduction in the volume of the largest left lateral compartment lymph node.",
+      "src": {
+        "page": 3,
+        "quote": "At week 14, a neck ultrasound study revealed a 73% reduction in the volume of the largest left lateral compartment lymph node."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "November 11, 2018",
+      "phase": "pre-treatment",
+      "event": "Office ultrasound demonstrated greater than 70% reduction by volume.",
+      "src": {
+        "page": 3,
+        "quote": "November 11, 2018 Office US demonstrating >70% reduction by volume"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "January 17, 2019",
+      "phase": "pre-treatment",
+      "event": "Lenvatinib therapy was discontinued in preparation for surgery.",
+      "src": {
+        "page": 3,
+        "quote": "January 17, 2019 Lenvatinib therapy discontinued in preparation for surgery"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "January 30, 2019",
+      "phase": "pre-treatment",
+      "event": "Rapid regrowth of tumor mass was noted.",
+      "src": {
+        "page": 3,
+        "quote": "January 30, 2019 Rapid regrowth of tumor mass"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "February 1, 2019",
+      "phase": "pre-treatment",
+      "event": "Lenvatinib was restarted.",
+      "src": {
+        "page": 3,
+        "quote": "February 1, 2019 Lenvatinib restarted"
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "February 2, 2019",
+      "phase": "pre-treatment",
+      "event": "Lenvatinib was discontinued in preparation for surgery.",
+      "src": {
+        "page": 3,
+        "quote": "February 2, 2019 Lenvatinib discontinued in preparation for surgery"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "February 4, 2019",
+      "phase": "intra-operative",
+      "event": "Surgery was performed after a 3-day tyrosine kinase inhibitor holiday.",
+      "src": {
+        "page": 3,
+        "quote": "Surgery was finally accomplished after a 3 day TKI holiday"
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "6 months after surgery",
+      "phase": "post-treatment",
+      "event": "CT of the neck, lungs, and liver and ultrasound imaging of the neck for local and distant metastasis were negative; the patient continued to do well clinically.",
+      "src": {
+        "page": 4,
+        "quote": "CT of neck, lungs, and liver, and ultrasound imaging of neck for local and distant metastasis were negative at 6 months postoperatively. The patient continues to do well clinically after 6 months of regular follow-up examinations."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Hypervascular, 8.3 cm, taller-than-wide, hypoechoic mass replacing the left thyroid and possibly invading the trachea and esophagus; multiple hypervascular metastatic lymph nodes in left levels II, III, IV, and VI, measuring up to 6.9 cm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Office ultrasonography revealed a hypervascular, 8.3 cm, taller-than-wide, hypoechoic mass replacing the thyroid and possibly invading the trachea and esophagus. Multiple hypervascular left level II, III, IV, and VI metastatic lymph nodes measuring up to 6.9 cm were identified."
+      }
+    },
+    {
+      "modality": "Contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck, chest, and abdomen",
+      "findings": "270-degree encirclement of the trachea by the left thyroid mass with possible membranous trachea invasion and possible esophageal invasion; staging workup did not reveal evidence of distant metastatic disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Contrasted computed tomography (CT) scans of neck, chest, and abdomen revealed 270-degree encirclement of the trachea by the left thyroid mass with possible membranous trachea invasion and possible esophageal invasion. Staging work-up did not reveal evidence of distant metastatic disease."
+      }
+    },
+    {
+      "modality": "Axial contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Pretreatment CT appearance of the tumor with hypervascularity and local invasion as described in the figure legend.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1. Axial contrast-enhanced computed tomography scans prelenvatinib therapy (top left), 4 months postlenvatinib therapy (top middle), and 5 months post-surgery (top right)."
+      }
+    },
+    {
+      "modality": "Axial contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Reduction in tumor size after 4 months of lenvatinib therapy.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 1. Axial contrast-enhanced computed tomography scans prelenvatinib therapy (top left), 4 months postlenvatinib therapy (top middle), and 5 months post-surgery (top right)."
+      }
+    },
+    {
+      "modality": "Computed tomography and ultrasound",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "The trachea and esophagus appeared to be uninvolved by the tumor, and lymph nodes appeared remarkably devascularized after treatment.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Follow-up CT and ultrasound examination revealed the trachea and esophagus to be uninvolved by the tumor. The lymph nodes appeared remarkably devascularized."
+      }
+    },
+    {
+      "modality": "Sagittal contrast-enhanced computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Marked reduction in tumor radiodensity after 4 months of lenvatinib therapy, from 165.05 HU to 61.54 HU, suggesting devascularization of the tumor.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 2. Sagittal contrast-enhanced computed tomography scans prelenvatinib (left) and 4 months postlenvatinib therapy (right). Note the marked reduction in radiodensity (165.05 HU versus 61.54 HU), suggesting devascularization of the tumor."
+      }
+    },
+    {
+      "modality": "Neck CT, chest CT, liver CT, and neck ultrasound",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Neck, lungs, and liver",
+      "findings": "No evidence of local or distant metastasis at 6 months postoperatively.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "CT of neck, lungs, and liver, and ultrasound imaging of neck for local and distant metastasis were negative at 6 months postoperatively."
+      }
+    },
+    {
+      "specimen": "Left level II to III, 6.9 cm lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Malignant cells with punctate nuclear chromatin and plasmacytic features.",
+      "src": {
+        "page": 2,
+        "quote": "FNA biopsy of the level II to III, 6.9 cm lymph node revealed malignant cells with punctate nuclear chromatin and plasmacytic features."
+      }
+    },
+    {
+      "specimen": "Left thyroid and cervical lymph node resection specimens",
+      "method": "Final pathologic analysis",
+      "examination_category": "Pathology",
+      "findings": "Medullary thyroid carcinoma, consistent with American Joint Committee on Cancer Stage 4A MTC (ypT4a, pN1b, cM0); all margins were free of tumor; there was no pathologic evidence of tumor necrosis.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Final pathologic analysis was consistent with the American Joint Committee on Cancer Stage 4A MTC (ypT4a, pN1b, cM0) and all margins were free of tumor. There was no pathologic evidence of tumor necrosis."
+      }
+    },
+    {
+      "specimen": "Surgical specimens",
+      "method": "Gross examination",
+      "examination_category": "Pathology",
+      "findings": "Left hemithyroidectomy specimen including left recurrent laryngeal nerve posteriorly and level VI lymph nodes; left level VI/III metastatic lymph node; left lateral lymphadenectomy specimen, levels II, III, and IV.",
+      "from_figure": true,
+      "src": {
+        "page": 5,
+        "quote": "Fig. 3. A, Left hemithyroidectomy surgical specimen including left recurrent laryngeal nerve posteriorly and level VI lymph nodes. B, Left level VI/III metastatic lymph node. C, Left lateral lymphadenectomy specimen levels II, III, and IV."
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical stains were positive for calcitonin and carcinoembryonic antigen (CEA)."
+      }
+    },
+    {
+      "marker": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical stains were positive for calcitonin and carcinoembryonic antigen (CEA)."
+      }
+    },
+    {
+      "test": "Rearranged during transfection germline mutation testing",
+      "examination_category": "Other",
+      "result": "Negative; genetic testing did not reveal a germline RET mutation.",
+      "src": {
+        "page": 2,
+        "quote": "Rearranged during transfection germline mutation testing was negative. ... Genetic testing did not reveal a germline RET mutation."
+      }
+    },
+    {
+      "test": "Veracyte Genomic Sequencing Classifier",
+      "examination_category": "Other",
+      "result": "Gene expression signature suggestive of medullary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "The Veracyte Genomic Sequencing Classifier identified a gene expression signature suggesting MTC."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 32926,
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent biochemical analysis of the patient’s serum revealed a calcitonin concentration of 32,926 pg/mL (normal, 0 to 5 pg/mL)"
+      }
+    },
+    {
+      "test": "Serum CEA",
+      "examination_category": "Laboratory Testing",
+      "value": 281,
+      "unit": "ng/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "and a CEA concentration of 281 ng/mL (normal, 0 to 4.7 ng/mL)."
+      }
+    },
+    {
+      "test": "Thyroid function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "Within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function tests, serum metanephrines, and serum quantitative thyroglobulin were all within normal limits."
+      }
+    },
+    {
+      "test": "Serum metanephrines",
+      "examination_category": "Laboratory Testing",
+      "value": "Within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function tests, serum metanephrines, and serum quantitative thyroglobulin were all within normal limits."
+      }
+    },
+    {
+      "test": "Serum quantitative thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "Within normal limits",
+      "unit": "not reported",
+      "interpretation": "Within normal limits",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid function tests, serum metanephrines, and serum quantitative thyroglobulin were all within normal limits."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 5332,
+      "unit": "pg/mL",
+      "interpretation": "84% reduction from baseline at week 6",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At week 6, serum calcitonin and CEA concentrations fell to 5,332 pg/mL (84% reduction)"
+      }
+    },
+    {
+      "test": "Serum CEA",
+      "examination_category": "Laboratory Testing",
+      "value": 55,
+      "unit": "ng/mL",
+      "interpretation": "75% reduction from baseline at week 6",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and 55 ng/mL (75% reduction), respectively."
+      }
+    },
+    {
+      "test": "Serum calcitonin",
+      "examination_category": "Laboratory Testing",
+      "value": 4.9,
+      "unit": "pg/mL",
+      "interpretation": "99.9% reduction from baseline at postoperative week 12",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "In the 12th postoperative week, the patient’s calcitonin concentration fell to 4.9 pg/mL (a 99.9% reduction from baseline)"
+      }
+    },
+    {
+      "test": "Serum CEA",
+      "examination_category": "Laboratory Testing",
+      "value": 1.7,
+      "unit": "ng/mL",
+      "interpretation": "99.9% reduction from baseline at postoperative week 12",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "and the CEA concentration dropped to 1.7 ng/mL (a 99.9% reduction from baseline)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Targeted systemic therapy",
+      "detail": "Neoadjuvant oral lenvatinib",
+      "dose_or_extent": "10 mg twice daily",
+      "sessions": "4 months of therapy, with interruptions before surgery",
+      "rationale": "To reduce tumor burden and allow reassessment of resectability in a patient considered inoperable because of locally invasive disease; lenvatinib was selected because of the tumor's hypervascularity, vascular endothelial growth factor receptor inhibition, and availability at the institution.",
+      "src": {
+        "page": 1,
+        "quote": "A multidisciplinary team of physicians deemed the patient a poor surgical candidate and recommended 4 months of neoadjuvant lenvatinib therapy to reduce tumor burden, with a subsequent reassessment of resectability. Given the tumor’s hypervascularity, lenvatinib was chosen due to its potent vascular endothelial growth factor receptor inhibition, as well as its availability at our institution."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Left thyroid lobectomy with resection of the left recurrent laryngeal nerve, removal of the thyroid-confined tumor along with a unilateral left central compartment dissection, and selective left neck dissection",
+      "dose_or_extent": "Gross tumor and lymph node resection; excision margins negative for MTC",
+      "sessions": "One operation",
+      "rationale": "After neoadjuvant therapy, imaging showed reduced tumor involvement of the trachea and esophagus, enabling surgery after a short tyrosine kinase inhibitor holiday.",
+      "src": {
+        "page": 3,
+        "quote": "Surgery was finally accomplished after a 3 day TKI holiday and included a left thyroid lobectomy with resection of the left recurrent laryngeal nerve ... along with a unilateral (left) central compartment and selective left neck dissection"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Tumor volume",
+        "result": "Approximately 70% reduction documented by computed tomography and ultrasound after 4 months of lenvatinib therapy.",
+        "src": {
+          "page": 1,
+          "quote": "Lenvatinib therapy resulted in rapid regression of tumor volume (approximately 70% reduction) as documented by computed tomography and ultrasound."
+        }
+      },
+      {
+        "assessment": "Serum calcitonin and imaging after surgery",
+        "result": "Surgery after 4 months of treatment resulted in a 99% reduction in serum calcitonin, and imaging studies 6 months later showed no residual disease.",
+        "src": {
+          "page": 1,
+          "quote": "Surgery after 4 months of treatment resulted in a 99% reduction in serum calcitonin and imaging studies 6 months later showed no residual disease."
+        }
+      },
+      {
+        "assessment": "Tumor resection",
+        "result": "Complete gross tumor and lymph node resection was achieved; surgical margins were free of tumor.",
+        "src": {
+          "page": 4,
+          "quote": "resulting in complete gross tumor and lymph node resection, with excision margins negative for MTC."
+        }
+      },
+      {
+        "assessment": "Postoperative imaging at 6 months",
+        "result": "CT of the neck, lungs, and liver and neck ultrasound were negative for local and distant metastasis.",
+        "src": {
+          "page": 4,
+          "quote": "CT of neck, lungs, and liver, and ultrasound imaging of neck for local and distant metastasis were negative at 6 months postoperatively."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months after surgery",
+      "src": {
+        "page": 4,
+        "quote": "The patient continues to do well clinically after 6 months of regular follow-up examinations."
+      }
+    },
+    "adverse_events": {
+      "value": "Transient headaches and hand-foot syndrome during lenvatinib therapy; postoperative hoarseness after left recurrent laryngeal nerve resection; no other significant intraoperative or postoperative complications.",
+      "src": {
+        "page": 3,
+        "quote": "Transient headaches and hand-foot syndrome prevented further up-titration of the lenvatinib dose."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Lenvatinib was tolerated sufficiently for 4 months of neoadjuvant treatment, but hand-foot syndrome prevented dose up-titration; treatment was interrupted before surgery and was not reintroduced after surgery.",
+      "src": {
+        "page": 4,
+        "quote": "TKI therapy has not been reintroduced."
+      }
+    }
+  }
+}

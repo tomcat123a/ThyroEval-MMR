@@ -1,0 +1,459 @@
+{
+  "case_id": "218",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": "60 years",
+    "sex": "male",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Age 42",
+      "phase": "pre-treatment",
+      "event": "An 8.7 cm hypoechoic right adrenal mass and a heterogeneous mass over the right adrenal gland were identified; the patient underwent right adrenalectomy and simple nephrectomy. Pathology diagnosed adrenal ganglioneuroma.",
+      "src": {
+        "page": 2,
+        "quote": "Tracing back his history, it was found that he had right adrenal incidentaloma eighteen years ago when he was 42 years old... The abdominal sonograph showed an 8.7 cm hypoechoic mass over the right adrenal gland, while a further MRI examination revealed a large heterogeneous mass over the right adrenal gland... The patient underwent right adrenalectomy and simple nephrectomy... The pathology diagnosis was a ganglioneuroma"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Two months after adrenal surgery",
+      "phase": "pre-treatment",
+      "event": "Enlarged left neck lymph nodes were identified; excisional biopsy showed metastatic papillary thyroid carcinoma, followed by total thyroidectomy and radical neck dissection.",
+      "src": {
+        "page": 2,
+        "quote": "Nonetheless, enlarged lymph nodes on the left side of neck were noted concurrently after that operation... Excisional biopsy of the left supraclavicular lymph nodes yielded metastatic papillary thyroid carcinoma. He underwent total thyroidectomy and radical neck dissection 2 months later."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient received iodine-131 therapy and was followed regularly without recurrence or metastasis of thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "After thyroidectomy and iodine-131 therapy, the patient was followed regularly. There was no recurrence or metastasis of the thyroid cancer."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "18 years after the previous concurrent adrenal ganglioneuroma and papillary thyroid carcinoma",
+      "phase": "pre-treatment",
+      "event": "The patient requested a health examination and prostate evaluation and reported progressive right hemiscrotal enlargement over the preceding 3 years.",
+      "src": {
+        "page": 2,
+        "quote": "At this visit, 18 years after previous concurrent adrenal GN and papillary thyroid carcinoma, the patient asked for a health examination and an evaluation of his prostate status... The patient also complained of progressive enlargement of his right hemi-scrotum within the past 3 years."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Current presentation",
+      "phase": "pre-treatment",
+      "event": "Scrotal ultrasonography revealed a 4.4 × 3.3 cm right paratesticular hypoechoic nodule; tumour markers were not elevated.",
+      "src": {
+        "page": 2,
+        "quote": "Scrotal sonography revealed a 4.4 × 3.3 cm para-testicular hypoechoic nodule over the right hemi-scrotum... The laboratory tests for AFP, beta-human chorionic gonadotropin (β-HCG), and LDH yielded results of < 3.0 ng/ml, < 1.20 mIU/mL, and 156 IU/L, respectively."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Current admission",
+      "phase": "intra-operative",
+      "event": "Right radical orchiectomy was performed; the patient was discharged uneventfully 3 days after surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Under the impression of para-testicular tumor, the trans-scrotal orchiectomy was performed... Operation was proceeded following the standard procedure of inguinal orchiectomy, and this patient was discharged uneventfully 3 days after the surgery."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative follow-up",
+      "phase": "post-treatment",
+      "event": "Follow-up chest CT and thyroid ultrasonography showed no signs of malignancy; an incidental 0.8 cm globular optic nerve meningioma was identified on whole-body MRI.",
+      "src": {
+        "page": 3,
+        "quote": "He then received regular follow-up, and post-operative chest tomography and thyroid sonography showed no signs of malignancy. However, a 0.8 cm globular optic nerve meningioma was discovered incidentally by whole-body MRI."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Abdominal sonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right adrenal gland",
+      "findings": "An 8.7 cm hypoechoic mass over the right adrenal gland.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The abdominal sonograph showed an 8.7 cm hypoechoic mass over the right adrenal gland"
+      }
+    },
+    {
+      "modality": "MRI",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right adrenal gland and liver",
+      "findings": "A large heterogeneous mass over the right adrenal gland with blurred margins of the right adrenal gland and liver.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a further MRI examination revealed a large heterogeneous mass over the right adrenal gland with blurred margins of the right adrenal gland and liver"
+      }
+    },
+    {
+      "modality": "Follow-up chest tomography",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Chest",
+      "findings": "No signs of malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "post-operative chest tomography and thyroid sonography showed no signs of malignancy"
+      }
+    },
+    {
+      "modality": "Thyroid sonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Thyroid",
+      "findings": "No signs of malignancy.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "post-operative chest tomography and thyroid sonography showed no signs of malignancy"
+      }
+    },
+    {
+      "modality": "Scrotal sonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right hemiscrotum",
+      "findings": "A 4.4 × 3.3 cm paratesticular hypoechoic nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 3 a-c. Para-testicular hypoechoic nodule over the right hemi-scrotum approximately 4.4 × 3.3 cm in size"
+      }
+    },
+    {
+      "modality": "Whole-body MRI",
+      "examination_category": "MRI",
+      "phase": "post-treatment",
+      "site": "Optic nerve",
+      "findings": "A 0.8 cm globular optic nerve meningioma was discovered incidentally.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "a 0.8 cm globular optic nerve meningioma was discovered incidentally by whole-body MRI"
+      }
+    },
+    {
+      "modality": "Follow-up neck CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Posterior triangle of the left side of the neck",
+      "findings": "Several lymph nodes measuring 1–1.5 cm, some with cystic changes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "the follow-up neck CT revealed several lymph nodes (1–1.5 cm), some with cystic changes, over the posterior triangle of the left side of the neck"
+      }
+    },
+    {
+      "modality": "Trans-rectal ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Prostate",
+      "findings": "A 46 mL prostate with no hypoechoic lesions.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "trans-rectal ultrasound showed a 46 mL prostate with no hypoechoic lesions"
+      }
+    },
+    {
+      "specimen": "Right adrenal mass",
+      "method": "Histopathology, H&E",
+      "examination_category": "Pathology",
+      "findings": "Ganglioneuroma composed of abundant Schwann cells with scattered mature ganglion cells and foci of calcification.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathology diagnosis was a ganglioneuroma composed of abundant Schwann cells with scattered mature ganglion cells and foci of calcification."
+      }
+    },
+    {
+      "specimen": "Thyroid and left supraclavicular lymph nodes",
+      "method": "Histopathology, H&E",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid microcarcinoma with nuclear crowding, optic clear and ground glass appearance, nuclear membrane irregularity with grooving; lesions measured 0.3 and 0.1 cm in the right and left thyroid lobes, respectively, with left supraclavicular lymph node metastasis involving one of five lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathology showed papillary microcarcinoma with characteristic features of nuclear crowding, optic clear and ground glass appearance and nuclear membrane irregularity with grooving... the lesions were 0.3 and 0.1 cm in size and located in right and left lobes of the thyroid, respectively, with left supraclavicular lymph node metastasis (one of 5 lymph nodes was positive)"
+      }
+    },
+    {
+      "specimen": "Thyroid carcinoma",
+      "method": "Histopathology, H&E",
+      "examination_category": "Pathology",
+      "findings": "Follicular and focal papillary growth pattern with characteristic nuclear clearing and grooving; infiltrative growth with fibrous trabeculation, psammoma bodies, strongly eosinophilic colloid with scalloping.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Fig. 2 a. Papillary thyroid carcinoma with a follicular and focal papillary growth pattern (HE, × 20). b. Papillary thyroid carcinoma with characteristic nuclear clearing and grooving (HE, × 40). Infiltrative with fibrous trabeculation, psammoma bodies, strongly eosinophilic colloid with scalloping"
+      }
+    },
+    {
+      "specimen": "Right paratesticular tumour",
+      "method": "Histopathology, H&E",
+      "examination_category": "Pathology",
+      "findings": "Paratesticular ganglioneuroma composed of neurofibroma-like stroma decorated with scattered individual cells and clusters of mature large ganglion cells containing abundant eosinophilic cytoplasm and a prominent nucleolus; primitive neuroblasts were absent.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The pathology diagnosis was a paratesticular GN composed of a neurofibroma-like stroma decorated with scattered individuals and clusters of mature large ganglion cells containing an abundant eosinophilic cytoplasm and a prominent nucleolus. Primitive neuroblasts were absent."
+      }
+    },
+    {
+      "specimen": "Right paratesticular ganglioneuroma",
+      "method": "Histopathology, H&E",
+      "examination_category": "Pathology",
+      "findings": "Neurofibromatous background decorated with dispersed mature ganglion cells.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Fig. 5 a. Paratesticular ganglioneuroma showing a neurofibromatous background decorated with dispersed mature ganglion cells. b. Higher magnification view of the paratesticular ganglioneuroma"
+      }
+    },
+    {
+      "test": "Serum aldosterone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The endocrine workup displayed normal serum aldosterone"
+      }
+    },
+    {
+      "test": "Dehydroepiandrosterone sulfate (DHEAS)",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The endocrine workup displayed normal serum aldosterone and dehydroepiandrosterone sulfate (DHEAS) levels"
+      }
+    },
+    {
+      "test": "Cortisol after low-dose overnight dexamethasone test",
+      "examination_category": "Laboratory Testing",
+      "value": "suppressed",
+      "unit": "not reported",
+      "interpretation": "Suppressed",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the cortisol level was suppressed in the low dose overnight dexamethasone test"
+      }
+    },
+    {
+      "test": "Urine vanillylmandelic acid (VMA)",
+      "examination_category": "Laboratory Testing",
+      "value": "13.6",
+      "unit": "mg/day",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "there was also an elevation of urine vanillylmandelic acid (VMA), serum carcinoembryonic antigen (CEA), alpha foetal protein (AFP) and lactate dehydrogenase (LDH) (13.6 mg/day, 5.77 ng/mL, 6.35 ng/mL, and 160 IU/L, respectively)"
+      }
+    },
+    {
+      "test": "Carcinoembryonic antigen (CEA)",
+      "examination_category": "Laboratory Testing",
+      "value": "5.77",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "there was also an elevation of urine vanillylmandelic acid (VMA), serum carcinoembryonic antigen (CEA), alpha foetal protein (AFP) and lactate dehydrogenase (LDH) (13.6 mg/day, 5.77 ng/mL, 6.35 ng/mL, and 160 IU/L, respectively)"
+      }
+    },
+    {
+      "test": "Alpha-fetoprotein (AFP)",
+      "examination_category": "Laboratory Testing",
+      "value": "6.35",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "alpha foetal protein (AFP)... (6.35 ng/mL)"
+      }
+    },
+    {
+      "test": "Lactate dehydrogenase (LDH)",
+      "examination_category": "Laboratory Testing",
+      "value": "160",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "lactate dehydrogenase (LDH) (13.6 mg/dL, 5.7 ng/mL, 6.35 ng/mL, and 160 IU/L, respectively)"
+      }
+    },
+    {
+      "test": "Prostate-specific antigen (PSA)",
+      "examination_category": "Laboratory Testing",
+      "value": "1.587",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "the PSA level was 1.587 ng/mL"
+      }
+    },
+    {
+      "test": "Alpha-fetoprotein (AFP)",
+      "examination_category": "Laboratory Testing",
+      "value": "< 3.0",
+      "unit": "ng/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The laboratory tests for AFP... yielded results of < 3.0 ng/ml"
+      }
+    },
+    {
+      "test": "Beta-human chorionic gonadotropin (β-HCG)",
+      "examination_category": "Laboratory Testing",
+      "value": "< 1.20",
+      "unit": "mIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The laboratory tests for... beta-human chorionic gonadotropin (β-HCG)... yielded results of... < 1.20 mIU/mL"
+      }
+    },
+    {
+      "test": "Lactate dehydrogenase (LDH)",
+      "examination_category": "Laboratory Testing",
+      "value": "156",
+      "unit": "IU/L",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The laboratory tests for... LDH yielded results of... 156 IU/L"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right adrenalectomy and simple nephrectomy",
+      "dose_or_extent": "Right adrenal gland and kidney removed",
+      "sessions": "1",
+      "rationale": "Adrenal pheochromocytoma was assumed and there was a potentially increased risk of malignancy; surgery was complicated by severe adhesions.",
+      "src": {
+        "page": 2,
+        "quote": "Under the assumption of adrenal pheochromocytoma and a potentially increased risk of malignancy, the underwent right adrenalectomy and simple nephrectomy due to intraoperative severe adhesions of the right kidney."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy and radical neck dissection",
+      "dose_or_extent": "Total thyroidectomy with radical neck dissection",
+      "sessions": "1",
+      "rationale": "Metastatic papillary thyroid carcinoma was identified in the left supraclavicular lymph nodes.",
+      "src": {
+        "page": 2,
+        "quote": "Excisional biopsy of the left supraclavicular lymph nodes yielded metastatic papillary thyroid carcinoma. He underwent total thyroidectomy and radical neck dissection 2 months later."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Iodine-131 therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "After thyroidectomy and iodine-131 therapy, the patient was followed regularly."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right radical orchiectomy by the inguinal approach",
+      "dose_or_extent": "Right testis and paratesticular tumour removed",
+      "sessions": "1",
+      "rationale": "The tumour was firmly attached to the right testis and could not be separated; radical orchiectomy was performed because of difficulty preserving the testis and concern about possible malignancy.",
+      "src": {
+        "page": 4,
+        "quote": "The tumour in our patient was noted to grow in size and was adhered firmly and thus could not be separated from the right testis during the operation. Therefore, we performed radical orchiectomy due to difficulty preserving the testis and concern about the possibility of malignancy."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Thyroid cancer follow-up",
+        "result": "No recurrence or metastasis of the thyroid cancer was reported during regular follow-up.",
+        "src": {
+          "page": 2,
+          "quote": "There was no recurrence or metastasis of the thyroid cancer."
+        }
+      },
+      {
+        "assessment": "Postoperative chest CT and thyroid ultrasonography",
+        "result": "No signs of malignancy.",
+        "src": {
+          "page": 3,
+          "quote": "post-operative chest tomography and thyroid sonography showed no signs of malignancy"
+        }
+      },
+      {
+        "assessment": "Post-orchiectomy recovery",
+        "result": "The patient was discharged uneventfully 3 days after surgery.",
+        "src": {
+          "page": 2,
+          "quote": "this patient was discharged uneventfully 3 days after the surgery"
+        }
+      },
+      {
+        "assessment": "Optic nerve meningioma",
+        "result": "Regular clinical and radiological follow-up every 6 months was recommended; no visual impairment or proptosis was reported.",
+        "src": {
+          "page": 3,
+          "quote": "Since there was no visual impairment or proptosis, the ophthalmologist and neurologist recommended regular clinical and radiological follow-up visits every 6 months."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "18 years from the previous concurrent adrenal ganglioneuroma and papillary thyroid carcinoma to presentation with paratesticular ganglioneuroma",
+      "src": {
+        "page": 1,
+        "quote": "the patient with concurrent adrenal GN and thyroid papillary carcinoma who developed paratesticular GN eighteen years later"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

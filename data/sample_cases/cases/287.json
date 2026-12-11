@@ -1,0 +1,346 @@
+{
+  "case_id": "287",
+  "metadata": {
+    "subtype": "CASTLE",
+    "year": "2017",
+    "country": "not reported",
+    "age": "60 years",
+    "sex": "Male",
+    "licence": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "At presentation",
+      "phase": "pre-treatment",
+      "event": "A 60-year-old man with a 3-year history of progressive fatigue and bilateral upper extremity weakness underwent MRI evaluation for cervical spinal stenosis; an infiltrating left thyroid mass was incidentally revealed.",
+      "src": {
+        "page": 2,
+        "quote": "A 60-year-old gentleman with past medical history of cervical disk herniation with a 3-year history of progressive fatigue and bilateral upper extremity weakness. MRI was performed to evaluate the spine and was consistent with cervical spinal stenosis. T2 non-contrast images incidentally revealed an infiltrating mass in the left thyroid"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial thyroid evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided fine needle aspiration of the thyroid mass showed atypia of undetermined significance.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine needle aspiration showed atypia of undetermined significance."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with central neck dissection was performed; the mass encased the left recurrent laryngeal nerve and was shaved off the nerve and trachea.",
+      "src": {
+        "page": 2,
+        "quote": "He underwent total thyroidectomy with central neck dissection. On exploration, the thyroid mass was seen encasing the left recurrent laryngeal nerve and was shaved off the nerve and the trachea."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Histopathological analysis showed high-grade carcinoma with thymus-like differentiation; three lymph nodes were negative and margins had extensive tumor involvement.",
+      "src": {
+        "page": 2,
+        "quote": "Histopathological analysis of the specimen showed high-grade carcinoma with thymus-like differentiation... Three lymph nodes were identified, and all were negative. Surgical margins had extensive involvement of tumor."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative staging surveillance",
+      "phase": "post-treatment",
+      "event": "PET scan showed no abnormal FDG uptake at distant sites and increased uptake at the operative bed, indeterminate between residual disease and postoperative changes.",
+      "src": {
+        "page": 3,
+        "quote": "Postoperative staging surveillance with PET scan was performed for systemic staging and due to positive margins. It showed no abnormal FDG uptake at distant sites and increased uptake at the operative bed, indeterminate between residual disease and postoperative changes."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Adjuvant treatment",
+      "phase": "post-treatment",
+      "event": "Adjuvant intensity-modulated radiation therapy was delivered with concurrent cisplatin.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent adjuvant treatment with radiation therapy to 64 Gy in 32 fractions with intensity modulated radiotherapy. Concurrent chemotherapy was given"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Five months after treatment",
+      "phase": "post-treatment",
+      "event": "A percutaneous endoscopic gastrostomy tube was placed because of continued weight loss and was removed after the patient regained weight and could maintain oral nutrition.",
+      "src": {
+        "page": 3,
+        "quote": "Five months after end of treatment, the tube was removed after the patient was able to gain significant weight and completely obtain nutrition per oral route for 6 weeks."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "One year after surgery",
+      "phase": "post-treatment",
+      "event": "The patient underwent medialization thyroplasty for persistent dysphonia secondary to left vocal cord paralysis.",
+      "src": {
+        "page": 3,
+        "quote": "He experienced persistent dysphonia secondary to left vocal cord paralysis since surgery and underwent medialization thyroplasty 1 year later."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Three-year follow-up",
+      "phase": "post-treatment",
+      "event": "Follow-up showed no evidence of locally recurrent or distant disease.",
+      "src": {
+        "page": 3,
+        "quote": "At 3-years follow-up after completion of radiotherapy, our patient is without evidence of locally recurrent or distant disease."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "MRI, T2 non-contrast images",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Left thyroid",
+      "findings": "Infiltrating mass, incompletely visualized.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "T2 non-contrast images incidentally revealed an infiltrating mass in the left thyroid that was incompletely visualized."
+      }
+    },
+    {
+      "modality": "PET scan",
+      "examination_category": "PET",
+      "phase": "post-treatment",
+      "site": "Operative bed and distant sites",
+      "findings": "No abnormal FDG uptake at distant sites; increased uptake at the operative bed, indeterminate between residual disease and postoperative changes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "It showed no abnormal FDG uptake at distant sites and increased uptake at the operative bed, indeterminate between residual disease and postoperative changes."
+      }
+    },
+    {
+      "specimen": "Left thyroid mass",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Atypia of undetermined significance.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine needle aspiration showed atypia of undetermined significance."
+      }
+    },
+    {
+      "specimen": "Thyroidectomy specimen",
+      "method": "Histopathological analysis",
+      "examination_category": "Pathology",
+      "findings": "High-grade carcinoma with thymus-like differentiation.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological analysis of the specimen showed high-grade carcinoma with thymus-like differentiation."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Tumor cells arranged in broad, pushing, smooth-bordered islands abutting a lymphocyte-rich stroma; lobules surrounded by lymphocytes and plasma cells; cells ranged from squamoid and syncytial to spindled, with eosinophilic cytoplasm and mildly pleomorphic nuclei with pale vesicular chromatin.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The tumor cells are arranged in broad, pushing, smooth-bordered islands abutted against a lymphocyte rich stroma... The lobules of tumor were surrounded by lymphocytes and plasma cells. The tumor cells were squamoid and syncytial to spindled, with eosinophilic cytoplasm, and the nuclei show mild pleomorphism with pale vesicular chromatin."
+      }
+    },
+    {
+      "marker": "pan-cytokeratin",
+      "examination_category": "Pathology",
+      "result": "Positive in neoplastic cells.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining was positive for pan-CK"
+      }
+    },
+    {
+      "marker": "p63",
+      "examination_category": "Pathology",
+      "result": "Positive in neoplastic cells.",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining was positive for pan-CK, p63"
+      }
+    },
+    {
+      "marker": "CD5",
+      "examination_category": "Pathology",
+      "result": "Strongly positive in neoplastic cells; marks background T lymphocytes.",
+      "src": {
+        "page": 2,
+        "quote": "These cells were also strongly positive for CD5, which marks background T lymphocytes"
+      }
+    },
+    {
+      "marker": "Chromogranin",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "negative for chromogranin"
+      }
+    },
+    {
+      "marker": "Thyroglobulin",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "negative for markers corresponding to thyroid tissue, such as thyroglobulin"
+      }
+    },
+    {
+      "marker": "Calcitonin",
+      "examination_category": "Pathology",
+      "result": "Negative.",
+      "src": {
+        "page": 2,
+        "quote": "and calcitonin"
+      }
+    },
+    {
+      "marker": "TTF1",
+      "examination_category": "Pathology",
+      "result": "Negative in neoplastic cells.",
+      "src": {
+        "page": 3,
+        "quote": "The neoplastic cells were non-reactive with TTF1 and thyroglobulin."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with central neck dissection; the tumor was shaved off the left recurrent laryngeal nerve and trachea.",
+      "dose_or_extent": "Total thyroidectomy and central neck dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "He underwent total thyroidectomy with central neck dissection. On exploration, the thyroid mass was seen encasing the left recurrent laryngeal nerve and was shaved off the nerve and the trachea."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "Adjuvant intensity-modulated radiotherapy to the bilateral neck, including paratracheal nodes into the upper mediastinum, with a sequential boost to the operative site.",
+      "dose_or_extent": "60 Gy to the bilateral neck including paratracheal nodes into the upper mediastinum, with a 4 Gy sequential boost to the operative site; total 64 Gy",
+      "sessions": "32 fractions",
+      "rationale": "Extensive positive margins and local control.",
+      "src": {
+        "page": 3,
+        "quote": "A dose of 60 Gy was delivered to the bilateral neck including paratracheal nodes into the upper mediastinum, with a 4 Gy sequential boost to the operative site... The patient underwent adjuvant treatment with radiation therapy to 64 Gy in 32 fractions with intensity modulated radiotherapy."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "Concurrent intravenous cisplatin.",
+      "dose_or_extent": "35 mg/m² per cycle",
+      "sessions": "Six cycles",
+      "rationale": "Radiosensitization because of extensive positive margins.",
+      "src": {
+        "page": 3,
+        "quote": "Concurrent chemotherapy was given based on his extensive positive margins for radiosensitization. Six cycles of intravenous concurrent cisplatin 35 mg/m² were infused."
+      }
+    },
+    {
+      "type": "Nutritional support",
+      "detail": "Percutaneous endoscopic gastrostomy tube placement after continued weight loss; the tube was subsequently removed.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Continued weight loss and need for nutritional support during recovery.",
+      "src": {
+        "page": 3,
+        "quote": "After treatment, the patient initially experienced continued weight loss, and as a result underwent percutaneous endoscopic gastrostomy tube placement."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Medialization thyroplasty for persistent dysphonia secondary to left vocal cord paralysis.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Persistent dysphonia secondary to left vocal cord paralysis.",
+      "src": {
+        "page": 3,
+        "quote": "He experienced persistent dysphonia secondary to left vocal cord paralysis since surgery and underwent medialization thyroplasty 1 year later."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative PET surveillance",
+        "result": "No abnormal FDG uptake at distant sites; increased uptake at the operative bed was indeterminate between residual disease and postoperative changes.",
+        "src": {
+          "page": 3,
+          "quote": "It showed no abnormal FDG uptake at distant sites and increased uptake at the operative bed, indeterminate between residual disease and postoperative changes."
+        }
+      },
+      {
+        "assessment": "Treatment-related toxicity",
+        "result": "Grade 2 skin desquamation and moderate erythema of the neck and upper chest, grade 2 esophagitis and mucositis of the oropharynx, grade 2 nausea requiring topical analgesics, oral narcotics, and intravenous fluid administration, and grade 1 tinnitus.",
+        "src": {
+          "page": 3,
+          "quote": "During therapy, he developed grade 2 skin desquamation characterized by dry desquamation and moderate erythema of the neck and upper chest. Skin moisturizer was used for therapy. He experienced grade 2 esophagitis and mucositis of the oropharynx, and grade 2 nausea requiring topical analgesics, oral narcotics, and intravenous fluid administration... With chemotherapy, the patient developed a tinnitus grade 1."
+        }
+      },
+      {
+        "assessment": "Nutritional recovery",
+        "result": "Weight decreased from 108 to 95.5 kg by the end of therapy; the gastrostomy tube was later removed after significant weight gain and six weeks of complete oral nutrition.",
+        "src": {
+          "page": 3,
+          "quote": "Weight decreased from 108 to 95.5 kg by the end of therapy... Five months after end of treatment, the tube was removed after the patient was able to gain significant weight and completely obtain nutrition per oral route for 6 weeks."
+        }
+      },
+      {
+        "assessment": "Dysphonia",
+        "result": "Dysphagia to solid foods was improving; voice quality improved after medialization thyroplasty.",
+        "src": {
+          "page": 3,
+          "quote": "Dysphagia to solid foods is improving. He experienced persistent dysphonia secondary to left vocal cord paralysis since surgery and underwent medialization thyroplasty 1 year later. He displayed improvement in voice quality"
+        }
+      },
+      {
+        "assessment": "Disease status at 3 years",
+        "result": "No evidence of locally recurrent or distant disease.",
+        "src": {
+          "page": 3,
+          "quote": "At 3-years follow-up after completion of radiotherapy, our patient is without evidence of locally recurrent or distant disease."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "3 years after completion of radiotherapy",
+      "src": {
+        "page": 3,
+        "quote": "At 3-years follow-up after completion of radiotherapy"
+      }
+    },
+    "adverse_events": {
+      "value": "Grade 2 skin desquamation and moderate erythema, grade 2 esophagitis and oropharyngeal mucositis, grade 2 nausea, grade 1 tinnitus, weight loss, dysphagia, and persistent dysphonia due to left vocal cord paralysis.",
+      "src": {
+        "page": 3,
+        "quote": "During therapy, he developed grade 2 skin desquamation characterized by dry desquamation and moderate erythema of the neck and upper chest... He experienced grade 2 esophagitis and mucositis of the oropharynx, and grade 2 nausea... With chemotherapy, the patient developed a tinnitus grade 1... The patient initially experienced continued weight loss... Dysphagia to solid foods is improving. He experienced persistent dysphonia secondary to left vocal cord paralysis"
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Acceptable toxicity.",
+      "src": {
+        "page": 4,
+        "quote": "We report a patient successfully treated with combined modality therapy of surgery, radiotherapy and cisplatin, with acceptable toxicity."
+      }
+    }
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "case_id": "202",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2021",
+    "country": "not reported",
+    "age": "33 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International License"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": {
+        "value": "2016",
+        "src": {
+          "page": 2,
+          "quote": "In 2016, she saw her general practitioner (GP) for a mild upper respiratory tract infection"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "A right-sided 20 mm firm thyroid nodule was identified clinically; ultrasonography showed a 25 mm, partly cystic lesion in the caudal aspect of the right thyroid lobe; FNAB was performed and interpreted as Bethesda II.",
+        "src": {
+          "page": 2,
+          "quote": "The GP identified a right-sided 20 mm firm thyroid nodule upon clinical examination, and ultrasonographic investigations detailed a 25 mm large, partly cystic lesion in the caudal aspect of the right thyroid lobe. An FNAB was undertaken, and the cytology described abundant colloid, macrophages and scarce follicular epithelial structures without atypia. The lesion was therefore considered benign (Bethesda II)."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "The GP identified a right-sided 20 mm firm thyroid nodule upon clinical examination, and ultrasonographic investigations detailed a 25 mm large, partly cystic lesion in the caudal aspect of the right thyroid lobe. An FNAB was undertaken, and the cytology described abundant colloid, macrophages and scarce follicular epithelial structures without atypia. The lesion was therefore considered benign (Bethesda II)."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": {
+        "value": "Two years later",
+        "src": {
+          "page": 2,
+          "quote": "Two years later, following an uneventful pregnancy, the patient again saw her GP as the thyroid lesion had increased in size."
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Repeat ultrasound measured the nodule at 35 mm; repeat FNAB showed thin colloid and rare follicular-patterned thyrocytes, again suggestive of Bethesda II.",
+        "src": {
+          "page": 2,
+          "quote": "An ultrasound sonogram appreciated the size of the nodule to 35 mm. A second FNAB was performed, and the material consisted of thin colloid and rare follicular-patterned thyrocytes, again suggestive of Bethesda II"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "An ultrasound sonogram appreciated the size of the nodule to 35 mm. A second FNAB was performed, and the material consisted of thin colloid and rare follicular-patterned thyrocytes, again suggestive of Bethesda II"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": {
+        "value": "Winter of 2019",
+        "src": {
+          "page": 2,
+          "quote": "During the winter of 2019, the patient experienced intensified cervical discomfort"
+        }
+      },
+      "phase": "unspecified",
+      "event": {
+        "value": "Intensified cervical discomfort led to another surgical consultation.",
+        "src": {
+          "page": 2,
+          "quote": "During the winter of 2019, the patient experienced intensified cervical discomfort that was aggravated in the supine position. She again consulted her surgeon"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "During the winter of 2019, the patient experienced intensified cervical discomfort that was aggravated in the supine position. She again consulted her surgeon"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": {
+        "value": "Early 2020",
+        "src": {
+          "page": 2,
+          "quote": "a right-sided hemithyroidectomy was performed in early 2020"
+        }
+      },
+      "phase": "intra-operative",
+      "event": {
+        "value": "Right-sided hemithyroidectomy was performed.",
+        "src": {
+          "page": 2,
+          "quote": "a right-sided hemithyroidectomy was performed in early 2020."
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "a right-sided hemithyroidectomy was performed in early 2020."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": {
+        "value": "Postoperative period in 2020",
+        "src": {
+          "page": 3,
+          "quote": "A completion lobectomy was performed"
+        }
+      },
+      "phase": "post-treatment",
+      "event": {
+        "value": "Completion lobectomy was performed; the patient was well and planned for radioiodine ablation therapy with 1.1 GBq.",
+        "src": {
+          "page": 3,
+          "quote": "A completion lobectomy was performed, and the excised specimen lacked pathological findings. The patient is currently well and planned for radioiodine ablation therapy with 1.1 gigabecquerel (GBq)."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "A completion lobectomy was performed, and the excised specimen lacked pathological findings. The patient is currently well and planned for radioiodine ablation therapy with 1.1 gigabecquerel (GBq)."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": {
+        "value": "Ultrasonography",
+        "src": {
+          "page": 2,
+          "quote": "ultrasonographic investigations detailed a 25 mm large, partly cystic lesion in the caudal aspect of the right thyroid lobe"
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": {
+        "value": "Right thyroid lobe, caudal aspect",
+        "src": {
+          "page": 2,
+          "quote": "a 25 mm large, partly cystic lesion in the caudal aspect of the right thyroid lobe"
+        }
+      },
+      "findings": {
+        "value": "25 mm, partly cystic lesion",
+        "src": {
+          "page": 2,
+          "quote": "a 25 mm large, partly cystic lesion in the caudal aspect of the right thyroid lobe"
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "a 25 mm large, partly cystic lesion in the caudal aspect of the right thyroid lobe"
+      }
+    },
+    {
+      "modality": {
+        "value": "Ultrasound sonogram",
+        "src": {
+          "page": 2,
+          "quote": "A sonogram appreciated the size of the nodule to 35 mm."
+        }
+      },
+      "examination_category": "Ultrasound",
+      "phase": "unspecified",
+      "site": {
+        "value": "Right thyroid lobe",
+        "src": {
+          "page": 2,
+          "quote": "A sonogram appreciated the size of the nodule to 35 mm."
+        }
+      },
+      "findings": {
+        "value": "Nodule measured 35 mm",
+        "src": {
+          "page": 2,
+          "quote": "A sonogram appreciated the size of the nodule to 35 mm."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A sonogram appreciated the size of the nodule to 35 mm."
+      }
+    },
+    {
+      "specimen": {
+        "value": "First fine-needle aspiration biopsy of right thyroid lesion",
+        "src": {
+          "page": 2,
+          "quote": "An FNAB was undertaken, and the cytology described abundant colloid, macrophages and scarce follicular epithelial structures without atypia."
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "unspecified",
+      "findings": {
+        "value": "Abundant colloid, macrophages and scarce follicular epithelial structures without atypia",
+        "src": {
+          "page": 2,
+          "quote": "the cytology described abundant colloid, macrophages and scarce follicular epithelial structures without atypia"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the cytology described abundant colloid, macrophages and scarce follicular epithelial structures without atypia"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Second fine-needle aspiration biopsy of right thyroid lesion",
+        "src": {
+          "page": 2,
+          "quote": "A second FNAB was performed, and the material consisted of thin colloid and rare follicular-patterned thyrocytes"
+        }
+      },
+      "examination_category": "Cytology",
+      "phase": "unspecified",
+      "findings": {
+        "value": "Thin colloid and rare follicular-patterned thyrocytes",
+        "src": {
+          "page": 2,
+          "quote": "the material consisted of thin colloid and rare follicular-patterned thyrocytes, again suggestive of Bethesda II"
+        }
+      },
+      "src": {
+        "page": 2,
+        "quote": "the material consisted of thin colloid and rare follicular-patterned thyrocytes, again suggestive of Bethesda II"
+      }
+    },
+    {
+      "specimen": {
+        "value": "Right thyroid lobe resection specimen",
+        "src": {
+          "page": 2,
+          "quote": "The lobe weighed 18.3 g and measured 55 × 35 × 30 mm."
+        }
+      },
+      "method": {
+        "value": "Gross examination and histopathological examination",
+        "src": {
+          "page": 2,
+          "quote": "After sectioning, a 35 mm large nodule was visualized on gross inspection... Histopathological examination revealed a well-circumscribed macrofollicle-patterned lesion"
+        }
+      },
+      "examination_category": "Pathology",
+      "findings": {
+        "value": "A 35 mm nodule with a thin fibrous capsule and occasional gross infiltration; well-circumscribed macrofollicle-patterned lesion composed of 70–80% macrofollicles with abundant colloid, intermixed with scattered follicles of normal size; degenerative changes were not evident; tumor cells protruded through the entire width of the capsule, indicating malignant behavior; no vascular invasion; no extrathyroidal extension.",
+        "src": {
+          "page": 2,
+          "quote": "Histopathological examination revealed a well-circumscribed macrofollicle-patterned lesion suggestive of a colloid nodule, as the specimen was made up of 70–80% macrofollicles with abundant colloid (defined as measuring > 200 μm in diameter) intermingled with scattered follicles of normal sizes (Fig. 2b–e). Degenerative changes usually associated to colloid nodules, such as hemorrhage, fibrosis and calcifications, were not evident."
+        }
+      },
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "There was a general lack of degenerative changes, which are usually seen in colloid nodules. Macrofollicles were defined as > 200 μm, which equals the size of the micron bar in the lower right corner. ... Several areas with capsular invasion were noted, but vascular invasion was absent"
+      }
+    },
+    {
+      "marker": {
+        "value": "TTF1, PAX8, thyroglobulin, CK19",
+        "src": {
+          "page": 3,
+          "quote": "Positive immunohistochemical stains included TTF1, PAX8, thyroglobulin and CK19."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Positive",
+        "src": {
+          "page": 3,
+          "quote": "Positive immunohistochemical stains included TTF1, PAX8, thyroglobulin and CK19."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Positive immunohistochemical stains included TTF1, PAX8, thyroglobulin and CK19."
+      }
+    },
+    {
+      "marker": {
+        "value": "HBME1, V600E mutation-specific BRAF, Pan-TRK",
+        "src": {
+          "page": 3,
+          "quote": "Negativity was noted for HBME1, V600E mutation-specific BRAF and Pan-TRK"
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "Negative",
+        "src": {
+          "page": 3,
+          "quote": "Negativity was noted for HBME1, V600E mutation-specific BRAF and Pan-TRK"
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Negativity was noted for HBME1, V600E mutation-specific BRAF and Pan-TRK"
+      }
+    },
+    {
+      "marker": {
+        "value": "Ki-67",
+        "src": {
+          "page": 3,
+          "quote": "Ki-67 index was 5.5%."
+        }
+      },
+      "examination_category": "Pathology",
+      "result": {
+        "value": "5.5%",
+        "src": {
+          "page": 3,
+          "quote": "Ki-67 index was 5.5%."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "Ki-67 index was 5.5%."
+      }
+    },
+    {
+      "test": {
+        "value": "Oncomine Solid Tumor Panel and Oncomine Childhood Cancer Research Assay with TERT promoter sequencing",
+        "src": {
+          "page": 3,
+          "quote": "DNA from formalin-fixated paraffin-embedded tumor tissue was extracted and interrogated using the Oncomine Solid Tumor Panel... as well as bi-directional Sanger sequencing of the TERT promoter region."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "DICER1 exon 26 c.5125 G>A (p. D1709N) missense variant and MET exon 14 c.3029 C>T (p. T1010I) missense variant detected; no TERT promoter mutation and no other mutations observed in the initial panel.",
+        "src": {
+          "page": 3,
+          "quote": "By the extended investigation, we detected an exon 26 c.5125 G>A (p. D1709N) missense variant in the dicer 1 ribonuclease III (DICER1) gene and an exon 14 c.3029 C>T (p. T1010I) missense variant in the MET proto-oncogene receptor tyrosine kinase (MET)."
+        }
+      },
+      "src": {
+        "page": 3,
+        "quote": "By the extended investigation, we detected an exon 26 c.5125 G>A (p. D1709N) missense variant in the dicer 1 ribonuclease III (DICER1) gene and an exon 14 c.3029 C>T (p. T1010I) missense variant in the MET proto-oncogene receptor tyrosine kinase (MET)."
+      }
+    },
+    {
+      "test": {
+        "value": "Germline mutation testing using leukocyte DNA",
+        "src": {
+          "page": 5,
+          "quote": "the patient consented to germline mutational testing using leukocyte DNA extracted from peripheral blood."
+        }
+      },
+      "examination_category": "Other",
+      "result": {
+        "value": "DICER1 variant was not detected in leukocyte DNA and was classified as somatic; MET T1010I variant was identified and classified as constitutional.",
+        "src": {
+          "page": 5,
+          "quote": "the DICER1 variant was not detected in leukocyte DNA and thereby proved as somatic, while the T1010I MET variant was identified and hence classified as constitutional"
+        }
+      },
+      "src": {
+        "page": 5,
+        "quote": "the DICER1 variant was not detected in leukocyte DNA and thereby proved as somatic, while the T1010I MET variant was identified and hence classified as constitutional"
+      }
+    },
+    {
+      "test": {
+        "value": "Thyroid tests",
+        "src": {
+          "page": 2,
+          "quote": "thyroid tests were normal"
+        }
+      },
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "Patient was clinically euthyroid",
+      "phase": "unspecified",
+      "src": {
+        "page": 2,
+        "quote": "The patient was clinically euthyroid, and thyroid tests were normal."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": {
+        "value": "Right-sided hemithyroidectomy",
+        "src": {
+          "page": 2,
+          "quote": "a right-sided hemithyroidectomy was performed in early 2020"
+        }
+      },
+      "detail": {
+        "value": "Surgical removal of the right thyroid lobe",
+        "src": {
+          "page": 2,
+          "quote": "a right-sided hemithyroidectomy was performed in early 2020"
+        }
+      },
+      "dose_or_extent": {
+        "value": "Right-sided hemithyroidectomy",
+        "src": {
+          "page": 2,
+          "quote": "a right-sided hemithyroidectomy was performed in early 2020"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "a right-sided hemithyroidectomy was performed in early 2020."
+      }
+    },
+    {
+      "type": {
+        "value": "Completion lobectomy",
+        "src": {
+          "page": 3,
+          "quote": "A completion lobectomy was performed"
+        }
+      },
+      "detail": {
+        "value": "Completion thyroid lobectomy; excised specimen lacked pathological findings",
+        "src": {
+          "page": 3,
+          "quote": "A completion lobectomy was performed, and the excised specimen lacked pathological findings."
+        }
+      },
+      "dose_or_extent": {
+        "value": "Completion lobectomy",
+        "src": {
+          "page": 3,
+          "quote": "A completion lobectomy was performed"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "A completion lobectomy was performed, and the excised specimen lacked pathological findings."
+      }
+    },
+    {
+      "type": {
+        "value": "Radioiodine ablation therapy",
+        "src": {
+          "page": 3,
+          "quote": "planned for radioiodine ablation therapy with 1.1 gigabecquerel (GBq)"
+        }
+      },
+      "detail": {
+        "value": "Planned radioiodine ablation therapy",
+        "src": {
+          "page": 3,
+          "quote": "The patient is currently well and planned for radioiodine ablation therapy"
+        }
+      },
+      "dose_or_extent": {
+        "value": "1.1 GBq",
+        "src": {
+          "page": 3,
+          "quote": "planned for radioiodine ablation therapy with 1.1 gigabecquerel (GBq)"
+        }
+      },
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient is currently well and planned for radioiodine ablation therapy with 1.1 gigabecquerel (GBq)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": {
+          "value": "Postoperative clinical status",
+          "src": {
+            "page": 3,
+            "quote": "The patient is currently well"
+          }
+        },
+        "result": {
+          "value": "Currently well",
+          "src": {
+            "page": 3,
+            "quote": "The patient is currently well"
+          }
+        },
+        "src": {
+          "page": 3,
+          "quote": "The patient is currently well"
+        }
+      },
+      {
+        "assessment": {
+          "value": "Completion lobectomy specimen",
+          "src": {
+            "page": 3,
+            "quote": "the excised specimen lacked pathological findings"
+          }
+        },
+        "result": {
+          "value": "No pathological findings in the excised completion-lobectomy specimen",
+          "src": {
+            "page": 3,
+            "quote": "the excised specimen lacked pathological findings"
+          }
+        },
+        "src": {
+          "page": 3,
+          "quote": "the excised specimen lacked pathological findings."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

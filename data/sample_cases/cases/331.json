@@ -1,0 +1,548 @@
+{
+  "case_id": "331",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": "36 years",
+    "sex": "male",
+    "licence": "not reported"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "July 2013",
+      "phase": "pre-treatment",
+      "event": "Referred to the outpatient clinic because of symptoms and signs of hyperthyroidism.",
+      "src": {
+        "page": 2,
+        "quote": "A 36-year-old-man was referred to our outpatient clinic in July 2013 because of fatigue, palpitations, tremor, insomnia, sweating and weight loss of a few months’ duration."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Initial evaluation",
+      "phase": "pre-treatment",
+      "event": "Biochemical hyperthyroidism and markedly increased anti-TSH-receptor antibodies were identified.",
+      "src": {
+        "page": 2,
+        "quote": "The serum TSH was 0.012 mU/l... FT3 and FT4 levels were elevated... Serum anti-TSH-receptor antibodies (TRAb) were markedly increased"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial imaging",
+      "phase": "pre-treatment",
+      "event": "Ultrasound and 99mTc-pertechnetate scintigraphy demonstrated right-lobe enlargement, a right-lobe nodule and absence of the left lobe.",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasonography (US) did not show the left lobe and demonstrated a diffused enlargement of the right lobe... An 99mTc-pertechnetate thyroid scintigraphy... confirmed thyroid hemiagenesis due to the absence of the left lobe."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial treatment",
+      "phase": "pre-treatment",
+      "event": "Methimazole therapy was started.",
+      "src": {
+        "page": 2,
+        "quote": "treatment with methimazole [MMI 20 mg/day] was started."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After several weeks of methimazole",
+      "phase": "pre-treatment",
+      "event": "Symptoms and signs of thyrotoxicosis progressively improved and FT3 and FT4 normalized.",
+      "src": {
+        "page": 2,
+        "quote": "After several weeks, we observed a progressive improvement of symptoms and signs of thyrotoxicosis, as well as normalization of FT3 and FT4 values."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Several weeks after starting methimazole",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology of the right-lobe nodule was performed and was suspicious for malignancy; the patient underwent surgery.",
+      "src": {
+        "page": 2,
+        "quote": "the patient underwent fine-needle aspiration cytology (FNAC) of the nodule located in the right lobe. Cytology was suspicious for malignancy (THY4) and the patient underwent surgery."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "Histopathology was conclusive for papillary thyroid carcinoma; levothyroxine suppressive therapy was given.",
+      "src": {
+        "page": 2,
+        "quote": "Histopathological findings were conclusive for papillary thyroid carcinoma (PTC) associated with diffused hyperplasia and hypertrophy of follicular cells, without lymph-node metastases (pT1aN0Mx). After surgery, the patient was maintained on levothyroxine (L-T4) suppressive therapy"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Three months after surgery",
+      "phase": "post-treatment",
+      "event": "Neck ultrasound showed a right thyroid remnant without findings suspicious for neoplastic or metastatic disease in the lymph nodes.",
+      "src": {
+        "page": 3,
+        "quote": "Three months later, neck US showed a right thyroid remnant but did not reveal any findings suspicious for neoplastic/metastatic disease in the lymph nodes."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Three months after surgery",
+      "phase": "post-treatment",
+      "event": "Radioiodine treatment with ablative activity of 131I was administered after recombinant human TSH stimulation.",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent radioiodine treatment (RaIT) with ablative activity of 131I (2220 MBq) on levothyroxine therapy and after recombinant human TSH (rhTSH) stimulation (0.9 mg daily for two consecutive days administered by intra-muscular injections)."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Five days after radioiodine treatment",
+      "phase": "post-treatment",
+      "event": "Post-therapy whole-body scan showed intense, well-defined radioiodine uptake in the right thyroid remnant.",
+      "src": {
+        "page": 3,
+        "quote": "The post-therapy whole body scan, performed 5 days later, showed an intense and well defined radioiodine uptake located in the right thyroid bed, consistent with thyroid remnant tissue."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Twelve months later",
+      "phase": "post-treatment",
+      "event": "Basal and stimulated serum hTg were undetectable and Tg-Ab were absent; neck ultrasound was negative for thyroid remnant and/or loco-regional metastases; the patient was declared disease free.",
+      "src": {
+        "page": 4,
+        "quote": "Twelve months later, basal and stimulated serum levels of hTg (after rhTSH-stimulation) were undetectable and Tg-Ab were absent. Neck US was negative for thyroid remnant and/or loco-regional metastases. Thus, the patient was declared “disease free”."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck and thyroid",
+      "findings": "The left lobe was not visualized. The right lobe was diffusely enlarged with hypoechogenicity and increased thyroid blood flow. An inchoeic, non-homogenous nodule measuring 15 mm with nodular microcalcifications and high intranodular blood flow was identified in the middle part of the right lobe. The isthmus was not observed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Thyroid ultrasonography (US) did not show the left lobe and demonstrated a diffused enlargement of the right lobe, associated with hypoechogenicity and an increased thyroid blood flow. An inchoeic, non-homogenous nodule (15 millimeters in size), with nodular microcalcifications and high intranodular blood flow by color-Doppler, was identified in the middle part of the lobe. The isthmus was not observed."
+      }
+    },
+    {
+      "modality": "99mTc-pertechnetate thyroid scintigraphy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "Only the right thyroid lobe showed uptake; no uptake was evident in the left. In the right lobe, uptake was non-homogeneous and a cold nodule was detected in the middle part.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 1. 99mTc-pertechnetate scintigraphy. Only the right thyroid lobe shows uptake (being intense and non-homogeneous) while no uptake was evident on the left side. The black arrow indicates a cold nodule corresponding to the finding of U/S."
+      }
+    },
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck and right thyroid remnant",
+      "findings": "A right thyroid remnant was seen; no findings suspicious for neoplastic or metastatic disease were identified in the lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Three months later, neck US showed a right thyroid remnant but did not reveal any findings suspicious for neoplastic/metastatic disease in the lymph nodes."
+      }
+    },
+    {
+      "modality": "Post-therapy whole-body scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Right thyroid bed",
+      "findings": "Intense and well-defined radioiodine uptake was located in the right thyroid bed, consistent with thyroid remnant tissue.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "The post-therapy whole body scan, performed 5 days later, showed an intense and well defined radioiodine uptake located in the right thyroid bed, consistent with thyroid remnant tissue."
+      }
+    },
+    {
+      "modality": "Neck ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Neck",
+      "findings": "Negative for thyroid remnant and/or loco-regional metastases.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Neck US was negative for thyroid remnant and/or loco-regional metastases."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspirate of the right thyroid-lobe nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Suspicious for malignancy, classified as THY4.",
+      "src": {
+        "page": 2,
+        "quote": "Cytology was suspicious for malignancy (THY4)"
+      }
+    },
+    {
+      "specimen": "Surgical thyroid specimen",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma associated with diffuse hyperplasia and hypertrophy of follicular cells, without lymph-node metastases; reported as pT1aN0Mx.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological findings were conclusive for papillary thyroid carcinoma (PTC) associated with diffused hyperplasia and hypertrophy of follicular cells, without lymph-node metastases (pT1aN0Mx)."
+      }
+    },
+    {
+      "specimen": "Surgical thyroid specimen",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Histological features of papillary thyroid microcarcinoma, including unifocal papillary carcinoma, papillary architecture with branching, fibrovascular cores covered by cells with eosinophilic cytoplasm and enlarged nuclei with nuclear clearing, macrogollicular pattern with peripheral areas of moderate lymphocytic infiltration, and pseudopapillary architecture without a fibrovascular core and with nuclear clearing.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2. Histological features of papillary thyroid microcarcinoma occurring in the context of Graves’ disease. Panel A: Unifocal papillary carcinoma (pT1aNxMx) (Ob. X4, Oc. X10). Panel B: Papillary architecture of the carcinoma with branching (Ob. X10, Oc.X10). Panel B’: Fibrovascular core of papillae (arrow) covered by cells with eosinophilic cytoplasm and enlarged nuclei with nuclear clearing (Ob. X40, Oc. X10). Panel C: Macrofolli... with peripheral areas of moderate lymphocytic infiltration (arrow) (Ob. X4, Oc. X10). Panel D: Pseudopapillary architecture without a fibrovascular core of papillae (arrow) and nuclear clearing of cells (Ob. X10, Oc. X10)."
+      }
+    },
+    {
+      "test": "Direct sequencing of PAX8, TSHR, BRAF, H-RAS, N-RAS and K-RAS genes",
+      "examination_category": "Other",
+      "result": "No mutations were identified in the thyroid tissue or tumor.",
+      "src": {
+        "page": 5,
+        "quote": "However, no genetic alterations were found either in the tumour or in the surrounding thyroid tissue."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": 0.012,
+      "unit": "mU/L",
+      "interpretation": "Low",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The serum TSH was 0.012 mU/l (normal range 0.270–4.2)"
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": 22.6,
+      "unit": "pg/mL",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "free triiodothyronine (FT3) and free thyroxine (FT4) levels were elevated (FT3: 22.6 pg/ml, range 2.2–4.2"
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": 34.4,
+      "unit": "pmol/L",
+      "interpretation": "Elevated",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "FT4: 34.4 pmol/L; normal range 9.0–16.0)."
+      }
+    },
+    {
+      "test": "TSH-receptor antibodies (TRAb)",
+      "examination_category": "Laboratory Testing",
+      "value": 20,
+      "unit": "IU/L",
+      "interpretation": "Markedly increased",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum anti-TSH-receptor antibodies (TRAb) were markedly increased (20 IU/L; range 0–1.5)"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibodies (Tg-Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": "absent",
+      "unit": "not reported",
+      "interpretation": "Absent",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "whereas anti-thyroglobulin antibodies (Tg-Ab) and anti-peroxidase antibodies (TPO-Ab) were absent."
+      }
+    },
+    {
+      "test": "Anti-peroxidase antibodies (TPO-Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": "absent",
+      "unit": "not reported",
+      "interpretation": "Absent",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "whereas anti-thyroglobulin antibodies (Tg-Ab) and anti-peroxidase antibodies (TPO-Ab) were absent."
+      }
+    },
+    {
+      "test": "Free triiodothyronine (FT3)",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normalized after methimazole treatment",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "we observed a progressive improvement of symptoms and signs of thyrotoxicosis, as well as normalization of FT3 and FT4 values."
+      }
+    },
+    {
+      "test": "Free thyroxine (FT4)",
+      "examination_category": "Laboratory Testing",
+      "value": "within the normal range",
+      "unit": "not reported",
+      "interpretation": "Normalized after methimazole treatment",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "we observed a progressive improvement of symptoms and signs of thyrotoxicosis, as well as normalization of FT3 and FT4 values."
+      }
+    },
+    {
+      "test": "TSH",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.2",
+      "unit": "mUI/L",
+      "interpretation": "Suppressed",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the patient was maintained on levothyroxine (L-T4) suppressive therapy, with serum TSH values <0.2 mUI/L"
+      }
+    },
+    {
+      "test": "Thyroglobulin (hTg)",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "<0.15 ng/mL",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Serum levels of thyroglobulin (hTg) were undetectable (<0.15 ng/ml)"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies (Tg-Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": "absent",
+      "unit": "not reported",
+      "interpretation": "Absent",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and Tg-Ab were absent."
+      }
+    },
+    {
+      "test": "TSH after rhTSH stimulation",
+      "examination_category": "Laboratory Testing",
+      "value": 117,
+      "unit": "mU/L",
+      "interpretation": "Peak level after stimulation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At the time of the RaIT, serum peak level of TSH and hTg were 117 mU/l and 31 ng/ml, respectively."
+      }
+    },
+    {
+      "test": "Thyroglobulin (hTg) after rhTSH stimulation",
+      "examination_category": "Laboratory Testing",
+      "value": 31,
+      "unit": "ng/mL",
+      "interpretation": "Measured during radioiodine treatment evaluation",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "At the time of the RaIT, serum peak level of TSH and hTg were 117 mU/l and 31 ng/ml, respectively."
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies (Tg-Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": "<4",
+      "unit": "UI/mL",
+      "interpretation": "Absent/negative",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "In the absence of Tg-Ab (<4 UI/ml), hTg levels were consistent with the persistence of the thyroid remnant only."
+      }
+    },
+    {
+      "test": "Basal serum thyroglobulin (hTg)",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Twelve months later, basal and stimulated serum levels of hTg (after rhTSH-stimulation) were undetectable"
+      }
+    },
+    {
+      "test": "Stimulated serum thyroglobulin (hTg)",
+      "examination_category": "Laboratory Testing",
+      "value": "undetectable",
+      "unit": "not reported",
+      "interpretation": "Undetectable",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "Twelve months later, basal and stimulated serum levels of hTg (after rhTSH-stimulation) were undetectable"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibodies (Tg-Ab)",
+      "examination_category": "Laboratory Testing",
+      "value": "absent",
+      "unit": "not reported",
+      "interpretation": "Absent",
+      "phase": "post-treatment",
+      "src": {
+        "page": 4,
+        "quote": "and Tg-Ab were absent."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Antithyroid medication",
+      "detail": "Methimazole",
+      "dose_or_extent": "20 mg/day",
+      "sessions": "not reported",
+      "rationale": "Treatment of Graves’ disease and hyperthyroidism",
+      "src": {
+        "page": 2,
+        "quote": "treatment with methimazole [MMI 20 mg/day] was started."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Surgery for the right-lobe nodule suspicious for malignancy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Cytology was suspicious for malignancy (THY4)",
+      "src": {
+        "page": 2,
+        "quote": "Cytology was suspicious for malignancy (THY4) and the patient underwent surgery."
+      }
+    },
+    {
+      "type": "Thyroid hormone therapy",
+      "detail": "Levothyroxine suppressive therapy",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Postoperative suppressive therapy",
+      "src": {
+        "page": 2,
+        "quote": "After surgery, the patient was maintained on levothyroxine (L-T4) suppressive therapy"
+      }
+    },
+    {
+      "type": "Radioiodine treatment",
+      "detail": "Ablative 131I radioiodine treatment",
+      "dose_or_extent": "2220 MBq",
+      "sessions": "1 reported treatment",
+      "rationale": "Ablation of thyroid remnant after surgery",
+      "src": {
+        "page": 3,
+        "quote": "The patient underwent radioiodine treatment (RaIT) with ablative activity of 131I (2220 MBq)"
+      }
+    },
+    {
+      "type": "TSH stimulation",
+      "detail": "Recombinant human TSH (rhTSH)",
+      "dose_or_extent": "0.9 mg daily for two consecutive days by intramuscular injection",
+      "sessions": "Two consecutive days",
+      "rationale": "Stimulation before radioiodine treatment",
+      "src": {
+        "page": 3,
+        "quote": "after recombinant human TSH (rhTSH) stimulation (0.9 mg daily for two consecutive days administered by intra-muscular injections)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Symptoms and signs of thyrotoxicosis",
+        "result": "Progressive improvement after several weeks of methimazole treatment",
+        "src": {
+          "page": 2,
+          "quote": "After several weeks, we observed a progressive improvement of symptoms and signs of thyrotoxicosis"
+        }
+      },
+      {
+        "assessment": "FT3 and FT4",
+        "result": "Normalized after several weeks of methimazole treatment",
+        "src": {
+          "page": 2,
+          "quote": "as well as normalization of FT3 and FT4 values."
+        }
+      },
+      {
+        "assessment": "Post-therapy whole-body scan",
+        "result": "Intense and well-defined radioiodine uptake in the right thyroid bed, consistent with thyroid remnant tissue",
+        "src": {
+          "page": 3,
+          "quote": "showed an intense and well defined radioiodine uptake located in the right thyroid bed, consistent with thyroid remnant tissue."
+        }
+      },
+      {
+        "assessment": "Basal and stimulated serum hTg",
+        "result": "Undetectable at 12 months",
+        "src": {
+          "page": 4,
+          "quote": "Twelve months later, basal and stimulated serum levels of hTg (after rhTSH-stimulation) were undetectable"
+        }
+      },
+      {
+        "assessment": "Neck ultrasound",
+        "result": "Negative for thyroid remnant and/or loco-regional metastases at 12 months",
+        "src": {
+          "page": 4,
+          "quote": "Neck US was negative for thyroid remnant and/or loco-regional metastases."
+        }
+      },
+      {
+        "assessment": "Overall disease status",
+        "result": "The patient was declared “disease free”.",
+        "src": {
+          "page": 4,
+          "quote": "Thus, the patient was declared “disease free”."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months after treatment",
+      "src": {
+        "page": 4,
+        "quote": "Twelve months later, basal and stimulated serum levels of hTg... were undetectable. Neck US was negative for thyroid remnant and/or loco-regional metastases."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

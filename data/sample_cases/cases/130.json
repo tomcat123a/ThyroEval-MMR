@@ -1,0 +1,362 @@
+{
+  "case_id": "130",
+  "metadata": {
+    "subtype": "FTC",
+    "year": "2022",
+    "country": "not reported",
+    "age": 43,
+    "sex": "male",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Diagnosed with follicular thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "In 2015, the patient was diagnosed with DTC"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Underwent radical thyroidectomy and subsequent radioactive iodine therapy.",
+      "src": {
+        "page": 2,
+        "quote": "In 2015, the patient was diagnosed with DTC ... and received radical thyroidectomy and subsequent RAI therapy."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "2017",
+      "phase": "pre-treatment",
+      "event": "Recurrences were found in cervical lymph nodes, mediastinal lymph nodes, lungs, and the 7th cervical vertebra.",
+      "src": {
+        "page": 2,
+        "quote": "recurrences were found in cervical lymph nodes, mediastinal lymph nodes, lungs, and the 7th cervical vertebra in 2017."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "2019",
+      "phase": "pre-treatment",
+      "event": "Received cervical lymph node dissection and several subsequent radioactive iodine therapies.",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, he received cervical lymph node dissection and several subsequent RAI therapies."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "October 2019",
+      "phase": "pre-treatment",
+      "event": "Whole-body iodine scanning after the last radioactive iodine therapy showed that the pulmonary lesions did not take up iodine; the disease was identified as radioiodine-refractory.",
+      "src": {
+        "page": 2,
+        "quote": "his pulmonary lesions did not take iodine revealed by whole-body iodine scan after last RAI therapy in October 2019. Thus, he was identified as RAIR"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "October 2019",
+      "phase": "pre-treatment",
+      "event": "Started first-line multikinase inhibitor therapy.",
+      "src": {
+        "page": 2,
+        "quote": "He was then given a first-line MKI in October 2019."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "September 10, 2020",
+      "phase": "post-treatment",
+      "event": "First-line multikinase inhibitor therapy was terminated after development of progressive disease.",
+      "src": {
+        "page": 2,
+        "quote": "the patient developed progressive disease (PD) and terminated the first-line MKI therapy on September 10, 2020."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "October 2020",
+      "phase": "pre-treatment",
+      "event": "Received a combined therapy of the antiangiogenic multikinase inhibitor apatinib and anti-PD-1 antibody camrelizumab because of resistance to first-line multikinase inhibitor therapy.",
+      "src": {
+        "page": 2,
+        "quote": "the patient was resistant to first-line MKI was given a combined therapy of antiangiogenic MKI apatinib and anti-PD-1 antibody camrelizumab in October 2020."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "November 10, 2020",
+      "phase": "intra-operative",
+      "event": "After a 4-week discontinuation, started exploratory phase II clinical trial combination therapy with apatinib and camrelizumab.",
+      "src": {
+        "page": 3,
+        "quote": "Followed by a 4-week discontinuation, the patient was enrolled into an exploratory phase II clinical trial combining antiangiogenic MKI apatinib and anti-PD-1 antibody camrelizumab in November 2020."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "First 6 months of combination therapy",
+      "phase": "post-treatment",
+      "event": "The combination therapy initially showed disease control in terms of stable structural lesions and biochemical thyroglobulin level.",
+      "src": {
+        "page": 3,
+        "quote": "During the first 6 months’ assessment, the combination therapy initially showed disease control in terms of both stable structural lesions and biochemical thyroglobulin (Tg) level."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "October 2021",
+      "phase": "post-treatment",
+      "event": "After 12 months of assessment, a partial response was achieved according to RECIST 1.1 criteria, with target lesions decreasing from 4.7 cm to 2.9 cm.",
+      "src": {
+        "page": 3,
+        "quote": "a partial response (PR) according to RECIST 1.1 criteria was finally achieved upon 12 months’ assessment (PR: target lesions: 4.7 to 2.9 cm)"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "October 2021",
+      "phase": "post-treatment",
+      "event": "Serum thyroglobulin decreased from 22,481 ng/ml in October 2020 to 5,351 ng/ml in October 2021.",
+      "src": {
+        "page": 3,
+        "quote": "the biochemical Tg level also decreased from 22,481 ng/ml (October 2020) to 5,351 ng/ml (October 2021)."
+      }
+    },
+    {
+      "order": 13,
+      "time_point": "At the last assessment",
+      "phase": "post-treatment",
+      "event": "The patient remained in partial response and was planned for future follow-up.",
+      "src": {
+        "page": 3,
+        "quote": "The patient was in the state of PR at the last assessment and will be followed up in the future."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Cervical ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Cervical lymph nodes",
+      "findings": "Follow-up imaging identified recurrent cervical lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "During the regular follow-up including cervical ultrasound and chest computed tomography (CT) scanning accompanied by TSH suppression therapy, recurrences were found in cervical lymph nodes"
+      }
+    },
+    {
+      "modality": "Chest computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest, lungs and mediastinal lymph nodes",
+      "findings": "Follow-up CT identified recurrent pulmonary and mediastinal lymph node disease.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "During the regular follow-up including cervical ultrasound and chest computed tomography (CT) scanning accompanied by TSH suppression therapy, recurrences were found in cervical lymph nodes, mediastinal lymph nodes, lungs"
+      }
+    },
+    {
+      "modality": "Whole-body iodine scan",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Pulmonary lesions",
+      "findings": "The pulmonary lesions did not take up iodine after the last radioactive iodine therapy.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "his pulmonary lesions did not take iodine revealed by whole-body iodine scan after last RAI therapy in October 2019."
+      }
+    },
+    {
+      "modality": "Chest CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Pulmonary lesion in the left lower lobe and subcarinal lymph node",
+      "findings": "Serial chest CT showed changes in the pulmonary lesion located in the left lower lobe and in the subcarinal lymph node; the figure timeline spans baseline through cycle 14.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "FIGURE 2 (A) Timeline of the reported case. (B) Chest computed tomography (CT) scanning showed change of a pulmonary lesion which was located in the left lower lobe of the lung. (C) Chest CT scanning showed change of a subcarinal lymph node."
+      }
+    },
+    {
+      "specimen": "Thyroid tumor",
+      "method": "Hematoxylin and eosin (H&E) staining",
+      "examination_category": "Pathology",
+      "findings": "Follicular thyroid cancer cells.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "(A) Hematoxylin and eosin (H&E) staining showing follicular thyroid cancer cells (magnification x100)."
+      }
+    },
+    {
+      "specimen": "Lymph node",
+      "method": "Hematoxylin and eosin (H&E) staining",
+      "examination_category": "Pathology",
+      "findings": "Lymph node metastasis from follicular thyroid cancer.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "(B) Hematoxylin and eosin (H&E) staining showing lymph node metastasis from follicular thyroid cancer (x100)."
+      }
+    },
+    {
+      "test": "Mutation analysis",
+      "examination_category": "Other",
+      "result": "TERT, BRAF p.L597Q, and VEGF; negative for RAS and BRAF p.VAL600.",
+      "src": {
+        "page": 2,
+        "quote": "Mutation analysis was performed, and results were positive for TERT, BRAF p.L597Q, and VEGF, while negative for RAS and BRAF p.VAL600."
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 22481,
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 3,
+        "quote": "the biochemical Tg level also decreased from 22,481 ng/ml (October 2020)"
+      }
+    },
+    {
+      "test": "Serum thyroglobulin (Tg)",
+      "examination_category": "Laboratory Testing",
+      "value": 5351,
+      "unit": "ng/ml",
+      "interpretation": "Decreased during combined treatment.",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "to 5,351 ng/ml (October 2021)"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Radical thyroidectomy.",
+      "dose_or_extent": "Radical thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "received radical thyroidectomy"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Cervical lymph node dissection.",
+      "dose_or_extent": "Cervical lymph node dissection",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Therefore, he received cervical lymph node dissection"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Several subsequent radioactive iodine therapies.",
+      "dose_or_extent": "Cumulative dose of 670 mCi",
+      "sessions": "Several",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Thus, he was identified as RAIR after receiving several surgeries and RAI therapies with a cumulative dose of 670 mCi. He was then given a first-line MKI in October 2019."
+      }
+    },
+    {
+      "type": "Targeted therapy",
+      "detail": "First-line multikinase inhibitor therapy with donafenib.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Progressive disease developed after initial disease stabilization.",
+      "src": {
+        "page": 2,
+        "quote": "We presented a case of RAIR-DTC with disease progression that responded to apatinib plus camrelizumab, after resistance from donafenib."
+      }
+    },
+    {
+      "type": "Targeted therapy plus immunotherapy",
+      "detail": "Apatinib combined with camrelizumab in an exploratory phase II clinical trial.",
+      "dose_or_extent": "Apatinib 250 mg orally once daily plus camrelizumab 200 mg intravenously once every 2 weeks in a 4-week cycle.",
+      "sessions": "Every 2 weeks; assessment through cycle 14 was shown.",
+      "rationale": "Treatment was given after resistance to first-line multikinase inhibitor therapy.",
+      "src": {
+        "page": 3,
+        "quote": "The therapeutic scheme was given by 250 mg apatinib orally once daily and 200 mg camrelizumab intravenously once every 2 weeks in a 4-week cycle."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "First 6 months of apatinib plus camrelizumab treatment",
+        "result": "Initial disease control with stable structural lesions and stable biochemical thyroglobulin level.",
+        "src": {
+          "page": 3,
+          "quote": "During the first 6 months’ assessment, the combination therapy initially showed disease control in terms of both stable structural lesions and biochemical thyroglobulin (Tg) level."
+        }
+      },
+      {
+        "assessment": "After 12 months of treatment",
+        "result": "Partial response according to RECIST 1.1; target lesions decreased from 4.7 cm to 2.9 cm.",
+        "src": {
+          "page": 3,
+          "quote": "a partial response (PR) according to RECIST 1.1 criteria was finally achieved upon 12 months’ assessment (PR: target lesions: 4.7 to 2.9 cm)"
+        }
+      },
+      {
+        "assessment": "Serum thyroglobulin during treatment",
+        "result": "Decreased from 22,481 ng/ml in October 2020 to 5,351 ng/ml in October 2021.",
+        "src": {
+          "page": 3,
+          "quote": "the biochemical Tg level also decreased from 22,481 ng/ml (October 2020) to 5,351 ng/ml (October 2021)."
+        }
+      },
+      {
+        "assessment": "Last assessment",
+        "result": "The patient remained in partial response.",
+        "src": {
+          "page": 3,
+          "quote": "The patient was in the state of PR at the last assessment and will be followed up in the future."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "12 months of assessment after starting combination therapy",
+      "src": {
+        "page": 3,
+        "quote": "a partial response (PR) according to RECIST 1.1 criteria was finally achieved upon 12 months’ assessment"
+      }
+    },
+    "adverse_events": {
+      "value": "Occasional diarrhea without treatment interruption. Hand-foot syndrome, hypertension, and proteinuria, which are commonly observed with apatinib, did not appear in this patient.",
+      "src": {
+        "page": 4,
+        "quote": "During this process, the main adverse event was occasional diarrhea without treatment interruption. Adverse events including hand-foot syndrome, hypertension, and proteinuria are commonly observed in apatinib therapy but did not appear in this patient."
+      }
+    },
+    "adherence_tolerability": {
+      "value": "Treatment was continued without interruption for occasional diarrhea.",
+      "src": {
+        "page": 3,
+        "quote": "the main adverse event was occasional diarrhea without treatment interruption."
+      }
+    }
+  }
+}

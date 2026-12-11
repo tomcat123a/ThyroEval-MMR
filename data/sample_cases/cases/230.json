@@ -1,0 +1,265 @@
+{
+  "case_id": "230",
+  "metadata": {
+    "subtype": "DLBCL,PTC",
+    "year": "2019",
+    "country": "not reported",
+    "age": 37,
+    "sex": "Female",
+    "licence": "Creative Commons Non Commercial CC BY-NC: This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Previous 4 weeks before referral",
+      "phase": "pre-treatment",
+      "event": "A rapidly expanding neck mass caused dyspnea and swallowing difficulties.",
+      "src": {
+        "page": 2,
+        "quote": "dyspnea and swallowing difficulties caused by a rapidly expanding mass in her neck over the previous 4 weeks"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "At referral",
+      "phase": "pre-treatment",
+      "event": "The patient was referred to the First Affiliated Hospital of Xi’an Jiao Tong University.",
+      "src": {
+        "page": 2,
+        "quote": "was referred to the First Affiliated Hospital of Xi’an Jiao Tong University."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "CT, ultrasound evaluation, and ultrasound-guided fine needle aspiration with rapid on-site evaluation were performed.",
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan revealed a 3.0 × 3.0 cm thyroid... Ultrasound evaluation revealed diffuse homogeneous enlargement of the right thyroid lobe to 3.2 cm in diameter. Ultrasound-guided FNA with rapid on-site evaluation was implemented"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After diagnostic workup",
+      "phase": "intra-operative",
+      "event": "Right thyroid lobectomy was performed.",
+      "src": {
+        "page": 2,
+        "quote": "lobectomy of the right thyroid gland was performed."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative pathology",
+      "phase": "post-treatment",
+      "event": "Histopathological and immunohistochemical examination identified primary thyroid diffuse large B-cell lymphoma and papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "Hematoxylin and eosin staining of the lobectomy sample showed large, atypical lymphocytes... Immunohistochemical staining suggested that the lymphoma was positive for CD20, Ki-67 (90%), and Bcl-6, and negative for CD3, CD10, Mum-1, and molecular-oriented germinal center phenotype... demonstrated the presence of a PTC in the thyroid gland"
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The patient received six cycles of CHOP chemotherapy.",
+      "src": {
+        "page": 3,
+        "quote": "The patient received six cycles of chemotherapy including cyclophosphamide, doxorubicin, vincristine, and prednisone (CHOP)."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "1-year follow-up",
+      "phase": "post-treatment",
+      "event": "Regular follow-up revealed no pathological characteristics and no signs of recurrence.",
+      "src": {
+        "page": 3,
+        "quote": "The subsequent 1-year regular follow-up revealed no pathological characteristics and no signs of recurrence."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid",
+      "findings": "A 3.0 × 3.0 cm thyroid with density similar to that of muscle and moderate airway compression.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan revealed a 3.0 × 3.0 cm thyroid with a density similar to that of muscle, in a moderately narrowed airway."
+      }
+    },
+    {
+      "modality": "Thoraco-abdominal CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thorax and abdomen",
+      "findings": "No irregularities in other locations.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A thoraco-abdominal CT scan detected no irregularities in other locations"
+      }
+    },
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "Diffuse homogeneous enlargement of the right thyroid lobe to 3.2 cm in diameter.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound evaluation revealed diffuse homogeneous enlargement of the right thyroid lobe to 3.2 cm in diameter."
+      }
+    },
+    {
+      "specimen": "Thyroid",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Ultrasound-guided fine needle aspiration was conducted, with rapid on-site evaluation implemented.",
+      "src": {
+        "page": 2,
+        "quote": "Ultrasound-guided fine needle aspiration (FNA) of the thyroid was conducted. Ultrasound-guided FNA with rapid on-site evaluation was implemented as described previously."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobectomy sample",
+      "method": "Hematoxylin and eosin staining",
+      "examination_category": "Pathology",
+      "findings": "Large, atypical lymphocytes intermingled among the main cell population. The large immature lymphoid cells were roundish and smaller than normal mature lymphoid cells, with chromatin accumulation, irregular nuclear membranes, and increased mitoses. Papillary thyroid carcinoma cell nuclei were enlarged and oval, with powdery chromatin, nuclear grooves, and small nucleoli.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Hematoxylin and eosin staining of the lobectomy sample showed large, atypical lymphocytes intermingled among the main cell population. The large immature lymphoid cells were roundish and smaller compared with the normal mature lymphoid cells. Moreover, chromatin accumulation was seen in the nucleus of the large immature lymphoid cells, the nuclear membranes were irregular, and mitoses were increased (Figure 1a)."
+      }
+    },
+    {
+      "marker": "CD20",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical staining suggested that the lymphoma was positive for CD20"
+      }
+    },
+    {
+      "marker": "Ki-67",
+      "examination_category": "Pathology",
+      "result": "90% positive",
+      "src": {
+        "page": 2,
+        "quote": "the lymphoma was positive for CD20, Ki-67 (90%), and Bcl-6"
+      }
+    },
+    {
+      "marker": "Bcl-6",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "the lymphoma was positive for CD20, Ki-67 (90%), and Bcl-6"
+      }
+    },
+    {
+      "marker": "CD3",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "and negative for CD3, CD10, Mum-1"
+      }
+    },
+    {
+      "marker": "CD10",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "and negative for CD3, CD10, Mum-1"
+      }
+    },
+    {
+      "marker": "Mum-1",
+      "examination_category": "Pathology",
+      "result": "Negative",
+      "src": {
+        "page": 2,
+        "quote": "and negative for CD3, CD10, Mum-1"
+      }
+    },
+    {
+      "test": "Bone marrow aspirate",
+      "examination_category": "Laboratory Testing",
+      "value": "no pathological symptoms",
+      "unit": "not reported",
+      "interpretation": "No pathological symptoms identified",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A thoraco-abdominal CT scan detected no irregularities in other locations, and bone marrow aspirate and cerebrospinal fluid analyses also showed no pathological symptoms."
+      }
+    },
+    {
+      "test": "Cerebrospinal fluid analysis",
+      "examination_category": "Laboratory Testing",
+      "value": "no pathological symptoms",
+      "unit": "not reported",
+      "interpretation": "No pathological symptoms identified",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "A thoraco-abdominal CT scan detected no irregularities in other locations, and bone marrow aspirate and cerebrospinal fluid analyses also showed no pathological symptoms."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Right thyroid lobectomy",
+      "dose_or_extent": "Right thyroid lobe",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "lobectomy of the right thyroid gland was performed."
+      }
+    },
+    {
+      "type": "Chemotherapy",
+      "detail": "CHOP regimen consisting of cyclophosphamide, doxorubicin, vincristine, and prednisone",
+      "dose_or_extent": "not reported",
+      "sessions": "Six cycles",
+      "rationale": "not reported",
+      "src": {
+        "page": 3,
+        "quote": "The patient received six cycles of chemotherapy including cyclophosphamide, doxorubicin, vincristine, and prednisone (CHOP)."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Regular follow-up at 1 year",
+        "result": "No pathological characteristics and no signs of recurrence.",
+        "src": {
+          "page": 3,
+          "quote": "The subsequent 1-year regular follow-up revealed no pathological characteristics and no signs of recurrence."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year",
+      "src": {
+        "page": 3,
+        "quote": "The subsequent 1-year regular follow-up"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

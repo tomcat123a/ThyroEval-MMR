@@ -1,0 +1,525 @@
+{
+  "case_id": "083",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "13 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License 4.0 (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2015",
+      "phase": "pre-treatment",
+      "event": "Hospital admission for physical examination of thyroid enlargement.",
+      "src": {
+        "page": 1,
+        "quote": "A 13-year-old female patient was admitted to the hospital in 2015 for a physical examination of a thyroid enlargement"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "2015",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy and bilateral neck lymph node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "The patient subsequently underwent surgical treatment, removing all thyroid glands and clearing the bilateral neck lymph nodes in areas II, III, IV, V, and VI."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Postoperative day 6 in 2015",
+      "phase": "post-treatment",
+      "event": "Discharged in generally good condition and prescribed levothyroxine 100 μg orally every day.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was discharged on the 6th day after surgery. At discharge, the patient was generally in good condition. The patient was prescribed 100 μg oral levothyroxine sodium tablets ... every day."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "1 month after initial surgery",
+      "phase": "post-treatment",
+      "event": "Thyroid function follow-up was performed and medication dosage was adjusted based on thyroid function results.",
+      "src": {
+        "page": 2,
+        "quote": "A follow-up of thyroid function was performed 1 month after surgery and medication dosage was adjusted based on thyroid function results."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "2 months after initial surgery",
+      "phase": "post-treatment",
+      "event": "Received I131 treatment at a dose of 110 mCi; subsequent regular thyroid ultrasound examinations showed no obvious abnormalities.",
+      "src": {
+        "page": 2,
+        "quote": "Two months after surgery, the patient received I131 treatment at a dose of 110 mCi. Subsequently regular thyroid ultrasound examinations showed no obvious abnormalities."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "2019, 4 years after surgery",
+      "phase": "post-treatment",
+      "event": "Thyroid ultrasound showed several lymph node abnormalities in the neck, including enlarged nodes in regions II and III bilaterally.",
+      "src": {
+        "page": 2,
+        "quote": "In 2019, 4 years after the surgery, thyroid ultrasound showed several lymph node echoes were detected around the trachea"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "2019, 4 years after surgery",
+      "phase": "post-treatment",
+      "event": "Because the patient declined further surgical treatment for suspected recurrent lymph nodes, she underwent repeat I131 treatment with regular follow-up; the treatment was later reported to be ineffective.",
+      "src": {
+        "page": 2,
+        "quote": "Considering the high possibility of recurrence of these lymph nodes and the patient unwillingness to undergo further surgical treatment, we advised the patient to undergo iodine 131 treatment again with regular follow-up"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "2023, 8 years after surgery",
+      "phase": "post-treatment",
+      "event": "Suspected malignant lymph nodes continued to grow; the patient underwent diagnostic fine-needle aspiration and was recommended for another surgical treatment.",
+      "src": {
+        "page": 3,
+        "quote": "In 2023, 8 years after the surgery, the suspected malignant lymph nodes of the patient continued to grow"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "2023",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration of right cervical, left neck region III, and left neck region IV lymph nodes showed cancer cells.",
+      "src": {
+        "page": 3,
+        "quote": "the puncture results showed the presence of cancer cells in the right cervical lymph nodes, the left neck region III lymph node, and the IV lymph node of the left neck"
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "2023",
+      "phase": "intra-operative",
+      "event": "Underwent bilateral neck lymph node dissection again; bilateral lymph nodes in areas II, III, and IV were removed.",
+      "src": {
+        "page": 4,
+        "quote": "The patient underwent bilateral neck lymph node dissection again, and bilateral lymph nodes in areas II, III, and IV were removed."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Postoperative day 3 in 2023",
+      "phase": "post-treatment",
+      "event": "Discharged in generally good condition and prescribed levothyroxine 100 μg orally every day.",
+      "src": {
+        "page": 4,
+        "quote": "The patient was discharged on the 3rd day after surgery; upon discharge, the patient was generally in good condition. She was prescribed 100 μg oral levothyroxine sodium tablets"
+      }
+    },
+    {
+      "order": 12,
+      "time_point": "2 months after second surgery",
+      "phase": "post-treatment",
+      "event": "Received I131 treatment at a dose of 110 mCi; subsequent enhanced CT showed no residual or focal iodine uptake tissue.",
+      "src": {
+        "page": 4,
+        "quote": "Two months after surgery, the patient received I131 treatment again at a dose of 110 mCi. Subsequent enhanced CT revealed no residual or focal iodine uptake in the tissue after I131 treatment."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland and cervical lymph nodes",
+      "findings": "Diffuse distribution of punctate strong echoes throughout the entire thyroid gland, involving the entire lobe of the gland, with a denser left lobe and isthmus; multiple lymph node echoes around the trachea, with the largest approximately 0.8 × 0.5 cm and showing a plump shape, unclear structure, visible solid echoes, and strong echogenic light spots; multiple lymph nodes in bilateral neck regions II to IV.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1. Diffuse distribution of punctate strong echoes in the thyroid gland involving the entire lobe of the gland"
+      }
+    },
+    {
+      "modality": "Neck enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Multiple enlarged lymph nodes in the neck with irregular morphology; metastasis suspected.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "patient thyroid ultrasound and neck enhanced CT indicated that the patient had multiple enlarged lymph nodes in the neck with irregular morphology and structure, and the possibility of metastatic lymph nodes was high."
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Bilateral cervical lymph nodes",
+      "findings": "Several lymph node echoes around the trachea, the largest approximately 1.1 × 0.7 cm, with unclear corticomedullary boundary and multiple punctate strong echoes in the cortex. Enlarged nodes in bilateral regions II and III, including a right region II node approximately 2.1 × 0.6 cm and a left region III node approximately 2.2 × 0.4 cm.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "In 2019, 4 years after the surgery, thyroid ultrasound showed several lymph node echoes were detected around the trachea"
+      }
+    },
+    {
+      "modality": "Thyroid ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Left neck region III and bilateral cervical lymph nodes",
+      "findings": "Suspicious lymph nodes in left neck regions II, III, IV, and VI, with the largest in region III measuring approximately 3.1 × 2.2 × 0.9 cm; suspicious lymph nodes in right neck regions III, IV, and VI, with larger nodes exceeding 1 cm in diameter.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Her thyroid ultrasound indicated the presence of suspicious lymph nodes in areas II, IV, and VI of the left neck, the largest of which was located in area III, with a size of approximately 3.1 × 2.2 × 0.9 cm."
+      }
+    },
+    {
+      "modality": "Enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Multiple lymph nodes of varying sizes on both sides of the neck, with some showing calcification and local fusion; uneven enhancement, and metastasis was suspected.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 9. Multiple lymph nodes of varying sizes can be seen on both sides of the neck, with some showing calcification and local fusion. An enhanced scan revealed uneven enhancement and metastasis was suspected."
+      }
+    },
+    {
+      "modality": "Enhanced CT",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Lungs",
+      "findings": "Multiple small nodular lesions in both lungs, inclined toward benign nodules.",
+      "from_figure": true,
+      "src": {
+        "page": 4,
+        "quote": "Figure 10. Multiple small nodular lesions in both lungs inclined toward benign nodules."
+      }
+    },
+    {
+      "modality": "Preoperative chest radiography",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Chest and lungs",
+      "findings": "No obvious abnormalities; the tumor had not invaded the lungs.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Chest radiography revealed no obvious abnormalities, indicating that the tumor had not invaded the lungs."
+      }
+    },
+    {
+      "modality": "Preoperative laryngoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Trachea and larynx",
+      "findings": "No obvious abnormalities; the tumor had not invaded the trachea.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Preoperative laryngoscopy revealed no obvious abnormalities, indicating that the tumor had not invaded the trachea."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of right cervical lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cancer cells detected.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 6. Fine-needle aspiration of the right neck lymph node, revealing cancer cells."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of lymph nodes in region III of the left neck",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cancer cells detected.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 7. Fine-needle aspiration of lymph nodes in region III of the left neck, revealing cancer cells."
+      }
+    },
+    {
+      "specimen": "Fine-needle aspiration of lymph nodes in region IV of the left neck",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Cancer cells detected.",
+      "src": {
+        "page": 3,
+        "quote": "Figure 8. Fine-needle aspiration of lymph nodes in region IV of the left neck revealing cancer cells."
+      }
+    },
+    {
+      "specimen": "Thyroid and bilateral cervical lymph nodes from initial surgery",
+      "method": "Intraoperative frozen section and postoperative paraffin pathology",
+      "examination_category": "Pathology",
+      "findings": "Intraoperative frozen pathology suggested a poorly differentiated thyroid carcinoma with diffuse infiltrative growth and local papillary carcinoma. Postoperative paraffin pathology confirmed diffuse sclerosing variant papillary thyroid carcinoma in the left lobe, isthmus, and right lobe, with cancer cells found in 6 of 16 cervical lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Intraoperative frozen pathology suggested a poorly differentiated thyroid adenocarcinoma with diffuse infiltration and local papillary carcinoma. Postoperative paraffin pathology revealed DC-PTC (in the left lobe, isthmus, and right lobe), with cancer cells found in 6/16 cervical lymph nodes."
+      }
+    },
+    {
+      "specimen": "Bilateral cervical lymph nodes from second surgery",
+      "method": "Postoperative paraffin pathology",
+      "examination_category": "Pathology",
+      "findings": "Cancer cells were present in 18 of 35 bilateral cervical lymph nodes.",
+      "from_figure": false,
+      "src": {
+        "page": 4,
+        "quote": "Postoperative paraffin pathology suggested that cancer cells were present in 18 of 35 bilateral cervical lymph nodes."
+      }
+    },
+    {
+      "marker": "CK19",
+      "examination_category": "Pathology",
+      "result": "Positive, strong",
+      "src": {
+        "page": 2,
+        "quote": "Immunohistochemical results were as follows: CK19 + (strong)"
+      }
+    },
+    {
+      "marker": "Galectin-3",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "Galectin-3+"
+      }
+    },
+    {
+      "marker": "CK8/18",
+      "examination_category": "Pathology",
+      "result": "Positive",
+      "src": {
+        "page": 2,
+        "quote": "CK8/18+"
+      }
+    },
+    {
+      "marker": "CA125",
+      "examination_category": "Pathology",
+      "result": "Positive, focal",
+      "src": {
+        "page": 2,
+        "quote": "CA125 + (focal)"
+      }
+    },
+    {
+      "test": "Free triiodothyronine",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient free triiodothyronine, free thyroid hormone, and anti-thyroid peroxidase antibody levels were normal"
+      }
+    },
+    {
+      "test": "Free thyroid hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient free triiodothyronine, free thyroid hormone, and anti-thyroid peroxidase antibody levels were normal"
+      }
+    },
+    {
+      "test": "Anti-thyroid peroxidase antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "normal",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "The patient free triiodothyronine, free thyroid hormone, and anti-thyroid peroxidase antibody levels were normal"
+      }
+    },
+    {
+      "test": "Thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": ">500",
+      "unit": "IU/mL",
+      "interpretation": "Significantly higher than normal; indicated possible Hashimoto thyroiditis.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "anti-thyroglobulin antibody levels were > 500 IU/mL, which is significantly higher than normal value, indicating the presence of Hashimoto thyroiditis (HT)."
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "4.85",
+      "unit": "μIU/mL",
+      "interpretation": "Slightly elevated.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Thyroid-stimulating hormone levels were slightly elevated (4.85 μIU/mL)"
+      }
+    },
+    {
+      "test": "Thyroid-stimulating hormone",
+      "examination_category": "Laboratory Testing",
+      "value": "<0.017",
+      "unit": "μIU/mL",
+      "interpretation": "not reported",
+      "phase": "pre-treatment (2023 recurrence)",
+      "src": {
+        "page": 3,
+        "quote": "thyroid-stimulating hormone levels was < 0.017 μIU/mL"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": ">4000",
+      "unit": "IU/mL",
+      "interpretation": "Significantly higher than normal.",
+      "phase": "pre-treatment (2023 recurrence)",
+      "src": {
+        "page": 3,
+        "quote": "the anti-thyroglobulin antibody level was > 4000 IU/mL, which was significantly higher than normal"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral neck lymph node dissection.",
+      "dose_or_extent": "Thyroid gland removed; bilateral neck lymph node dissection in areas II, III, IV, V, and VI.",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "removing all thyroid glands and clearing the bilateral neck lymph nodes in areas II, III, IV, V, and VI."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "I131 treatment after initial surgery.",
+      "dose_or_extent": "110 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Two months after surgery, the patient received I131 treatment at a dose of 110 mCi."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Oral levothyroxine sodium.",
+      "dose_or_extent": "100 μg daily",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The patient was prescribed 100 μg oral levothyroxine sodium tablets"
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Repeat I131 treatment for suspected recurrent cervical lymph nodes after the patient declined further surgical treatment.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient was unwilling to undergo further surgical treatment; the repeat I131 treatment was later reported to be ineffective.",
+      "src": {
+        "page": 2,
+        "quote": "Considering the high possibility of recurrence of these lymph nodes and the patient unwillingness to undergo further surgical treatment, we advised the patient to undergo iodine 131 treatment again with regular follow-up"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Repeat bilateral neck lymph node dissection.",
+      "dose_or_extent": "Bilateral lymph nodes in areas II, III, and IV removed.",
+      "sessions": "1",
+      "rationale": "The suspected malignant lymph nodes continued to grow and fine-needle aspiration showed cancer cells.",
+      "src": {
+        "page": 4,
+        "quote": "The patient underwent bilateral neck lymph node dissection again, and bilateral lymph nodes in areas II, III, and IV were removed."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Repeat I131 treatment after second surgery.",
+      "dose_or_extent": "110 mCi",
+      "sessions": "1",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "Two months after surgery, the patient received I131 treatment again at a dose of 110 mCi."
+      }
+    },
+    {
+      "type": "Thyroid hormone replacement",
+      "detail": "Oral levothyroxine sodium after second surgery.",
+      "dose_or_extent": "100 μg daily",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 4,
+        "quote": "She was prescribed 100 μg oral levothyroxine sodium tablets"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Follow-up thyroid ultrasound after initial radioactive iodine therapy",
+        "result": "No obvious abnormalities were seen on subsequent regular thyroid ultrasound examinations.",
+        "src": {
+          "page": 2,
+          "quote": "Subsequently regular thyroid ultrasound examinations showed no obvious abnormalities."
+        }
+      },
+      {
+        "assessment": "Enhanced CT after repeat radioactive iodine therapy",
+        "result": "No residual or focal iodine uptake tissue was identified.",
+        "src": {
+          "page": 4,
+          "quote": "Subsequent enhanced CT revealed no residual or focal iodine uptake in the tissue after I131 treatment."
+        }
+      },
+      {
+        "assessment": "Postoperative recovery after repeat neck dissection",
+        "result": "Recovered well and was in generally good condition at discharge.",
+        "src": {
+          "page": 1,
+          "quote": "After the second surgery, the patient recovered well"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "8 years after the initial surgery",
+      "src": {
+        "page": 1,
+        "quote": "Eight years later, due to a large number of lymph node metastases, she underwent another radical surgery on her neck lymph nodes."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": {
+      "value": "The patient recovered well after the second surgery.",
+      "src": {
+        "page": 1,
+        "quote": "After the second surgery, the patient recovered well"
+      }
+    }
+  }
+}

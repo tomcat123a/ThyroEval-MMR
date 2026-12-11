@@ -1,0 +1,225 @@
+{
+  "case_id": "101",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 38,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International Public License (CC-BY 4.0)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Initial treatment",
+      "phase": "pre-treatment",
+      "event": "Underwent total thyroidectomy, selective neck dissection, and central neck compartment clearance for T3N1b multifocal papillary thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "This is the case report of a 38-year-old female who underwent a total thyroidectomy, selective neck dissection and central neck compartment clearance for a T3N1b multifocal papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "Developed a chyle leak, which was treated conservatively with parenteral feeding.",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s postoperative course was complicated by a chyle leak, which was successfully treated with conservative measures and parenteral feeding."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After initial surgery",
+      "phase": "post-treatment",
+      "event": "Underwent radioactive iodine treatment with no focal tracer uptake in the neck or elsewhere.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient underwent radioactive iodine with no focal tracer uptake in the neck or elsewhere after treatment."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "18 months after primary treatment",
+      "phase": "post-treatment",
+      "event": "Routine ultrasound identified a unifocal 22 mm x 8 mm conglomerate lesion that was impalpable on examination.",
+      "src": {
+        "page": 2,
+        "quote": "Upon routine ultrasound follow-up, 18 months after her primary treatment ended, a unifocal 22mm x 8mm conglomerate lesion was identified. This was impalpable on examination."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After ultrasound detection",
+      "phase": "post-treatment",
+      "event": "Fine-needle aspiration confirmed isolated nodal recurrence of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "FNA of this mass confirmed an isolated nodal recurrence of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Preoperative localization",
+      "phase": "pre-treatment",
+      "event": "Ultrasound-guided wire localisation was undertaken by a consultant radiologist preoperatively.",
+      "src": {
+        "page": 2,
+        "quote": "As the node was identified in a previously operated field, ultrasound guided wire localisation (USGWL) was undertaken by a consultant radiologist preoperatively."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Wire-guided excision",
+      "phase": "intra-operative",
+      "event": "The lesion was retrieved through a 3 cm incision in the previous scar; the wire and scar tissue enabled identification of the targeted area and excision of the nodal mass.",
+      "src": {
+        "page": 2,
+        "quote": "The lesion was retrieved through a 3cm incision in the previous scar. Following the elevation of subplatysmal flaps, the targeted mass was rapidly identified due to the presence of the localising wire, without which the presence of scar tissue and adhesions made the targeted area homogenous in texture and the nodal mass impalpable until closer dissection was achieved."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Postoperative period",
+      "phase": "post-treatment",
+      "event": "No complications were reported; the patient was discharged the same day with simple analgesia.",
+      "src": {
+        "page": 2,
+        "quote": "The patient did not suffer any complications and was discharged on the same day of surgery with simple analgesia."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Subsequent follow-up",
+      "phase": "post-treatment",
+      "event": "The patient remained well.",
+      "src": {
+        "page": 2,
+        "quote": "On subsequent follow-up she remains well."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Ultrasound",
+      "examination_category": "Ultrasound",
+      "phase": "post-treatment",
+      "site": "Previously operated cervical neck field",
+      "findings": "A unifocal 22 mm x 8 mm conglomerate lesion was identified on routine ultrasound follow-up; it was impalpable on examination.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Upon routine ultrasound follow-up, 18 months after her primary treatment ended, a unifocal 22mm x 8mm conglomerate lesion was identified. This was impalpable on examination."
+      }
+    },
+    {
+      "modality": "Ultrasound-guided wire localisation",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Cervical nodal recurrence",
+      "findings": "Nodal mass encircled with white dots and marked with a needle using ultrasound guidance.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Fig. (1). Nodal mass (encircled with white dots) being marked with a needle using ultrasound guidance."
+      }
+    },
+    {
+      "specimen": "Cervical nodal lesion",
+      "examination_category": "Cytology",
+      "phase": "post-treatment",
+      "findings": "Fine-needle aspiration confirmed an isolated nodal recurrence of papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "FNA of this mass confirmed an isolated nodal recurrence of papillary thyroid carcinoma."
+      }
+    },
+    {
+      "specimen": "Excised cervical lymph nodes",
+      "method": "Histology",
+      "examination_category": "Pathology",
+      "findings": "Three nodes showed low-grade metastatic papillary thyroid carcinoma with no extranodal extension; the largest node was 9 mm.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histology confirmed 3 nodes of low-grade metastatic papillary thyroid carcinoma with no extranodal extension, the largest of which was 9mm."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy, selective neck dissection, and central neck compartment clearance for multifocal papillary thyroid carcinoma.",
+      "dose_or_extent": "Total thyroidectomy with selective neck dissection and central neck compartment clearance",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 1,
+        "quote": "This is the case report of a 38-year-old female who underwent a total thyroidectomy, selective neck dissection and central neck compartment clearance for a T3N1b multifocal papillary thyroid carcinoma."
+      }
+    },
+    {
+      "type": "Radioactive iodine",
+      "detail": "Radioactive iodine treatment after the initial surgery.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "Subsequently, the patient underwent radioactive iodine with no focal tracer uptake in the neck or elsewhere after treatment."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Ultrasound-guided wire-localised excision of the recurrent cervical nodal lesion through a 3 cm incision in the previous scar.",
+      "dose_or_extent": "3 cm incision; excision of the targeted nodal mass",
+      "sessions": "not reported",
+      "rationale": "not reported",
+      "src": {
+        "page": 2,
+        "quote": "The lesion was retrieved through a 3cm incision in the previous scar."
+      }
+    },
+    {
+      "type": "Supportive treatment",
+      "detail": "Conservative treatment and parenteral feeding for postoperative chyle leak.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Treatment of postoperative chyle leak",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s postoperative course was complicated by a chyle leak, which was successfully treated with conservative measures and parenteral feeding."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Postoperative complications after wire-guided excision",
+        "result": "No complications; discharged the same day with simple analgesia.",
+        "src": {
+          "page": 2,
+          "quote": "The patient did not suffer any complications and was discharged on the same day of surgery with simple analgesia."
+        }
+      },
+      {
+        "assessment": "Subsequent clinical follow-up",
+        "result": "The patient remained well.",
+        "src": {
+          "page": 2,
+          "quote": "On subsequent follow-up she remains well."
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": {
+      "value": "Postoperative chyle leak after the initial surgery; no complications after wire-guided excision.",
+      "src": {
+        "page": 2,
+        "quote": "The patient’s postoperative course was complicated by a chyle leak, which was successfully treated with conservative measures and parenteral feeding. ... The patient did not suffer any complications and was discharged on the same day of surgery with simple analgesia."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

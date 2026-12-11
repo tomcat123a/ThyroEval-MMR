@@ -1,0 +1,147 @@
+{
+  "case_id": "327",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2015",
+    "country": "not reported",
+    "age": "20 years",
+    "sex": "female",
+    "licence": "CC BY-NC-ND license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before thyroidectomy",
+      "phase": "pre-treatment",
+      "event": "A neck CT showed an approximately 7 mm, poorly enhancing, well-defined thyroid nodule; FNA cytology confirmed papillary thyroid carcinoma.",
+      "src": {
+        "page": 1,
+        "quote": "Previously, she had an about 7 mm sized, poor enhanced and well-defined thyroid nodule by neck computer tomography (CT) (Fig. 1A and B). Thyroid fine needle aspiration (FNA) cytology had confirmed the papillary thyroid carcinoma"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "During thyroidectomy",
+      "phase": "intra-operative",
+      "event": "Endoscopic thyroidectomy with central lymph node dissection was performed using a robotic system under general anesthesia; the thyroid carcinoma was successfully removed.",
+      "src": {
+        "page": 1,
+        "quote": "During the operation, the patient was placed on the operative table in supine position under the endotracheal intubated and general anesthesia. Skin incision was made above the suprasternal notch and the sternothyroid and sternocleidomastoid muscle was retracted to each side laterally for the exposure of thyroid gland, and to conclude the thyroid carcinoma was successfully removed by using a robotic system."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient complained of left-sided tongue deviation, speech disturbance, and swallowing difficulty.",
+      "src": {
+        "page": 1,
+        "quote": "However, she complained of the tongue deviation to the left side, speech disturbance and swallowing difficulty coinciding with hypoglossal nerve palsy after thyroidectomy"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Hypoglossal nerve conduction studies were performed; the left hypoglossal nerve waveform was not recorded, while the right hypoglossal nerve amplitude and latency were normal.",
+      "src": {
+        "page": 1,
+        "quote": "The result of NCS revealed that the wave form of left hypoglossal nerve was not recorded, whereas the amplitude and latency of right hypoglossal nerve were normal by published normal values"
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "6 months after surgery",
+      "phase": "post-treatment",
+      "event": "Speech and swallowing slightly improved, but tongue deviation persisted without remarkable improvement.",
+      "src": {
+        "page": 2,
+        "quote": "We carefully observed the changes of symptoms for 6 months, and her speech and swallowing slightly improved, however the tongue deviation sustained without remarkable improvement."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Neck computed tomography (CT)",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid, left upper pole",
+      "findings": "Poorly enhancing and well-defined nodules in the left upper pole; the text also describes an approximately 7 mm poorly enhancing, well-defined thyroid nodule.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "The neck computer tomography (CT) of the patient revealed poor enhancing and well-defined nodules in left upper pole (A and B, white arrow)."
+      }
+    },
+    {
+      "modality": "Hypoglossal nerve conduction study (NCS)",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Bilateral hypoglossal nerves",
+      "findings": "The waveform of the left hypoglossal nerve was not recorded, whereas the amplitude and latency of the right hypoglossal nerve were normal according to published normal values.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "The result of NCS revealed that the wave form of left hypoglossal nerve was not recorded, whereas the amplitude and latency of right hypoglossal nerve were normal by published normal values"
+      }
+    },
+    {
+      "specimen": "Thyroid fine-needle aspiration specimen",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid carcinoma confirmed.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid fine needle aspiration (FNA) cytology had confirmed the papillary thyroid carcinoma"
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Endoscopic thyroid lobectomy using a robotic system with central lymph node dissection.",
+      "dose_or_extent": "Thyroid carcinoma was successfully removed; central lymph node dissection was performed.",
+      "sessions": "1",
+      "rationale": "Treatment of the papillary thyroid carcinoma confirmed by FNA cytology.",
+      "src": {
+        "page": 1,
+        "quote": "Thyroid fine needle aspiration (FNA) cytology had confirmed the papillary thyroid carcinoma, followed by an endoscopic thyroid lobectomy with central lymph node dissection by using a robotic system."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Speech and swallowing at 6 months",
+        "result": "Slightly improved.",
+        "src": {
+          "page": 2,
+          "quote": "her speech and swallowing slightly improved"
+        }
+      },
+      {
+        "assessment": "Tongue deviation at 6 months",
+        "result": "Persisted without remarkable improvement.",
+        "src": {
+          "page": 2,
+          "quote": "the tongue deviation sustained without remarkable improvement"
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "6 months",
+      "src": {
+        "page": 2,
+        "quote": "We carefully observed the changes of symptoms for 6 months"
+      }
+    },
+    "adverse_events": {
+      "value": "Left hypoglossal nerve palsy after robotic thyroidectomy, with tongue deviation, speech disturbance, and swallowing difficulty.",
+      "src": {
+        "page": 2,
+        "quote": "our patient was diagnosed as left hypoglossal nerve palsy which was iatrogenic complication resulted from the endoscopic thyroidectomy with using robotic system"
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

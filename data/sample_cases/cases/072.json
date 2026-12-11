@@ -1,0 +1,365 @@
+{
+  "case_id": "072",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": 40,
+    "sex": "female",
+    "licence": "Creative Commons Attribution 4.0 International license"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before the reported neck-mass presentation",
+      "phase": "pre-treatment",
+      "event": "Diagnostic fine-needle aspiration had been performed but was unsatisfactory because of low cellularity.",
+      "src": {
+        "page": 2,
+        "quote": "diagnostic fine needle aspiration was done for her, which was not satisfactory for evaluation due to low cellularity."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Before referral",
+      "phase": "pre-treatment",
+      "event": "Total thyroidectomy was performed for a preoperative diagnosis of multinodular goiter.",
+      "src": {
+        "page": 2,
+        "quote": "thyroidectomy was done for her with preoperative diagnosis of multinodular goiter"
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "One month after total thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient was referred with a palpable, progressively enlarging right lateral neck mass.",
+      "src": {
+        "page": 1,
+        "quote": "a palpable neck mass a month after total thyroidectomy"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "After total thyroidectomy",
+      "phase": "pre-treatment",
+      "event": "Surgical pathology of the thyroid revealed papillary thyroid carcinoma, follicular variant, in the right lobe, measuring 3×2×1.5 cm, with multifocality and lymphovascular invasion; no lymph node was submitted.",
+      "src": {
+        "page": 2,
+        "quote": "The surgical pathology report revealed ‘papillary thyroid carcinoma, follicular variant’ in the right lobe, measuring 3×2×1.5 cm. Tumor multicentricity and lymphovascular invasion were present. No lymph node was submitted."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Subsequent evaluation",
+      "phase": "pre-treatment",
+      "event": "Ultrasonography showed a pathologic lymph node extending from level 2 to level 4 and level 6, encasing the anterior and anterolateral wall of the right internal jugular vein and the right common carotid artery.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent ultrasonography (US) showed a pathologic lymph node at the right side of the neck extending from level 2 to level 4 and also level 6 that encased anterior and anterolateral wall of the right internal jugular vein and also the right common carotid artery."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Subsequent evaluation",
+      "phase": "pre-treatment",
+      "event": "Fine-needle aspiration cytology of the mass confirmed papillary thyroid cells in the enlarged lymph node.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology (FNAC) of the mass confirmed papillary thyroid cells in the enlarged lymph node."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Subsequent treatment",
+      "phase": "intra-operative",
+      "event": "Right neck modified radical dissection, resection of the mass, and longitudinal venotomy were performed.",
+      "src": {
+        "page": 2,
+        "quote": "Surgery was considered for treatment and in right neck modified radical dissection a 50×35 mm dumbbelled-shape lymph node ... was found attaching to and infiltrating the IJV. Longitudinal venotomy revealed the intraluminal part of the mass"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After surgery",
+      "phase": "post-treatment",
+      "event": "The surgery was followed by ablative radioiodine treatment.",
+      "src": {
+        "page": 2,
+        "quote": "The surgery was followed by ablative radioiodine."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Before I-131 treatment and 2 months after the second surgery",
+      "phase": "post-treatment",
+      "event": "Whole-body iodine scanning showed significant postoperative remnant thyroid tissue in the thyroid bed and upper cervical and upper mediastinal lymph-node involvement.",
+      "src": {
+        "page": 3,
+        "quote": "Whole body iodine scan before I-131 treatment and 2 months after the second surgery revealed significant post-surgical remnant thyroid tissue in the thyroid bed along with upper cervical and upper mediastinal lymph node involvement."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "About one year after the second surgery",
+      "phase": "post-treatment",
+      "event": "Follow-up iodine scanning showed radioiodine-avid lesions on the right side of the neck in favor of metastatic lymph-node involvement; a new course of radiotherapy was considered.",
+      "src": {
+        "page": 3,
+        "quote": "The same study at her last follow-up, about a year after the second surgery, shows radioiodine-avid lesions in the right side of the neck in favor of metastatic lymph node involvement. New course of radiotherapy is considered for her."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Preoperative ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Neck",
+      "findings": "Failed to comment on the intravascular component of the mass.",
+      "from_figure": false,
+      "src": {
+        "page": 1,
+        "quote": "Preoperative ultrasonography failed to comment on the intravascular component of the mass."
+      }
+    },
+    {
+      "modality": "Pre-thyroidectomy ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Thyroid and neck",
+      "findings": "The right thyroid lobe was enlarged with a heterogeneous echopattern containing a few relatively well-defined hypo-, iso-, and hyperechoic nodules accompanied by macrocalcification; the left lobe size and echopattern were normal.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "ultrasonographic study of neck which showed right thyroid lobe enlargement with heterogeneous echopattern containing a few relatively well-defined hypo/iso and hyperechoic nodules accompanied by macrocalcification; the left lobe size and echopattern were normal."
+      }
+    },
+    {
+      "modality": "Ultrasonography (US)",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right neck",
+      "findings": "A pathologic lymph node extended from level 2 to level 4 and level 6 and encased the anterior and anterolateral wall of the right internal jugular vein and the right common carotid artery.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Subsequent ultrasonography (US) showed a pathologic lymph node at the right side of the neck extending from level 2 to level 4 and also level 6 that encased anterior and anterolateral wall of the right internal jugular vein and also the right common carotid artery."
+      }
+    },
+    {
+      "modality": "Whole-body iodine scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thyroid bed, upper cervical and upper mediastinal lymph nodes",
+      "findings": "Significant postsurgical remnant thyroid tissue in the thyroid bed with upper cervical and upper mediastinal lymph-node involvement.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "Whole body iodine scan before I-131 treatment and 2 months after the second surgery revealed significant post-surgical remnant thyroid tissue in the thyroid bed along with upper cervical and upper mediastinal lymph node involvement."
+      }
+    },
+    {
+      "modality": "Whole-body iodine scan",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Right side of the neck",
+      "findings": "Radioiodine-avid lesions in the right side of the neck in favor of metastatic lymph-node involvement; no distant metastasis was detected.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "shows radioiodine-avid lesions in the right side of the neck in favor of metastatic lymph node involvement. ... No sign of distant metastasis is detected."
+      }
+    },
+    {
+      "specimen": "Right neck mass/enlarged lymph node",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "Papillary thyroid cells were confirmed in the enlarged lymph node.",
+      "src": {
+        "page": 2,
+        "quote": "Fine-needle aspiration cytology (FNAC) of the mass confirmed papillary thyroid cells in the enlarged lymph node."
+      }
+    },
+    {
+      "specimen": "Right thyroid lobe from total thyroidectomy",
+      "method": "Surgical histopathology",
+      "examination_category": "Pathology",
+      "findings": "Papillary thyroid carcinoma, follicular variant, measuring 3×2×1.5 cm, with tumor multicentricity and lymphovascular invasion; no lymph node was submitted.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The surgical pathology report revealed ‘papillary thyroid carcinoma, follicular variant’ in the right lobe, measuring 3×2×1.5 cm. Tumor multicentricity and lymphovascular invasion were present. No lymph node was submitted."
+      }
+    },
+    {
+      "specimen": "Intraluminal mass of the internal jugular vein",
+      "method": "Histopathologic examination, H&E",
+      "examination_category": "Pathology",
+      "findings": "Tumor cells proliferated, forming well-developed follicles; papillary thyroid carcinoma nuclei were evident.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Histopathologic sections of intraluminal mass of IJV. The tumor cells proliferate, forming well-developed follicles. PTC type nuclei are evident. (H & E, original magnifications x10, x20, and x40, respectively)"
+      }
+    },
+    {
+      "specimen": "Lymph nodes from right neck dissection",
+      "method": "Histopathologic examination",
+      "examination_category": "Pathology",
+      "findings": "Histopathology analysis confirmed lymph-node involvement by papillary thyroid carcinoma.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Histopathology analysis confirmed lymph node involvement by PTC (Fig. 2)."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal range",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her concurrent thyroglobulin (TG) and anti-thyroglobulin antibody levels were within normal range."
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": "within normal range",
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her concurrent thyroglobulin (TG) and anti-thyroglobulin antibody levels were within normal range."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": ">100",
+      "unit": "ng/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Concurrent TG level was more than 100 ng/ml"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": 25,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and antithyroglobulin antibody level was 25 IU/ml."
+      }
+    },
+    {
+      "test": "Thyroglobulin",
+      "examination_category": "Laboratory Testing",
+      "value": 76,
+      "unit": "not reported",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "Her TG level is 76"
+      }
+    },
+    {
+      "test": "Anti-thyroglobulin antibody",
+      "examination_category": "Laboratory Testing",
+      "value": 3.6,
+      "unit": "IU/ml",
+      "interpretation": "not reported",
+      "phase": "post-treatment",
+      "src": {
+        "page": 3,
+        "quote": "and antithyroglobulin antibody is 3.6 IU/ml."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "not reported",
+      "rationale": "The patient desired thyroidectomy; it was performed with a preoperative diagnosis of multinodular goiter.",
+      "src": {
+        "page": 2,
+        "quote": "Based on this report and the patient desire, thyroidectomy was done for her with preoperative diagnosis of multinodular goiter"
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Right neck modified radical dissection with resection of the dumbbell-shaped lymph node and intraluminal mass; longitudinal venotomy was performed.",
+      "dose_or_extent": "50×35 mm mass; approximately 18 lateral-compartment lymph nodes were isolated, of which one was involved by metastatic carcinoma; multiple matted medial-compartment lymph nodes were also isolated, all of which were involved.",
+      "sessions": "not reported",
+      "rationale": "Surgery was considered for treatment.",
+      "src": {
+        "page": 2,
+        "quote": "Surgery was considered for treatment and in right neck modified radical dissection a 50×35 mm dumbbelled-shape lymph node ... was found attaching to and infiltrating the IJV."
+      }
+    },
+    {
+      "type": "Radioiodine therapy",
+      "detail": "Ablative I-131 treatment",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "The patient was referred for radioiodine therapy because persistent disease was diagnosed.",
+      "src": {
+        "page": 2,
+        "quote": "The patient was referred to the specialist for radioiodine therapy, where the clinician found a 40×25 mm mass at the right side of the neck and persistent disease was diagnosed for her."
+      }
+    },
+    {
+      "type": "Radiotherapy",
+      "detail": "A new course of radiotherapy was considered at last follow-up.",
+      "dose_or_extent": "not reported",
+      "sessions": "not reported",
+      "rationale": "Radioiodine-avid lesions remained in the right side of the neck in favor of metastatic lymph-node involvement.",
+      "src": {
+        "page": 3,
+        "quote": "New course of radiotherapy is considered for her."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Whole-body iodine scan before I-131 treatment and 2 months after the second surgery",
+        "result": "Significant postsurgical remnant thyroid tissue in the thyroid bed with upper cervical and upper mediastinal lymph-node involvement; concurrent thyroglobulin was more than 100 ng/ml and antithyroglobulin antibody was 25 IU/ml.",
+        "src": {
+          "page": 3,
+          "quote": "Whole body iodine scan before I-131 treatment and 2 months after the second surgery revealed significant post-surgical remnant thyroid tissue in the thyroid bed along with upper cervical and upper mediastinal lymph node involvement. Concurrent TG level was more than 100 ng/ml and antithyroglobulin antibody level was 25 IU/ml."
+        }
+      },
+      {
+        "assessment": "Whole-body iodine scan about one year after the second surgery",
+        "result": "Radioiodine-avid lesions in the right side of the neck in favor of metastatic lymph-node involvement; no distant metastasis was detected. Thyroglobulin was 76 and antithyroglobulin antibody was 3.6 IU/ml.",
+        "src": {
+          "page": 3,
+          "quote": "The same study at her last follow-up, about a year after the second surgery, shows radioiodine-avid lesions in the right side of the neck in favor of metastatic lymph node involvement. Her TG level is 76 and antithyroglobulin antibody is 3.6 IU/ml. No sign of distant metastasis is detected."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "About one year after the second surgery",
+      "src": {
+        "page": 3,
+        "quote": "about a year after the second surgery"
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

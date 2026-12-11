@@ -1,0 +1,423 @@
+{
+  "case_id": "389",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2010",
+    "country": "Germany",
+    "age": "71 years",
+    "sex": "Female",
+    "licence": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited."
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Previous three months before hospital referral",
+      "phase": "pre-treatment",
+      "event": "Symptoms slowly deteriorated, with weakness, somnolence, confusion and slurred speech.",
+      "src": {
+        "page": 2,
+        "quote": "her symptoms had slowly deteriorated within the previous three months"
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "May 2008",
+      "phase": "pre-treatment",
+      "event": "The 71-year-old woman was referred to the hospital for neurological symptoms and severe hyponatremia.",
+      "src": {
+        "page": 2,
+        "quote": "In May 2008, a 71-year-old Caucasian, German woman was referred to our hospital presenting with weakness, somnolence, confusion and slurred speech."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial hospital evaluation",
+      "phase": "pre-treatment",
+      "event": "Laboratory findings showed severe hyponatremia, low serum osmolality, high urine sodium, high urine osmolality and inappropriately high serum ADH; renal function was normal.",
+      "src": {
+        "page": 2,
+        "quote": "severe hyponatremia (107 mmol/L), low serum osmolality (227 mmol/kg), high urine sodium (86 mmol/L), and urine osmolality ranging above the normal serum osmolality (495 mmol/kg)... ADH level was measured in the serum and found to be inappropriately high"
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Initial diagnostic workup",
+      "phase": "pre-treatment",
+      "event": "Cerebral MRI showed no abnormalities; CT of the chest and abdomen, upper and lower gastrointestinal tract endoscopy, and gynecological investigation found no tumor or pathological findings.",
+      "src": {
+        "page": 2,
+        "quote": "Cerebral MRI revealed no abnormalities... A computed tomography (CT) scan of her chest and abdomen failed to detect a tumor mass, while both upper and lower gastrointestinal tract endoscopy produced negative results. Gynecological investigation also produced no pathological findings."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After neck ultrasound and MRI",
+      "phase": "pre-treatment",
+      "event": "A thyroid nodule in the right lobe was detected; fine-needle biopsy showed no malignant cells.",
+      "src": {
+        "page": 2,
+        "quote": "A thyroid nodule of her right lobe was diagnosed by ultrasonography and MRI of her neck... Although the nodule indicated the suspicion of thyroid cancer, a fine needle biopsy did not show malignant cells."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Before surgery",
+      "phase": "pre-treatment",
+      "event": "Because the diagnosis of SIAD suggested an occult tumor, the patient was referred for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Since the diagnosis of SIAD suggested the presence of an occult tumor, our patient was referred to the surgery department"
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "During surgery",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy was performed without lymph node dissection.",
+      "src": {
+        "page": 2,
+        "quote": "underwent total thyroidectomy without lymph node dissection"
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "After thyroidectomy",
+      "phase": "post-treatment",
+      "event": "Histological examination revealed a 1.5 cm differentiated papillary thyroid cancer, pT1 N0 M0, with complete resection and no microscopic residual tumor.",
+      "src": {
+        "page": 2,
+        "quote": "Her histological examination revealed a 1.5 cm sized differentiated papillary thyroid cancer (pT1 N0 M0) (complete resection with no microscopic residual tumor - R0)"
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "A few days after surgery",
+      "phase": "post-treatment",
+      "event": "Serum sodium levels remained stable without fluid restriction and neurological symptoms completely disappeared.",
+      "src": {
+        "page": 2,
+        "quote": "A few days after surgery, she showed stable serum sodium levels without fluid restriction and a complete disappearance of neurological symptoms."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "Seven weeks after thyroidectomy",
+      "phase": "post-treatment",
+      "event": "The patient received radioactive iodine-131 therapy with 5154 MBq iodine-131 as an outpatient.",
+      "src": {
+        "page": 2,
+        "quote": "Seven weeks after thyroidectomy, she underwent radioactive therapy with 5154 MBq iodine-131 (I-131) and out-patient control of her serum sodium."
+      }
+    },
+    {
+      "order": 11,
+      "time_point": "Subsequent follow-up",
+      "phase": "post-treatment",
+      "event": "Subsequent osmolality did not show evidence of SIAD relapse.",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent osmolality did not show any evidence of SIAD relapse."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Cerebral magnetic resonance imaging",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Brain",
+      "findings": "No abnormalities were revealed.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Cerebral MRI revealed no abnormalities, suggesting that hyponatremia had caused her neurological symptoms."
+      }
+    },
+    {
+      "modality": "Computed tomography",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Chest and abdomen",
+      "findings": "Failed to detect a tumor mass.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A computed tomography (CT) scan of her chest and abdomen failed to detect a tumor mass"
+      }
+    },
+    {
+      "modality": "Ultrasonography",
+      "examination_category": "Ultrasound",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "A thyroid nodule was detected.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A thyroid nodule of her right lobe was diagnosed by ultrasonography"
+      }
+    },
+    {
+      "modality": "MRI of the neck",
+      "examination_category": "MRI",
+      "phase": "pre-treatment",
+      "site": "Right thyroid lobe",
+      "findings": "The neck MRI showed a nodule in the right thyroid lobe; the figure legend states that the white arrow indicates a nodule of the right lobe.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Figure 1 MRI scan of the neck. (A) T2 blade sequence. (B) T2 blade sequence with contrast enhancement. The thyroid nodule of the right lobe is indicated by a white arrow."
+      }
+    },
+    {
+      "modality": "Upper and lower gastrointestinal tract endoscopy",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Gastrointestinal tract",
+      "findings": "Negative results.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "both upper and lower gastrointestinal tract endoscopy produced negative results"
+      }
+    },
+    {
+      "modality": "Gynecological investigation",
+      "examination_category": "Other",
+      "phase": "pre-treatment",
+      "site": "Gynecological examination",
+      "findings": "No pathological findings.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Gynecological investigation also produced no pathological findings."
+      }
+    },
+    {
+      "specimen": "Fine-needle biopsy of the thyroid nodule",
+      "examination_category": "Cytology",
+      "phase": "pre-treatment",
+      "findings": "No malignant cells were identified.",
+      "src": {
+        "page": 2,
+        "quote": "a fine needle biopsy did not show malignant cells"
+      }
+    },
+    {
+      "specimen": "Resected thyroid",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "A 1.5 cm differentiated papillary thyroid cancer, pT1 N0 M0; complete resection with no microscopic residual tumor (R0).",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Her histological examination revealed a 1.5 cm sized differentiated papillary thyroid cancer (pT1 N0 M0) (complete resection with no microscopic residual tumor - R0)"
+      }
+    },
+    {
+      "specimen": "Resected differentiated papillary thyroid cancer",
+      "method": "Histological staining",
+      "examination_category": "Pathology",
+      "findings": "The figure legend identifies papillary thyroid cancer and high magnification illustrating papillary structures.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 2 Histological slides of the resected differentiated papillary thyroid cancer. (A) Papillary thyroid cancer. (B) Papillary thyroid cancer, high magnification, illustrating the papillary structures."
+      }
+    },
+    {
+      "test": "Serum sodium",
+      "examination_category": "Laboratory Testing",
+      "value": "107",
+      "unit": "mmol/L",
+      "interpretation": "Severe hyponatremia",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "severe hyponatremia (107 mmol/L)"
+      }
+    },
+    {
+      "test": "Serum osmolality",
+      "examination_category": "Laboratory Testing",
+      "value": "227",
+      "unit": "mmol/kg",
+      "interpretation": "Low serum osmolality",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "low serum osmolality (227 mmol/kg)"
+      }
+    },
+    {
+      "test": "Urine sodium",
+      "examination_category": "Laboratory Testing",
+      "value": "86",
+      "unit": "mmol/L",
+      "interpretation": "High urine sodium",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "high urine sodium (86 mmol/L)"
+      }
+    },
+    {
+      "test": "Urine osmolality",
+      "examination_category": "Laboratory Testing",
+      "value": "495",
+      "unit": "mmol/kg",
+      "interpretation": "Above the normal serum osmolality",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "urine osmolality ranging above the normal serum osmolality (495 mmol/kg)"
+      }
+    },
+    {
+      "test": "Serum ADH",
+      "examination_category": "Laboratory Testing",
+      "value": "6.15",
+      "unit": "pg/mL",
+      "interpretation": "Inappropriately high in relation to serum osmolality",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Serum: ADH 6.15 pg/mL*"
+      }
+    },
+    {
+      "test": "Creatinine",
+      "examination_category": "Laboratory Testing",
+      "value": "0.48",
+      "unit": "mg/dL",
+      "interpretation": "Renal function was normal",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Her renal function was normal (creatinine = 0.48 mg/dL)."
+      }
+    },
+    {
+      "test": "Thyroid parameters",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Endocrine dysfunction could be excluded",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "As thyroid parameters and adrenal function tests were normal, endocrine dysfunction could be excluded."
+      }
+    },
+    {
+      "test": "Adrenal function tests",
+      "examination_category": "Laboratory Testing",
+      "value": "Normal",
+      "unit": "not reported",
+      "interpretation": "Endocrine dysfunction could be excluded",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "As thyroid parameters and adrenal function tests were normal, endocrine dysfunction could be excluded."
+      }
+    },
+    {
+      "test": "Serum sodium during follow-up",
+      "examination_category": "Laboratory Testing",
+      "value": "Stable",
+      "unit": "not reported",
+      "interpretation": "Stable without fluid restriction after surgery",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "she showed stable serum sodium levels without fluid restriction"
+      }
+    },
+    {
+      "test": "Subsequent serum osmolality",
+      "examination_category": "Laboratory Testing",
+      "value": "No evidence of SIAD relapse",
+      "unit": "not reported",
+      "interpretation": "No evidence of relapse",
+      "phase": "post-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Subsequent osmolality did not show any evidence of SIAD relapse."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Fluid restriction",
+      "detail": "Fluid intake was restricted to improve serum sodium levels.",
+      "dose_or_extent": "1.0 to 1.5 liters daily",
+      "sessions": "not reported",
+      "rationale": "To increase serum sodium levels and improve neurological status.",
+      "src": {
+        "page": 2,
+        "quote": "Our patient was treated with a fluid restriction of 1.0 to 1.5 liters daily, which led to a continuous increase in her serum sodium levels. This was paralleled by her improved neurological status."
+      }
+    },
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy without lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy",
+      "sessions": "1",
+      "rationale": "The diagnosis of SIAD suggested the presence of an occult tumor, prompting referral for surgery.",
+      "src": {
+        "page": 2,
+        "quote": "Since the diagnosis of SIAD suggested the presence of an occult tumor, our patient was referred to the surgery department and underwent total thyroidectomy without lymph node dissection."
+      }
+    },
+    {
+      "type": "Radioactive iodine therapy",
+      "detail": "Outpatient radioactive iodine-131 treatment.",
+      "dose_or_extent": "5154 MBq iodine-131",
+      "sessions": "1",
+      "rationale": "Standard treatment after thyroidectomy for papillary thyroid cancer.",
+      "src": {
+        "page": 2,
+        "quote": "Seven weeks after thyroidectomy, she underwent radioactive therapy with 5154 MBq iodine-131 (I-131)"
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Neurological symptoms",
+        "result": "Completely disappeared after total thyroidectomy.",
+        "src": {
+          "page": 2,
+          "quote": "a complete disappearance of neurological symptoms"
+        }
+      },
+      {
+        "assessment": "Serum sodium",
+        "result": "Stable without fluid restriction after surgery.",
+        "src": {
+          "page": 2,
+          "quote": "she showed stable serum sodium levels without fluid restriction"
+        }
+      },
+      {
+        "assessment": "Subsequent osmolality",
+        "result": "No evidence of SIAD relapse.",
+        "src": {
+          "page": 2,
+          "quote": "Subsequent osmolality did not show any evidence of SIAD relapse."
+        }
+      },
+      {
+        "assessment": "Clinical symptoms",
+        "result": "Complete remission of the clinical symptoms occurred after total thyroidectomy.",
+        "src": {
+          "page": 1,
+          "quote": "After total thyroidectomy, a complete remission of the clinical symptoms occurred"
+        }
+      }
+    ],
+    "follow_up_duration": "not reported",
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}

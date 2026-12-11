@@ -1,0 +1,262 @@
+{
+  "case_id": "054",
+  "metadata": {
+    "subtype": "PTC",
+    "year": "2024",
+    "country": "not reported",
+    "age": "72 years",
+    "sex": "female",
+    "licence": "Creative Commons Attribution License (CC BY)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "Before postoperative complication",
+      "phase": "intra-operative",
+      "event": "Underwent total thyroidectomy and bilateral Level VI and left Levels II, III, IV, and V cervical lymph node dissection for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A 72-year-old female patient with PTC underwent total thyroidectomy and bilateral Level VI and left Levels II, III, IV, and V cervical lymph node dissection."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "Second postoperative day",
+      "phase": "post-treatment",
+      "event": "Milky drainage developed, indicating chylous leakage, and became more severe over the following days.",
+      "src": {
+        "page": 2,
+        "quote": "Milky drainage developed on the second day after surgery and became more severe over the following days."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "Initial postoperative period",
+      "phase": "post-treatment",
+      "event": "Conservative measures were initiated, including pressure bandaging, negative pressure drainage, nutritional adjustment, and cessation of fluid and electrolyte, plasma protein, fat, and immunomodulatory lymphocyte losses.",
+      "src": {
+        "page": 2,
+        "quote": "Immediate conservative measures were taken, including pressure bandaging, negative pressure drainage, and nutritional adjustment, aiming to stop the loss of fluid and electrolytes, plasma proteins, fat, and immunomodulatory lymphocytes."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Postoperative days 20, 23, and 25",
+      "phase": "post-treatment",
+      "event": "Pseudomonas aeruginosa injection was administered to the wound under ultrasound guidance in 5 mL doses on postoperative days 20, 23, and 25, for a total of 15 mL.",
+      "src": {
+        "page": 2,
+        "quote": "After obtaining her consent, Pseudomonas aeruginosa injection (PAI) was administered to the wound under ultrasound guidance. A total of 15 ml PAI was injected on days 20, 23, and 25 after surgery, 5 ml each time."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "Postoperative days 20, 23, and 25",
+      "phase": "post-treatment",
+      "event": "A total of 15 mL of Pseudomonas aeruginosa injection was administered in 5 mL doses; the drainage tube was clamped for at least 30 minutes after each injection, during which chylous drainage was reduced by nearly half.",
+      "src": {
+        "page": 2,
+        "quote": "A total of 15 ml PAI was injected on days 20, 23, and 25 after surgery, 5 ml each time. The drainage tube was clamped for at least 30 min after injection, and during this period, chylous was reduced by nearly half."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "Postoperative day 26",
+      "phase": "post-treatment",
+      "event": "Drainage returned to 4,220 mL/24 h; the patient continued to refuse surgery, and thoracic duct angiography combined with local sclerotherapy was proposed.",
+      "src": {
+        "page": 2,
+        "quote": "However, the drainage returned to 4,220 ml/24 h on day 26 after surgical intervention. The patient still refused surgery, so we proposed thoracic duct angiography combined with local sclerotherapy and performed it on the 35th day after surgery."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "Postoperative day 35",
+      "phase": "post-treatment",
+      "event": "Intranodal lymphangiography was performed under local anesthesia with ultrasound-guided access to the inguinal lymph nodes, followed by lipiodol injection and foam sclerosant injection at the leakage site under fluoroscopic guidance.",
+      "src": {
+        "page": 2,
+        "quote": "Upon local anesthesia, we punctured the right inguinal lymph nodes ... A small amount of lipiodol is injected into the lymph node to reveal the efferent lymphatic vessels. ... the foam sclerosant was prepared ... After the leak point was located by cone beam CT (CBCT), the end of the thoracic duct was punctured from the neck ... and injected approximate 1 ml of foam sclerosant under fluoroscopy."
+      }
+    },
+    {
+      "order": 8,
+      "time_point": "Immediately after the procedure",
+      "phase": "post-treatment",
+      "event": "The procedure was stopped after approximately 2 cm of lipiodol reflux was observed; the patient was observed for 30 minutes without lipiodol extravasation.",
+      "src": {
+        "page": 3,
+        "quote": "The operation was stopped approximately 2 cm of lipiodol reflux was observed. The patient was observed in the operating room for 30 min without lipiodol extravasation."
+      }
+    },
+    {
+      "order": 9,
+      "time_point": "Next 3 days after embolization",
+      "phase": "post-treatment",
+      "event": "The patient remained stable with no chyle flow from the drainage tube and no neck swelling; the drainage tube was removed and the patient was discharged.",
+      "src": {
+        "page": 3,
+        "quote": "Over the next 3 days, the patient was in stable condition with no chyle flow from the drainage tube and no swelling in the neck. The patient was discharged after removal of the drainage tube."
+      }
+    },
+    {
+      "order": 10,
+      "time_point": "1-year follow-up",
+      "phase": "post-treatment",
+      "event": "No recurrence of chyle leakage or other complications was observed.",
+      "src": {
+        "page": 3,
+        "quote": "During the 1-year follow-up, there was no recurrence of chyle leakage or other complications."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Intranodal lymphangiography",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Pelvic lymphatic vessels, lymph nodes, cisterna chyli, and thoracic duct",
+      "findings": "The ipsilateral pelvic lymphatic vessels and lymph nodes were visualized; the cisterna chyli was visualized; the total thoracic duct was visualized; thoracic duct disruption and lipiodol extravasation were observed near the left venous angle.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "FIGURE 1 (A) Visualized ipsilateral pelvic lymphatic vessels and lymph nodes. (B) Visualized cisterna chyli. (C) Visualization of the total thoracic duct. (D) Thoracic duct disruption and lipiodol extravasation at the left venous angle (red circles)."
+      }
+    },
+    {
+      "modality": "Cone beam CT",
+      "examination_category": "CT",
+      "phase": "post-treatment",
+      "site": "Thoracic duct leakage site",
+      "findings": "The leak point was located by cone beam CT before puncture of the thoracic duct.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "After the leak point was located by cone beam CT (CBCT), the end of the thoracic duct was punctured from the neck using a 21-gauge Chiba needle."
+      }
+    },
+    {
+      "modality": "Fluoroscopy",
+      "examination_category": "Other",
+      "phase": "post-treatment",
+      "site": "Thoracic duct",
+      "findings": "Fluoroscopy was used for real-time monitoring during lipiodol injection and foam sclerosant injection; stepwise reflux of foam sclerosant into the thoracic duct was observed until stagnation of iodized oil at the end of the thoracic duct.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Stepwise reverse flow of foam sclerosant into the thoracic duct step by step until the stagnation of iodized oil. (A) Puncture of the end of the thoracic duct through the left venous angle. (B) Reverse flow of iodized oil observed at the end of the thoracic duct after injection of foam sclerosant."
+      }
+    },
+    {
+      "specimen": "Thyroid and cervical lymph node specimens",
+      "method": "Histological examination",
+      "examination_category": "Pathology",
+      "findings": "Bilateral thyroid papillary cancer with extrathyroidal and lateral lymph node metastasis; 43 lymph nodes had tumor infiltration, especially at the junction of the internal jugular vein and subclavian vein.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "A histological examination showed bilateral thyroid papillary cancer with extrathyroidal and lateral lymph node metastasis. Forty-three lymph nodes were identified with tumor infiltration, especially in the junction of the internal jugular vein and subclavian vein."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with bilateral Level VI and left Levels II, III, IV, and V cervical lymph node dissection.",
+      "dose_or_extent": "Total thyroidectomy; bilateral Level VI and left Levels II, III, IV, and V cervical lymph node dissection",
+      "sessions": "1",
+      "rationale": "Treatment for papillary thyroid carcinoma.",
+      "src": {
+        "page": 2,
+        "quote": "A 72-year-old female patient with PTC underwent total thyroidectomy and bilateral Level VI and left Levels II, III, IV, and V cervical lymph node dissection."
+      }
+    },
+    {
+      "type": "Conservative treatment",
+      "detail": "Pressure bandaging, negative pressure drainage, nutritional adjustment, and measures to reduce loss of fluid, electrolytes, plasma proteins, fat, and immunomodulatory lymphocytes.",
+      "dose_or_extent": "not reported",
+      "sessions": "2 weeks initially",
+      "rationale": "Initial treatment for postoperative chylous leakage.",
+      "src": {
+        "page": 2,
+        "quote": "Immediate conservative measures were taken, including pressure bandaging, negative pressure drainage, and nutritional adjustment, aiming to stop the loss of fluid and electrolytes, plasma proteins, fat, and immunomodulatory lymphocytes."
+      }
+    },
+    {
+      "type": "Sclerotherapy",
+      "detail": "Pseudomonas aeruginosa injection administered into the wound under ultrasound guidance.",
+      "dose_or_extent": "15 mL total, administered as 5 mL per injection",
+      "sessions": "3 injections on postoperative days 20, 23, and 25",
+      "rationale": "Attempted treatment of persistent postoperative chylous leakage.",
+      "src": {
+        "page": 2,
+        "quote": "A total of 15 ml PAI was injected on days 20, 23, and 25 after surgery, 5 ml each time."
+      }
+    },
+    {
+      "type": "Intranodal lymphangiography",
+      "detail": "Ultrasound-guided puncture of the right inguinal lymph nodes followed by lipiodol injection to visualize the lymphatic vessels and thoracic duct.",
+      "dose_or_extent": "Approximately 10 mL of lipiodol",
+      "sessions": "1",
+      "rationale": "Performed after conservative treatment and local Pseudomonas aeruginosa injection failed and the patient refused surgery.",
+      "src": {
+        "page": 2,
+        "quote": "The patient still refused surgery, so we proposed thoracic duct angiography combined with local sclerotherapy ... Under local anesthesia, we punctured the right inguinal lymph nodes ... approximately 10 ml lipiodol was continuously injected into the inguinal lymph node."
+      }
+    },
+    {
+      "type": "Thoracic duct embolization with foam sclerotherapy",
+      "detail": "The thoracic duct was punctured from the neck under cone beam CT and fluoroscopic guidance, followed by injection of foam sclerosant at the leakage site.",
+      "dose_or_extent": "Approximately 1 mL of foam sclerosant; foam prepared with 1 mL lauromacrogol and 3 mL air",
+      "sessions": "1",
+      "rationale": "The authors replaced thoracic duct embolism with local injection of foam sclerosant to reduce the potential risk and complications of thoracic duct catheterization; the patient had persistent leakage and had rejected surgical exploration and thoracoscopic thoracic duct ligation.",
+      "src": {
+        "page": 5,
+        "quote": "After discussion and with the consent of the patient, we replaced thoracic duct embolism with local injection of foam sclerosant to reduce the potential risk and complications of thoracic duct catheterization. Finally, this combination achieved immediate results."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Drainage after thoracic duct embolization",
+        "result": "No chyle flow from the drainage tube and no swelling in the neck during the next 3 days.",
+        "src": {
+          "page": 3,
+          "quote": "Over the next 3 days, the patient was in stable condition with no chyle flow from the drainage tube and no swelling in the neck."
+        }
+      },
+      {
+        "assessment": "Hospital discharge",
+        "result": "The patient was discharged after removal of the drainage tube.",
+        "src": {
+          "page": 3,
+          "quote": "The patient was discharged after removal of the drainage tube."
+        }
+      },
+      {
+        "assessment": "One-year follow-up",
+        "result": "No recurrence of chyle leakage or other complications.",
+        "src": {
+          "page": 3,
+          "quote": "During the 1-year follow-up, there was no recurrence of chyle leakage or other complications."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year",
+      "src": {
+        "page": 3,
+        "quote": "During the 1-year follow-up"
+      }
+    },
+    "adverse_events": {
+      "value": "No other complications were reported during the 1-year follow-up.",
+      "src": {
+        "page": 3,
+        "quote": "there was no recurrence of chyle leakage or other complications."
+      }
+    },
+    "adherence_tolerability": "not reported"
+  }
+}

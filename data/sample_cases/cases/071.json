@@ -1,0 +1,218 @@
+{
+  "case_id": "071",
+  "metadata": {
+    "subtype": "PDTC",
+    "year": "2024",
+    "country": "Syrian",
+    "age": 54,
+    "sex": "female",
+    "licence": "Creative Commons Attribution-Non Commercial License 4.0 (CCBY-NC)"
+  },
+  "clinical_course": [
+    {
+      "order": 1,
+      "time_point": "2 months before presentation",
+      "phase": "pre-treatment",
+      "event": "Severe dyspnea, mild dysphagia, cervical swelling, and loss of weight and appetite began.",
+      "src": {
+        "page": 2,
+        "quote": "presented at our institution with complaints of severe dyspnea, mild dysphagia, cervical swelling, and loss of weight and appetite for 2 months."
+      }
+    },
+    {
+      "order": 2,
+      "time_point": "On presentation",
+      "phase": "pre-treatment",
+      "event": "Physical examination identified a palpable painless hard-in-consistency mass in the inferior neck; oxygen saturation was 88% on room air and respiratory rate was 24 breaths per minute.",
+      "src": {
+        "page": 2,
+        "quote": "On presentation, physical examination revealed a palpable painless hard-in-consistency mass in the inferior part of the neck. Oxygen saturation was 88% in room air and respiratory rate was 24 breaths per minute."
+      }
+    },
+    {
+      "order": 3,
+      "time_point": "On presentation",
+      "phase": "pre-treatment",
+      "event": "Laboratory examination revealed mild anemia with no other abnormalities.",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory examination revealed mild anemia with no other abnormalities."
+      }
+    },
+    {
+      "order": 4,
+      "time_point": "Preoperative evaluation",
+      "phase": "pre-treatment",
+      "event": "Computed tomography demonstrated a massive enlargement of the thyroid gland extending into the upper chest at the level of the aortic arch, narrowing the trachea, and compressing the esophagus.",
+      "src": {
+        "page": 2,
+        "quote": "Computerized tomography scan demonstrated a massive enlargement of the thyroid gland extending into the upper chest at the level of the aortic arch, narrowing the trachea, and compressing the esophagus (Fig. 1)."
+      }
+    },
+    {
+      "order": 5,
+      "time_point": "After imaging evaluation",
+      "phase": "intra-operative",
+      "event": "Total thyroidectomy with lymph node dissection was performed through sternumectomy because of compression symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "Due to the compression symptoms, total thyroidectomy with lymph node dissection through sternumectomy was performed."
+      }
+    },
+    {
+      "order": 6,
+      "time_point": "After surgical resection",
+      "phase": "post-treatment",
+      "event": "The patient received adjuvant radiotherapy of 60 Gy in two fractions.",
+      "src": {
+        "page": 2,
+        "quote": "After surgical resection, the patient was put on adjuvant radiotherapy of 60 Gy in two fractions."
+      }
+    },
+    {
+      "order": 7,
+      "time_point": "1 year after treatment",
+      "phase": "post-treatment",
+      "event": "The patient died due to development of pulmonary metastases.",
+      "src": {
+        "page": 2,
+        "quote": "the patient died 1 year later due to the development of pulmonary metastases."
+      }
+    }
+  ],
+  "investigations": [
+    {
+      "modality": "Computed tomography scan",
+      "examination_category": "CT",
+      "phase": "pre-treatment",
+      "site": "Thyroid gland, upper chest, mediastinum, trachea, and esophagus",
+      "findings": "Massive enlargement of the thyroid tissue measuring 4 cm × 3.5 cm in the figure, extending into the upper chest at the level of the aortic arch, narrowing the trachea, and compressing the esophagus. The formation pushed the elements of the mediastinum and trachea to the right side. Its density was heterogeneous, with areas of necrosis and areas that enhanced the contrast material.",
+      "from_figure": true,
+      "src": {
+        "page": 2,
+        "quote": "Computerized tomography scan demonstrated a massive enlargement of the thyroid gland extending into the upper chest at the level of the aortic arch, narrowing the trachea, and compressing the esophagus (Fig. 1)."
+      }
+    },
+    {
+      "specimen": "Resected thyroid gland",
+      "method": "Macroscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Enlarged thyroid gland weighing 350 g. The right lobe measured 5 × 4 × 4 cm and the left lobe measured 13 × 8 × 7 cm. Cut sections of both lobes demonstrated ill-defined nodules of yellow-tan coloration with foci of central necrosis.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "The macroscopic examination revealed an enlarged thyroid gland weighing 350 g. The right lobe measured 5 × 4 × 4 cm, and the left lobe measured 13 × 8 × 7 cm, the cut sections of both lobes demonstrated ill-defined nodules of yellow-tan coloration with foci of central necrosis (Fig. 2)."
+      }
+    },
+    {
+      "specimen": "Thyroid nodules",
+      "method": "Microscopic examination",
+      "examination_category": "Pathology",
+      "findings": "Infiltrative growth pattern of insular, trabecular, and solid formations of neoplastic epithelial cells with scant eosinophilic cytoplasm, hyperchromatic convoluted nuclei, and bizarre mitotic figures, with a mitotic rate of approximately 20%, areas of necrosis, and hemorrhage. The neoplasm was restricted to the thyroid gland with no lymph node metastases. The solid/trabecular/insular (STI) component represented more than 70% of the resected mass. Papillae and the nuclear features of papillary carcinoma, including ground-glass nuclei, and medullary carcinoma, including salt-and-pepper chromatin, were absent.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Nevertheless, in our case, the neoplasm was restricted to the thyroid gland with no lymph node metastases. In our case, the STI component was predominant representing approximately more than 70% of the resected mass. The absence of papillae as well as the nuclear features of papillary carcinoma (ground-glass nuclei) and medullary carcinoma (salt-and-pepper chromatin) excluded the diagnosis of the aforementioned neoplasms."
+      }
+    },
+    {
+      "specimen": "Remaining tissue of the enlarged thyroid gland",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Variable-sized follicles full of colloid and lined by a single layer of normal cuboidal cells; the surrounding stroma was infiltrated by inflammatory cells.",
+      "from_figure": false,
+      "src": {
+        "page": 2,
+        "quote": "Histopathological examination of the rest of the tissue of the enlarged thyroid gland revealed variable-sized follicles full of colloid and lined by a single layer of normal cuboidal cells, the surrounding stroma was infiltrated by inflammatory cells."
+      }
+    },
+    {
+      "specimen": "Thyroid tissue",
+      "method": "Hematoxylin-and-eosin microscopy",
+      "examination_category": "Pathology",
+      "findings": "Variable-sized follicles full of colloid lined by a single layer of normal cuboidal cells; areas of necrosis; and an infiltrative growth pattern of insular, trabecular, and solid formations of neoplastic epithelial cells with scant eosinophilic cytoplasm, hyperchromatic convoluted nuclei, and bizarre mitotic figures with areas of necrosis and hemorrhage.",
+      "from_figure": true,
+      "src": {
+        "page": 3,
+        "quote": "Figure 3. Microscopic examination of the thyroid tissue. Variable-sized follicles full of colloid and lined by a single layer of normal cuboidal cells (A: H&E ×200), areas of necrosis (B: H&E ×100), and an infiltrative growth pattern of insular, trabecular, and solid formations of neoplastic epithelial cells with scant eosinophilic cytoplasm, hyperchromatic convoluted nuclei, and bizarre mitotic figures with areas of necrosis and hemorrhage (C: H&E ×200 and D: H&E ×400)."
+      }
+    },
+    {
+      "specimen": "Right and left thyroid lobes",
+      "method": "Histopathological examination",
+      "examination_category": "Pathology",
+      "findings": "Multifocal growth pattern of neoplastic cells in both the right and left lobes.",
+      "from_figure": false,
+      "src": {
+        "page": 3,
+        "quote": "First, the multifocal growth pattern of neoplastic cells in both the right and left lobes demonstrates a more aggressive course of the rapidly-proliferating neoplasm."
+      }
+    },
+    {
+      "test": "Molecular studies",
+      "examination_category": "Other",
+      "result": "Not available due to economic restrictions.",
+      "src": {
+        "page": 4,
+        "quote": "In our case, molecular studies were not available due to economic restrictions"
+      }
+    },
+    {
+      "test": "Laboratory examination",
+      "examination_category": "Laboratory Testing",
+      "value": "mild anemia",
+      "unit": "not reported",
+      "interpretation": "No other abnormalities.",
+      "phase": "pre-treatment",
+      "src": {
+        "page": 2,
+        "quote": "Laboratory examination revealed mild anemia with no other abnormalities."
+      }
+    }
+  ],
+  "treatment_plan": [
+    {
+      "type": "Surgery",
+      "detail": "Total thyroidectomy with lymph node dissection through sternotomy.",
+      "dose_or_extent": "Total thyroidectomy with lymph node dissection",
+      "sessions": "not reported",
+      "rationale": "Due to the compression symptoms.",
+      "src": {
+        "page": 2,
+        "quote": "Due to the compression symptoms, total thyroidectomy with lymph node dissection through sternotomy was performed."
+      }
+    },
+    {
+      "type": "Adjuvant radiotherapy",
+      "detail": "Adjuvant radiotherapy after surgical resection.",
+      "dose_or_extent": "60 Gy",
+      "sessions": "two fractions",
+      "rationale": "Adjuvant radiotherapy was administered after surgical resection.",
+      "src": {
+        "page": 2,
+        "quote": "After surgical resection, the patient was put on adjuvant radiotherapy of 60 Gy in two fractions."
+      }
+    }
+  ],
+  "outcome": {
+    "outcomes": [
+      {
+        "assessment": "Survival outcome",
+        "result": "The patient died 1 year after treatment due to the development of pulmonary metastases.",
+        "src": {
+          "page": 2,
+          "quote": "the patient died 1 year later due to the development of pulmonary metastases."
+        }
+      }
+    ],
+    "follow_up_duration": {
+      "value": "1 year",
+      "src": {
+        "page": 2,
+        "quote": "the patient died 1 year later due to the development of pulmonary metastases."
+      }
+    },
+    "adverse_events": "not reported",
+    "adherence_tolerability": "not reported"
+  }
+}
