@@ -8,7 +8,7 @@
 
 **完整重建。** 使用 Python 3.10+ 及[所列依赖](../requirements.txt)。将有权处理的 PDF 放在 `case-reports-used/`，在仓库根目录准备 `included_singlecase_papers.csv`，其中包括 `pdf_name`、`pdf_rel_path`、`included`、`is_single_case`，判定用 `yes`/`no`。保留文件名、登记顺序和已有编号表；已有题录抽取可置于 `backend/result_v1/exported/cases/`。
 
-在 IDE 中直接运行指定的 `*_entry.py`，无需命令行参数。[模型及导出入口](../backend/src_v3/)写入 `backend/result_v3/`。[整理入口](../数据整理/src/)读取阶段快照，写入 `数据整理/exported/stepXX_*/`。两组入口功能不同：整理步骤复用已有证据，不生成缺失的临床判断。
+在 IDE 中直接运行指定的 `*_entry.py`，无需命令行参数。[模型及导出入口](../backend/src_v3/)写入 `backend/result_v3/`。[整理入口](../data_curation/src/)读取阶段快照，写入 `data_curation/exported/stepXX_*/`。两组入口功能不同：整理步骤复用已有证据，不生成缺失的临床判断。
 
 ## 模型接口配置
 
@@ -19,10 +19,10 @@
 
 ## 分步运行
 
-| 步骤 | `数据整理/src/` 下的入口 | 输入、处理与产物 |
+| 步骤 | `data_curation/src/` 下的入口 | 输入、处理与产物 |
 |---|---|---|
 | 00 登记原文 | `step00_raw_papers_entry.py` | 925 篇 PDF 按文件名前缀数字排序，生成稳定文本编号、文献 CSV 及本地 PDF 链接或副本。题录缺失时可读取首页补齐。 |
-| 01 纳入筛选 | `step01_inclusion_screened_entry.py` | 读取登记表 `included=yes`，保留 811 篇，随文献表输出[筛选规则](../数据整理/prompt/step01_inclusion_screening_en.txt)。 |
+| 01 纳入筛选 | `step01_inclusion_screened_entry.py` | 读取登记表 `included=yes`，保留 811 篇，随文献表输出[筛选规则](../data_curation/prompt/step01_inclusion_screening_en.txt)。 |
 | 02 单病例筛选 | `step02_single_case_entry.py` | 读取 `is_single_case=yes`，保留 741 篇。这是 RSS 汇总表的分母，不是达到阈值的篇数。 |
 | 03 RSS 评分 | `step03_rss_filtered_entry.py` | 逐篇关联 step02 文献与病例登记表，输出紧凑格式的评分、分布和达标文献表。741 篇中 **689 篇**达到 6 分；其中 **461 篇**同时满足 QA 准入。 |
 | 04 已生成 QA | `step04_qa_generated_entry.py` | 将达标文献与 `exported_v2` 中实际存在 QA 的病例相交。输出题录、`cases/` 和 `qa/`，共 **458 篇、1,258 题**。满足准入不等于实际生成了题目。 |

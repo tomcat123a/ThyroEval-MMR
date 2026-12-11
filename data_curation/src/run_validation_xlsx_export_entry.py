@@ -17,7 +17,7 @@ else:
 
 VALIDATION_DIR = Path("backend/result_v3/exported_v2/validation")
 LITERATURE_CSV = Path(
-    "\u6570\u636e\u6574\u7406/exported/step00_raw_papers/\u6587\u732e\u5217\u8868.csv"
+    "data_curation/exported/step00_raw_papers/\u6587\u732e\u5217\u8868.csv"
 )
 OUTPUT_NAME = "validation_40_cases.xlsx"
 MODEL_IDS = {

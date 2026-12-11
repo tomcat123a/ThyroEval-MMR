@@ -8,7 +8,7 @@
 
 **Full reconstruction.** Use Python 3.10+ with [these dependencies](../requirements.txt). Place lawfully obtained PDFs under `case-reports-used/` and the screening ledger at `included_singlecase_papers.csv` in the repository root. Its columns include `pdf_name`, `pdf_rel_path`, `included`, and `is_single_case`; decisions use `yes`/`no`. Preserve filenames, source order and existing registries. Where available, place the original bibliographic extraction under `backend/result_v1/exported/cases/`.
 
-Open the named `*_entry.py` file and run it with no arguments. The [model and export scripts](../backend/src_v3/) write to `backend/result_v3/`. The [curation scripts](../数据整理/src/) read those snapshots and write to `数据整理/exported/stepXX_*/`. The two sequences serve different purposes: a curation entry materializes existing evidence; it does not generate missing clinical decisions.
+Open the named `*_entry.py` file and run it with no arguments. The [model and export scripts](../backend/src_v3/) write to `backend/result_v3/`. The [curation scripts](../data_curation/src/) read those snapshots and write to `data_curation/exported/stepXX_*/`. The two sequences serve different purposes: a curation entry materializes existing evidence; it does not generate missing clinical decisions.
 
 ## LLM connection
 
@@ -19,10 +19,10 @@ Open the named `*_entry.py` file and run it with no arguments. The [model and ex
 
 ## Study steps
 
-| Step | Curation entry in `数据整理/src/` | Input, operation and output |
+| Step | Curation entry in `data_curation/src/` | Input, operation and output |
 |---|---|---|
 | 00 · Register | `step00_raw_papers_entry.py` | Sort 925 source PDFs by numeric filename prefix, assign stable text IDs, publish a literature CSV and local links or copies of the PDFs. Missing article metadata can be filled from the first page. |
-| 01 · Screen | `step01_inclusion_screened_entry.py` | Read `included=yes` from the screening ledger; retain 811 reports. The [screening rubric](../数据整理/prompt/step01_inclusion_screening_en.txt) accompanies the literature table. |
+| 01 · Screen | `step01_inclusion_screened_entry.py` | Read `included=yes` from the screening ledger; retain 811 reports. The [screening rubric](../data_curation/prompt/step01_inclusion_screening_en.txt) accompanies the literature table. |
 | 02 · Select single cases | `step02_single_case_entry.py` | Select `is_single_case=yes`; retain 741 reports. This set, not the RSS-positive subset, is the denominator of the scoring workbook. |
 | 03 · Score | `step03_rss_filtered_entry.py` | Match RSS rows to step 02 and the source registry. Export compact per-report scores, distribution and bibliography. Of 741, **689** score ≥6; **461** also meet the QA gate. |
 | 04 · Locate generated QA | `step04_qa_generated_entry.py` | Intersect RSS-positive reports with QA-bearing cases in `exported_v2`. Write bibliography, `cases/` and `qa/`: **458 reports, 1,258 questions**. Eligibility alone does not establish that an item was produced. |

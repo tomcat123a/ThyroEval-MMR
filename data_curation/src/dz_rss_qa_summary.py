@@ -30,7 +30,7 @@ def load_json(path: Path):
 
 def load_raw_paper_ids(root: Path, names: list[str]) -> dict[str, str]:
     """按 PDF 精确匹配 step00 编号，同时检查 step02 的保留文献范围。"""
-    exported = root / "数据整理" / "exported"
+    exported = root / "data_curation" / "exported"
     tables = {}
     for step in ("step00_raw_papers", "step02_single_case"):
         path = exported / step / "文献列表.csv"

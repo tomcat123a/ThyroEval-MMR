@@ -21,8 +21,8 @@ data/pdf_pages/
 case-reports-used/
 case_reports/
 backend/result*/
-数据整理/exported/
-数据整理/cache/
+data_curation/exported/
+data_curation/cache/
 agent_data/
 /included*.csv
 .env*

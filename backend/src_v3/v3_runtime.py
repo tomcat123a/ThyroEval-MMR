@@ -52,7 +52,7 @@ def find_root(start=None):
 def shared_module(name):
     import sys
     from importlib import import_module
-    folder = str(find_root() / "数据整理" / "src")
+    folder = str(find_root() / "data_curation" / "src")
     if folder not in sys.path:
         sys.path.insert(0, folder)
     return import_module(name)

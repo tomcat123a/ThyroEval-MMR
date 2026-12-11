@@ -1,7 +1,7 @@
 """读取 RSS XLSX，关联文献编号、抽取审核及 QA，生成 17 列 XLSX 与 CSV。
 
 在 IDE 直接运行 main()，或导入后调用 main(root=项目目录)。
-默认输出：数据整理/exported/step03_rss_filtered/rss_scores_qa_summary.xlsx。
+默认输出：data_curation/exported/step03_rss_filtered/rss_scores_qa_summary.xlsx。
 """
 
 from __future__ import annotations
@@ -123,7 +123,7 @@ def write_summary(path: Path, rows: list[dict]) -> None:
 
 def main(root: Path | None = None) -> None:
     root = Path(root) if root is not None else project_root()
-    directory = root / "数据整理" / "exported" / "step03_rss_filtered"
+    directory = root / "data_curation" / "exported" / "step03_rss_filtered"
     if (directory / INPUT_NAME).is_file():
         inputs = read_rss(directory / INPUT_NAME)
     else:

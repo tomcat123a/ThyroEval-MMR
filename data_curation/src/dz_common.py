@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
 # 工作目录/子目录名
-WORK_DIR_NAME = "数据整理"
+WORK_DIR_NAME = "data_curation"
 SRC_DIR_NAME = "src"
 EXPORTED_DIR_NAME = "exported"
 CACHE_DIR_NAME = "cache"
@@ -29,7 +29,7 @@ PROMPT_DIR_NAME = "prompt"
 BUILD_SUFFIX = "building"
 
 # 项目根标志（三者同时存在才认定为项目根）
-PROJECT_MARKERS: Tuple[str, ...] = ("config.example.json", "backend/src_v3", "数据整理/src")
+PROJECT_MARKERS: Tuple[str, ...] = ("config.example.json", "backend/src_v3", "data_curation/src")
 
 PDF_SUFFIX = ".pdf"
 
