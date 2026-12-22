@@ -7,7 +7,7 @@ This is the code repository for the paper *ThyroEval-MMR: A multimodal benchmark
 
 English | [简体中文](README.zh-CN.md)
 
-**A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. The public release contains **232 case records and 632 questions**. It is a research resource, not a clinical decision system.
+**A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. The public release contains **232 case records and 632 questions**. It is a research resource, not a clinical decision system. The full data processing flow is shown in the following chart.
 
 ![Report selection, public release and validation cohorts](docs/fig1.png)
 
