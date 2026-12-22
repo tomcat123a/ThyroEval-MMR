@@ -25,7 +25,7 @@ For the complete construction pipeline, follow the [step-by-step guide](docs/fig
 
 **LLM access for new runs:** Obtain a full chat-completions endpoint, API key and image-capable model ID from a platform of your choice. Enter the endpoint and model ID in your local `config.json` and keep the key in a private file. No endpoint, key or provider is supplied. See [connection settings](docs/study-protocol.md#llm-connection).
 
-![Case evidence audit, RSS gate, QA generation and blinded answer evaluation](docs/evidence-method.svg)
+![Case evidence audit, RSS gate, QA generation and blinded answer evaluation](docs/fig1.png)
 
 ## Reuse
 
