@@ -9,7 +9,7 @@ English | [简体中文](README.zh-CN.md)
 
 **A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. The public release contains **232 case records and 632 questions**. It is a research resource, not a clinical decision system.
 
-![Report selection, public release and validation cohorts](docs/study-flow.svg)
+![Report selection, public release and validation cohorts](docs/fig1.png)
 
 ## Explore the release
 
