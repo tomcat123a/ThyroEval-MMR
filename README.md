@@ -9,7 +9,7 @@ English | [简体中文](README.zh-CN.md)
 
 **A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. The public release contains **232 case records and 632 questions**. It is a research resource, not a clinical decision system. The full data processing flow is shown in the following chart.
 
-![Report selection, public release and validation cohorts](docs/fig1.png)
+![Report selection, public release and validation cohorts](docs/fig2.png)
 
 ## Explore the release
 
@@ -21,7 +21,7 @@ English | [简体中文](README.zh-CN.md)
 
 With Python 3.10+ and `openpyxl`, open and run [verify_release_entry.py](tools/verify_release_entry.py) in an IDE. No configuration, network, credentials or source PDFs are needed. It compares workbook and CSV values, reconciles screening counts, checks public QA identities against the human-confirmed inventory, and recomputes all model means and sample standard deviations.
 
-For the complete construction pipeline, follow the [step-by-step guide](docs/study-protocol.md). It distinguishes the released tables from the licensed source papers, clinical review decisions and intermediate files required for a new build.
+For the complete construction pipeline, follow the [step-by-step guide](docs/fig1.png). It distinguishes the released tables from the licensed source papers, clinical review decisions and intermediate files required for a new build.
 
 **LLM access for new runs:** Obtain a full chat-completions endpoint, API key and image-capable model ID from a platform of your choice. Enter the endpoint and model ID in your local `config.json` and keep the key in a private file. No endpoint, key or provider is supplied. See [connection settings](docs/study-protocol.md#llm-connection).
 
