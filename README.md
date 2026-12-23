@@ -7,14 +7,14 @@ This is the code repository for the paper *ThyroEval-MMR: A multimodal benchmark
 
 English | [简体中文](README.zh-CN.md)
 
-**A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. The public release contains **232 case records and 632 questions**. It is a research resource, not a clinical decision system. The full data processing flow is shown in the following chart.
+**A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. It is a research resource, not a clinical decision system. The full data processing flow is shown in the following chart.
 
 ![Report selection, public release and validation cohorts](docs/fig2.png)
 
 ## Explore the release
 
 - **Read a case:** [structured record 001](data/sample_cases/cases/001.json) · [its two questions](data/sample_cases/qa/001.json) · [source citations and DOI](data/screening/rss＞=6文献列表.csv). Join the [source register](data/sample_cases/source_records.json) to the bibliography by `pdf_name`.
-- **Inspect screening:** [RSS and QA workbook](data/screening/rss_scores_qa_summary.xlsx) · [machine-readable CSV](data/screening/rss_scores_qa_summary.csv). These cover all **741 scored reports**, including reports with no retained questions. The [RSS ≥ 6 bibliography](data/screening/rss＞=6文献列表.csv) covers **689**, not 741.
+- **Inspect screening:** [RSS and QA workbook](data/screening/rss_scores_qa_summary.xlsx) · [machine-readable CSV](data/screening/rss_scores_qa_summary.csv). These cover all **741 scored reports**, including reports with no retained questions. The [RSS ≥ 6 bibliography](data/screening/rss＞=6文献列表.csv) covers **689**.
 - **Inspect validation:** [item scores](data/validation_scores.csv) · [model summaries](data/evaluation_stats.csv). The frozen sample contains **104 questions from 40 human-confirmed reports**. Each was answered by four models. This is not an evaluation of the 232 public reports as a cohort.
 
 ## Reproduce
