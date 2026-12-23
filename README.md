@@ -5,7 +5,7 @@ This is the code repository for the paper *ThyroEval-MMR: A multimodal benchmark
 
 **Contact:** Yuqun Zeng at [zengyuqun@hmc.edu.cn](mailto:zengyuqun@hmc.edu.cn).
 
-English | [简体中文](README.zh-CN.md)
+English | 
 
 **A thyroid cancer case-report dataset for evidence-grounded clinical reasoning.** Each question identifies a clinical decision time, the facts available at that time, and a reference answer supported by the report. Tasks cover diagnosis, treatment decisions and prognosis. It is a research resource, not a clinical decision system. The full data processing flow is shown in the following chart.
 
