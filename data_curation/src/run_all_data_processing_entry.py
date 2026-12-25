@@ -1,7 +1,7 @@
-"""run_all_数据整理_entry.py：一键运行 step00 ~ step08 全流程。
+"""run_all_data_processing_entry.py: One-click run of the full step00 ~ step08 pipeline.
 
-依次调用各步骤入口脚本的 main()，输出统一发布到 exported/stepXX_*/ 下。
-也可单独运行任意 stepXX 入口脚本（各自独立、支持断点复用缓存）。
+Sequentially calls the main() of each step's entry script, with all outputs published uniformly under exported/stepXX_*/.
+Any stepXX entry script can also be run individually (each is independent and supports resuming from cached checkpoints).
 """
 
 from __future__ import annotations
